@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="notification" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2025/843E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2025/843E" />
+          <FRBRalias value="Enforcement of the Digital Personal Data Protection Act, 2023 (G.S.R. 843(E))" name="title" />
+          <FRBRdate date="2025-11-13" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="843E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2025/843E/eng@2025-11-13/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2025/843E/eng@2025-11-13" />
+          <FRBRdate date="2025-11-13" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2025/843E/eng@2025-11-13/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2025/843E/eng@2025-11-13.akn" />
+          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2025-11-13" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="CG-DL-E-14112025-267647" number="757" refersTo="#CG-DL-E-14112025-267647" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_published" date="2025-11-13" source="#original" type="generation" refersTo="#published" />
+        <eventRef eId="e_commence_1" date="2025-11-13" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commence_2" date="2026-11-13" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commence_3" date="2027-05-13" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <activeModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2023/22/~sec_1__subsec_2" />
+            <destination href="/akn/in/act/gsr/2025/843E" />
+          </legalSystemMod>
+          <forceMod type="entryIntoForce" eId="fmod_1" refersTo="#note_fmod_1" bnl:basis="stated">
+            <source href="#para_1__cl_a" />
+            <destination href="/akn/in/act/2023/22/~sec_1__subsec_2" />
+            <destination href="/akn/in/act/2023/22/~sec_2" />
+            <destination href="/akn/in/act/2023/22/~sec_18" />
+            <destination href="/akn/in/act/2023/22/~sec_19" />
+            <destination href="/akn/in/act/2023/22/~sec_20" />
+            <destination href="/akn/in/act/2023/22/~sec_21" />
+            <destination href="/akn/in/act/2023/22/~sec_22" />
+            <destination href="/akn/in/act/2023/22/~sec_23" />
+            <destination href="/akn/in/act/2023/22/~sec_24" />
+            <destination href="/akn/in/act/2023/22/~sec_25" />
+            <destination href="/akn/in/act/2023/22/~sec_26" />
+            <destination href="/akn/in/act/2023/22/~sec_35" />
+            <destination href="/akn/in/act/2023/22/~sec_38" />
+            <destination href="/akn/in/act/2023/22/~sec_39" />
+            <destination href="/akn/in/act/2023/22/~sec_40" />
+            <destination href="/akn/in/act/2023/22/~sec_41" />
+            <destination href="/akn/in/act/2023/22/~sec_42" />
+            <destination href="/akn/in/act/2023/22/~sec_43" />
+            <destination href="/akn/in/act/2023/22/~sec_44__subsec_1" />
+            <destination href="/akn/in/act/2023/22/~sec_44__subsec_3" />
+            <force period="#p1" />
+          </forceMod>
+          <forceMod type="entryIntoForce" eId="fmod_2" refersTo="#note_fmod_2" bnl:basis="stated">
+            <source href="#para_1__cl_b" />
+            <destination href="/akn/in/act/2023/22/~sec_6__subsec_9" />
+            <destination href="/akn/in/act/2023/22/~sec_27__subsec_1__cl_d" />
+            <force period="#p2" />
+          </forceMod>
+          <forceMod type="entryIntoForce" eId="fmod_3" refersTo="#note_fmod_3" bnl:basis="stated">
+            <source href="#para_1__cl_c" />
+            <destination href="/akn/in/act/2023/22/~sec_3" />
+            <destination href="/akn/in/act/2023/22/~sec_4" />
+            <destination href="/akn/in/act/2023/22/~sec_5" />
+            <destination href="/akn/in/act/2023/22/~sec_6__subsec_1" />
+            <destination href="/akn/in/act/2023/22/~sec_6__subsec_2" />
+            <destination href="/akn/in/act/2023/22/~sec_6__subsec_3" />
+            <destination href="/akn/in/act/2023/22/~sec_6__subsec_4" />
+            <destination href="/akn/in/act/2023/22/~sec_6__subsec_5" />
+            <destination href="/akn/in/act/2023/22/~sec_6__subsec_6" />
+            <destination href="/akn/in/act/2023/22/~sec_6__subsec_7" />
+            <destination href="/akn/in/act/2023/22/~sec_6__subsec_8" />
+            <destination href="/akn/in/act/2023/22/~sec_6__subsec_10" />
+            <destination href="/akn/in/act/2023/22/~sec_7" />
+            <destination href="/akn/in/act/2023/22/~sec_8" />
+            <destination href="/akn/in/act/2023/22/~sec_9" />
+            <destination href="/akn/in/act/2023/22/~sec_10" />
+            <destination href="/akn/in/act/2023/22/~sec_11" />
+            <destination href="/akn/in/act/2023/22/~sec_12" />
+            <destination href="/akn/in/act/2023/22/~sec_13" />
+            <destination href="/akn/in/act/2023/22/~sec_14" />
+            <destination href="/akn/in/act/2023/22/~sec_15" />
+            <destination href="/akn/in/act/2023/22/~sec_16" />
+            <destination href="/akn/in/act/2023/22/~sec_17" />
+            <destination href="/akn/in/act/2023/22/~sec_27" />
+            <destination href="/akn/in/act/2023/22/~sec_28" />
+            <destination href="/akn/in/act/2023/22/~sec_29" />
+            <destination href="/akn/in/act/2023/22/~sec_30" />
+            <destination href="/akn/in/act/2023/22/~sec_31" />
+            <destination href="/akn/in/act/2023/22/~sec_32" />
+            <destination href="/akn/in/act/2023/22/~sec_33" />
+            <destination href="/akn/in/act/2023/22/~sec_34" />
+            <destination href="/akn/in/act/2023/22/~sec_36" />
+            <destination href="/akn/in/act/2023/22/~sec_37" />
+            <destination href="/akn/in/act/2023/22/~sec_44__subsec_2" />
+            <force period="#p3" />
+          </forceMod>
+        </activeModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="p1">
+          <timeInterval start="#e_commence_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="p2">
+          <timeInterval start="#e_commence_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="p3">
+          <timeInterval start="#e_commence_3" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2025/843E/eng@2025-11-13" showAs="G.S.R. 843(E)" />
+        <TLCObject eId="CG-DL-E-14112025-267647" href="https://egazette.gov.in/WriteReadData/2025/267647.pdf" showAs="CG-DL-E-14112025-267647 (eGazette, digitally signed)" />
+        <activeRef eId="dpdp-act" href="/akn/in/act/2023/22" showAs="The Digital Personal Data Protection Act, 2023 (22 of 2023)" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government (Ministry of Electronics and Information Technology)" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="provisions come into force" />
+        <TLCEvent eId="published" href="/ontology/event/in/published" showAs="published in the Gazette" />
+        <TLCPerson eId="signatory" href="/ontology/person/in/ajit-kumar" showAs="AJIT KUMAR" />
+        <TLCRole eId="signatory-role" href="/ontology/role/in/joint-secretary" showAs="Jt. Secy." />
+      </references>
+      <notes source="#lex-kernel">
+        <note eId="note_fmod_1">
+          <p>Clause (a): clause (a): date of publication.</p>
+        </note>
+        <note eId="note_fmod_2">
+          <p>Clause (b): clause (b): one year from publication (computed).</p>
+        </note>
+        <note eId="note_fmod_3">
+          <p>Clause (c): clause (c): eighteen months from publication (computed).</p>
+        </note>
+      </notes>
+      <proprietary source="#lex-kernel">
+        <bnl:reading>Printed slips kept as printed: no comma after "sections 18 to 26"; no space in "section 6,sections"; clause (b) ends with a full stop though (c) follows; clauses (b) and (c) say "this gazette" where (a) says "this notification in the Official Gazette".</bnl:reading>
+        <bnl:reading>"One year" and "eighteen months" from publication on 13 November 2025 are computed as 13 November 2026 and 13 May 2027 (section 9 of the General Clauses Act, 1897: the first day excluded). The notification prints neither date.</bnl:reading>
+      </proprietary>
+    </meta>
+    <preface>
+      <p>
+        <docAuthority>MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY</docAuthority>
+      </p>
+      <p>
+        <docType>NOTIFICATION</docType>
+      </p>
+      <p>New Delhi, the <docDate date="2025-11-13">13th November, 2025</docDate>
+      </p>
+      <longTitle>
+        <p>Dates on which the provisions of the Act come into force</p>
+      </longTitle>
+    </preface>
+    <body>
+      <paragraph eId="para_1">
+        <intro>
+          <p>
+            <docNumber>G.S.R. 843(E)</docNumber>.–––In exercise of the powers conferred by sub-section (2) of section 1 of the Digital Personal Data Protection Act, 2023 (22 of 2023), the Central Government hereby appoints—</p>
+        </intro>
+        <clause eId="para_1__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>the date of publication of this notification in the Official Gazette as the date on which the provisions of sub-section (2) of section 1, section 2, sections 18 to 26 sections 35, 38, 39, 40, 41, 42, 43, and sub-sections (1) and (3) of section 44 of the said Act shall come into force;</p>
+          </content>
+        </clause>
+        <clause eId="para_1__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>one year from the date of publication of this gazette on which the provisions of sub-section (9) of section 6 and clause (d) of sub-section (1) of section 27 of the said Act shall come into force.</p>
+          </content>
+        </clause>
+        <clause eId="para_1__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>eighteen months from the date of publication of this gazette, on which the provision of sections 3 to 5, sub-sections (1) to (8) and (10) of section 6,sections 7 to 10, sections 11 to 17, section 27 except clause (d) of sub-section (1) of the said section, sections 28 to 34, 36, 37 and sub-section (2) of section 44 of the said Act shall come into force.</p>
+          </content>
+        </clause>
+      </paragraph>
+    </body>
+    <conclusions>
+      <p class="fileNumber">[F. No. AA-11038/1/2025-CL&amp;ES]</p>
+      <blockContainer eId="signature_1">
+        <p>
+          <signature>
+            <person refersTo="#signatory">AJIT KUMAR</person>
+            <role refersTo="#signatory-role">Jt. Secy.</role>
+          </signature>
+        </p>
+      </blockContainer>
+    </conclusions>
+  </act>
+</akomaNtoso>

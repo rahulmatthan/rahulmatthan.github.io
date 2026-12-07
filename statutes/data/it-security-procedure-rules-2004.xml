@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2004/735E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2004/735E" />
+          <FRBRalias value="The Information Technology (Security Procedure) Rules, 2004" name="title" />
+          <FRBRdate date="2004-10-29" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="735E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2004/735E/eng@2015-08-26/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2004/735E/eng@2015-08-26" />
+          <FRBRdate date="2015-08-26" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2004/735E/eng@2015-08-26/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2004/735E/eng@2015-08-26.akn" />
+          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2004-10-29" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2004-10-29" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20041029_1" date="2004-10-29" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20150826_2" date="2015-08-26" source="#gsr_2015_661E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2015_661E" />
+            <destination href="#rule_2__cl_e" />
+            <force period="#tg_2" />
+            <new>
+              <h:p>(e) words and expressions used in these rules and not defined but defined in the Act and the Digital Signature (End entity) Rules, 2015 shall have the same meaning respectively assigned for them in the said Act and rules.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2015_661E" />
+            <destination href="#rule_4__cl_f" />
+            <force period="#tg_2" />
+            <new>
+              <h:p>(f) that the standards referred to in rule 7 or rule 12 of the Digital Signature (End entity) Rules, 2015 have been complied with, in so far as they relate to the creation, storage and transmission of the digital signature; and</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2000/21/~sec_87__subsec_2__cl_e" />
+            <source href="/akn/in/act/2000/21/~sec_16" />
+            <destination href="/akn/in/act/gsr/2004/735E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20041029_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_amendment_20150826_2" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2004/735E/eng@2004-10-29" showAs="The Information Technology (Security Procedure) Rules, 2004" />
+        <passiveRef eId="gsr_2015_661E" href="/akn/in/act/gsr/2015/661E" showAs="G.S.R. 661(E), the IT (Security Procedure) Amendment Rules, 2015 (rule 1(2): on publication in the Official Gazette, 26 August 2015)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="authority">MINISTRY OF COMMUNICATIONS AND INFORMATION TECHNOLOGY</p>
+      <p class="authority">(Department of Information Technology)</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2004-10-29">New Delhi, the 29th October, 2004</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 735(E).—In exercise of the powers conferred by clause (e) of sub-section (2) of Section 87, read with Section 16 of the Information Technology Act, 2000 (21 of 2000), the Central Government hereby makes the following rules, namely :—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Information Technology (Security Procedure) Rules, 2004.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <intro>
+          <p>In these rules, unless the context otherwise requires,—</p>
+        </intro>
+        <clause eId="rule_2__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>“Act” means the Information Technology Act, 2000 (21 of 2000);</p>
+          </content>
+        </clause>
+        <clause eId="rule_2__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>“digital signature” means authentication of any electronic record by a subscriber by means of an electronic method or procedure in accordance with the provisions of Section 3 of the Act;</p>
+          </content>
+        </clause>
+        <clause eId="rule_2__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>“hardware token” means a token which can be connected to any computer system using Universal Serial Bus (USB) port;</p>
+          </content>
+        </clause>
+        <clause eId="rule_2__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>“smart card” means a device containing one or more integrated circuit chips, which perform the functions of a computer’s centre processor, memory and input or output interface;</p>
+          </content>
+        </clause>
+        <clause eId="rule_2__cl_e">
+          <num>(e)</num>
+          <content>
+            <p>words and expressions used in these rules and not defined but defined in the Act and the Digital Signature (End entity) Rules, 2015 shall have the same meaning respectively assigned for them in the said Act and rules.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Secure electronic record</heading>
+        <content>
+          <p>An electronic record shall be deemed to be a secure electronic record for the purposes of the Act if it has been authenticated by means of a secure digital signature.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Secure digital signature</heading>
+        <intro>
+          <p>A digital signature shall be deemed to be a secure digital signature for the pur-poses of the Act if the following procedure has been applied to it, namely :—</p>
+        </intro>
+        <clause eId="rule_4__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>that the smart card or hardware token, as the case may be, with cryptographic module, in it, is used to create the key pair;</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>that the private key used to create the digital signature always remains in the smart card or hardware token as the case may be;</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>that the hash of the content to be signed is taken from the host system to the smart card or hardware token and the private key is used to create the digital signature and the signed hash is returned to the host system;</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>that the information contained in the smart card or hardware token, as the case may be, is solely under the control of the person who is purported to have created the digital signature;</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_e">
+          <num>(e)</num>
+          <content>
+            <p>that the digital signature can be verified by using the public key listed in the Digital Signature Certificate issued to that person;</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_f">
+          <num>(f)</num>
+          <content>
+            <p>that the standards referred to in rule 7 or rule 12 of the Digital Signature (End entity) Rules, 2015 have been complied with, in so far as they relate to the creation, storage and transmission of the digital signature; and</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_g">
+          <num>(g)</num>
+          <content>
+            <p>that the digital signature is linked to the electronic record in such a manner that if the electronic record was altered the digital signature would be invalidated.</p>
+          </content>
+        </clause>
+      </rule>
+    </body>
+    <conclusions>
+      <p>[F. No. 9(8)/2003-EC]</p>
+      <p>S. LAKSHMINARAYANAN, Addl Secy.</p>
+    </conclusions>
+  </act>
+</akomaNtoso>

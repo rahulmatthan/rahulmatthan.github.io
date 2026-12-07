@@ -404,3 +404,7 @@ p.pages a { margin-right: .35rem; }
 .formhead { font-size: 0.92em; line-height: 1.4; margin: 1.6em 0 0.4em; font-weight: 600; }
 .formhead .pnum { color: var(--accent); margin-right: 6px; }
 .el.form { border-left: 2px solid var(--rule); padding-left: 14px; }
+
+/* the foot of a notification: file number and signature */
+.conclusions { margin-top: 1.5em; }
+.conclusions .pf:last-child { text-align: right; }

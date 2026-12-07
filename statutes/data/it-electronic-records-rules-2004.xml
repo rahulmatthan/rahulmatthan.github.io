@@ -1,0 +1,198 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2004/582E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2004/582E" />
+          <FRBRalias value="The Information Technology (Use of Electronic Records and Digital Signatures) Rules, 2004" name="title" />
+          <FRBRdate date="2004-09-06" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="582E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2004/582E/eng@2004-09-06/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2004/582E/eng@2004-09-06" />
+          <FRBRdate date="2004-09-06" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2004/582E/eng@2004-09-06/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2004/582E/eng@2004-09-06.akn" />
+          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2004-09-06" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2004-09-06" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20040906_1" date="2004-09-06" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2000/21/~sec_87__subsec_2__cl_b" />
+            <source href="/akn/in/act/2000/21/~sec_87__subsec_2__cl_c" />
+            <source href="/akn/in/act/2000/21/~sec_6" />
+            <destination href="/akn/in/act/gsr/2004/582E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20040906_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2004/582E/eng@2004-09-06" showAs="The Information Technology (Use of Electronic Records and Digital Signatures) Rules, 2004" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p>
+        <docDate date="2004-09-06">[PART II—SEC. 3(1))</docDate>
+      </p>
+      <p class="authority">MINISTRY OF COMMUNICATIONS AND INFORMATION TECHNOLOGY</p>
+      <p class="authority">(Department of Information Technology)</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2004-09-06">New Delhi, the 6th September, 2004</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 582(E).—In exercise of the powers conferred by clauses (b) and (c) of sub-section (2) of Section 87, read with sub-sections (1) and (2) of Section 6 of the Information Technology Act, 2000 (21 of 2000), the Central Government hereby makes the following rules, namely :—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Information Technology (Use of Electronic Records and Digital Signatures) Rules, 2004.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <intro>
+          <p>In these rules, unless the context otherwise requires : -</p>
+        </intro>
+        <clause eId="rule_2__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>“Act” means the Information Technology Act, 2000 (21 of 2000);</p>
+          </content>
+        </clause>
+        <clause eId="rule_2__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>“electronic record” means data, record or data generated, image or sound stored, received or sent in an electronic form or micro film or computer generated micro fiche!</p>
+          </content>
+        </clause>
+        <clause eId="rule_2__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>words and expressions used herein and not defined but defined in the Act shall have the meaning respectively assigned to them in the Act.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Filing of form, application or any other document</heading>
+        <intro>
+          <p>Any form, application or any other document referred to in clause (a) of sub-section (1) of Section 6 of the Act may be filed with any office, authority, body or agency owned or controlled by the appropriate Government using the software specified by it and such office, authority, body or agency shall, while generating such software, take into account the following features of the electronic record, namely —</p>
+        </intro>
+        <clause eId="rule_3__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>life time;</p>
+          </content>
+        </clause>
+        <clause eId="rule_3__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>preservability;</p>
+          </content>
+        </clause>
+        <clause eId="rule_3__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>accessibility;</p>
+          </content>
+        </clause>
+        <clause eId="rule_3__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>readability;</p>
+          </content>
+        </clause>
+        <clause eId="rule_3__cl_e">
+          <num>(e)</num>
+          <content>
+            <p>comprehensibility in respect of linked information;</p>
+          </content>
+        </clause>
+        <clause eId="rule_3__cl_f">
+          <num>(f)</num>
+          <content>
+            <p>evidentiary value in terms of authenticity and integrity;</p>
+          </content>
+        </clause>
+        <clause eId="rule_3__cl_g">
+          <num>(g)</num>
+          <content>
+            <p>controlled destructibility; and</p>
+          </content>
+        </clause>
+        <clause eId="rule_3__cl_h">
+          <num>(h)</num>
+          <content>
+            <p>augmentability</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Issue or grant of any licence, permit, sanction or approval</heading>
+        <content>
+          <p>Any licence, permit, sanction or approval whatever name called referred to in clause (b) of sub-section (1) of Section 6 of the Act may be issued or granted by using the software specified under <ref href="#rule_3">rule 3</ref>.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Payment and receipt of fee or charges</heading>
+        <intro>
+          <p>The payment of receipt of any fee or charges for filing, creation or issue of any electronic record under clause (a) of sub-section (2) of Section 6 of the Act may be made in a cheque in the electronic form.</p>
+        </intro>
+        <hcontainer eId="rule_5__hcontainer_1" name="explanation">
+          <num>Explanation.—</num>
+          <content>
+            <p>For the purposes of this rule, “a cheque in the electronic form" has the meaning assigned to it in clause (a) of Explanation 1 to Section 6 of the Negotiable Instrument Act, 1881 (26 of 1881),</p>
+          </content>
+        </hcontainer>
+      </rule>
+    </body>
+    <conclusions>
+      <p>[F. No. 9(7)/2003-EC]</p>
+      <p>S. LAKSHMINARAYANAN, AddI, Secy,</p>
+      <p>Printed by the Manager, Govt. of India Press, Ring Road, Mayapuri, New Delhi-110064</p>
+      <p>and Published by the+Controller of Publications, Delhi-110054</p>
+    </conclusions>
+  </act>
+</akomaNtoso>

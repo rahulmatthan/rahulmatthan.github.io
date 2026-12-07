@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2011/314E/eng@2021-02-25/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2011/314E/eng@2021-02-25.akn" />
-          <FRBRdate date="2026-10-29" name="transform" />
+          <FRBRdate date="2026-12-07" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -33,6 +33,37 @@
         <eventRef eId="e_commencement_20110411_1" date="2011-04-11" source="#original" type="generation" refersTo="#commencement" />
         <eventRef eId="e_judgment_20150324_2" date="2015-03-24" source="#jdg_shreya" type="amendment" refersTo="#judgment" />
         <eventRef eId="e_omission_20210225_3" date="2021-02-25" source="#gsr_139E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_succession_20210225_4" date="2021-02-25" source="#succ_rule_1" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_5" date="2021-02-25" source="#succ_rule_1__subrule_1" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_6" date="2021-02-25" source="#succ_rule_1__subrule_2" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_7" date="2021-02-25" source="#succ_rule_2" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_8" date="2021-02-25" source="#succ_rule_2__subrule_1" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_9" date="2021-02-25" source="#succ_rule_2__subrule_1__cl_c" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_10" date="2021-02-25" source="#succ_rule_2__subrule_1__cl_f" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_11" date="2021-02-25" source="#gsr_139E" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_12" date="2021-02-25" source="#succ_rule_2__subrule_1__cl_x" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_13" date="2021-02-25" source="#succ_rule_2__subrule_2" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_14" date="2021-02-25" source="#succ_rule_3__subrule_1" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_15" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_a" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_16" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_b" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_17" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_b__subcl_i" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_18" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_b__subcl_ii" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_19" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_b__subcl_iii" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_20" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_b__subcl_iv" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_21" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_b__subcl_v" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_22" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_b__subcl_vi" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_23" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_b__subcl_vii" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_24" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_b__subcl_ix" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_25" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_b__subcl_viii" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_26" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_e" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_27" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_d" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_28" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_c" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_29" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_j" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_30" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_i" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_31" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_l" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_32" date="2021-02-25" source="#succ_rule_3__subrule_1__cl_k" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20210225_33" date="2021-02-25" source="#succ_rule_3__subrule_2__cl_a" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_savings_20210225_34" date="2021-02-25" source="#gsr_139E" type="amendment" refersTo="#savings" />
       </lifecycle>
       <analysis source="#lex-kernel">
         <passiveModifications>
@@ -49,6 +80,207 @@
             <destination href="/akn/in/act/gsr/2011/314E" />
             <force period="#tg_3" />
           </textualMod>
+          <forceMod type="reEnactment" eId="mod_3" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_rule_1" />
+            <destination href="#rule_1" />
+            <force period="#tg_4" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_4" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_4">
+            <source href="#succ_rule_1__subrule_1" />
+            <destination href="#rule_1__subrule_1" />
+            <force period="#tg_5" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_5" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_rule_1__subrule_2" />
+            <destination href="#rule_1__subrule_2" />
+            <force period="#tg_6" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_6" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_rule_2" />
+            <destination href="#rule_2" />
+            <force period="#tg_7" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_7" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_rule_2__subrule_1" />
+            <destination href="#rule_2__subrule_1" />
+            <force period="#tg_8" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_8" bnl:basis="inferred" bnl:fidelity="same" refersTo="#note_mod_8">
+            <source href="#succ_rule_2__subrule_1__cl_c" />
+            <destination href="#rule_2__subrule_1__cl_a" />
+            <force period="#tg_9" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_9" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_9">
+            <source href="#succ_rule_2__subrule_1__cl_f" />
+            <destination href="#rule_2__subrule_1__cl_b" />
+            <force period="#tg_10" />
+          </forceMod>
+          <forceMod type="endOfEnactment" eId="mod_10" bnl:basis="inferred" bnl:fidelity="dropped" refersTo="#note_mod_10">
+            <source href="#gsr_139E" />
+            <destination href="#rule_2__subrule_1__cl_c" />
+            <force period="#tg_11" />
+          </forceMod>
+          <forceMod type="endOfEnactment" eId="mod_11" bnl:basis="inferred" bnl:fidelity="dropped" refersTo="#note_mod_11">
+            <source href="#gsr_139E" />
+            <destination href="#rule_2__subrule_1__cl_d" />
+            <force period="#tg_11" />
+          </forceMod>
+          <forceMod type="endOfEnactment" eId="mod_12" bnl:basis="inferred" bnl:fidelity="dropped" refersTo="#note_mod_12">
+            <source href="#gsr_139E" />
+            <destination href="#rule_2__subrule_1__cl_e" />
+            <force period="#tg_11" />
+          </forceMod>
+          <forceMod type="endOfEnactment" eId="mod_13" bnl:basis="inferred" bnl:fidelity="dropped" refersTo="#note_mod_13">
+            <source href="#gsr_139E" />
+            <destination href="#rule_2__subrule_1__cl_f" />
+            <force period="#tg_11" />
+          </forceMod>
+          <forceMod type="endOfEnactment" eId="mod_14" bnl:basis="inferred" bnl:fidelity="dropped" refersTo="#note_mod_14">
+            <source href="#gsr_139E" />
+            <destination href="#rule_2__subrule_1__cl_g" />
+            <force period="#tg_11" />
+          </forceMod>
+          <forceMod type="endOfEnactment" eId="mod_15" bnl:basis="inferred" bnl:fidelity="dropped" refersTo="#note_mod_15">
+            <source href="#gsr_139E" />
+            <destination href="#rule_2__subrule_1__cl_h" />
+            <force period="#tg_11" />
+          </forceMod>
+          <forceMod type="endOfEnactment" eId="mod_16" bnl:basis="inferred" bnl:fidelity="dropped" refersTo="#note_mod_16">
+            <source href="#gsr_139E" />
+            <destination href="#rule_2__subrule_1__cl_i" />
+            <force period="#tg_11" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_17" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_17">
+            <source href="#succ_rule_2__subrule_1__cl_x" />
+            <destination href="#rule_2__subrule_1__cl_j" />
+            <force period="#tg_12" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_18" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_18">
+            <source href="#succ_rule_2__subrule_2" />
+            <destination href="#rule_2__subrule_2" />
+            <force period="#tg_13" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_19" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_19">
+            <source href="#succ_rule_3__subrule_1" />
+            <destination href="#rule_3" />
+            <force period="#tg_14" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_20" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_20">
+            <source href="#succ_rule_3__subrule_1__cl_a" />
+            <destination href="#rule_3__subrule_1" />
+            <force period="#tg_15" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_21" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_21">
+            <source href="#succ_rule_3__subrule_1__cl_b" />
+            <destination href="#rule_3__subrule_2" />
+            <force period="#tg_16" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_22" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_rule_3__subrule_1__cl_b__subcl_i" />
+            <destination href="#rule_3__subrule_2__cl_a" />
+            <force period="#tg_17" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_23" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_23">
+            <source href="#succ_rule_3__subrule_1__cl_b__subcl_ii" />
+            <destination href="#rule_3__subrule_2__cl_b" />
+            <force period="#tg_18" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_24" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_24">
+            <source href="#succ_rule_3__subrule_1__cl_b__subcl_iii" />
+            <destination href="#rule_3__subrule_2__cl_c" />
+            <force period="#tg_19" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_25" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_rule_3__subrule_1__cl_b__subcl_iv" />
+            <destination href="#rule_3__subrule_2__cl_d" />
+            <force period="#tg_20" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_26" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_rule_3__subrule_1__cl_b__subcl_v" />
+            <destination href="#rule_3__subrule_2__cl_e" />
+            <force period="#tg_21" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_27" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_27">
+            <source href="#succ_rule_3__subrule_1__cl_b__subcl_vi" />
+            <destination href="#rule_3__subrule_2__cl_f" />
+            <force period="#tg_22" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_28" bnl:basis="inferred" bnl:fidelity="same" refersTo="#note_mod_28">
+            <source href="#succ_rule_3__subrule_1__cl_b__subcl_vii" />
+            <destination href="#rule_3__subrule_2__cl_g" />
+            <force period="#tg_23" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_29" bnl:basis="inferred" bnl:fidelity="same" refersTo="#note_mod_29">
+            <source href="#succ_rule_3__subrule_1__cl_b__subcl_ix" />
+            <destination href="#rule_3__subrule_2__cl_h" />
+            <force period="#tg_24" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_30" bnl:basis="inferred" bnl:fidelity="same" refersTo="#note_mod_30">
+            <source href="#succ_rule_3__subrule_1__cl_b__subcl_viii" />
+            <destination href="#rule_3__subrule_2__cl_i" />
+            <force period="#tg_25" />
+          </forceMod>
+          <forceMod type="endOfEnactment" eId="mod_31" bnl:basis="inferred" bnl:fidelity="dropped" refersTo="#note_mod_31">
+            <source href="#gsr_139E" />
+            <destination href="#rule_3__subrule_3" />
+            <force period="#tg_11" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_32" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_32">
+            <source href="#succ_rule_3__subrule_1__cl_e" />
+            <destination href="#rule_3__subrule_3__cl_a" />
+            <force period="#tg_26" />
+          </forceMod>
+          <forceMod type="endOfEnactment" eId="mod_33" bnl:basis="inferred" bnl:fidelity="dropped" refersTo="#note_mod_33">
+            <source href="#gsr_139E" />
+            <destination href="#rule_3__subrule_3__cl_b" />
+            <force period="#tg_11" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_34" bnl:basis="inferred" bnl:fidelity="split" refersTo="#note_mod_34">
+            <source href="#succ_rule_3__subrule_1__cl_d" />
+            <source href="#succ_rule_3__subrule_1__cl_g" />
+            <destination href="#rule_3__subrule_4" />
+            <force period="#tg_27" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_35" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_35">
+            <source href="#succ_rule_3__subrule_1__cl_c" />
+            <destination href="#rule_3__subrule_5" />
+            <force period="#tg_28" />
+          </forceMod>
+          <forceMod type="endOfEnactment" eId="mod_36" bnl:basis="inferred" bnl:fidelity="dropped" refersTo="#note_mod_36">
+            <source href="#gsr_139E" />
+            <destination href="#rule_3__subrule_6" />
+            <force period="#tg_11" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_37" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_37">
+            <source href="#succ_rule_3__subrule_1__cl_j" />
+            <destination href="#rule_3__subrule_7" />
+            <force period="#tg_29" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_38" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_rule_3__subrule_1__cl_i" />
+            <destination href="#rule_3__subrule_8" />
+            <force period="#tg_30" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_39" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_39">
+            <source href="#succ_rule_3__subrule_1__cl_l" />
+            <destination href="#rule_3__subrule_9" />
+            <force period="#tg_31" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_40" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_rule_3__subrule_1__cl_k" />
+            <destination href="#rule_3__subrule_10" />
+            <force period="#tg_32" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_41" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_41">
+            <source href="#succ_rule_3__subrule_2__cl_a" />
+            <destination href="#rule_3__subrule_11" />
+            <force period="#tg_33" />
+          </forceMod>
+          <efficacyMod type="prorogationOfEfficacy" eId="mod_42" bnl:basis="stated" bnl:eventsBefore="2021-02-25" refersTo="#note_mod_42">
+            <source href="#gsr_139E" />
+            <destination href="/akn/in/act/gsr/2011/314E" />
+            <efficacy period="#tg_34" />
+          </efficacyMod>
           <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
             <source href="/akn/in/act/2000/21/~sec_87__subsec_2__cl_zg" />
             <source href="/akn/in/act/2000/21/~sec_79__subsec_2" />
@@ -66,11 +298,134 @@
         <temporalGroup eId="tg_3">
           <timeInterval start="#e_omission_20210225_3" refersTo="#inForce" />
         </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_succession_20210225_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_succession_20210225_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_succession_20210225_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_succession_20210225_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_succession_20210225_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_succession_20210225_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_succession_20210225_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_succession_20210225_11" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_succession_20210225_12" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_succession_20210225_13" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_succession_20210225_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_15">
+          <timeInterval start="#e_succession_20210225_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_16">
+          <timeInterval start="#e_succession_20210225_16" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_17">
+          <timeInterval start="#e_succession_20210225_17" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_18">
+          <timeInterval start="#e_succession_20210225_18" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_19">
+          <timeInterval start="#e_succession_20210225_19" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_20">
+          <timeInterval start="#e_succession_20210225_20" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_21">
+          <timeInterval start="#e_succession_20210225_21" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_22">
+          <timeInterval start="#e_succession_20210225_22" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_23">
+          <timeInterval start="#e_succession_20210225_23" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_24">
+          <timeInterval start="#e_succession_20210225_24" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_25">
+          <timeInterval start="#e_succession_20210225_25" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_26">
+          <timeInterval start="#e_succession_20210225_26" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_27">
+          <timeInterval start="#e_succession_20210225_27" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_28">
+          <timeInterval start="#e_succession_20210225_28" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_29">
+          <timeInterval start="#e_succession_20210225_29" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_30">
+          <timeInterval start="#e_succession_20210225_30" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_31">
+          <timeInterval start="#e_succession_20210225_31" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_32">
+          <timeInterval start="#e_succession_20210225_32" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_33">
+          <timeInterval start="#e_succession_20210225_33" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_34">
+          <timeInterval start="#e_savings_20210225_34" refersTo="#inEffect" />
+        </temporalGroup>
       </temporalData>
       <references source="#lex-kernel">
         <original eId="original" href="/akn/in/act/gsr/2011/314E/eng@2011-04-11" showAs="The Information Technology (Intermediaries Guidelines) Rules, 2011" />
         <passiveRef eId="gsr_139E" href="/akn/in/act/gsr/2021/139E" showAs="IT (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, G.S.R. 139(E)" />
         <jurisprudence eId="jdg_shreya" href="/akn/in/judgment/sc/2015-03-24/wp-crl-167-2012" showAs="Shreya Singhal v. Union of India, W.P.(Crl.) No. 167 of 2012, Supreme Court, 24 March 2015, paras 117 and 119" />
+        <passiveRef eId="succ_rule_1" href="/akn/in/act/gsr/2021/139E/~rule_1" showAs="2021 Rules, r.1" />
+        <passiveRef eId="succ_rule_1__subrule_1" href="/akn/in/act/gsr/2021/139E/~rule_1__subrule_1" showAs="2021 Rules, r.1(1)" />
+        <passiveRef eId="succ_rule_1__subrule_2" href="/akn/in/act/gsr/2021/139E/~rule_1__subrule_2" showAs="2021 Rules, r.1(2)" />
+        <passiveRef eId="succ_rule_2" href="/akn/in/act/gsr/2021/139E/~rule_2" showAs="2021 Rules, r.2" />
+        <passiveRef eId="succ_rule_2__subrule_1" href="/akn/in/act/gsr/2021/139E/~rule_2__subrule_1" showAs="2021 Rules, r.2(1)" />
+        <passiveRef eId="succ_rule_2__subrule_1__cl_c" href="/akn/in/act/gsr/2021/139E/~rule_2__subrule_1__cl_c" showAs="2021 Rules, r.2(1)(c)" />
+        <passiveRef eId="succ_rule_2__subrule_1__cl_f" href="/akn/in/act/gsr/2021/139E/~rule_2__subrule_1__cl_f" showAs="2021 Rules, r.2(1)(f)" />
+        <passiveRef eId="succ_rule_2__subrule_1__cl_x" href="/akn/in/act/gsr/2021/139E/~rule_2__subrule_1__cl_x" showAs="2021 Rules, r.2(1)(x)" />
+        <passiveRef eId="succ_rule_2__subrule_2" href="/akn/in/act/gsr/2021/139E/~rule_2__subrule_2" showAs="2021 Rules, r.2(2)" />
+        <passiveRef eId="succ_rule_3__subrule_1" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1" showAs="2021 Rules, r.3(1)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_a" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_a" showAs="2021 Rules, r.3(1)(a)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_b" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_b" showAs="2021 Rules, r.3(1)(b)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_b__subcl_i" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_b__subcl_i" showAs="2021 Rules, r.3(1)(b)(i)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_b__subcl_ii" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_b__subcl_ii" showAs="2021 Rules, r.3(1)(b)(ii)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_b__subcl_iii" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_b__subcl_iii" showAs="2021 Rules, r.3(1)(b)(iii)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_b__subcl_iv" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_b__subcl_iv" showAs="2021 Rules, r.3(1)(b)(iv)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_b__subcl_ix" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_b__subcl_ix" showAs="2021 Rules, r.3(1)(b)(ix)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_b__subcl_v" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_b__subcl_v" showAs="2021 Rules, r.3(1)(b)(v)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_b__subcl_vi" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_b__subcl_vi" showAs="2021 Rules, r.3(1)(b)(vi)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_b__subcl_vii" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_b__subcl_vii" showAs="2021 Rules, r.3(1)(b)(vii)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_b__subcl_viii" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_b__subcl_viii" showAs="2021 Rules, r.3(1)(b)(viii)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_c" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_c" showAs="2021 Rules, r.3(1)(c)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_d" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_d" showAs="2021 Rules, r.3(1)(d)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_e" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_e" showAs="2021 Rules, r.3(1)(e)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_g" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_g" showAs="2021 Rules, r.3(1)(g)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_i" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_i" showAs="2021 Rules, r.3(1)(i)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_j" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_j" showAs="2021 Rules, r.3(1)(j)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_k" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_k" showAs="2021 Rules, r.3(1)(k)" />
+        <passiveRef eId="succ_rule_3__subrule_1__cl_l" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_1__cl_l" showAs="2021 Rules, r.3(1)(l)" />
+        <passiveRef eId="succ_rule_3__subrule_2__cl_a" href="/akn/in/act/gsr/2021/139E/~rule_3__subrule_2__cl_a" showAs="2021 Rules, r.3(2)(a)" />
         <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
         <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
         <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
@@ -78,8 +433,105 @@
         <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
         <TLCEvent eId="judgment" href="/ontology/event/in/judgment" showAs="judgment delivered" />
         <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+        <TLCEvent eId="savings" href="/ontology/event/in/savings" showAs="savings" />
+        <TLCEvent eId="succession" href="/ontology/event/in/succession" showAs="succession" />
         <TLCConcept eId="inEffect" href="/ontology/concept/in/inEffect" showAs="in effect" />
       </references>
+      <notes source="#lex-kernel">
+        <note eId="note_mod_4">
+          <p>the new short title</p>
+        </note>
+        <note eId="note_mod_8">
+          <p>“Act”</p>
+        </note>
+        <note eId="note_mod_9">
+          <p>“communication link”: “hypertext” for “hyperlink”, and the list of graphical elements goes</p>
+        </note>
+        <note eId="note_mod_10">
+          <p>“computer resource”: defined in s.2(1)(k) of the Act, which rule 2(2) of the 2021 Rules picks up</p>
+        </note>
+        <note eId="note_mod_11">
+          <p>“cyber security incident”: the 2021 Rules refer instead to the CERT-In Rules (r.3(1)(l)), which define it</p>
+        </note>
+        <note eId="note_mod_12">
+          <p>“data”: defined in s.2(1)(o) of the Act; rule 2(2) picks it up</p>
+        </note>
+        <note eId="note_mod_13">
+          <p>“electronic signature”: defined in s.2(1)(ta) of the Act; rule 2(2) picks it up</p>
+        </note>
+        <note eId="note_mod_14">
+          <p>“Indian Computer Emergency Response Team”: no longer defined; r.3(1)(l) names it</p>
+        </note>
+        <note eId="note_mod_15">
+          <p>“information”: defined in s.2(1)(v) of the Act; rule 2(2) picks it up</p>
+        </note>
+        <note eId="note_mod_16">
+          <p>“intermediary”: defined in s.2(1)(w) of the Act; rule 2(2) picks it up</p>
+        </note>
+        <note eId="note_mod_17">
+          <p>“user”: now also a user of a publisher's resource</p>
+        </note>
+        <note eId="note_mod_18">
+          <p>now also takes meanings from the rules made under the Act</p>
+        </note>
+        <note eId="note_mod_19">
+          <p>due diligence now applies expressly to social media and significant social media intermediaries</p>
+        </note>
+        <note eId="note_mod_20">
+          <p>publish “prominently”, on the website, app or both</p>
+        </note>
+        <note eId="note_mod_21">
+          <p>“store” added to the prohibited acts</p>
+        </note>
+        <note eId="note_mod_23">
+          <p>“grossly harmful”, “harassing”, “blasphemous” and “hateful” go; bodily privacy and gender-based harassment come in; “otherwise unlawful” becomes “inconsistent with or contrary to the laws in force”</p>
+        </note>
+        <note eId="note_mod_24">
+          <p>“harm minors in any way” becomes “is harmful to child” (“child” defined in r.2(1)(d))</p>
+        </note>
+        <note eId="note_mod_27">
+          <p>“grossly offensive or menacing in nature”, the words of s.66A struck down in Shreya Singhal, go; “patently false or misleading” information comes in</p>
+        </note>
+        <note eId="note_mod_28">
+          <p>“impersonate” becomes “impersonates”</p>
+        </note>
+        <note eId="note_mod_29">
+          <p>plurals become singular; moved from (h) to (ix)</p>
+        </note>
+        <note eId="note_mod_30">
+          <p>moved from (i) to (viii)</p>
+        </note>
+        <note eId="note_mod_31">
+          <p>the duty not knowingly to host, initiate, select or modify a transmission has no free-standing successor; s.79(2)(b) of the Act carries the same conditions</p>
+        </note>
+        <note eId="note_mod_32">
+          <p>the transient-storage carve-out now also excludes automated or algorithmic editorial control, and refers to clause (d)</p>
+        </note>
+        <note eId="note_mod_33">
+          <p>removal on actual knowledge as not amounting to hosting: no direct successor; the nearest is the voluntary-removal proviso to r.3(1)(d), which is about s.79(2), not hosting</p>
+        </note>
+        <note eId="note_mod_34">
+          <p>takedown goes to r.3(1)(d), now on actual knowledge from a court order or a government notice under s.79(3)(b), the reading Shreya Singhal gave the old rule, and within thirty-six hours; preservation goes to r.3(1)(g), now for 180 days instead of 90</p>
+        </note>
+        <note eId="note_mod_35">
+          <p>users to be told at least once a year</p>
+        </note>
+        <note eId="note_mod_36">
+          <p>the general duty to follow the Act and other laws</p>
+        </note>
+        <note eId="note_mod_37">
+          <p>assistance to government agencies within seventy-two hours of an order</p>
+        </note>
+        <note eId="note_mod_39">
+          <p>reporting now follows the CERT-In Rules</p>
+        </note>
+        <note eId="note_mod_41">
+          <p>complaints acknowledged within twenty-four hours and disposed of within fifteen days, not one month</p>
+        </note>
+        <note eId="note_mod_42">
+          <p>Things done or omitted to be done before 25 February 2021 remain governed by the 2011 Rules (preamble of G.S.R. 139(E): “in supersession of the Information Technology (Intermediaries Guidelines) Rules, 2011, except as respect things done or omitted to be done before such supersession”)</p>
+        </note>
+      </notes>
     </meta>
     <preface>
       <p class="docType">NOTIFICATION</p>

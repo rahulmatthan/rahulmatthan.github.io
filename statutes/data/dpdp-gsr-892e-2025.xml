@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="corrigendum" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2025/892E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2025/892E" />
+          <FRBRalias value="Corrigenda to the Digital Personal Data Protection Rules, 2025 (G.S.R. 892(E))" name="title" />
+          <FRBRdate date="2025-12-10" name="issue" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRnumber value="892E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2025/892E/eng@2025-12-10/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2025/892E/eng@2025-12-10" />
+          <FRBRdate date="2025-12-10" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2025/892E/eng@2025-12-10/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2025/892E/eng@2025-12-10.akn" />
+          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2025-12-11" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="CG-DL-E-12122025-268455" number="806" refersTo="#CG-DL-E-12122025-268455" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_published" date="2025-12-10" source="#original" type="generation" refersTo="#published" />
+        <eventRef eId="e_corrected" date="2025-12-10" source="#original" type="amendment" refersTo="#corrigendum" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <activeModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#para_1" />
+            <destination href="/akn/in/act/gsr/2025/846E/~rule_1__subrule_3" />
+            <force period="#p1" />
+            <old>
+              <h:p>of this Gazette</h:p>
+            </old>
+            <new>
+              <h:p>in the Official Gazette</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#para_1" />
+            <destination href="/akn/in/act/gsr/2025/846E/~rule_1__subrule_4" />
+            <force period="#p1" />
+            <old>
+              <h:p>of this Gazette</h:p>
+            </old>
+            <new>
+              <h:p>in the Official Gazette</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#para_1" />
+            <destination href="/akn/in/act/gsr/2025/846E/~rule_13__subrule_5" />
+            <force period="#p1" />
+            <old>
+              <h:p>or Department of</h:p>
+            </old>
+            <new>
+              <h:p>or Departments of</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#para_1" />
+            <destination href="/akn/in/act/gsr/2025/846E/~rule_23__subrule_1" />
+            <force period="#p1" />
+            <old>
+              <h:p>given in such.</h:p>
+            </old>
+            <new>
+              <h:p>given in such order.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
+            <source href="#para_1" />
+            <destination href="/akn/in/act/gsr/2025/846E/~sched_1__part_B__para_11__cl_c" />
+            <force period="#p1" />
+            <old>
+              <h:p>everybody</h:p>
+            </old>
+            <new>
+              <h:p>every body</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#para_1" />
+            <destination href="/akn/in/act/gsr/2025/846E/~sched_1__part_B__hcontainer_1__cl_d" />
+            <force period="#p1" />
+            <old>
+              <h:p>(18 or 2013)</h:p>
+            </old>
+            <new>
+              <h:p>(18 of 2013)</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_7" bnl:basis="stated">
+            <source href="#para_1" />
+            <destination href="/akn/in/act/gsr/2025/846E/~sched_4__part_B__hcontainer_1__cl_a" />
+            <force period="#p1" />
+            <old>
+              <h:p>Act, 2019 (35 of 2019).</h:p>
+            </old>
+            <new>
+              <h:p>Act, 2019 (35 of 2019);</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="renumbering" eId="mod_8" bnl:basis="stated">
+            <source href="#para_1" />
+            <destination href="/akn/in/act/gsr/2025/846E/~sched_4__part_B__hcontainer_1" />
+            <force period="#p1" />
+            <old>
+              <h:p>(a), (a), (b), (c), (d), (e), (f)</h:p>
+            </old>
+            <new>
+              <h:p>(a), (b), (c), (d), (e), (f), (g)</h:p>
+            </new>
+          </textualMod>
+        </activeModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="p1">
+          <timeInterval start="#e_corrected" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2025/892E/eng@2025-12-10" showAs="G.S.R. 892(E)" />
+        <TLCObject eId="CG-DL-E-12122025-268455" href="https://egazette.gov.in/WriteReadData/2025/268455.pdf" showAs="CG-DL-E-12122025-268455 (eGazette, digitally signed)" />
+        <activeRef eId="gsr_846E" href="/akn/in/act/gsr/2025/846E" showAs="G.S.R. 846(E), the Digital Personal Data Protection Rules, 2025" />
+        <activeRef eId="dpdp-act" href="/akn/in/act/2023/22" showAs="The Digital Personal Data Protection Act, 2023 (22 of 2023)" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government (Ministry of Electronics and Information Technology)" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="corrigendum" href="/ontology/event/in/corrigendum" showAs="corrections take effect" />
+        <TLCEvent eId="published" href="/ontology/event/in/published" showAs="published in the Gazette" />
+        <TLCPerson eId="signatory" href="/ontology/person/in/ajit-kumar" showAs="AJIT KUMAR" />
+        <TLCRole eId="signatory-role" href="/ontology/role/in/joint-secretary" showAs="Jt. Secy." />
+      </references>
+      <proprietary source="#lex-kernel">
+        <bnl:reading>Each correction is located in the Rules by its text and checked against the page the corrigendum names (ingest/dpdp.py RULES_CORRIGENDUM); item (v)(b) relabels a list in Schedule IV, Part B (printed (a), (a), (b) … (f)), rather than changing words. The quotation marks are printed mixed (curly and straight) and are kept so.</bnl:reading>
+        <bnl:reading>A corrigendum states no power; it corrects the notification as published. It is therefore recorded without a delegation from the Act.</bnl:reading>
+      </proprietary>
+    </meta>
+    <preface>
+      <p>
+        <docAuthority>MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY</docAuthority>
+      </p>
+      <p>
+        <docType>CORRIGENDA</docType>
+      </p>
+      <p>New Delhi, the <docDate date="2025-12-10">10th December, 2025</docDate>
+      </p>
+      <longTitle>
+        <p>Corrigenda to G.S.R. 846(E), the Digital Personal Data Protection Rules, 2025</p>
+      </longTitle>
+    </preface>
+    <body>
+      <paragraph eId="para_1">
+        <intro>
+          <p>
+            <docNumber>G.S.R. 892(E)</docNumber>.—In the notification of the Government of India in the Ministry of Electronics and Information Technology, dated the 13 th November, 2025, published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), vide number G.S.R. 846 (E), dated the 13th November, 2025,–</p>
+        </intro>
+        <clause eId="para_1__cl_i">
+          <num>(i)</num>
+          <intro>
+            <p>in page 24,–</p>
+          </intro>
+          <subclause eId="para_1__cl_i__subcl_a">
+            <num>(a)</num>
+            <content>
+              <p>line 22, for “of this Gazette”, read “in the Official Gazette";</p>
+            </content>
+          </subclause>
+          <subclause eId="para_1__cl_i__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>line 24, for "of this Gazette", read "in the Official Gazette";</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_1__cl_ii">
+          <num>(ii)</num>
+          <content>
+            <p>in page 29, line 44, for “Department”, read “Departments”;</p>
+          </content>
+        </clause>
+        <clause eId="para_1__cl_iii">
+          <num>(iii)</num>
+          <content>
+            <p>in page 32, line 4, for “given in such”, read “given in such order”;</p>
+          </content>
+        </clause>
+        <clause eId="para_1__cl_iv">
+          <num>(iv)</num>
+          <intro>
+            <p>in page 34,–</p>
+          </intro>
+          <subclause eId="para_1__cl_iv__subcl_a">
+            <num>(a)</num>
+            <content>
+              <p>line 1, for “everybody”, read “every body”;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_1__cl_iv__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>line 26, for “(18 or 2013)”, read “(18 of 2013)”;</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_1__cl_v">
+          <num>(v)</num>
+          <intro>
+            <p>in page 38,–</p>
+          </intro>
+          <subclause eId="para_1__cl_v__subcl_a">
+            <num>(a)</num>
+            <content>
+              <p>line 2, for “.”, read “;” and</p>
+            </content>
+          </subclause>
+          <subclause eId="para_1__cl_v__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>lines 1 to 15, for “(a) to (f)”, read “(a) to (g)”.</p>
+            </content>
+          </subclause>
+        </clause>
+      </paragraph>
+    </body>
+    <conclusions>
+      <p class="fileNumber">[F. No. AA-11038/8/2025-CL&amp;ES]</p>
+      <blockContainer eId="signature_1">
+        <p>
+          <signature>
+            <person refersTo="#signatory">AJIT KUMAR</person>
+            <role refersTo="#signatory-role">Jt. Secy.</role>
+          </signature>
+        </p>
+      </blockContainer>
+    </conclusions>
+  </act>
+</akomaNtoso>

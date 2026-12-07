@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Bharat Niti Lipi (BNL) 1.0: the two attributes BNL adds to Akoma Ntoso.
+  Bharat Niti Lipi (BNL) 1.0: the attributes BNL adds to Akoma Ntoso.
   Akoma Ntoso accepts attributes from other namespaces on its elements
   (anyAttribute ##other, processContents="lax"); this schema gives them types.
 -->
@@ -34,4 +34,68 @@
       </xs:restriction>
     </xs:simpleType>
   </xs:attribute>
+
+  <!-- How closely a provision re-enacts the one it succeeds (on forceMod reEnactment,
+       and endOfEnactment for a provision with no successor). -->
+  <xs:attribute name="fidelity">
+    <xs:simpleType>
+      <xs:restriction base="xs:token">
+        <xs:enumeration value="same"/>     <!-- the same words, apart from punctuation, case or form -->
+        <xs:enumeration value="changed"/>  <!-- the same subject, different words or effect -->
+        <xs:enumeration value="split"/>    <!-- one old provision, now in several -->
+        <xs:enumeration value="merged"/>   <!-- several old provisions, now in one -->
+        <xs:enumeration value="dropped"/>  <!-- no successor -->
+      </xs:restriction>
+    </xs:simpleType>
+  </xs:attribute>
+
+  <!-- To whom an effect applies: one or more classes of person, each a reference ("#private-company")
+       to a TLCConcept declared in the document's <references> whose href names the provision that
+       defines the class. Used for exemptions and modifications that apply to a class only
+       (Companies Act, 2013, s.462). A change with no bnl:class applies to everyone it reaches. -->
+  <xs:attribute name="class">
+    <xs:simpleType>
+      <xs:list>
+        <xs:simpleType>
+          <xs:restriction base="xs:token">
+            <xs:pattern value="#[A-Za-z][A-Za-z0-9_\-]*"/>
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:list>
+    </xs:simpleType>
+  </xs:attribute>
+
+  <!-- A savings clause: the old law still governs events before this date
+       (on efficacyMod prorogationOfEfficacy). -->
+  <xs:attribute name="eventsBefore" type="xs:date"/>
+
+  <!-- Why a circular binds (in <proprietary> of a <doc name="circular">): ground is one or more of
+       time (a time limit extended), fees (a fee waived or relaxed), relaxation (a relaxation a power
+       allows); power names the provision relied on, where the circular states one. The text says why. -->
+  <xs:element name="binding">
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:string">
+          <xs:attribute name="ground" use="required" form="unqualified">
+            <xs:simpleType>
+              <xs:list>
+                <xs:simpleType>
+                  <xs:restriction base="xs:token">
+                    <xs:enumeration value="time"/>
+                    <xs:enumeration value="fees"/>
+                    <xs:enumeration value="relaxation"/>
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:list>
+            </xs:simpleType>
+          </xs:attribute>
+          <xs:attribute name="power" type="xs:string" form="unqualified"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+
+  <!-- How a doubtful passage of the source was read (a correction of a scan or text layer, a handwritten
+       entry), recorded where the reader of the BNL text can see it. -->
+  <xs:element name="reading" type="xs:string"/>
 </xs:schema>

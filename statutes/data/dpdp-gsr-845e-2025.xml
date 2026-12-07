@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="notification" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2025/845E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2025/845E" />
+          <FRBRalias value="Number of Members of the Data Protection Board of India (G.S.R. 845(E))" name="title" />
+          <FRBRdate date="2025-11-13" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="845E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2025/845E/eng@2025-11-13/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2025/845E/eng@2025-11-13" />
+          <FRBRdate date="2025-11-13" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2025/845E/eng@2025-11-13/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2025/845E/eng@2025-11-13.akn" />
+          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2025-11-13" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="CG-DL-E-14112025-267649" number="759" refersTo="#CG-DL-E-14112025-267649" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_published" date="2025-11-13" source="#original" type="generation" refersTo="#published" />
+        <eventRef eId="e_from_2025-11-13" date="2025-11-13" source="#original" type="amendment" refersTo="#notified" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <activeModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2023/22/~sec_19__subsec_1" />
+            <destination href="/akn/in/act/gsr/2025/845E" />
+          </legalSystemMod>
+          <legalSystemMod type="implementation" eId="imod_1" refersTo="#note_imod_1" bnl:basis="stated">
+            <source href="#para_1" />
+            <destination href="/akn/in/act/2023/22/~sec_19__subsec_1" />
+            <force period="#p1" />
+          </legalSystemMod>
+        </activeModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="p1">
+          <timeInterval start="#e_from_2025-11-13" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2025/845E/eng@2025-11-13" showAs="G.S.R. 845 (E)" />
+        <TLCObject eId="CG-DL-E-14112025-267649" href="https://egazette.gov.in/WriteReadData/2025/267649.pdf" showAs="CG-DL-E-14112025-267649 (eGazette, digitally signed)" />
+        <activeRef eId="dpdp-act" href="/akn/in/act/2023/22" showAs="The Digital Personal Data Protection Act, 2023 (22 of 2023)" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government (Ministry of Electronics and Information Technology)" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="notified" href="/ontology/event/in/notified" showAs="what the notification sets takes effect" />
+        <TLCEvent eId="published" href="/ontology/event/in/published" showAs="published in the Gazette" />
+        <TLCPerson eId="signatory" href="/ontology/person/in/ajit-kumar" showAs="AJIT KUMAR" />
+        <TLCRole eId="signatory-role" href="/ontology/role/in/joint-secretary" showAs="Jt. Secy." />
+      </references>
+      <notes source="#lex-kernel">
+        <note eId="note_imod_1">
+          <p>The Board shall consist of four members.</p>
+        </note>
+      </notes>
+      <proprietary source="#lex-kernel">
+        <bnl:reading>Section 19(1) asks the Government to notify the number of Members other than the Chairperson; the notification says the Board "shall consist of four members" and does not say whether the Chairperson is one of the four. Left as printed; not resolved here.</bnl:reading>
+      </proprietary>
+    </meta>
+    <preface>
+      <p>
+        <docAuthority>MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY</docAuthority>
+      </p>
+      <p>
+        <docType>NOTIFICATION</docType>
+      </p>
+      <p>New Delhi, the <docDate date="2025-11-13">13th November, 2025</docDate>
+      </p>
+      <longTitle>
+        <p>Number of members of the Data Protection Board of India</p>
+      </longTitle>
+    </preface>
+    <body>
+      <paragraph eId="para_1">
+        <content>
+          <p>
+            <docNumber>G.S.R. 845 (E)</docNumber> .— In exercise of the powers conferred by sub-section (1) of section 19 of the Digital Personal Data Protection Act, 2023 (22 of 2023), the Central Government hereby notifies that the Data Protection Board of India shall consist of four members.</p>
+        </content>
+      </paragraph>
+    </body>
+    <conclusions>
+      <p class="fileNumber">[F. No. AA-11038/1/2025-CL&amp;ES]</p>
+      <blockContainer eId="signature_1">
+        <p>
+          <signature>
+            <person refersTo="#signatory">AJIT KUMAR</person>
+            <role refersTo="#signatory-role">Jt. Secy.</role>
+          </signature>
+        </p>
+      </blockContainer>
+    </conclusions>
+  </act>
+</akomaNtoso>

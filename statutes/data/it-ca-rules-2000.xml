@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-          <FRBRdate date="2026-10-29" name="transform" />
+          <FRBRdate date="2026-12-07" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -33,16 +33,19 @@
         <eventRef eId="e_commencement_20001017_1" date="2000-10-17" source="#original" type="generation" refersTo="#commencement" />
         <eventRef eId="e_commencement_20111025_2" date="2011-10-25" source="#gsr_2011_782E" type="generation" refersTo="#commencement" />
         <eventRef eId="e_commencement_20090806_3" date="2009-08-06" source="#gsr_2009_566E" type="generation" refersTo="#commencement" />
-        <eventRef eId="e_amendment_20031121_4" date="2003-11-21" source="#gsr_2003_902E" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_amendment_20040820_5" date="2004-08-20" source="#gsr_2004_535E" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_amendment_20060120_6" date="2006-01-20" source="#gsr_2006_32E" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_amendment_20090806_7" date="2009-08-06" source="#gsr_2009_566E" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_amendment_20111025_8" date="2011-10-25" source="#gsr_2011_782E" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_amendment_20111025_9" date="2011-10-25" source="#gsr_2011_783E" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_amendment_20040427_10" date="2004-04-27" source="#gsr_2004_285E" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_amendment_20150128_11" date="2015-01-28" source="#gsr_2015_62E" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_amendment_20160427_12" date="2016-04-27" source="#gsr_2016_447E" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_amendment_20190305_13" date="2019-03-05" source="#gsr_2019_176E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20150826_4" date="2015-08-26" source="#gsr_2015_662E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20031121_5" date="2003-11-21" source="#gsr_2003_902E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20040820_6" date="2004-08-20" source="#gsr_2004_535E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20060120_7" date="2006-01-20" source="#gsr_2006_32E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20090806_8" date="2009-08-06" source="#gsr_2009_566E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20111025_9" date="2011-10-25" source="#gsr_2011_782E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20111025_10" date="2011-10-25" source="#gsr_2011_783E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20150826_11" date="2015-08-26" source="#gsr_2015_662E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20040427_12" date="2004-04-27" source="#gsr_2004_285E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20150128_13" date="2015-01-28" source="#gsr_2015_62E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20150826_14" date="2015-08-26" source="#gsr_2015_662E_forms" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20160427_15" date="2016-04-27" source="#gsr_2016_447E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20190305_16" date="2019-03-05" source="#gsr_2019_176E" type="amendment" refersTo="#amendment" />
       </lifecycle>
       <analysis source="#lex-kernel">
         <passiveModifications>
@@ -51,7 +54,7 @@
             <destination href="#rule_8__subrule_2" />
             <destination href="#rule_8__subrule_2__proviso_1" />
             <destination href="#rule_16__subrule_2__cl_a" />
-            <force period="#tg_4" />
+            <force period="#tg_5" />
           </textualMod>
           <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
             <source href="#gsr_2003_902E" />
@@ -59,12 +62,12 @@
             <destination href="#rule_8__subrule_3" />
             <destination href="#rule_10__subcl_ii__cl_h" />
             <destination href="#rule_17__subcl_v" />
-            <force period="#tg_4" />
+            <force period="#tg_5" />
           </textualMod>
           <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
             <source href="#gsr_2003_902E" />
             <destination href="#rule_8__subrule_2" />
-            <force period="#tg_4" />
+            <force period="#tg_5" />
             <new>
               <h:p>fifty lakhs</h:p>
             </new>
@@ -72,7 +75,7 @@
           <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
             <source href="#gsr_2003_902E" />
             <destination href="#rule_8__subrule_2__proviso_1" />
-            <force period="#tg_4" />
+            <force period="#tg_5" />
             <new>
               <h:p>one crore</h:p>
             </new>
@@ -80,7 +83,7 @@
           <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
             <source href="#gsr_2003_902E" />
             <destination href="#rule_14__subrule_2" />
-            <force period="#tg_4" />
+            <force period="#tg_5" />
             <new>
               <h:p>performance bond in the form of banker's guarantee furnished</h:p>
             </new>
@@ -88,7 +91,7 @@
           <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
             <source href="#gsr_2003_902E" />
             <destination href="#sched_1__para_33" />
-            <force period="#tg_4" />
+            <force period="#tg_5" />
             <new>
               <h:p>performance bond in the form of banker's guarantee</h:p>
             </new>
@@ -96,7 +99,7 @@
           <textualMod type="substitution" eId="mod_7" bnl:basis="stated">
             <source href="#gsr_2004_535E" />
             <destination href="#rule_16__subrule_2__cl_b" />
-            <force period="#tg_5" />
+            <force period="#tg_6" />
             <new>
               <h:p>give an undertaking to the Controller</h:p>
             </new>
@@ -104,7 +107,7 @@
           <textualMod type="substitution" eId="mod_8" bnl:basis="stated">
             <source href="#gsr_2006_32E" />
             <destination href="#rule_31__subrule_2" />
-            <force period="#tg_6" />
+            <force period="#tg_7" />
             <new>
               <h:p>(2) The Certifying Authority shall conduct half yearly internal audit of the security policy, physical security, planning of its operations and the repository.</h:p>
             </new>
@@ -112,7 +115,7 @@
           <textualMod type="substitution" eId="mod_9" bnl:basis="stated">
             <source href="#gsr_2009_566E" />
             <destination href="#rule_6" />
-            <force period="#tg_7" />
+            <force period="#tg_8" />
             <new>
               <h:p>SHA-1 and SHA-2</h:p>
             </new>
@@ -120,15 +123,15 @@
           <textualMod type="substitution" eId="mod_10" bnl:basis="stated">
             <source href="#gsr_2011_782E" />
             <destination href="#rule_4" />
-            <force period="#tg_8" />
+            <force period="#tg_9" />
             <new>
-              <h:p>the Digitaf Signature and the digital signature Certificate attached to its electronic record shall be stored or transmitted along with its electronic record</h:p>
+              <h:p>the Digital Signature and the digital signature Certificate attached to its electronic record shall be stored or transmitted along with its electronic record</h:p>
             </new>
           </textualMod>
           <textualMod type="insertion" eId="mod_11" bnl:basis="stated">
             <source href="#gsr_2011_782E" />
             <destination href="#rule_5A" />
-            <force period="#tg_8" />
+            <force period="#tg_9" />
             <new>
               <h:p>5A. [Verification of Digital Signature Certificate] (a) The self signed-certificate generated by the Controller, which begins the trust chain for the public key infrastructure, shall be used to verify the authenticity of the public key certificate of the licensed Certifying Authorities; (b) the public key certificate of the licensed Certifying Authorities shall be used to verify the authenticity o</h:p>
             </new>
@@ -136,7 +139,7 @@
           <textualMod type="substitution" eId="mod_12" bnl:basis="stated">
             <source href="#gsr_2011_783E" />
             <destination href="#rule_6" />
-            <force period="#tg_9" />
+            <force period="#tg_10" />
             <new>
               <h:p>SHA-2</h:p>
             </new>
@@ -144,7 +147,7 @@
           <textualMod type="substitution" eId="mod_13" bnl:basis="stated">
             <source href="#gsr_2011_783E" />
             <destination href="#rule_6" />
-            <force period="#tg_9" />
+            <force period="#tg_10" />
             <new>
               <h:p>2048, 4096 bit</h:p>
             </new>
@@ -152,7 +155,7 @@
           <textualMod type="insertion" eId="mod_14" bnl:basis="stated">
             <source href="#gsr_2011_783E" />
             <destination href="#rule_6__hcontainer_1" />
-            <force period="#tg_9" />
+            <force period="#tg_10" />
             <new>
               <h:p>Explanation.— The Digital signature certificate granted before the commencement of the Information Technology (Certifying Authorities Amendment) Rules, 2011 using SHA-1, digital hash function standard shall continue to be valid till the date of expiry of such certificate.</h:p>
             </new>
@@ -160,37 +163,99 @@
           <textualMod type="substitution" eId="mod_15" bnl:basis="stated">
             <source href="#gsr_2011_783E" />
             <destination href="#sched_3__para_21" />
-            <force period="#tg_9" />
+            <force period="#tg_10" />
             <new>
               <h:p>21. Usage period for keys – (1) Certifying Authority and subscriber keys shall be changed periodically. (2) Key change shall be processed as per Key Generation guidelines. (3) The Certifying Authority shall provide reasonable notice to the Subscriber's relying parties 5 of any change to a new key pair used by the Certifying authority to sign Digital Signature Certificates. (4) All Certifying Autho</h:p>
             </new>
           </textualMod>
-          <textualMod type="insertion" eId="mod_16" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_16" bnl:basis="stated">
+            <source href="#gsr_2015_662E" />
+            <destination href="#rule_6" />
+            <force period="#tg_11" />
+            <new>
+              <h:p>DSA , RSA and Curves NIST P-256, P-384, or P-521</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_17" bnl:basis="stated">
+            <source href="#gsr_2015_662E" />
+            <destination href="#rule_7" />
+            <force period="#tg_11" />
+            <new>
+              <h:p>7. [Digital Signature Certificate Standard] All Digital Signature Certificates and Certificate Revocation List issued by the Certifying Authorities shall conform to Interoperability Guidelines for Digital Signature Certificates issued by Controller under the Information Technology Act.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_18" bnl:basis="stated">
+            <source href="#gsr_2015_662E" />
+            <destination href="#rule_23__cl_e" />
+            <force period="#tg_11" />
+            <new>
+              <h:p> Statement in accordance with the Identity Verification Guidelines issued by the Controller</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_19" bnl:basis="stated">
+            <source href="#gsr_2015_662E" />
+            <destination href="#rule_23__cl_ea" />
+            <force period="#tg_11" />
+            <new>
+              <h:p>(ea) subsequent to initial approval of Certification Practice Statement by the Controller during the application for a licence, all the changes in the subscriber identity verification method or guidelines employed for issuance of Digital Signature Certificate shall be in accordance with the Identity Verification Guidelines issued by the Controller and the changes shall be incorporated in the Certi</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_20" bnl:basis="stated">
+            <source href="#gsr_2015_662E" />
+            <destination href="#rule_24__cl_f" />
+            <force period="#tg_11" />
+            <new>
+              <h:p>a recognized and relevant policy as defined in Certification Practice Statement in accordance with the X.509 Certificate Policy for India PKI(CP) issued by the Controller</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_21" bnl:basis="stated">
+            <source href="#gsr_2015_662E" />
+            <destination href="#rule_25__subcl_ii" />
+            <force period="#tg_11" />
+            <new>
+              <h:p>comply with the procedure as defined in his Certification Practice Statement including verification of identification and/or employment in accordance with the Identity Verification Guidelines issued by theController</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_22" bnl:basis="stated">
+            <source href="#gsr_2015_662E" />
+            <destination href="#rule_31__subrule_1__subcl_x" />
+            <destination href="#rule_31__subrule_1__subcl_xi" />
+            <destination href="#rule_31__subrule_1__subcl_xii" />
+            <destination href="#rule_31__subrule_1__subcl_xiii" />
+            <force period="#tg_11" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_23" bnl:basis="stated">
             <source href="#gsr_2004_285E" />
             <destination href="#sched_4__hcontainer_1" />
             <destination href="#sched_4__hcontainer_2" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
           </textualMod>
-          <textualMod type="insertion" eId="mod_17" bnl:basis="stated">
+          <textualMod type="insertion" eId="mod_24" bnl:basis="stated">
             <source href="#gsr_2015_62E" />
             <destination href="#sched_4__hcontainer_3" />
-            <force period="#tg_11" />
+            <force period="#tg_13" />
             <new>
               <h:p>FORM C</h:p>
             </new>
           </textualMod>
-          <textualMod type="insertion" eId="mod_18" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_25" bnl:basis="stated">
+            <source href="#gsr_2015_662E_forms" />
+            <destination href="#sched_4__hcontainer_1" />
+            <destination href="#sched_4__hcontainer_2" />
+            <force period="#tg_14" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_26" bnl:basis="stated">
             <source href="#gsr_2016_447E" />
             <destination href="#sched_4__hcontainer_3" />
-            <force period="#tg_12" />
+            <force period="#tg_15" />
             <new>
               <h:p>Official Address: ____; Organisation: ____; Organisational Unit: ____</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_19" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_27" bnl:basis="stated">
             <source href="#gsr_2019_176E" />
             <destination href="#sched_4__hcontainer_3" />
-            <force period="#tg_13" />
+            <force period="#tg_16" />
             <new>
               <h:p>APPLICATION FORM FOR ISSUE OF DIGITAL SIGNATURE CERTIFICATE THROUGH eKYC BASED IDENTITY VERIFICATION OF DIGITAL SIGNATURE CERTIFICATE APPLICANT</h:p>
             </new>
@@ -212,34 +277,43 @@
           <timeInterval start="#e_commencement_20090806_3" refersTo="#inForce" />
         </temporalGroup>
         <temporalGroup eId="tg_4">
-          <timeInterval start="#e_amendment_20031121_4" refersTo="#inForce" />
+          <timeInterval start="#e_commencement_20150826_4" refersTo="#inForce" />
         </temporalGroup>
         <temporalGroup eId="tg_5">
-          <timeInterval start="#e_amendment_20040820_5" refersTo="#inForce" />
+          <timeInterval start="#e_amendment_20031121_5" refersTo="#inForce" />
         </temporalGroup>
         <temporalGroup eId="tg_6">
-          <timeInterval start="#e_amendment_20060120_6" refersTo="#inForce" />
+          <timeInterval start="#e_amendment_20040820_6" refersTo="#inForce" />
         </temporalGroup>
         <temporalGroup eId="tg_7">
-          <timeInterval start="#e_amendment_20090806_7" refersTo="#inForce" />
+          <timeInterval start="#e_amendment_20060120_7" refersTo="#inForce" />
         </temporalGroup>
         <temporalGroup eId="tg_8">
-          <timeInterval start="#e_amendment_20111025_8" refersTo="#inForce" />
+          <timeInterval start="#e_amendment_20090806_8" refersTo="#inForce" />
         </temporalGroup>
         <temporalGroup eId="tg_9">
           <timeInterval start="#e_amendment_20111025_9" refersTo="#inForce" />
         </temporalGroup>
         <temporalGroup eId="tg_10">
-          <timeInterval start="#e_amendment_20040427_10" refersTo="#inForce" />
+          <timeInterval start="#e_amendment_20111025_10" refersTo="#inForce" />
         </temporalGroup>
         <temporalGroup eId="tg_11">
-          <timeInterval start="#e_amendment_20150128_11" refersTo="#inForce" />
+          <timeInterval start="#e_amendment_20150826_11" refersTo="#inForce" />
         </temporalGroup>
         <temporalGroup eId="tg_12">
-          <timeInterval start="#e_amendment_20160427_12" refersTo="#inForce" />
+          <timeInterval start="#e_amendment_20040427_12" refersTo="#inForce" />
         </temporalGroup>
         <temporalGroup eId="tg_13">
-          <timeInterval start="#e_amendment_20190305_13" refersTo="#inForce" />
+          <timeInterval start="#e_amendment_20150128_13" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_amendment_20150826_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_15">
+          <timeInterval start="#e_amendment_20160427_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_16">
+          <timeInterval start="#e_amendment_20190305_16" refersTo="#inForce" />
         </temporalGroup>
       </temporalData>
       <references source="#lex-kernel">
@@ -252,6 +326,8 @@
         <passiveRef eId="gsr_2011_782E" href="/akn/in/act/gsr/2011/782E" showAs="G.S.R. 782(E), the IT (Certifying Authorities) Amendment Rules, 2011 (rule 1(2): on publication in the Official Gazette)" />
         <passiveRef eId="gsr_2011_783E" href="/akn/in/act/gsr/2011/783E" showAs="G.S.R. 783(E), the IT (Certifying Authorities Amendment) Rules, 2011 (rule 1(2): on publication in the Official Gazette)" />
         <passiveRef eId="gsr_2015_62E" href="/akn/in/act/gsr/2015/62E" showAs="G.S.R. 62(E), the IT (Certifying Authorities) Amendment Rules, 2015 (rule 1(2): on publication in the Official Gazette, 28 January 2015)" />
+        <passiveRef eId="gsr_2015_662E" href="/akn/in/act/gsr/2015/662E" showAs="G.S.R. 662(E), the IT (Certifying Authorities) Amendment Rules, 2015 (rule 1(2): on publication in the Official Gazette, 26 August 2015)" />
+        <passiveRef eId="gsr_2015_662E_forms" href="/akn/in/act/gsr/2015/662E" showAs="G.S.R. 662(E), the IT (Certifying Authorities) Amendment Rules, 2015 (rule 1(2): on publication in the Official Gazette, 26 August 2015)" />
         <passiveRef eId="gsr_2016_447E" href="/akn/in/act/gsr/2016/447E" showAs="G.S.R. 447(E), the IT (Certifying Authorities) (Amendment) Rules, 2016 (rule 1(2): on publication in the Official Gazette)" />
         <passiveRef eId="gsr_2019_176E" href="/akn/in/act/gsr/2019/176E" showAs="G.S.R. 176(E), the IT (Certifying Authorities) (Amendment) Rules, 2019 (rule 1(2): on publication in the Official Gazette, 5 March 2019)" />
         <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
@@ -410,7 +486,7 @@
         <num>4.</num>
         <heading>Creation of Digital Signature</heading>
         <content>
-          <p>To sign an electronic record or any other item of information, the signer shall first apply the hash function in the signer's software; the hash function shall compute a hash result of standard length which is unique (for all practical purposes) to the electronic record; the signer's software transforming the hash result into a Digital Signature using signer's private key; the resulting Digital Signature shall be unique to both electronic record and private key used to create it; the Digitaf Signature and the digital signature Certificate attached to its electronic record shall be stored or transmitted along with its electronic record.</p>
+          <p>To sign an electronic record or any other item of information, the signer shall first apply the hash function in the signer's software; the hash function shall compute a hash result of standard length which is unique (for all practical purposes) to the electronic record; the signer's software transforming the hash result into a Digital Signature using signer's private key; the resulting Digital Signature shall be unique to both electronic record and private key used to create it; the Digital Signature and the digital signature Certificate attached to its electronic record shall be stored or transmitted along with its electronic record.</p>
         </content>
       </rule>
       <rule eId="rule_5" period="#tg_1">
@@ -482,7 +558,7 @@
           <p>Digital Signature Certificates X.509. version 3 certificates as specified and Digital Signature revocation list in ITU RFC 1422</p>
           <p>Directory (DAP and LDAP) X500 for publication of certificates and Certification Revocation Lists (CRLs)</p>
           <p>Database Management Operations Use of generic SQL</p>
-          <p>Public Key algorithm DSA and RSA Digital Hash Function SHA-2</p>
+          <p>Public Key algorithm DSA, RSA and Curves NIST P-256, P-384, or P-521 Digital Hash Function SHA-2</p>
           <p>RSA Public Key Technology PKCS#1 RSA Encryption Standard (2048, 4096 bit)</p>
           <p>PKCS#5 Password Based Encryption Standard</p>
           <p>PKCS#7 Cryptographic Message Syntax standard</p>
@@ -501,48 +577,12 @@
           </content>
         </hcontainer>
       </rule>
-      <rule eId="rule_7" period="#tg_1">
+      <rule eId="rule_7" period="#tg_4">
         <num>7.</num>
         <heading>Digital Signature Certificate Standard</heading>
-        <intro>
-          <p>All Digital Signature Certificates issued by the Certifying Authorities shall conform to ITU X.509 version 3 standard as per <ref href="#rule_6">rule 6</ref> and shall inter alia contain the following data, namely:-</p>
-        </intro>
-        <clause eId="rule_7__cl_a">
-          <num>(a)</num>
-          <content>
-            <p>Serial Number (assigning of serial number to the Digital Signature Certificate by Certifying Authority to distinguish it from other certificate);</p>
-          </content>
-        </clause>
-        <clause eId="rule_7__cl_b">
-          <num>(b)</num>
-          <content>
-            <p>Signature Algorithm ldentifier (which identifies the algorithm used by Certifying Authority to sign the Digital Signature Certificate);</p>
-          </content>
-        </clause>
-        <clause eId="rule_7__cl_c">
-          <num>(c)</num>
-          <content>
-            <p>Issuer Name (name of the Certifying Authority who issued the Digital Signature Certificate);</p>
-          </content>
-        </clause>
-        <clause eId="rule_7__cl_d">
-          <num>(d)</num>
-          <content>
-            <p>Validity period of the Digital Signature Certificate;</p>
-          </content>
-        </clause>
-        <clause eId="rule_7__cl_e">
-          <num>(e)</num>
-          <content>
-            <p>Name of the subscriber (whose public key the Certificate identifies); and</p>
-          </content>
-        </clause>
-        <clause eId="rule_7__cl_f">
-          <num>(f)</num>
-          <content>
-            <p>Public Key information of the subscriber.</p>
-          </content>
-        </clause>
+        <content>
+          <p>All Digital Signature Certificates and Certificate Revocation List issued by the Certifying Authorities shall conform to Interoperability Guidelines for Digital Signature Certificates issued by Controller under the Information Technology Act.</p>
+        </content>
       </rule>
       <rule eId="rule_8" period="#tg_1">
         <num>8.</num>
@@ -1292,7 +1332,13 @@
         <clause eId="rule_23__cl_e">
           <num>(e)</num>
           <content>
-            <p>the subscriber identity verification method employed for issuance of Digital Signature Certificate shall be specified in the Certification Practice Statement and shall be subject to the approval of the Controller during the application for a licence;</p>
+            <p>the subscriber identity verification method employed for issuance of Digital Signature Certificate shall be specified in the Certification Practice Statement in accordance with the Identity Verification Guidelines issued by the Controller and shall be subject to the approval of the Controller during the application for a licence;</p>
+          </content>
+        </clause>
+        <clause eId="rule_23__cl_ea">
+          <num>(ea)</num>
+          <content>
+            <p>subsequent to initial approval of Certification Practice Statement by the Controller during the application for a licence, all the changes in the subscriber identity verification method or guidelines employed for issuance of Digital Signature Certificate shall be in accordance with the Identity Verification Guidelines issued by the Controller and the changes shall be incorporated in the Certification Practice-Statement periodically and shall be approved by the Controller;</p>
           </content>
         </clause>
         <clause eId="rule_23__cl_f">
@@ -1365,7 +1411,7 @@
         <clause eId="rule_24__cl_f">
           <num>(f)</num>
           <content>
-            <p>a recognized and relevant policy as defined in Certification Practice Statement.</p>
+            <p>a recognized and relevant policy as defined in Certification Practice Statement in accordance with the X.509 Certificate Policy for India PKI(CP) issued by the Controller</p>
           </content>
         </clause>
       </rule>
@@ -1384,7 +1430,7 @@
         <subclause eId="rule_25__subcl_ii">
           <num>(ii)</num>
           <content>
-            <p>comply with the procedure as defined in his Certification Practice Statement including verification of identification and/or employment;</p>
+            <p>comply with the procedure as defined in his Certification Practice Statement including verification of identification and/or employment in accordance with the Identity Verification Guidelines issued by theController</p>
           </content>
         </subclause>
         <subclause eId="rule_25__subcl_iii">
@@ -1652,6 +1698,31 @@
               <p>policy requirements of Certifying Authorities Rules, 2000.</p>
             </content>
           </subclause>
+          <subclause eId="rule_31__subrule_1__subcl_x">
+            <num>(x)</num>
+            <content>
+              <p>compliance to relevant X.509 Certificate Policy for India PKI issued by the Controller;</p>
+              <p>service;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_31__subrule_1__subcl_xi">
+            <num>(xi)</num>
+            <content>
+              <p>compliance to guidelines issued by the Controller for other services like Time Stamping and OCSP</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_31__subrule_1__subcl_xii">
+            <num>(xii)</num>
+            <content>
+              <p>compliance to Identity Verification Guidelines issued by the Controller;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_31__subrule_1__subcl_xiii">
+            <num>(xiii)</num>
+            <content>
+              <p>compliance to "Digital Signature Certificates Interoperability Guidelines" issued by the Controller.</p>
+            </content>
+          </subclause>
         </subrule>
         <subrule eId="rule_31__subrule_2">
           <num>(2)</num>
@@ -1755,7 +1826,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-10-29" name="transform" />
+                <FRBRdate date="2026-12-07" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -2100,7 +2171,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_2.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-10-29" name="transform" />
+                <FRBRdate date="2026-12-07" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -4189,7 +4260,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_3.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-10-29" name="transform" />
+                <FRBRdate date="2026-12-07" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5182,7 +5253,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_4.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-10-29" name="transform" />
+                <FRBRdate date="2026-12-07" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5484,10 +5555,9 @@
                 <p>Date: ____   Place: ____   Name of Officer with Designation: ____   (Signature of Officer with stamp of Org./Office)</p>
                 <p>Office Email: ____</p>
                 <p>Important Notice:</p>
-                <p>• This application form is to be filled by the applicant.</p>
+                <p>• This application form is to be signed by the applicant.</p>
                 <p>• All subscribers are advised to read Certificate Practice Statement of CA</p>
                 <p>• All document specified in CPS for each Certificate Class should be submitted with this application form.</p>
-                <p>• Application form must be submitted in person.</p>
                 <p>• Incomplete/Inconsistent application is liable to be rejected.</p>
               </content>
             </hcontainer>
@@ -5504,18 +5574,11 @@
                 <p>In case the application is for a device, then details of Server/Device for which the certificate is being applied for must be filled: Web Server ____; Services ____; IP address ____; URL/Domain Name ____; Physical Location ____</p>
                 <p>Date: ____   Place: ____   (Signature of the applicant)</p>
                 <p>Authentication of Identity and Proof of Residence</p>
-                <p>Copies of one or more of the following must be provided, as required by the Certifying Authority. Identity verification methods for the certificate applicant will be as per the procedure specified in the Certification Practice Statement (CPS) of the CA.</p>
-                <p>1. Passport</p>
-                <p>2. Election card (Voter's ID)</p>
-                <p>3. Ration Card</p>
-                <p>4. Bank Account Details</p>
-                <p>5. Driving Licence</p>
-                <p>6. Any Other</p>
+                <p>The identity verification methods and proof of residence requirements shall be as per Certification Practice Statement (CPS) of the CA and Identity Verification Guidelines issued by the Controller.</p>
                 <p>Important Notice:</p>
-                <p>• This application form is to be filled by the applicant.</p>
+                <p>• This application form is to be signed by the applicant.</p>
                 <p>• All subscribers are advised to read Certificate Practice Statement of CA</p>
                 <p>• All document specified in CPS for each Certificate Class must be accompanied with this application form.</p>
-                <p>• Application form must be submitted in person.</p>
                 <p>• Incomplete/Inconsistent application is liable to be rejected.</p>
               </content>
             </hcontainer>
@@ -5563,7 +5626,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_5.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-10-29" name="transform" />
+                <FRBRdate date="2026-12-07" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

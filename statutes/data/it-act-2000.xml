@@ -22,7 +22,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!main.xml" />
           <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-          <FRBRdate date="2026-10-29" name="transform" />
+          <FRBRdate date="2026-12-07" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -4918,7 +4918,7 @@
             <clause eId="sec_87__subsec_2__cl_u">
               <num>(u)</num>
               <content>
-                <p>the form in which appeal may be filed and the fee thereof under sub <ref href="#sec_3">section (3) of section 57</ref>;</p>
+                <p>the form in which appeal may be filed and the fee thereof under sub section (3) of section 57;</p>
               </content>
             </clause>
             <clause eId="sec_87__subsec_2__cl_v">
@@ -5204,7 +5204,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-                <FRBRdate date="2026-10-29" name="transform" />
+                <FRBRdate date="2026-12-07" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5269,7 +5269,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!schedule_2.xml" />
                 <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-                <FRBRdate date="2026-10-29" name="transform" />
+                <FRBRdate date="2026-12-07" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5422,7 +5422,7 @@
           </mainBody>
         </doc>
       </attachment>
-      <attachment eId="sched_3">
+      <attachment eId="sched_3" period="#tg_3">
         <doc name="schedule">
           <meta>
             <identification source="#lex-kernel">
@@ -5445,7 +5445,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!schedule_3.xml" />
                 <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-                <FRBRdate date="2026-10-29" name="transform" />
+                <FRBRdate date="2026-12-07" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5463,7 +5463,7 @@
           </mainBody>
         </doc>
       </attachment>
-      <attachment eId="sched_4">
+      <attachment eId="sched_4" period="#tg_3">
         <doc name="schedule">
           <meta>
             <identification source="#lex-kernel">
@@ -5486,7 +5486,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!schedule_4.xml" />
                 <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-                <FRBRdate date="2026-10-29" name="transform" />
+                <FRBRdate date="2026-12-07" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

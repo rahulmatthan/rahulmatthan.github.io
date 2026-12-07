@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="notification" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2025/844E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2025/844E" />
+          <FRBRalias value="Establishment of the Data Protection Board of India (G.S.R. 844(E))" name="title" />
+          <FRBRdate date="2025-11-13" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="844E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2025/844E/eng@2025-11-13/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2025/844E/eng@2025-11-13" />
+          <FRBRdate date="2025-11-13" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2025/844E/eng@2025-11-13/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2025/844E/eng@2025-11-13.akn" />
+          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2025-11-13" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="CG-DL-E-14112025-267648" number="758" refersTo="#CG-DL-E-14112025-267648" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_published" date="2025-11-13" source="#original" type="generation" refersTo="#published" />
+        <eventRef eId="e_from_2025-11-13" date="2025-11-13" source="#original" type="amendment" refersTo="#notified" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <activeModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2023/22/~sec_18__subsec_1" />
+            <source href="/akn/in/act/2023/22/~sec_18__subsec_3" />
+            <destination href="/akn/in/act/gsr/2025/844E" />
+          </legalSystemMod>
+          <legalSystemMod type="implementation" eId="imod_1" refersTo="#note_imod_1" bnl:basis="stated">
+            <source href="#para_1" />
+            <destination href="/akn/in/act/2023/22/~sec_18__subsec_1" />
+            <force period="#p1" />
+          </legalSystemMod>
+          <legalSystemMod type="implementation" eId="imod_2" refersTo="#note_imod_2" bnl:basis="stated">
+            <source href="#para_2" />
+            <destination href="/akn/in/act/2023/22/~sec_18__subsec_3" />
+            <force period="#p1" />
+          </legalSystemMod>
+        </activeModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="p1">
+          <timeInterval start="#e_from_2025-11-13" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2025/844E/eng@2025-11-13" showAs="G.S.R. 844(E)" />
+        <TLCObject eId="CG-DL-E-14112025-267648" href="https://egazette.gov.in/WriteReadData/2025/267648.pdf" showAs="CG-DL-E-14112025-267648 (eGazette, digitally signed)" />
+        <activeRef eId="dpdp-act" href="/akn/in/act/2023/22" showAs="The Digital Personal Data Protection Act, 2023 (22 of 2023)" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government (Ministry of Electronics and Information Technology)" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="notified" href="/ontology/event/in/notified" showAs="what the notification sets takes effect" />
+        <TLCEvent eId="published" href="/ontology/event/in/published" showAs="published in the Gazette" />
+        <TLCPerson eId="signatory" href="/ontology/person/in/ajit-kumar" showAs="AJIT KUMAR" />
+        <TLCRole eId="signatory-role" href="/ontology/role/in/joint-secretary" showAs="Jt. Secy." />
+      </references>
+      <notes source="#lex-kernel">
+        <note eId="note_imod_1">
+          <p>The Data Protection Board of India is established with effect from 13 November 2025, the date of publication of this notification.</p>
+        </note>
+        <note eId="note_imod_2">
+          <p>The head office of the Board is in the National Capital Region of India.</p>
+        </note>
+      </notes>
+      <proprietary source="#lex-kernel">
+        <bnl:reading>Section 18(3) says the Government will notify the place of the Board's "headquarters"; paragraph 2 names a "head office" in the National Capital Region, a region rather than a place. Recorded as the notification made under section 18(3), as its preamble says; no more particular place has been notified.</bnl:reading>
+      </proprietary>
+    </meta>
+    <preface>
+      <p>
+        <docAuthority>MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY</docAuthority>
+      </p>
+      <p>
+        <docType>NOTIFICATION</docType>
+      </p>
+      <p>New Delhi, the <docDate date="2025-11-13">13th November, 2025</docDate>
+      </p>
+      <longTitle>
+        <p>Establishment of the Data Protection Board of India and its head office</p>
+      </longTitle>
+    </preface>
+    <body>
+      <paragraph eId="para_1">
+        <content>
+          <p>
+            <docNumber>G.S.R. 844(E)</docNumber>.—In exercise of the powers conferred by sub-sections (1) and (3) of section 18 of the Digital Personal Data Protection Act, 2023 (22 of 2023), the Central Government hereby establishes, the Data Protection Board of India, to exercise the powers conferred on, and to perform the functions assigned to it under the said Act, with effect from the date of publication of this notification in the Official Gazette.</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_2">
+        <num>2.</num>
+        <content>
+          <p>The head office of the Data Protection Board of India shall be in the National Capital Region of India.</p>
+        </content>
+      </paragraph>
+    </body>
+    <conclusions>
+      <p class="fileNumber">[F. No. AA-11038/1/2025-CL&amp;ES]</p>
+      <blockContainer eId="signature_1">
+        <p>
+          <signature>
+            <person refersTo="#signatory">AJIT KUMAR</person>
+            <role refersTo="#signatory-role">Jt. Secy.</role>
+          </signature>
+        </p>
+      </blockContainer>
+    </conclusions>
+  </act>
+</akomaNtoso>
