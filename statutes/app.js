@@ -158,8 +158,11 @@
 
   // ---------- annotation layers ----------
   function loadLayers() {
-    const saved = store.get("bnl-layers-" + view, null);
-    const want = saved === null ? (view === "section" ? available : []) : saved.split(",").filter(Boolean);
+    // A notification's page keeps its own setting, with its links to the Act shown until switched off.
+    const key = "bnl-layers-" + view + (reader.dataset.kind ? "-" + reader.dataset.kind : "");
+    const dflt = reader.dataset.layersDefault ? reader.dataset.layersDefault.split(",") : [];
+    const saved = store.get(key, null);
+    const want = saved === null ? (view === "section" ? available : dflt) : saved.split(",").filter(Boolean);
     setLayers(new Set(want.filter((l) => available.includes(l))));
   }
   function setLayers(set) {
@@ -171,7 +174,7 @@
       sel.hidden = !layers.has("states");
       if (!layers.has("states") && sel.value) { sel.value = ""; applyState(""); }
     }
-    store.set("bnl-layers-" + view, [...layers].join(","));
+    store.set("bnl-layers-" + view + (reader.dataset.kind ? "-" + reader.dataset.kind : ""), [...layers].join(","));
   }
 
   // ---------- the panel ----------
