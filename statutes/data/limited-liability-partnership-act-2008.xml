@@ -31,29 +31,55 @@
         <eventRef eId="e_original" date="2009-01-07" source="#original" type="generation" />
         <eventRef eId="e_commencement_20090331_1" date="2009-03-31" source="#so_2009_891E" type="generation" refersTo="#commencement" />
         <eventRef eId="e_commencement_20090531_4" date="2009-05-31" source="#so_2009_1323E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20090604_8" date="2009-06-04" source="#gsr_2009_386E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20090604_9" date="2009-06-04" source="#gsr_2009_386E" type="amendment" refersTo="#amendment" />
         <eventRef eId="e_commencement_20120710_3" date="2012-07-10" source="#gsr_2012_549E" type="generation" refersTo="#commencement" />
         <eventRef eId="e_amendment_20161115_6" date="2016-11-15" source="#act_2016_31" type="amendment" refersTo="#amendment" />
         <eventRef eId="e_commencement_20161115_7" date="2016-11-15" source="#act_2016_31" type="generation" refersTo="#commencement" />
-        <eventRef eId="e_omission_20161115_8" date="2016-11-15" source="#act_2016_31" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_omission_20161115_10" date="2016-11-15" source="#act_2016_31" type="repeal" refersTo="#omission" />
         <eventRef eId="e_commencement_20220401_2" date="2022-04-01" source="#act_2021_31" type="generation" refersTo="#commencement" />
         <eventRef eId="e_amendment_20220401_5" date="2022-04-01" source="#act_2021_31" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_omission_20220401_9" date="2022-04-01" source="#act_2021_31" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_omission_20220401_11" date="2022-04-01" source="#act_2021_31" type="repeal" refersTo="#omission" />
       </lifecycle>
       <analysis source="#lex-kernel">
         <passiveModifications>
-          <textualMod type="repeal" eId="mod_1" bnl:basis="stated">
+          <textualMod type="insertion" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2009_386E" />
+            <destination href="#sched_2__para_6__subpara_1__proviso_2" />
+            <force period="#tg_10" />
+            <new>
+              <h:p>Provided further that until the Tribunal is constituted under the Companies Act, 1956, the appeal under this sub-paragraph may be made before the Company Law Board</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2009_386E" />
+            <destination href="#sched_3__para_5__subpara_1__proviso_2" />
+            <force period="#tg_10" />
+            <new>
+              <h:p>Provided further that until the Tribunal is constituted under the Companies Act, 1956, the appeal under this sub-paragraph may be made before the Company Law Board</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2009_386E" />
+            <destination href="#sched_4__para_6__subpara_1__proviso_2" />
+            <force period="#tg_10" />
+            <new>
+              <h:p>Provided further that until the Tribunal is constituted under the Companies Act, 1956, the appeal under this sub-paragraph may be made before the Company Law Board</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_4" bnl:basis="stated">
             <source href="#act_2016_31" />
             <destination href="#sec_64__cl_c" />
-            <force period="#tg_9" />
+            <force period="#tg_11" />
             <old href="#sec_64__cl_c__ver_20120710">
               <h:p>(c) if the limited liability partnership is unable to pay its debts;</h:p>
             </old>
             <new href="#sec_64__cl_c" />
           </textualMod>
-          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_2__subsec_1__cl_c" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_2__subsec_1__cl_c__ver_20090331">
               <h:p>sub-section (1) of section 10FR</h:p>
             </old>
@@ -61,16 +87,16 @@
               <h:p>section 410</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_2__subsec_1__cl_d" />
             <destination href="#sec_2__subsec_1__cl_d__subcl_iii_dup" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
           </textualMod>
-          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_7" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_2__subsec_1__cl_e" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_2__subsec_1__cl_e__ver_20090331">
               <h:p>and occupation</h:p>
             </old>
@@ -78,37 +104,37 @@
               <h:p>and occupation except any activity which the Central Government may, by notification, exclude</h:p>
             </new>
           </textualMod>
-          <textualMod type="insertion" eId="mod_5" bnl:basis="stated">
+          <textualMod type="insertion" eId="mod_8" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_2__subsec_1__cl_ra" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <new>
-              <h:p>(ra) “Regional Director” means a person appointed as such by the Central Government for the purposes of this Act or the Companies Act, 2013 , as the case may be;</h:p>
+              <h:p>(ra) “Regional Director” means a person appointed as such by the Central Government for the purposes of this Act or the Companies Act, 2013, as the case may be;</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_9" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_2__subsec_1__cl_s" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_2__subsec_1__cl_s__ver_20090331">
-              <h:p>(s) “Registrar” means a Registrar, or an Additional, a Joint, a Deputy or an Assistant Registrar, having the duty of registering companies under the Companies Act, 1956[^@1 of 1956.];</h:p>
+              <h:p>(s) “Registrar” means a Registrar, or an Additional, a Joint, a Deputy or an Assistant Registrar, having the duty of registering companies under the Companies Act, 1956;</h:p>
             </old>
             <new href="#sec_2__subsec_1__cl_s">
-              <h:p>(s) “Registrar” means a person appointed by the Central Government as Registrar, an Additional Registrar, a Joint Registrar, a Deputy Registrar or an Assistant Registrar, for the purposes of this Act or the Companies Act, 2013 , as the case may be;</h:p>
+              <h:p>(s) “Registrar” means a person appointed by the Central Government as Registrar, an Additional Registrar, a Joint Registrar, a Deputy Registrar or an Assistant Registrar, for the purposes of this Act or the Companies Act, 2013, as the case may be;</h:p>
             </new>
           </textualMod>
-          <textualMod type="insertion" eId="mod_7" bnl:basis="stated">
+          <textualMod type="insertion" eId="mod_10" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_2__subsec_1__cl_ta" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <new>
               <h:p>(ta) “small limited liability partnership” means a limited liability partnership— (i) the contribution of which, does not exceed twenty-five lakh rupees or such higher amount, not exceeding five crore rupees, as may be prescribed; and (ii) the turnover of which, as per the Statement of Accounts and Solvency for the immediately preceding financial year, does not exceed forty lakh rupees or such higher amount, not exceeding fifty crore rupees, as may be prescribed; or (iii) which meets such other requirements as may be prescribed, and fulfils such terms and conditions as may be prescribed;</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_8" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_11" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_2__subsec_1__cl_u" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_2__subsec_1__cl_u__ver_20090331">
               <h:p>sub-section (1) of section 10FB</h:p>
             </old>
@@ -116,10 +142,10 @@
               <h:p>section 408</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_9" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_12" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_7__subsec_1__hcontainer_1" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_7__subsec_1__hcontainer_1__ver_20090331">
               <h:p>eighty-two days during the immediately preceding one year</h:p>
             </old>
@@ -127,10 +153,10 @@
               <h:p>twenty days during the financial year</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_10" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_13" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_7__subsec_6" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_7__subsec_6__ver_20090331">
               <h:p>sections 266A to 266G</h:p>
             </old>
@@ -138,19 +164,19 @@
               <h:p>sections 153 to 159</h:p>
             </new>
           </textualMod>
-          <textualMod type="repeal" eId="mod_11" bnl:basis="stated">
+          <textualMod type="repeal" eId="mod_14" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_10" />
-            <force period="#tg_11" />
+            <force period="#tg_13" />
             <old href="#sec_10__ver_20090331">
               <h:p>8</h:p>
             </old>
             <new href="#sec_10" />
           </textualMod>
-          <textualMod type="substitution" eId="mod_12" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_15" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_10__subsec_1" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_10__subsec_1__ver_20090331">
               <h:p>punishable with fine which shall not be less than ten thousand rupees but which may extend to five lakh rupees</h:p>
             </old>
@@ -158,16 +184,16 @@
               <h:p>liable to a penalty of ten thousand rupees and in case of continuing contravention, with a further penalty of one hundred rupees for each day after the first during which such contravention continues, subject to a maximum of one lakh rupees for the limited liability partnership and fifty thousand rupees for every partner of such limited liability partnership.</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_13" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_16" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_10__subsec_2" />
             <destination href="#sec_10__subsec_3" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
           </textualMod>
-          <textualMod type="substitution" eId="mod_14" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_17" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_13__subsec_4" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_13__subsec_4__ver_20090331">
               <h:p>(4) If the limited liability partnership contravenes any provisions of this section, the limited liability partnership and its every partner shall be punishable with fine which shall not be less than two thousand rupees but which may extend to twenty-five thousand rupees.</h:p>
             </old>
@@ -175,41 +201,41 @@
               <h:p>(4) If any default is made in complying with the requirements of this section, the limited liability partnership and its every partner shall be liable to a penalty of five hundred rupees for each day during which the default continues, subject to a maximum of fifty thousand rupees for the limited liability partnership and its every partner.</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_15" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_18" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_15__subsec_2__cl_b" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_15__subsec_2__cl_b__ver_20090331">
-              <h:p>(b) identical or too nearly resembles to that of any other partnership firm or limited liability partnership or body corporate or a registered trade mark, or a trade mark which is the subject matter of an application for registration of any other person under the Trade Marks Act, 1999[^@47 of 1999].</h:p>
+              <h:p>(b) identical or too nearly resembles to that of any other partnership firm or limited liability partnership or body corporate or a registered trade mark, or a trade mark which is the subject matter of an application for registration of any other person under the Trade Marks Act, 1999.</h:p>
             </old>
             <new href="#sec_15__subsec_2__cl_b">
-              <h:p>(b) identical or too nearly resembles to that of any other limited liability partnership or a company or a registered trade mark of any other person under the Trade Marks Act, 1999 .</h:p>
+              <h:p>(b) identical or too nearly resembles to that of any other limited liability partnership or a company or a registered trade mark of any other person under the Trade Marks Act, 1999.</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_16" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_19" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_17" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_17__ver_20090331">
-              <h:p>17. [Change of name of limited liability partnership] (1) Notwithstanding anything contained in sections 15 and 16, where the Central Government is satisfied that a limited liability partnership has been registered (whether through inadvertence or otherwise and whether originally or by a change of name) under a name which —— (a) is a name referred to in sub-section (2) of section 15; or (b) is identical with or too nearly resembles the name of any other limited liability partnership or body corporate or other name as to be likely to be mistaken for it, the Central Government may direct such limited liability partnership to change its name, and the limited liability partnership shall comply with the said direction within three months after the date of the direction or such longer period as the Central Government may allow. (2) Any limited liability partnership which fails to comply with a direction given under sub-section (1) shall be punishable with fine which shall not be less than ten thousand rupees but which may extend to five lakh rupees and the designated partner of such limited liability partnership shall be punishable with fine which shall not be less than ten thousand rupees but which may extend to one lakh rupees.</h:p>
+              <h:p>17. [Change of name of limited liability partnership] (1) Notwithstanding anything contained in sections 15 and 16, where the Central Government is satisfied that a limited liability partnership has been registered (whether through inadvertence or otherwise and whether originally or by a change of name) under a name which — (a) is a name referred to in sub-section (2) of section 15; or (b) is identical with or too nearly resembles the name of any other limited liability partnership or body corporate or other name as to be likely to be mistaken for it, the Central Government may direct such limited liability partnership to change its name, and the limited liability partnership shall comply with the said direction within three months after the date of the direction or such longer period as the Central Government may allow. (2) Any limited liability partnership which fails to comply with a direction given under sub-section (1) shall be punishable with fine which shall not be less than ten thousand rupees but which may extend to five lakh rupees and the designated partner of such limited liability partnership shall be punishable with fine which shall not be less than ten thousand rupees but which may extend to one lakh rupees.</h:p>
             </old>
             <new href="#sec_17">
-              <h:p>17. [Rectification of name of limited liability partnership] (1) Notwithstanding anything contained in sections 15 and 16, if through inadvertence or otherwise, a limited liability partnership, on its first registration or on its registration by a new name, is registered by a name which is identical with or too nearly resembles to— (a) that of any other limited liability partnership or a company; or (b) a registered trade mark of a proprietor under the Trade Marks Act, 1999 , as is likely to be mistaken for it, then on an application of such limited liability partnership or proprietor referred to in clauses (a) and (b) respectively or a company, the Central Government may direct that such limited liability partnership to change its name or new name within a period of three months from the date of issue of such direction: Provided that an application of the proprietor of the registered trade marks shall be maintainable within a period of three years from the date of incorporation or registration or change of name of the limited liability partnership under this Act. (2) Where a limited liability partnership changes its name or obtains a new name under sub-section (1), it shall within a period of fifteen days from the date of such change, give notice of the change to Registrar along with the order of the Central Government, who shall carry out necessary changes in the certificate of incorporation and within thirty days of such change in the certificate of incorporation, such limited liability partnership shall change its name in the limited liability partnership agreement. (3) If the limited liability partnership is in default in complying with any direction given under sub-section (1), the Central Government shall allot a new name to the limited liability partnership in such manner as may be prescribed and the Registrar shall enter the new name in the register of limited liability partnerships in place of the old name and issue a fresh certificate of incorporation with new name, which the limited liability partnership shall use thereafter: Provided that nothing contained in this sub-section shall prevent a limited liability partnership from subsequently changing its name in accordance with the provisions of section 16.</h:p>
+              <h:p>17. [Rectification of name of limited liability partnership] (1) Notwithstanding anything contained in sections 15 and 16, if through inadvertence or otherwise, a limited liability partnership, on its first registration or on its registration by a new name, is registered by a name which is identical with or too nearly resembles to— (a) that of any other limited liability partnership or a company; or (b) a registered trade mark of a proprietor under the Trade Marks Act, 1999, as is likely to be mistaken for it, then on an application of such limited liability partnership or proprietor referred to in clauses (a) and (b) respectively or a company, the Central Government may direct that such limited liability partnership to change its name or new name within a period of three months from the date of issue of such direction: Provided that an application of the proprietor of the registered trade marks shall be maintainable within a period of three years from the date of incorporation or registration or change of name of the limited liability partnership under this Act. (2) Where a limited liability partnership changes its name or obtains a new name under sub-section (1), it shall within a period of fifteen days from the date of such change, give notice of the change to Registrar along with the order of the Central Government, who shall carry out necessary changes in the certificate of incorporation and within thirty days of such change in the certificate of incorporation, such limited liability partnership shall change its name in the limited liability partnership agreement. (3) If the limited liability partnership is in default in complying with any direction given under sub-section (1), the Central Government shall allot a new name to the limited liability partnership in such manner as may be prescribed and the Registrar shall enter the new name in the register of limited liability partnerships in place of the old name and issue a fresh certificate of incorporation with new name, which the limited liability partnership shall use thereafter: Provided that nothing contained in this sub-section shall prevent a limited liability partnership from subsequently changing its name in accordance with the provisions of section 16.</h:p>
             </new>
           </textualMod>
-          <textualMod type="repeal" eId="mod_17" bnl:basis="stated">
+          <textualMod type="repeal" eId="mod_20" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_18" />
-            <force period="#tg_11" />
+            <force period="#tg_13" />
             <old href="#sec_18__ver_20090331">
               <h:p>18. [Application for direction to change name in certain circumstances] (1) Any entity which already has a name similar to the name of a limited liability partnership which has been incorporated subsequently, may apply, in such manner as may be prescribed, to the Registrar to give a direction to any limited liability partnership, on a ground referred to in section 17 to change its name. (2) The Registrar shall not consider any application under sub-section (1) to give a direction to a limited liability partnership on the ground referred to in clause (b) of sub-section (1) of section 17 unless the Registrar receives the application within twenty-four months from the date of registration of the limited liability partnership under that name.</h:p>
             </old>
             <new href="#sec_18" />
           </textualMod>
-          <textualMod type="substitution" eId="mod_18" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_21" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_21__subsec_2" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_21__subsec_2__ver_20090331">
               <h:p>(2) Any limited liability partnership which contravenes the provisions of sub-section (1) shall be punishable with fine which shall not be less than two thousand rupees but which may extend to twenty-five thousand rupees.</h:p>
             </old>
@@ -217,16 +243,16 @@
               <h:p>(2) If the limited liability partnership contravenes the provisions of this section, the limited liability partnership shall be liable to a penalty of ten thousand rupees.</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_19" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_22" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_25__subsec_4" />
             <destination href="#sec_25__subsec_5" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
           </textualMod>
-          <textualMod type="substitution" eId="mod_20" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_23" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_30__subsec_2" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_30__subsec_2__ver_20090331">
               <h:p>two years</h:p>
             </old>
@@ -234,24 +260,24 @@
               <h:p>five years</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_21" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_24" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_34__subsec_5" />
             <destination href="#sec_34__subsec_6" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
           </textualMod>
-          <textualMod type="insertion" eId="mod_22" bnl:basis="stated">
+          <textualMod type="insertion" eId="mod_25" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_34A" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <new>
-              <h:p>34A. [Accounting and auditing standards] The Central Government may, in consultation with the National Financial Reporting Authority constituted under section 132 of the Companies Act, 2013 ,— (a) prescribe the standards of accounting; and (b) prescribe the standards of auditing, as recommended by the Institute of Chartered Accountants of India constituted under section 3 of the Chartered Accountants Act, 1949 , for a class or classes of limited liability partnerships.</h:p>
+              <h:p>34A. [Accounting and auditing standards] The Central Government may, in consultation with the National Financial Reporting Authority constituted under section 132 of the Companies Act, 2013,— (a) prescribe the standards of accounting; and (b) prescribe the standards of auditing, as recommended by the Institute of Chartered Accountants of India constituted under section 3 of the Chartered Accountants Act, 1949, for a class or classes of limited liability partnerships.</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_23" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_26" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_35__subsec_2" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_35__subsec_2__ver_20090331_1">
               <h:p>(2) Any limited liability partnership which fails to comply with the provisions of this section shall be punishable with fine which shall not be less than twenty-five thousand rupees but which may extend to five lakh rupees. (3) If the limited liability partnership contravenes the provisions of this section, the designated partner of such limited liability partnership shall be punishable with fine which shall not be less than ten thousand rupees but which may extend to one lakh rupees.</h:p>
             </old>
@@ -259,10 +285,10 @@
               <h:p>(2) If any limited liability partnership fails to file its annual return under sub-section (1) before the expiry of the period specified therein, such limited liability partnership and its designated partners shall be liable to a penalty of one hundred rupees for each day during which such failure continues, subject to a maximum of one lakh rupees for the limited liability partnership and fifty thousand rupees for designated partners.</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_24" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_27" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_39" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_39__ver_20090331">
               <h:p>39. [Compounding of offences] The Central Government may compound any offence under this Act which is punishable with fine only, by collecting from a person reasonably suspected of having committed the offence, a sum which may extend to the amount of the maximum fine prescribed for the offence.</h:p>
             </old>
@@ -270,10 +296,10 @@
               <h:p>39. [Compounding of offences] (1) Notwithstanding anything contained in the Code of Criminal Procedure, 1973, the Regional Director or any other officer not below the rank of Regional Director authorised by the Central Government may compound any offence under this Act which is punishable with fine only, by collecting from a person reasonably suspected of having committed the offence, a sum which may extend to the amount of the maximum fine provided for the offence but shall not be lower than the minimum amount provided for the offence. (2) Nothing contained in sub-section (1) shall apply to an offence committed by a limited liability partnership or its partner or its designated partner within a period of three years from the date on which similar offence committed by it or him was compounded under this section. Explanation.— For the removal of doubts, it is hereby clarified that any second or subsequent offence committed after the expiry of the period of three years from the date on which the offence was previously compounded, shall be deemed to be the first offence. (3) Every application for the compounding of an offence shall be made to the Registrar who shall forward the same, together with his comments thereon, to the Regional Director or any other officer not below the rank of Regional Director authorised by the Central Government, as the case may be. (4) Where any offence is compounded under this section, whether before or after the institution of any prosecution, intimation thereof shall be given to the Registrar within a period of seven days from the date on which the offence is so compounded. (5) Where any offence is compounded before the institution of any prosecution, no prosecution shall be instituted in relation to such offence. (6) Where the compounding of any offence is made after the institution of any prosecution, such compounding shall be brought by the Registrar in writing, to the notice of the court in which prosecution is pending and on such notice of the compounding of the offence being given, the offender in relation to which the offence is so compounded shall be discharged. (7) The Regional Director or any other officer not below the rank of Regional Director authorised by the Central Government, while dealing with the proposal for compounding of an offence may, by an order, direct any partner, designated partner or other employee of the limited liability partnership to file or register, or on payment of fee or additional fee as required to be paid under this Act, such return, account or other document within such time as may be specified in the order. (8) Notwithstanding anything contained in this section, if any partner or designated partner or other employee of the limited liability partnership who fails to comply with any order made by the Regional Director or any other officer not below the rank of Regional Director authorised by the Central Government, under sub-section (7), the maximum amount of fine for the offence, which was under consideration of Regional Director or such authorised officer for compounding under this section shall be twice the amount provided in the corresponding section in which punishment for such offence is provided.</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_25" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_28" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_60__subsec_4" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_60__subsec_4__ver_20090331">
               <h:p>(4) If default is made in complying with sub-section (3), the limited liability partnership, and every designated partner of the limited liability partnership shall be punishable with fine which may extend to one lakh rupees.</h:p>
             </old>
@@ -281,10 +307,10 @@
               <h:p>(4) If default is made in complying with the provisions of sub-section (3), the limited liability partnership and its every designated partner shall be liable to a penalty of ten thousand rupees, and in case of continuing default, with a further penalty of one hundred rupees for each day after the first during which such default continues, subject to a maximum of one lakh rupees for limited liability partnership and fifty thousand rupees for every designated partner.</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_26" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_29" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_62__subsec_4" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_62__subsec_4__ver_20090331">
               <h:p>(4) If default is made in complying with the provisions of sub-section (3), the limited liability partnership, every designated partner of the limited liability partnership shall be punishable with fine which may extend to fifty thousand rupees.</h:p>
             </old>
@@ -292,10 +318,10 @@
               <h:p>(4) If default is made in complying with the provisions of sub-section (3), the limited liability partnership and its every designated partner shall be liable to a penalty of ten thousand rupees, and in case of the continuing default, with a further penalty of one hundred rupees for each day, after the first during which such default continues, subject to a maximum of one lakh rupees for limited liability partnership and fifty thousand rupees for every designated partner.</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_27" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_30" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_62__hcontainer_1" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_62__hcontainer_1__ver_20090331">
               <h:p>Explanation.— In this section “property” includes property, rights and powers of every description; and “liabilities” includes duties of every description.</h:p>
             </old>
@@ -303,25 +329,25 @@
               <h:p>Explanation.— For the purposes of this section,— (i) “property” includes property, rights and powers of every description and “liabilities” includes duties of every description; (ii) a “limited liability partnership” shall not be amalgamated with a company.</h:p>
             </new>
           </textualMod>
-          <textualMod type="insertion" eId="mod_28" bnl:basis="stated">
+          <textualMod type="insertion" eId="mod_31" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_67A" />
             <destination href="#sec_67B" />
             <destination href="#sec_67C" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
           </textualMod>
-          <textualMod type="insertion" eId="mod_29" bnl:basis="stated">
+          <textualMod type="insertion" eId="mod_32" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_68A" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <new>
               <h:p>68A. [Registration offices] (1) For the purpose of exercising such powers and discharging such functions as are conferred on the Central Government by or under this Act or under rules made thereunder and for the purpose of registration of limited liability partnerships under this Act, the Central Government shall, by notification, establish such number of registration offices at such places as it thinks fit, specifying their jurisdiction. (2) The Central Government may appoint such Registrars, Additional Registrars, Joint Registrars, Deputy Registrars and Assistant Registrars as it considers necessary, for the registration of limited liability partnerships and discharge of various functions under this Act. (3) The powers and duties of the Registrars referred to in sub-section (2) and the terms and conditions of their service shall be such as may be prescribed. (4) The Central Government may direct the Registrar to prepare a seal or seals for the authentication of documents required for, or connected with the registration of limited liability partnerships.</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_30" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_33" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_69" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_69__ver_20090331">
               <h:p>69. [Payment of additional fee] Any document or return required to be filed or registered under this Act with the Registrar, if, is not filed or registered in time provided therein, may be filed or registered after that time upto a period of three hundred days from the date within which it should have been filed, on payment of additional fee of one hundred rupees for every day of such delay in addition to any fee as is payable for filing of such document or return: Provided that such document or return may, without prejudice to any other action or liability under this Act, also be filed after such period of three hundred days on payment of fee and additional fee specified in this section.</h:p>
             </old>
@@ -329,27 +355,27 @@
               <h:p>69. [Payment of additional fee] Any document or return required to be registered or filed under this Act with Registrar, if, is not registered or filed in time provided therein, may be registered or filed after that time, on payment of such additional fee as may be prescribed in addition to any fee as is payable for filing of such document or return: Provided that such document or return shall be filed after the due date of filing, without prejudice to any other action or liability under this Act: Provided further that a different fee or additional fee may be prescribed for different classes of limited liability partnerships or for different documents or returns required to be filed under this Act or rules made thereunder.</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_31" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_34" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_72__subsec_2" />
             <destination href="#sec_72__subsec_3" />
             <destination href="#sec_72__subsec_4" />
             <destination href="#sec_72__subsec_5" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
           </textualMod>
-          <textualMod type="repeal" eId="mod_32" bnl:basis="stated">
+          <textualMod type="repeal" eId="mod_35" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_73" />
-            <force period="#tg_11" />
+            <force period="#tg_13" />
             <old href="#sec_73__ver_20090331">
               <h:p>73. [Penalty on non-compliance of any order passed by Tribunal] Whoever fails to comply with any order made by the Tribunal under any provision of this Act shall be punishable with imprisonment which may extend to six months and shall also be liable to a fine which shall not be less than fifty thousand rupees.</h:p>
             </old>
             <new href="#sec_73" />
           </textualMod>
-          <textualMod type="substitution" eId="mod_33" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_36" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_74" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <old href="#sec_74__ver_20090331">
               <h:p>74. [General penalties] Any person guilty of an offence under this Act for which no punishment is expressly provided shall be liable to a fine which may extend to five lakh rupees but which shall not be less than five thousand rupees and with a further fine which may extend to fifty rupees for every day after the first day after which the default continues.</h:p>
             </old>
@@ -357,91 +383,91 @@
               <h:p>74. [General penalties] If a limited liability partnership or any partner or any designated partner or any other person contravenes any of the provisions of this Act or the rules made thereunder, or any condition, limitation or restriction subject to which any approval, sanction, consent, confirmation, recognition, direction or exemption in relation to any matter has been accorded, given or granted, and for which no penalty or punishment is provided elsewhere in this Act, the limited liability partnership or any partner or any designated partner or any other person, who is in the default, shall be liable to a penalty of five thousand rupees and in case of a continuing contravention with a further penalty of one hundred rupees for each day after the first during which such contravention continues, subject to a maximum of one lakh rupees.</h:p>
             </new>
           </textualMod>
-          <textualMod type="insertion" eId="mod_34" bnl:basis="stated">
+          <textualMod type="insertion" eId="mod_37" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_76A" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <new>
               <h:p>76A. [Adjudication of penalties] (1) For the purposes of adjudging penalties under this Act, the Central Government may, by an order published in the Official Gazette, appoint as many officers of the Central Government, not below the rank of Registrar, as adjudicating officers in such manner as may be prescribed. (2) The Central Government shall, while appointing adjudicating officers, specify their jurisdiction in the order under sub-section (1). (3) The adjudicating officer may, by an order— (a) impose the penalty on the limited liability partnership or its partners or designated partners or any other person, as the case may be, stating therein any non-compliance or default under the relevant provisions of this Act: Provided that in case default relates to non-compliance of sub-section (3) of section 34 or sub-section (1) of section 35 and such default has been rectified either prior to or within thirty days of the issue of the notice by the adjudicating officer, no penalty shall be imposed in this regard and proceedings under this section in respect of such default shall be deemed to be concluded: Provided further that notwithstanding anything contained in this Act, if penalty is payable for non-compliance of any of the provisions of this Act by a small limited liability partnership or a start-up limited liability partnership or by its partner or designated partner or any other person in respect of such limited liability partnership, then such limited liability partnership or its partner or designated partner or any other person, shall be liable to a penalty which shall be one-half of the penalty specified in such provisions subject to a maximum of one lakh rupees for limited liability partnership and fifty thousand rupees for every partner or designated partner or any other person, as the case may be. Explanation.— For the purposes of this proviso, the expression “start-up limited liability partnership” means a limited liability partnership incorporated under this Act and recognised as such in accordance with the notifications issued by the Central Government from time to time. (b) direct such limited liability partnership or its partner or designated partner or any other person, as the case may be, to rectify the default, wherever he considers fit for reasons to be recorded in writing. (4) The adjudicating officer shall, before imposing any penalty, give an opportunity of being heard to such limited liability partnership or its partner or designated partner or any other person, who is in default. (5) Any person aggrieved by an order made by the adjudicating officer under sub-section (3) may prefer an appeal to the Regional Director having jurisdiction in the matter. (6) Every appeal made under sub-section (5) shall be filed within a period of sixty days from the date on which the copy of the order made by the adjudicating officer is received by the aggrieved person and shall be in such form, manner and accompanied by such fees as may be prescribed: Provided that the Regional Director may, for the reasons to be recorded in writing, extend the period of filing an appeal, under this sub-section, by not more than thirty days. (7) The Regional Director may, after giving an opportunity of being heard to the parties to the appeal, pass such order as he thinks fit, confirming, modifying or setting aside the order appealed against. (8) Where a limited liability partnership fails to comply with the order made under sub-section (3) or sub-section (7), as the case may be, within a period of ninety days from the date of receipt of the copy of the order, such limited liability partnership shall be punishable with fine which shall not be less than twenty-five thousand rupees, but may extend to five lakh rupees. (9) Where a partner or designated partner of a limited liability partnership or any other person who is in default fails to comply with an order made under sub-section (3) or sub-section (7), as the case may be, within a period of ninety days from the date of receipt of the copy of the order, such partner or designated partner or any other person shall be punishable with imprisonment which may extend to six months or with fine which shall not be less than twenty-five thousand rupees but may extend to one lakh rupees, or with both.</h:p>
             </new>
           </textualMod>
-          <textualMod type="substitution" eId="mod_35" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_38" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_77" />
             <destination href="#sec_77A" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
           </textualMod>
-          <textualMod type="substitution" eId="mod_36" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_39" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_79__subsec_2__cl_a" />
             <destination href="#sec_79__subsec_2__cl_aa" />
             <destination href="#sec_79__subsec_2__cl_ab" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
           </textualMod>
-          <textualMod type="insertion" eId="mod_37" bnl:basis="stated">
+          <textualMod type="insertion" eId="mod_40" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_79__subsec_2__cl_ka" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <new>
               <h:p>(ka) the manner of allotting a new name to the limited liability partnership under sub-section (3) of section 17;</h:p>
             </new>
           </textualMod>
-          <textualMod type="insertion" eId="mod_38" bnl:basis="stated">
+          <textualMod type="insertion" eId="mod_41" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_79__subsec_2__cl_ta" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <new>
               <h:p>(ta) the standards of accounting and auditing under section 34A;</h:p>
             </new>
           </textualMod>
-          <textualMod type="insertion" eId="mod_39" bnl:basis="stated">
+          <textualMod type="insertion" eId="mod_42" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_79__subsec_2__cl_zfa" />
             <destination href="#sec_79__subsec_2__cl_zfb" />
             <destination href="#sec_79__subsec_2__cl_zfc" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
           </textualMod>
-          <textualMod type="insertion" eId="mod_40" bnl:basis="stated">
+          <textualMod type="insertion" eId="mod_43" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_79__subsec_2__cl_zga" />
             <destination href="#sec_79__subsec_2__cl_zgb" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
           </textualMod>
-          <textualMod type="repeal" eId="mod_41" bnl:basis="stated">
+          <textualMod type="repeal" eId="mod_44" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_79__subsec_2__cl_zl" />
-            <force period="#tg_11" />
+            <force period="#tg_13" />
             <old href="#sec_79__subsec_2__cl_zl__ver_20090331">
               <h:p>and</h:p>
             </old>
             <new href="#sec_79__subsec_2__cl_zl" />
           </textualMod>
-          <textualMod type="insertion" eId="mod_42" bnl:basis="stated">
+          <textualMod type="insertion" eId="mod_45" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_79__subsec_2__cl_zn" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <new>
               <h:p>(zn) any other matter which is to be, or may be, prescribed, or in respect of which provision is to be made by rules.</h:p>
             </new>
           </textualMod>
-          <textualMod type="insertion" eId="mod_43" bnl:basis="stated">
+          <textualMod type="insertion" eId="mod_46" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_80__subsec_1A" />
-            <force period="#tg_10" />
+            <force period="#tg_12" />
             <new>
               <h:p>(1A) Notwithstanding anything contained in sub-section (1), if any difficulty arises in giving effect to the provisions of this Act as amended by the Limited Liability Partnership (Amendment) Act, 2021, the Central Government may, by order published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act, as may appear to it to be necessary for removing the difficulty: Provided that no such order shall be made under this section after the expiry of a period of three years from the date of commencement of the Limited Liability Partnership (Amendment) Act, 2021.</h:p>
             </new>
           </textualMod>
-          <textualMod type="repeal" eId="mod_44" bnl:basis="stated">
+          <textualMod type="repeal" eId="mod_47" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_81" />
-            <force period="#tg_11" />
+            <force period="#tg_13" />
             <old href="#sec_81__ver_20090331">
-              <h:p>81. [Transitional provisions] Until the Tribunal and the Appellate Tribunal are constituted under the provisions of the Companies Act, 1956[^@1 of 1956.], the provisions of this Act shall have effect subject to the following modifications, namely:— (a) for the word “Tribunal” occurring in clause (b) of sub-section (1) of section 41, clause (a) of sub-section (1) of section 43 and section 44, the words “Company Law Board” had been substituted; (b) for the word “Tribunal” occurring in section 51 and in sections 60 to 64, the words “High Court” had been substituted; (c) for the words “Appellate Tribunal” occurring in sub-section (2) of section 72, the words “High Court” had been substituted.</h:p>
+              <h:p>81. [Transitional provisions] Until the Tribunal and the Appellate Tribunal are constituted under the provisions of the Companies Act, 1956, the provisions of this Act shall have effect subject to the following modifications, namely:— (a) for the word “Tribunal” occurring in clause (b) of sub-section (1) of section 41, clause (a) of sub-section (1) of section 43 and section 44, the words “Company Law Board” had been substituted; (b) for the word “Tribunal” occurring in section 51 and in sections 60 to 64, the words “High Court” had been substituted; (c) for the words “Appellate Tribunal” occurring in sub-section (2) of section 72, the words “High Court” had been substituted.</h:p>
             </old>
             <new href="#sec_81" />
           </textualMod>
-          <textualMod type="substitution" eId="mod_45" bnl:basis="stated">
+          <textualMod type="substitution" eId="mod_48" bnl:basis="stated">
             <source href="#act_2021_31" />
             <destination href="#sec_2__subsec_1__cl_c" />
             <destination href="#sec_2__subsec_1__cl_d" />
@@ -452,10 +478,13 @@
             <destination href="#sec_58__subsec_1__proviso_1" />
             <destination href="#sec_59" />
             <destination href="#sec_67__subsec_1" />
+            <destination href="#sched_2__para_6__subpara_1__proviso_2" />
             <destination href="#sched_3__para_1__cl_a" />
             <destination href="#sched_3__para_4__proviso_1" />
+            <destination href="#sched_3__para_5__subpara_1__proviso_2" />
             <destination href="#sched_4__para_5__proviso_1" />
-            <force period="#tg_10" />
+            <destination href="#sched_4__para_6__subpara_1__proviso_2" />
+            <force period="#tg_12" />
           </textualMod>
         </passiveModifications>
       </analysis>
@@ -485,19 +514,26 @@
           <timeInterval start="#e_commencement_20161115_7" refersTo="#inForce" />
         </temporalGroup>
         <temporalGroup eId="tg_9">
-          <timeInterval start="#e_omission_20161115_8" refersTo="#inForce" />
+          <timeInterval start="#e_commencement_20090604_8" end="#e_amendment_20220401_5" refersTo="#inForce" />
         </temporalGroup>
         <temporalGroup eId="tg_10">
-          <timeInterval start="#e_amendment_20220401_5" refersTo="#inForce" />
+          <timeInterval start="#e_amendment_20090604_9" refersTo="#inForce" />
         </temporalGroup>
         <temporalGroup eId="tg_11">
-          <timeInterval start="#e_omission_20220401_9" refersTo="#inForce" />
+          <timeInterval start="#e_omission_20161115_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_amendment_20220401_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_omission_20220401_11" refersTo="#inForce" />
         </temporalGroup>
       </temporalData>
       <references source="#lex-kernel">
         <original eId="original" href="/akn/in/act/2009/6/eng@2012-07-10" showAs="The Limited Liability Partnership Act, 2008" />
         <passiveRef eId="act_2016_31" href="/akn/in/act/2016/31" showAs="The Insolvency and Bankruptcy Code, 2016 (s.254 and the Tenth Schedule, in force 15 November 2016 (S.O. 3453(E)))" />
         <passiveRef eId="act_2021_31" href="/akn/in/act/2021/31" showAs="The Limited Liability Partnership (Amendment) Act, 2021 (s.1(2); S.O. 621(E) of 11 February 2022: &quot;the 01st day of April, 2022 as the date on which the provisions of sections 1 to 29 of the said Act shall come into force&quot;)" />
+        <passiveRef eId="gsr_2009_386E" href="/akn/in/act/gsr/2009/386E" showAs="G.S.R. 386(E), 2009 (alterations in the Second, Third and Fourth Schedules) (rule 2: &quot;This notification shall come into force on the date of its publication in the Official Gazette&quot;: the date printed on the Gazette issue, 4 June 2009)" />
         <passiveRef eId="gsr_2012_549E" href="/akn/in/act/gsr/2012/549E" showAs="G.S.R. 549(E), 10 July 2012 (amends S.O. 891(E): adds sections 51, 63, 64 and 65; in force from the day of its Gazette, inferred)" />
         <passiveRef eId="so_2009_1323E" href="/akn/in/act/so/2009/1323E" showAs="S.O. 1323(E), 22 May 2009 (commencement under s.1(3): sections 55 to 58 and the Second to Fourth Schedules in force 31 May 2009)" />
         <passiveRef eId="so_2009_891E" href="/akn/in/act/so/2009/891E" showAs="S.O. 891(E), 31 March 2009 (commencement under s.1(3): in force 31 March 2009)" />
@@ -529,7 +565,7 @@
           <p>In force from 10 July 2012 (inferred): G.S.R. 549(E) of that day adds this section to the notification of 31 March 2009 (S.O. 891(E)) and states no day of its own.</p>
         </note>
         <note eId="note_C7" marker="C7">
-          <p>S.O. 891(E) of 31 March 2009 brings section 81 into force except clause (b) as it applies to sections 51, 63 and 64, and clause (c). No notification held brings in the excepted parts.</p>
+          <p>S.O. 891(E) of 31 March 2009 brings section 81 into force except clause (b) as it applies to sections 51, 63 and 64, and clause (c). No notification held brings in the excepted parts: clause (c) is shown as not brought into force; clause (b) is shown whole, though it is in force only so far as it does not apply to sections 51, 63 and 64.</p>
         </note>
         <note eId="note_C8" marker="C8">
           <p>In force from 10 July 2012 (inferred): G.S.R. 549(E) of that day adds this section to the notification of 31 March 2009 (S.O. 891(E)) and states no day of its own.</p>
@@ -539,6 +575,9 @@
         </note>
         <note eId="note_C10" marker="C10">
           <p>In force from 10 July 2012 (inferred): G.S.R. 549(E) of that day adds this section to the notification of 31 March 2009 (S.O. 891(E)) and states no day of its own.</p>
+        </note>
+        <note eId="note_S67" marker="S67">
+          <p>Notifications under sub-section (1) apply provisions of the Companies Acts to limited liability partnerships, among them G.S.R. 6(E) of 6 January 2010 (winding up and other provisions of the Companies Act, 1956), G.S.R. 59(E) of 30 January 2020 (section 460 of the Companies Act, 2013) and G.S.R. 110(E) of 11 February 2022 (sections 90, 164, 165, 167, 206(5), 207(3), 252 and 439 of the Companies Act, 2013, with modifications). They do not amend the words of this Act and are not reproduced here. This note is not a complete list.</p>
         </note>
       </notes>
     </meta>
@@ -670,7 +709,7 @@
               </subclause>
               <hcontainer name="continuation" eId="sec_2__subsec_1__cl_d__ver_20090331__wrap_1">
                 <content>
-                  <p>but does not include-</p>
+                  <p>but does not include–</p>
                 </content>
               </hcontainer>
               <subclause eId="sec_2__subsec_1__cl_d__ver_20090331__subcl_i_dup">
@@ -721,7 +760,7 @@
               </subclause>
               <hcontainer name="continuation" eId="sec_2__subsec_1__cl_d__wrap_1">
                 <content>
-                  <p>but does not include-</p>
+                  <p>but does not include–</p>
                 </content>
               </hcontainer>
               <subclause eId="sec_2__subsec_1__cl_d__subcl_i_dup">
@@ -841,7 +880,7 @@
             <clause eId="sec_2__subsec_1__cl_p">
               <num>(p)</num>
               <intro>
-                <p>“name”, in relation to a partner of a limited liability partnership, means--</p>
+                <p>“name”, in relation to a partner of a limited liability partnership, means—</p>
               </intro>
               <subclause eId="sec_2__subsec_1__cl_p__subcl_i">
                 <num>(i)</num>
@@ -871,7 +910,7 @@
             <clause eId="sec_2__subsec_1__cl_ra" period="#tg_2">
               <num>(ra)</num>
               <content>
-                <p>“Regional Director” means a person appointed as such by the Central Government for the purposes of this Act or the Companies Act, 2013 , as the case may be;</p>
+                <p>“Regional Director” means a person appointed as such by the Central Government for the purposes of this Act or the Companies Act, 2013, as the case may be;</p>
               </content>
             </clause>
             <clause eId="sec_2__subsec_1__cl_s__ver_20090331" wId="sec_2__subsec_1__cl_s" period="#tg_5">
@@ -885,7 +924,7 @@
             <clause eId="sec_2__subsec_1__cl_s" wId="sec_2__subsec_1__cl_s" period="#tg_2">
               <num>(s)</num>
               <content>
-                <p>“Registrar” means a person appointed by the Central Government as Registrar, an Additional Registrar, a Joint Registrar, a Deputy Registrar or an Assistant Registrar, for the purposes of this Act or the Companies Act, 2013 , as the case may be;</p>
+                <p>“Registrar” means a person appointed by the Central Government as Registrar, an Additional Registrar, a Joint Registrar, a Deputy Registrar or an Assistant Registrar, for the purposes of this Act or the Companies Act, 2013, as the case may be;</p>
               </content>
             </clause>
             <clause eId="sec_2__subsec_1__cl_t">
@@ -914,9 +953,12 @@
               <subclause eId="sec_2__subsec_1__cl_ta__subcl_iii">
                 <num>(iii)</num>
                 <content>
-                  <p>which meets such other requirements as may be prescribed, and fulfils such terms and conditions as may be prescribed;</p>
+                  <p>which meets such other requirements as may be prescribed,</p>
                 </content>
               </subclause>
+              <wrapUp>
+                <p>and fulfils such terms and conditions as may be prescribed;</p>
+              </wrapUp>
             </clause>
             <clause eId="sec_2__subsec_1__cl_u__ver_20090331" wId="sec_2__subsec_1__cl_u" bnl:commenced="no">
               <num>(u)</num>
@@ -996,7 +1038,7 @@
           </intro>
           <proviso eId="sec_5__proviso_1">
             <intro>
-              <p>Provided that an individual shall not be capable of becoming a partner of a limited liability partnership, if-</p>
+              <p>Provided that an individual shall not be capable of becoming a partner of a limited liability partnership, if—</p>
             </intro>
             <clause eId="sec_5__proviso_1__cl_a">
               <num>(a)</num>
@@ -1068,7 +1110,7 @@
             <subclause eId="sec_7__subsec_2__subcl_i">
               <num>(i)</num>
               <intro>
-                <p>if the incorporation document---</p>
+                <p>if the incorporation document—</p>
               </intro>
               <clause eId="sec_7__subsec_2__subcl_i__cl_a">
                 <num>(a)</num>
@@ -1129,7 +1171,7 @@
           <num>8.</num>
           <heading>Liabilities of designated partners</heading>
           <intro>
-            <p>Unless expressly provided otherwise in this Act, a designated partner shall be---</p>
+            <p>Unless expressly provided otherwise in this Act, a designated partner shall be—</p>
           </intro>
           <clause eId="sec_8__cl_a">
             <num>(a)</num>
@@ -1314,7 +1356,7 @@
           <subsection eId="sec_12__subsec_1">
             <num>(1)</num>
             <intro>
-              <p>When the requirements imposed by clauses <ref href="#sec_11__subsec_1__cl_b">(b)</ref> and <ref href="#sec_11__subsec_1__cl_c">(c)</ref> of sub-section (1) of section 11 have been complied with, the Registrar shall retain the incorporation document and, unless the requirement imposed by <ref href="#sec_11__subsec_1__cl_a" bnl:basis="inferred">clause (a)</ref> of that sub-section has not been complied with, he shall, within a period of fourteen days -</p>
+              <p>When the requirements imposed by clauses <ref href="#sec_11__subsec_1__cl_b">(b)</ref> and <ref href="#sec_11__subsec_1__cl_c">(c)</ref> of sub-section (1) of section 11 have been complied with, the Registrar shall retain the incorporation document and, unless the requirement imposed by <ref href="#sec_11__subsec_1__cl_a" bnl:basis="inferred">clause (a)</ref> of that sub-section has not been complied with, he shall, within a period of fourteen days—</p>
             </intro>
             <clause eId="sec_12__subsec_1__cl_a">
               <num>(a)</num>
@@ -1425,7 +1467,7 @@
           <subsection eId="sec_15__subsec_2">
             <num>(2)</num>
             <intro>
-              <p>No limited liability partnership shall be registered by a name which, in the opinion of the Central Government is —-</p>
+              <p>No limited liability partnership shall be registered by a name which, in the opinion of the Central Government is —</p>
             </intro>
             <clause eId="sec_15__subsec_2__cl_a">
               <num>(a)</num>
@@ -1444,7 +1486,7 @@
             <clause eId="sec_15__subsec_2__cl_b" wId="sec_15__subsec_2__cl_b" period="#tg_2">
               <num>(b)</num>
               <content>
-                <p>identical or too nearly resembles to that of any other limited liability partnership or a company or a registered trade mark of any other person under the Trade Marks Act, 1999 .</p>
+                <p>identical or too nearly resembles to that of any other limited liability partnership or a company or a registered trade mark of any other person under the Trade Marks Act, 1999.</p>
               </content>
             </clause>
           </subsection>
@@ -1483,7 +1525,7 @@
           <subsection eId="sec_17__ver_20090331__subsec_1">
             <num>(1)</num>
             <intro>
-              <p>Notwithstanding anything contained in sections <ref href="#sec_15">15</ref> and <ref href="#sec_16">16</ref>, where the Central Government is satisfied that a limited liability partnership has been registered (whether through inadvertence or otherwise and whether originally or by a change of name) under a name which ——</p>
+              <p>Notwithstanding anything contained in sections <ref href="#sec_15">15</ref> and <ref href="#sec_16">16</ref>, where the Central Government is satisfied that a limited liability partnership has been registered (whether through inadvertence or otherwise and whether originally or by a change of name) under a name which —</p>
             </intro>
             <clause eId="sec_17__ver_20090331__subsec_1__cl_a">
               <num>(a)</num>
@@ -1525,9 +1567,14 @@
             <clause eId="sec_17__subsec_1__cl_b">
               <num>(b)</num>
               <content>
-                <p>a registered trade mark of a proprietor under the Trade Marks Act, 1999 , as is likely to be mistaken for it, then on an application of such limited liability partnership or proprietor referred to in clauses <ref href="#sec_17__subsec_1__cl_a">(a)</ref> and <ref href="#sec_17__subsec_1__cl_b">(b)</ref> respectively or a company, the Central Government may direct that such limited liability partnership to change its name or new name within a period of three months from the date of issue of such direction:</p>
+                <p>a registered trade mark of a proprietor under the Trade Marks Act, 1999,</p>
               </content>
             </clause>
+            <hcontainer name="continuation" eId="sec_17__subsec_1__wrap_1">
+              <content>
+                <p>as is likely to be mistaken for it, then on an application of such limited liability partnership or proprietor referred to in clauses <ref href="#sec_17__subsec_1__cl_a">(a)</ref> and <ref href="#sec_17__subsec_1__cl_b">(b)</ref> respectively or a company, the Central Government may direct that such limited liability partnership to change its name or new name within a period of three months from the date of issue of such direction:</p>
+              </content>
+            </hcontainer>
             <proviso eId="sec_17__subsec_1__proviso_1">
               <content>
                 <p>Provided that an application of the proprietor of the registered trade marks shall be maintainable within a period of three years from the date of incorporation or registration or change of name of the limited liability partnership under this Act.</p>
@@ -1674,7 +1721,7 @@
           <subsection eId="sec_24__subsec_2">
             <num>(2)</num>
             <intro>
-              <p>A person shall cease to be a partner of a limited liability partnership-</p>
+              <p>A person shall cease to be a partner of a limited liability partnership–</p>
             </intro>
             <clause eId="sec_24__subsec_2__cl_a">
               <num>(a)</num>
@@ -1777,7 +1824,7 @@
           <subsection eId="sec_25__subsec_3">
             <num>(3)</num>
             <intro>
-              <p>A notice filed with the Registrar under <ref href="#sec_25__subsec_2">sub-section (2)</ref>-</p>
+              <p>A notice filed with the Registrar under <ref href="#sec_25__subsec_2">sub-section (2)</ref>—</p>
             </intro>
             <clause eId="sec_25__subsec_3__cl_a">
               <num>(a)</num>
@@ -2084,7 +2131,7 @@
           <num>34A.</num>
           <heading>Accounting and auditing standards</heading>
           <intro>
-            <p>The Central Government may, in consultation with the National Financial Reporting Authority constituted under section 132 of the Companies Act, 2013 ,—</p>
+            <p>The Central Government may, in consultation with the National Financial Reporting Authority constituted under section 132 of the Companies Act, 2013,—</p>
           </intro>
           <clause eId="sec_34A__cl_a">
             <num>(a)</num>
@@ -2095,9 +2142,12 @@
           <clause eId="sec_34A__cl_b">
             <num>(b)</num>
             <content>
-              <p>prescribe the standards of auditing, as recommended by the Institute of Chartered Accountants of India constituted under section 3 of the Chartered Accountants Act, 1949 , for a class or classes of limited liability partnerships.</p>
+              <p>prescribe the standards of auditing,</p>
             </content>
           </clause>
+          <wrapUp>
+            <p>as recommended by the Institute of Chartered Accountants of India constituted under section 3 of the Chartered Accountants Act, 1949, for a class or classes of limited liability partnerships.</p>
+          </wrapUp>
         </section>
         <section eId="sec_35" period="#tg_1">
           <num>35.</num>
@@ -2256,7 +2306,7 @@
           <subsection eId="sec_41__subsec_1">
             <num>(1)</num>
             <intro>
-              <p>If any limited liability partnership is in default in complying with--</p>
+              <p>If any limited liability partnership is in default in complying with —</p>
             </intro>
             <clause eId="sec_41__subsec_1__cl_a">
               <num>(a)</num>
@@ -2364,7 +2414,7 @@
             <clause eId="sec_43__subsec_3__cl_c">
               <num>(c)</num>
               <intro>
-                <p>if, in the opinion of the Central Government, there are circumstances suggesting--</p>
+                <p>if, in the opinion of the Central Government, there are circumstances suggesting—</p>
               </intro>
               <subclause eId="sec_43__subsec_3__cl_c__subcl_i">
                 <num>(i)</num>
@@ -2541,7 +2591,7 @@
           <subsection eId="sec_48__subsec_2">
             <num>(2)</num>
             <intro>
-              <p>After considering the application and hearing the inspector, if necessary, the Magistrate may, by order, authorise the inspector —-</p>
+              <p>After considering the application and hearing the inspector, if necessary, the Magistrate may, by order, authorise the inspector —</p>
             </intro>
             <clause eId="sec_48__subsec_2__cl_a">
               <num>(a)</num>
@@ -2833,7 +2883,7 @@
           <subsection eId="sec_60__subsec_1">
             <num>(1)</num>
             <intro>
-              <p>Where a compromise or arrangement is proposed--</p>
+              <p>Where a compromise or arrangement is proposed—</p>
             </intro>
             <clause eId="sec_60__subsec_1__cl_a">
               <num>(a)</num>
@@ -2921,7 +2971,7 @@
           <subsection eId="sec_62__subsec_1">
             <num>(1)</num>
             <intro>
-              <p>Where an application is made to the Tribunal under <ref href="#sec_60">section 60</ref> for sanctioning of a compromise or arrangement proposed between a limited liability partnership and any such persons as are mentioned in that section, and it is shown to the Tribunal that-</p>
+              <p>Where an application is made to the Tribunal under <ref href="#sec_60">section 60</ref> for sanctioning of a compromise or arrangement proposed between a limited liability partnership and any such persons as are mentioned in that section, and it is shown to the Tribunal that—</p>
             </intro>
             <clause eId="sec_62__subsec_1__cl_a">
               <num>(a)</num>
@@ -2931,50 +2981,55 @@
             </clause>
             <clause eId="sec_62__subsec_1__cl_b">
               <num>(b)</num>
-              <intro>
-                <p>under the scheme the whole or any part of the undertaking, property or liabilities of any limited liability partnership concerned in the scheme (in this section referred to as a “transferor limited liability partnership”) is to be transferred to another limited liability partnership (in this section referred to as the “transferee limited liability partnership”), the Tribunal may, either by the order sanctioning the compromise or arrangement or by a subsequent order, make provisions for all or any of the following matters, namely:—</p>
-              </intro>
-              <subclause eId="sec_62__subsec_1__cl_b__subcl_i">
-                <num>(i)</num>
-                <content>
-                  <p>the transfer to the transferee limited liability partnership of the whole or any part of the undertaking, property or liabilities of any transferor limited liability partnership;</p>
-                </content>
-              </subclause>
-              <subclause eId="sec_62__subsec_1__cl_b__subcl_ii">
-                <num>(ii)</num>
-                <content>
-                  <p>the continuation by or against the transferee limited liability partnership of any legal proceedings pending by or against any transferor limited liability partnership;</p>
-                </content>
-              </subclause>
-              <subclause eId="sec_62__subsec_1__cl_b__subcl_iii">
-                <num>(iii)</num>
-                <content>
-                  <p>the dissolution, without winding up, of any transferor limited liability partnership;</p>
-                </content>
-              </subclause>
-              <subclause eId="sec_62__subsec_1__cl_b__subcl_iv">
-                <num>(iv)</num>
-                <content>
-                  <p>the provision to be made for any person who, within such time and in such manner as the Tribunal directs, dissent from the compromise or arrangement; and</p>
-                </content>
-              </subclause>
-              <subclause eId="sec_62__subsec_1__cl_b__subcl_v">
-                <num>(v)</num>
-                <intro>
-                  <p>such incidental, consequential and supplemental matters as are necessary to secure that the reconstruction or amalgamation shall be fully and effectively carried out:</p>
-                </intro>
-                <proviso eId="sec_62__subsec_1__cl_b__subcl_v__proviso_1">
-                  <content>
-                    <p>Provided that no compromise or arrangement proposed for the purposes of, or in connection with, a scheme for the amalgamation of a limited liability partnership, which is being wound up, with any other limited liability partnership or limited liability partnerships, shall be sanctioned by the Tribunal unless the Tribunal has received a report from the Registrar that the affairs of the limited liability partnership have not been conducted in a manner prejudicial to the interests of its partners or to public interest:</p>
-                  </content>
-                </proviso>
-                <proviso eId="sec_62__subsec_1__cl_b__subcl_v__proviso_2">
-                  <content>
-                    <p>Provided further that no order for the dissolution of any transferor limited liability partnership under <ref href="#sec_62__subsec_1__cl_b__subcl_iii">clause (iii)</ref> shall be made by the Tribunal unless the Official Liquidator has, on scrutiny of the books and papers of the limited liability partnership, made a report to the Tribunal that the affairs of the limited liability partnership have not been conducted in a manner prejudicial to the interests of its partners or to public interest.</p>
-                  </content>
-                </proviso>
-              </subclause>
+              <content>
+                <p>under the scheme the whole or any part of the undertaking, property or liabilities of any limited liability partnership concerned in the scheme (in this section referred to as a “transferor limited liability partnership”) is to be transferred to another limited liability partnership (in this section referred to as the “transferee limited liability partnership”),</p>
+              </content>
             </clause>
+            <hcontainer name="continuation" eId="sec_62__subsec_1__wrap_1">
+              <content>
+                <p>the Tribunal may, either by the order sanctioning the compromise or arrangement or by a subsequent order, make provisions for all or any of the following matters, namely:—</p>
+              </content>
+            </hcontainer>
+            <subclause eId="sec_62__subsec_1__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>the transfer to the transferee limited liability partnership of the whole or any part of the undertaking, property or liabilities of any transferor limited liability partnership;</p>
+              </content>
+            </subclause>
+            <subclause eId="sec_62__subsec_1__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>the continuation by or against the transferee limited liability partnership of any legal proceedings pending by or against any transferor limited liability partnership;</p>
+              </content>
+            </subclause>
+            <subclause eId="sec_62__subsec_1__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>the dissolution, without winding up, of any transferor limited liability partnership;</p>
+              </content>
+            </subclause>
+            <subclause eId="sec_62__subsec_1__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>the provision to be made for any person who, within such time and in such manner as the Tribunal directs, dissent from the compromise or arrangement; and</p>
+              </content>
+            </subclause>
+            <subclause eId="sec_62__subsec_1__subcl_v">
+              <num>(v)</num>
+              <content>
+                <p>such incidental, consequential and supplemental matters as are necessary to secure that the reconstruction or amalgamation shall be fully and effectively carried out:</p>
+              </content>
+            </subclause>
+            <proviso eId="sec_62__subsec_1__proviso_1">
+              <content>
+                <p>Provided that no compromise or arrangement proposed for the purposes of, or in connection with, a scheme for the amalgamation of a limited liability partnership, which is being wound up, with any other limited liability partnership or limited liability partnerships, shall be sanctioned by the Tribunal unless the Tribunal has received a report from the Registrar that the affairs of the limited liability partnership have not been conducted in a manner prejudicial to the interests of its partners or to public interest:</p>
+              </content>
+            </proviso>
+            <proviso eId="sec_62__subsec_1__proviso_2">
+              <content>
+                <p>Provided further that no order for the dissolution of any transferor limited liability partnership under <ref href="#sec_62__subsec_1__subcl_iii">clause (iii)</ref> shall be made by the Tribunal unless the Official Liquidator has, on scrutiny of the books and papers of the limited liability partnership, made a report to the Tribunal that the affairs of the limited liability partnership have not been conducted in a manner prejudicial to the interests of its partners or to public interest.</p>
+              </content>
+            </proviso>
           </subsection>
           <subsection eId="sec_62__subsec_2">
             <num>(2)</num>
@@ -3134,7 +3189,8 @@
             <intro>
               <p>The Central Government may, by notification in the Official Gazette, direct that any of the provisions of the Companies Act, 2013<authorialNote marker="†" placement="side" eId="sec_67__subsec_1__authorialNote_33" class="marginal">
                   <p>1 of 1956.</p>
-                </authorialNote> specified in the notification—</p>
+                </authorialNote> specified in the notification—<noteRef href="#note_S67" marker="S67" placement="bottom" />
+              </p>
             </intro>
             <clause eId="sec_67__subsec_1__cl_a">
               <num>(a)</num>
@@ -3179,9 +3235,14 @@
             <clause eId="sec_67A__subsec_2__cl_b">
               <num>(b)</num>
               <content>
-                <p>a Metropolitan Magistrate or a Judicial Magistrate of the first class, in the case of other offences, who shall be appointed by the Central Government with the concurrence of the Chief Justice of the High Court:</p>
+                <p>a Metropolitan Magistrate or a Judicial Magistrate of the first class, in the case of other offences,</p>
               </content>
             </clause>
+            <hcontainer name="continuation" eId="sec_67A__subsec_2__wrap_1">
+              <content>
+                <p>who shall be appointed by the Central Government with the concurrence of the Chief Justice of the High Court:</p>
+              </content>
+            </hcontainer>
             <proviso eId="sec_67A__subsec_2__proviso_1">
               <content>
                 <p>Provided that until Special Courts are designated or established under <ref href="#sec_67A__subsec_1">sub-section (1)</ref>, the Courts designated as Special Courts in terms of section 435 of the Companies Act, 2013 shall be deemed to be Special Courts for the purpose of trial of offences punishable under this Act:</p>
@@ -3245,7 +3306,7 @@
           <subsection eId="sec_68__subsec_2">
             <num>(2)</num>
             <content>
-              <p>A copy of or an extract from any document electronically filed with or submitted to the Registrar which is supplied or issued by the Registrar and certified through affixing digital signature as per the Information Technology Act, 2000<authorialNote marker="†" placement="side" eId="sec_68__subsec_2__authorialNote_34" class="marginal">
+              <p>A copy of or an extract from any document electronically filed with or submitted to the Registrar which is supplied or issued by the Registrar and certified through affixing digital signature as per the Information Technology Act, 2000<authorialNote marker="†" placement="side" eId="sec_68__subsec_2__authorialNote_35" class="marginal">
                   <p>21 of 2000.</p>
                 </authorialNote> to be a true copy of or extract from such document shall, in any proceedings, be admissible in evidence as of equal validity with the original document.</p>
             </content>
@@ -3331,50 +3392,50 @@
         <section eId="sec_72" bnl:commenced="no">
           <num>72.</num>
           <heading>Jurisdiction of Tribunal and Appellate Tribunal</heading>
-          <subsection eId="sec_72__subsec_1">
+          <subsection eId="sec_72__subsec_1" bnl:commenced="no">
             <num>(1)</num>
             <content>
               <p>The Tribunal shall exercise such powers and perform such functions as are, or may be, conferred on it by or under this Act or any other law for the time being in force.<noteRef href="#note_C3" marker="C3" placement="bottom" />
               </p>
             </content>
           </subsection>
-          <subsection eId="sec_72__subsec_2__ver_20090331" wId="sec_72__subsec_2" period="#tg_5">
+          <subsection eId="sec_72__subsec_2__ver_20090331" wId="sec_72__subsec_2" bnl:commenced="no">
             <num>(2)</num>
             <content>
-              <p>Any person aggrieved by an order or decision of Tribunal may prefer an appeal to the Appellate Tribunal and the provisions of sections 10FQ, 10FZA, 10G, 10GD, 10GE and 10GF of the Companies Act, 1956<authorialNote marker="†" placement="side" eId="sec_72__subsec_2__ver_20090331__authorialNote_36" class="marginal">
+              <p>Any person aggrieved by an order or decision of Tribunal may prefer an appeal to the Appellate Tribunal and the provisions of sections 10FQ, 10FZA, 10G, 10GD, 10GE and 10GF of the Companies Act, 1956<authorialNote marker="†" placement="side" eId="sec_72__subsec_2__ver_20090331__authorialNote_37" class="marginal">
                   <p>1 of 1956.</p>
                 </authorialNote> shall be applicable in respect of such appeal.</p>
             </content>
           </subsection>
-          <subsection eId="sec_72__subsec_2" wId="sec_72__subsec_2" period="#tg_2">
+          <subsection eId="sec_72__subsec_2" wId="sec_72__subsec_2" bnl:commenced="no">
             <num>(2)</num>
             <intro>
               <p>Any person aggrieved by an order of Tribunal may prefer an appeal to the Appellate Tribunal:</p>
             </intro>
-            <proviso eId="sec_72__subsec_2__proviso_1">
+            <proviso eId="sec_72__subsec_2__proviso_1" bnl:commenced="no">
               <content>
                 <p>Provided that no appeal shall lie to the Appellate Tribunal from an order made by the Tribunal with the consent of parties.</p>
               </content>
             </proviso>
           </subsection>
-          <subsection eId="sec_72__subsec_3" period="#tg_2">
+          <subsection eId="sec_72__subsec_3" bnl:commenced="no">
             <num>(3)</num>
             <intro>
               <p>Every appeal preferred under <ref href="#sec_72__subsec_2">sub-section (2)</ref> shall be filed within a period of sixty days from the date on which the copy of the order of the Tribunal is made available to the person aggrieved and shall be in such form, and accompanied by such fees, as may be prescribed:</p>
             </intro>
-            <proviso eId="sec_72__subsec_3__proviso_1">
+            <proviso eId="sec_72__subsec_3__proviso_1" bnl:commenced="no">
               <content>
                 <p>Provided that the Appellate Tribunal may entertain an appeal after the expiry of the said period of sixty days, but within a further period of not exceeding sixty days, if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal within the period so specified.</p>
               </content>
             </proviso>
           </subsection>
-          <subsection eId="sec_72__subsec_4" period="#tg_2">
+          <subsection eId="sec_72__subsec_4" bnl:commenced="no">
             <num>(4)</num>
             <content>
               <p>On the receipt of an appeal under <ref href="#sec_72__subsec_2">sub-section (2)</ref>, the Appellate Tribunal shall, after giving the parties to the appeal an opportunity of being heard, pass such orders thereon as it thinks fit, confirming, modifying or setting aside the order appealed against.</p>
             </content>
           </subsection>
-          <subsection eId="sec_72__subsec_5" period="#tg_2">
+          <subsection eId="sec_72__subsec_5" bnl:commenced="no">
             <num>(5)</num>
             <content>
               <p>The Appellate Tribunal shall send a copy of every order made by it to the Tribunal and the parties to the appeal.</p>
@@ -3389,7 +3450,7 @@
             </p>
           </content>
         </section>
-        <section eId="sec_73" wId="sec_73" period="#tg_2" status="removed">
+        <section eId="sec_73" wId="sec_73" bnl:commenced="no" status="removed">
           <num>73.</num>
           <heading>Penalty on non-compliance of any order passed by Tribunal</heading>
           <content>
@@ -3954,7 +4015,7 @@
           <num>81.</num>
           <heading>Transitional provisions</heading>
           <intro>
-            <p>Until the Tribunal and the Appellate Tribunal are constituted under the provisions of the Companies Act, 1956<authorialNote marker="†" placement="side" eId="sec_81__ver_20090331__authorialNote_38" class="marginal">
+            <p>Until the Tribunal and the Appellate Tribunal are constituted under the provisions of the Companies Act, 1956<authorialNote marker="†" placement="side" eId="sec_81__ver_20090331__authorialNote_39" class="marginal">
                 <p>1 of 1956.</p>
               </authorialNote>, the provisions of this Act shall have effect subject to the following modifications, namely:—<noteRef href="#note_C7" marker="C7" placement="bottom" />
             </p>
@@ -3971,7 +4032,7 @@
               <p>for the word “Tribunal” occurring in <ref href="#sec_51">section 51</ref> and in <ref href="#sec_60">sections 60 to 64</ref>, the words “High Court” had been substituted;</p>
             </content>
           </clause>
-          <clause eId="sec_81__ver_20090331__cl_c">
+          <clause eId="sec_81__ver_20090331__cl_c" bnl:commenced="no">
             <num>(c)</num>
             <content>
               <p>for the words “Appellate Tribunal” occurring in <ref href="#sec_72__subsec_2">sub-section (2) of section 72</ref>, the words “High Court” had been substituted.</p>
@@ -4115,7 +4176,7 @@
             <paragraph eId="sched_1__para_14">
               <num>14.</num>
               <content>
-                <p>All disputes between the partners arising out of the limited liability partnership agreement which cannot be resolved in terms of such agreement shall be referred for arbitration as per the provisions of the Arbitration and Conciliation Act, 1996<authorialNote marker="†" placement="side" eId="sched_1__para_14__authorialNote_40" class="marginal">
+                <p>All disputes between the partners arising out of the limited liability partnership agreement which cannot be resolved in terms of such agreement shall be referred for arbitration as per the provisions of the Arbitration and Conciliation Act, 1996<authorialNote marker="†" placement="side" eId="sched_1__para_14__authorialNote_41" class="marginal">
                     <p>26 of 1996.</p>
                   </authorialNote>.</p>
               </content>
@@ -4166,7 +4227,7 @@
               <clause eId="sched_2__para_1__cl_a">
                 <num>(a)</num>
                 <content>
-                  <p>“firm” means a firm as defined in section 4 of the Indian Partnership Act, 1932<authorialNote marker="†" placement="side" eId="sched_2__para_1__cl_a__authorialNote_41" class="marginal">
+                  <p>“firm” means a firm as defined in section 4 of the Indian Partnership Act, 1932<authorialNote marker="†" placement="side" eId="sched_2__para_1__cl_a__authorialNote_42" class="marginal">
                       <p>9 of 1932.</p>
                     </authorialNote>;</p>
                 </content>
@@ -4205,7 +4266,7 @@
               <num>4.</num>
               <heading>Statements to be filed</heading>
               <intro>
-                <p>A firm may apply to convert into a limited liability partnership by filing with the Registrar--</p>
+                <p>A firm may apply to convert into a limited liability partnership by filing with the Registrar—</p>
               </intro>
               <clause eId="sched_2__para_4__cl_a">
                 <num>(a)</num>
@@ -4221,7 +4282,7 @@
                 <subclause eId="sched_2__para_4__cl_a__subcl_ii">
                   <num>(ii)</num>
                   <content>
-                    <p>the date on which the firm was registered under the Indian Partnership Act, 1932<authorialNote marker="†" placement="side" eId="sched_2__para_4__cl_a__subcl_ii__authorialNote_42" class="marginal">
+                    <p>the date on which the firm was registered under the Indian Partnership Act, 1932<authorialNote marker="†" placement="side" eId="sched_2__para_4__cl_a__subcl_ii__authorialNote_43" class="marginal">
                         <p>9 of 1932.</p>
                       </authorialNote> or under any other law, if applicable, and</p>
                   </content>
@@ -4242,7 +4303,7 @@
               </intro>
               <proviso eId="sched_2__para_5__proviso_1">
                 <content>
-                  <p>Provided that the limited liability partnership shall, within fifteen days of the date of registration, inform, the concerned Registrar of Firms with which it was registered under the provisions of the Indian Partnership Act, 1932<authorialNote marker="†" placement="side" eId="sched_2__para_5__proviso_1__authorialNote_43" class="marginal">
+                  <p>Provided that the limited liability partnership shall, within fifteen days of the date of registration, inform, the concerned Registrar of Firms with which it was registered under the provisions of the Indian Partnership Act, 1932<authorialNote marker="†" placement="side" eId="sched_2__para_5__proviso_1__authorialNote_44" class="marginal">
                       <p>9 of 1932.</p>
                     </authorialNote> about the conversion and of the particulars of the limited liability partnership in such form and manner as the Central Government may prescribe.</p>
                 </content>
@@ -4261,6 +4322,16 @@
                     <p>Provided that an appeal may be made before the Tribunal in case of refusal of registration by the Registrar.</p>
                   </content>
                 </proviso>
+                <proviso eId="sched_2__para_6__subpara_1__proviso_2__ver_20090604" wId="sched_2__para_6__subpara_1__proviso_2" period="#tg_9">
+                  <content>
+                    <p>Provided further that until the Tribunal is constituted under the Companies Act, 1956, the appeal under this sub-paragraph may be made before the Company Law Board</p>
+                  </content>
+                </proviso>
+                <proviso eId="sched_2__para_6__subpara_1__proviso_2" wId="sched_2__para_6__subpara_1__proviso_2" period="#tg_2">
+                  <content>
+                    <p>Provided further that until the Tribunal is constituted under the Companies Act, 2013, the appeal under this sub-paragraph may be made before the Company Law Board</p>
+                  </content>
+                </proviso>
               </subparagraph>
               <subparagraph eId="sched_2__para_6__subpara_2">
                 <num>(2)</num>
@@ -4273,7 +4344,7 @@
               <num>7.</num>
               <heading>Effect of registration</heading>
               <intro>
-                <p>On and from the date of registration specified in the certificate of registration issued under <ref href="#sched_2__para_5">paragraph 5</ref>,—-</p>
+                <p>On and from the date of registration specified in the certificate of registration issued under <ref href="#sched_2__para_5">paragraph 5</ref>,—</p>
               </intro>
               <clause eId="sched_2__para_7__cl_a">
                 <num>(a)</num>
@@ -4290,7 +4361,7 @@
               <clause eId="sched_2__para_7__cl_c">
                 <num>(c)</num>
                 <content>
-                  <p>the firm shall be deemed to be dissolved and if earlier registered under the Indian Partnership Act, 1932<authorialNote marker="†" placement="side" eId="sched_2__para_7__cl_c__authorialNote_44" class="marginal">
+                  <p>the firm shall be deemed to be dissolved and if earlier registered under the Indian Partnership Act, 1932<authorialNote marker="†" placement="side" eId="sched_2__para_7__cl_c__authorialNote_45" class="marginal">
                       <p>9 of 1932.</p>
                     </authorialNote> removed from the records maintained under that Act.</p>
                 </content>
@@ -4464,7 +4535,7 @@
               <clause eId="sched_3__para_1__cl_a__ver_20090531" wId="sched_3__para_1__cl_a" period="#tg_6">
                 <num>(a)</num>
                 <content>
-                  <p>“company” means a private company as defined in clause (iii) of sub-section (1) of section 3 of the Companies Act, 1956<authorialNote marker="†" placement="side" eId="sched_3__para_1__cl_a__ver_20090531__authorialNote_45" class="marginal">
+                  <p>“company” means a private company as defined in clause (iii) of sub-section (1) of section 3 of the Companies Act, 1956<authorialNote marker="†" placement="side" eId="sched_3__para_1__cl_a__ver_20090531__authorialNote_46" class="marginal">
                       <p>1 of 1956.</p>
                     </authorialNote>;</p>
                 </content>
@@ -4472,7 +4543,7 @@
               <clause eId="sched_3__para_1__cl_a" wId="sched_3__para_1__cl_a" period="#tg_2">
                 <num>(a)</num>
                 <content>
-                  <p>“company” means a private company as defined in clause (iii) of sub-section (1) of section 3 of the Companies Act, 2013<authorialNote marker="†" placement="side" eId="sched_3__para_1__cl_a__authorialNote_46" class="marginal">
+                  <p>“company” means a private company as defined in clause (iii) of sub-section (1) of section 3 of the Companies Act, 2013<authorialNote marker="†" placement="side" eId="sched_3__para_1__cl_a__authorialNote_47" class="marginal">
                       <p>1 of 1956.</p>
                     </authorialNote>;</p>
                 </content>
@@ -4527,7 +4598,7 @@
               <clause eId="sched_3__para_3__cl_a">
                 <num>(a)</num>
                 <intro>
-                  <p>a statement by all its shareholders in such form and manner to be accompanied by such fees as the Central Government may prescribe, containing the following particulars, namely:--</p>
+                  <p>a statement by all its shareholders in such form and manner to be accompanied by such fees as the Central Government may prescribe, containing the following particulars, namely:—</p>
                 </intro>
                 <subclause eId="sched_3__para_3__cl_a__subcl_i">
                   <num>(i)</num>
@@ -4579,6 +4650,16 @@
                     <p>Provided that an appeal may be made before the Tribunal in case of refusal of registration by the Registrar.</p>
                   </content>
                 </proviso>
+                <proviso eId="sched_3__para_5__subpara_1__proviso_2__ver_20090604" wId="sched_3__para_5__subpara_1__proviso_2" period="#tg_9">
+                  <content>
+                    <p>Provided further that until the Tribunal is constituted under the Companies Act, 1956, the appeal under this sub-paragraph may be made before the Company Law Board</p>
+                  </content>
+                </proviso>
+                <proviso eId="sched_3__para_5__subpara_1__proviso_2" wId="sched_3__para_5__subpara_1__proviso_2" period="#tg_2">
+                  <content>
+                    <p>Provided further that until the Tribunal is constituted under the Companies Act, 2013, the appeal under this sub-paragraph may be made before the Company Law Board</p>
+                  </content>
+                </proviso>
               </subparagraph>
               <subparagraph eId="sched_3__para_5__subpara_2">
                 <num>(2)</num>
@@ -4591,7 +4672,7 @@
               <num>6.</num>
               <heading>Effect of registration</heading>
               <intro>
-                <p>On and from the date of registration specified in the certificate of registration issued under <ref href="#sched_3__para_4">paragraph 4</ref>–---</p>
+                <p>On and from the date of registration specified in the certificate of registration issued under <ref href="#sched_3__para_4">paragraph 4</ref>—</p>
               </intro>
               <clause eId="sched_3__para_6__cl_a">
                 <num>(a)</num>
@@ -4778,7 +4859,7 @@
                 <clause eId="sched_4__para_1__subpara_1__cl_c">
                   <num>(c)</num>
                   <content>
-                    <p>“listed company” means a listed company as defined in the Securities Exchange Board of India (Disclosure and Investor Protection) Guidelines, 2000 issued by the Securities and Exchange Board of India under section 11 of the Securities and Exchange Board of India Act, 1992<authorialNote marker="†" placement="side" eId="sched_4__para_1__subpara_1__cl_c__authorialNote_47" class="marginal">
+                    <p>“listed company” means a listed company as defined in the Securities Exchange Board of India (Disclosure and Investor Protection) Guidelines, 2000 issued by the Securities and Exchange Board of India under section 11 of the Securities and Exchange Board of India Act, 1992<authorialNote marker="†" placement="side" eId="sched_4__para_1__subpara_1__cl_c__authorialNote_48" class="marginal">
                         <p>15 of 1992.</p>
                       </authorialNote>;</p>
                   </content>
@@ -4811,7 +4892,7 @@
               <num>3.</num>
               <heading>Eligibility for conversion</heading>
               <intro>
-                <p>A company may apply to convert into a limited liability partnership in accordance with the provisions of this Schedule if and only if-</p>
+                <p>A company may apply to convert into a limited liability partnership in accordance with the provisions of this Schedule if and only if–</p>
               </intro>
               <clause eId="sched_4__para_3__cl_a">
                 <num>(a)</num>
@@ -4865,14 +4946,14 @@
               </intro>
               <proviso eId="sched_4__para_5__proviso_1__ver_20090531" wId="sched_4__para_5__proviso_1" period="#tg_6">
                 <content>
-                  <p>Provided that the limited liability partnership shall, within fifteen days of the date of registration, inform the concerned Registrar of Companies with which it was registered under the provisions of the Companies Act, 1956<authorialNote marker="†" placement="side" eId="sched_4__para_5__proviso_1__ver_20090531__authorialNote_48" class="marginal">
+                  <p>Provided that the limited liability partnership shall, within fifteen days of the date of registration, inform the concerned Registrar of Companies with which it was registered under the provisions of the Companies Act, 1956<authorialNote marker="†" placement="side" eId="sched_4__para_5__proviso_1__ver_20090531__authorialNote_49" class="marginal">
                       <p>1 of 1956.</p>
                     </authorialNote> about the conversion and of the particulars of the limited liability partnership in such form and manner as the Central Government may prescribe.</p>
                 </content>
               </proviso>
               <proviso eId="sched_4__para_5__proviso_1" wId="sched_4__para_5__proviso_1" period="#tg_2">
                 <content>
-                  <p>Provided that the limited liability partnership shall, within fifteen days of the date of registration, inform the concerned Registrar of Companies with which it was registered under the provisions of the Companies Act, 2013<authorialNote marker="†" placement="side" eId="sched_4__para_5__proviso_1__authorialNote_49" class="marginal">
+                  <p>Provided that the limited liability partnership shall, within fifteen days of the date of registration, inform the concerned Registrar of Companies with which it was registered under the provisions of the Companies Act, 2013<authorialNote marker="†" placement="side" eId="sched_4__para_5__proviso_1__authorialNote_50" class="marginal">
                       <p>1 of 1956.</p>
                     </authorialNote> about the conversion and of the particulars of the limited liability partnership in such form and manner as the Central Government may prescribe.</p>
                 </content>
@@ -4889,6 +4970,16 @@
                 <proviso eId="sched_4__para_6__subpara_1__proviso_1">
                   <content>
                     <p>Provided that an appeal may be made before the Tribunal in case of refusal of registration by the Registrar.</p>
+                  </content>
+                </proviso>
+                <proviso eId="sched_4__para_6__subpara_1__proviso_2__ver_20090604" wId="sched_4__para_6__subpara_1__proviso_2" period="#tg_9">
+                  <content>
+                    <p>Provided further that until the Tribunal is constituted under the Companies Act, 1956, the appeal under this sub-paragraph may be made before the Company Law Board</p>
+                  </content>
+                </proviso>
+                <proviso eId="sched_4__para_6__subpara_1__proviso_2" wId="sched_4__para_6__subpara_1__proviso_2" period="#tg_2">
+                  <content>
+                    <p>Provided further that until the Tribunal is constituted under the Companies Act, 2013, the appeal under this sub-paragraph may be made before the Company Law Board</p>
                   </content>
                 </proviso>
               </subparagraph>
@@ -5008,7 +5099,7 @@
               <subparagraph eId="sched_4__para_16__subpara_1">
                 <num>(1)</num>
                 <intro>
-                  <p>The limited liability partnership shall ensure that for a period of twelve months commencing not later than fourteen days after the date of registration, every official correspondence of the limited liability partnership bears the following, namely:—-</p>
+                  <p>The limited liability partnership shall ensure that for a period of twelve months commencing not later than fourteen days after the date of registration, every official correspondence of the limited liability partnership bears the following, namely:—</p>
                 </intro>
                 <clause eId="sched_4__para_16__subpara_1__cl_a">
                   <num>(a)</num>
