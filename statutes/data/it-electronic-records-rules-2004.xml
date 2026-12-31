@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2004/582E/eng@2004-09-06/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2004/582E/eng@2004-09-06.akn" />
-          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRdate date="2026-12-31" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -68,7 +68,7 @@
       </p>
     </preface>
     <preamble>
-      <p>G.S.R. 582(E).—In exercise of the powers conferred by clauses (b) and (c) of sub-section (2) of Section 87, read with sub-sections (1) and (2) of Section 6 of the Information Technology Act, 2000 (21 of 2000), the Central Government hereby makes the following rules, namely :—</p>
+      <p>G.S.R. 582(E).—In exercise of the powers conferred by clauses <ref href="/akn/in/act/2000/21/~sec_87__subsec_2__cl_b">(b)</ref> and <ref href="/akn/in/act/2000/21/~sec_87__subsec_2__cl_c">(c)</ref> of sub-section (2) of Section 87, read with sub-sections <ref href="/akn/in/act/2000/21/~sec_6__subsec_1">(1)</ref> and <ref href="/akn/in/act/2000/21/~sec_6__subsec_2">(2)</ref> of Section 6 of the Information Technology Act, 2000 (21 of 2000), the Central Government hereby makes the following rules, namely :—</p>
     </preamble>
     <body>
       <rule eId="rule_1" period="#tg_1">
@@ -116,7 +116,7 @@
         <num>3.</num>
         <heading>Filing of form, application or any other document</heading>
         <intro>
-          <p>Any form, application or any other document referred to in clause (a) of sub-section (1) of Section 6 of the Act may be filed with any office, authority, body or agency owned or controlled by the appropriate Government using the software specified by it and such office, authority, body or agency shall, while generating such software, take into account the following features of the electronic record, namely —</p>
+          <p>Any form, application or any other document referred to in <ref href="/akn/in/act/2000/21/~sec_6__subsec_1__cl_a">clause (a) of sub-section (1) of Section 6 of the Act</ref> may be filed with any office, authority, body or agency owned or controlled by the appropriate Government using the software specified by it and such office, authority, body or agency shall, while generating such software, take into account the following features of the electronic record, namely —</p>
         </intro>
         <clause eId="rule_3__cl_a">
           <num>(a)</num>
@@ -171,14 +171,14 @@
         <num>4.</num>
         <heading>Issue or grant of any licence, permit, sanction or approval</heading>
         <content>
-          <p>Any licence, permit, sanction or approval whatever name called referred to in clause (b) of sub-section (1) of Section 6 of the Act may be issued or granted by using the software specified under <ref href="#rule_3">rule 3</ref>.</p>
+          <p>Any licence, permit, sanction or approval whatever name called referred to in <ref href="/akn/in/act/2000/21/~sec_6__subsec_1__cl_b">clause (b) of sub-section (1) of Section 6 of the Act</ref> may be issued or granted by using the software specified under <ref href="#rule_3">rule 3</ref>.</p>
         </content>
       </rule>
       <rule eId="rule_5" period="#tg_1">
         <num>5.</num>
         <heading>Payment and receipt of fee or charges</heading>
         <intro>
-          <p>The payment of receipt of any fee or charges for filing, creation or issue of any electronic record under clause (a) of sub-section (2) of Section 6 of the Act may be made in a cheque in the electronic form.</p>
+          <p>The payment of receipt of any fee or charges for filing, creation or issue of any electronic record under <ref href="/akn/in/act/2000/21/~sec_6__subsec_2__cl_a">clause (a) of sub-section (2) of Section 6 of the Act</ref> may be made in a cheque in the electronic form.</p>
         </intro>
         <hcontainer eId="rule_5__hcontainer_1" name="explanation">
           <num>Explanation.—</num>

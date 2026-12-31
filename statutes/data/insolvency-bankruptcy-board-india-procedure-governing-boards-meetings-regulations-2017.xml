@@ -1,0 +1,926 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="regulation" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG007/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG007" />
+          <FRBRalias value="Insolvency and Bankruptcy Board of India (Procedure for Governing Board Meetings) Regulations, 2017" name="title" />
+          <FRBRalias value="IBBI/2016-17/GN/REG007" name="notificationNumber" />
+          <FRBRdate date="2017-01-31" name="publication" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="REG007" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG007/eng@2019-07-23/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG007/eng@2019-07-23" />
+          <FRBRdate date="2019-07-23" name="version" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG007/eng@2019-07-23/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG007/eng@2019-07-23.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2017-01-31" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="35" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2017-01-31" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20170131_1" date="2017-01-31" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20190723_2" date="2019-07-23" source="#ibbi_reg_2019_042" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20190723_3" date="2019-07-23" source="#ibbi_reg_2019_042" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#ibbi_reg_2019_042" />
+            <destination href="#rule_5__subrule_1" />
+            <force period="#tg_4" />
+            <old href="#rule_5__subrule_1__ver_20170131">
+              <h:p>(1) Not less than seven days’ notice shall ordinarily be given of each meeting of the Governing Board and such notice along with agenda papers shall be sent to every Member ordinarily seven working days in advance at his usual address in India or by e-mail, as furnished by him to the Board: Provided that if an urgent meeting of the Governing Board is required to be convened, seven days’ notice may be dispensed with by the Chairperson subject to the condition that Members get sufficient notice to enable them to attend the meeting.</h:p>
+            </old>
+            <new href="#rule_5__subrule_1">
+              <h:p>(1) Not less than ten days’ notice shall ordinarily be given for each meeting of the Governing Board and such notice along with agenda shall be sent to every Member at his usual address in India or by e-mail, as furnished by him to the Board: Provided that if an urgent meeting of the Governing Board is required to be convened, ten days’ notice may be dispensed with by the Chairperson.</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_192__subsec_1" />
+            <source href="/akn/in/act/2016/31/~sec_240" />
+            <destination href="/akn/in/act/regulation/ibbi/2017/REG007" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20170131_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20190723_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20170131_1" end="#e_amendment_20190723_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_amendment_20190723_3" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/ibbi/2017/REG007/eng@2017-01-31" showAs="Insolvency and Bankruptcy Board of India (Procedure for Governing Board Meetings) Regulations, 2017" />
+        <passiveRef eId="ibbi_reg_2019_042" href="/akn/in/act/regulation/ibbi/2019/REG042" showAs="Insolvency and Bankruptcy Board of India (Procedure for Governing Board Meetings) (Amendment) Regulations, 2019 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 258) is dated Tuesday 23 July 2019; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="ibbi" href="/ontology/organization/in/ibbi" showAs="Insolvency and Bankruptcy Board of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docProponent">INSOLVENCY AND BANKRUPTCY BOARD OF INDIA</p>
+      <p class="docType">NOTIFICATION</p>
+      <p class="dateline">New Delhi, the 30th January, 2017</p>
+      <p class="docTitle">Insolvency and Bankruptcy Board of India (Procedure for Governing Board Meetings) Regulations, 2017</p>
+    </preface>
+    <preamble>
+      <p>IBBI/2016-17/GN/REG007.— In exercise of the powers conferred by section 192(1) read with section 240 of the Insolvency and Bankruptcy Code, 2016, the Insolvency and Bankruptcy Board of India hereby makes the following regulations, namely:—</p>
+    </preamble>
+    <body>
+      <chapter eId="chp_I">
+        <num>Chapter I</num>
+        <heading>Preliminary</heading>
+        <rule eId="rule_1" period="#tg_1">
+          <num>1.</num>
+          <heading>Short title and commencement</heading>
+          <subrule eId="rule_1__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>These regulations may be called Insolvency and Bankruptcy Board of India (Procedure for Governing Board Meetings) Regulations, 2017.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_1__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>These regulations shall come into force on the date of their publication in the Official Gazette.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_2" period="#tg_1">
+          <num>2.</num>
+          <heading>Definitions</heading>
+          <subrule eId="rule_2__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>In these regulations, unless the context otherwise requires:—</p>
+            </intro>
+            <clause eId="rule_2__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>“Board” means the Insolvency and Bankruptcy Board of India established under section 188(1) of the Code;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>“Chairperson” means the Chairperson of the Board;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>“Code” means the Insolvency and Bankruptcy Code, 2016;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>“Governing Board” means the Board of Members constituted under section 189(1) of the Code;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>“Member” means a Member of the Board and includes the Chairperson, appointed under section 189 of the Code;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>“Schedule” means schedule attached to these Regulations;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_g">
+              <num>(g)</num>
+              <content>
+                <p>“Secretary” means Secretary to the Governing Board designated under <ref href="#rule_9__subrule_1">regulation 9(1)</ref> of these Regulations.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_2__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Words and expressions used and not defined in these Regulations but defined in the Code shall have the meanings respectively assigned to them in the Code.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_II">
+        <num>Chapter II</num>
+        <heading>Businesses</heading>
+        <rule eId="rule_3" period="#tg_1">
+          <num>3.</num>
+          <heading>Governing Board Businesses</heading>
+          <subrule eId="rule_3__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>The Governing Board shall transact the following businesses:-</p>
+            </intro>
+            <subclause eId="rule_3__subrule_1__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>Regulations to be made under section 240;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>Annual Accounts and Audit under section 223;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>Annual Budget under section 228;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>Annual Report under section 229;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__subcl_v">
+              <num>(v)</num>
+              <content>
+                <p>Delegation of Powers under section 230;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__subcl_vi">
+              <num>(vi)</num>
+              <content>
+                <p>Operations Manuals for various activities;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__subcl_vii">
+              <num>(vii)</num>
+              <content>
+                <p>Timelines for Disposal of various activities;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__subcl_viii">
+              <num>(viii)</num>
+              <content>
+                <p>Expenditures above Rs.5 crore;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__subcl_ix">
+              <num>(ix)</num>
+              <content>
+                <p>Location of Office Premises;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__subcl_x">
+              <num>(x)</num>
+              <content>
+                <p>Number and categories of employees and their compensation;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__subcl_xi">
+              <num>(xi)</num>
+              <content>
+                <p>Accommodation for Chairperson and Whole Time Members under Rule 12 of the IBBI (Salary, Allowances and other Terms and Conditions of Service of Chairperson and members) Rules, 2016;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__subcl_xii">
+              <num>(xii)</num>
+              <content>
+                <p>Any other as may be specifically required by the Governing Board from time to time;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__subcl_xiii">
+              <num>(xiii)</num>
+              <content>
+                <p>Any other as may be brought before the Governing Board from time to time; and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__subcl_xiv">
+              <num>(xiv)</num>
+              <content>
+                <p>Any other as may be required under any law for the time being in force.</p>
+              </content>
+            </subclause>
+          </subrule>
+          <subrule eId="rule_3__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>The business shall be transacted, as far as possible, in meetings of the Governing Board:</p>
+            </intro>
+            <proviso eId="rule_3__subrule_2__proviso_1">
+              <content>
+                <p>Provided that a Member may attend a meeting through video conferencing:</p>
+              </content>
+            </proviso>
+            <proviso eId="rule_3__subrule_2__proviso_2">
+              <content>
+                <p>Provided further that wherever considered necessary, a business may be transacted by a resolution passed by circulation of an agenda to the Members:</p>
+              </content>
+            </proviso>
+            <proviso eId="rule_3__subrule_2__proviso_3">
+              <content>
+                <p>Provided further that a resolution passed through circulation of the agenda to the Members shall be placed before the next meeting of the Governing Board for ratification.</p>
+              </content>
+            </proviso>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_III">
+        <num>Chapter III</num>
+        <heading>Meetings</heading>
+        <rule eId="rule_4" period="#tg_1">
+          <num>4.</num>
+          <heading>Convening of Meetings</heading>
+          <subrule eId="rule_4__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>There shall be at least four meetings of the Governing Board in a year and at least one meeting in each quarter.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Chairperson or in his absence, any other Member nominated by the Chairperson in this behalf, may convene the meetings of the Governing Board.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_3">
+            <num>(3)</num>
+            <intro>
+              <p>Any three Members may require the Chairperson to convene a meeting of the Governing Board at any time and the Chairperson shall convene the meeting of the Governing Board accordingly:</p>
+            </intro>
+            <proviso eId="rule_4__subrule_3__proviso_1">
+              <content>
+                <p>Provided that if the Chairperson is not available, any three Members may require the Secretary to convene the meeting of the Governing Board.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_4__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The meetings of the Governing Board shall be held at such times and places in India as may be specified in the notice convening the meeting.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_5">
+            <num>(5)</num>
+            <intro>
+              <p>The meetings of the Governing Board shall ordinarily be held at its head office:</p>
+            </intro>
+            <proviso eId="rule_4__subrule_5__proviso_1">
+              <content>
+                <p>Provided that the Governing Board may also hold meetings at its other offices or at any other place in India, whenever, in the opinion of the Governing Board, it is expedient to do so.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_4__subrule_6">
+            <num>(6)</num>
+            <content>
+              <p>The Chairperson or if he is unable to attend the meeting of the Governing Board, for any reason, any other Member chosen by the Members present at the meeting, shall preside over the meeting.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_5" period="#tg_1">
+          <num>5.</num>
+          <heading>Notice</heading>
+          <subrule eId="rule_5__subrule_1__ver_20170131" wId="rule_5__subrule_1" period="#tg_3">
+            <num>(1)</num>
+            <intro>
+              <p>Not less than seven days’ notice shall ordinarily be given of each meeting of the Governing Board and such notice along with agenda papers shall be sent to every Member ordinarily seven working days in advance at his usual address in India or by e-mail, as furnished by him to the Board:</p>
+            </intro>
+            <proviso eId="rule_5__subrule_1__ver_20170131__proviso_1">
+              <content>
+                <p>Provided that if an urgent meeting of the Governing Board is required to be convened, seven days’ notice may be dispensed with by the Chairperson subject to the condition that Members get sufficient notice to enable them to attend the meeting.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_5__subrule_1" wId="rule_5__subrule_1" period="#tg_2">
+            <num>(1)</num>
+            <intro>
+              <p>Not less than ten days’ notice shall ordinarily be given for each meeting of the Governing Board and such notice along with agenda shall be sent to every Member at his usual address in India or by e-mail, as furnished by him to the Board:</p>
+            </intro>
+            <proviso eId="rule_5__subrule_1__proviso_1">
+              <content>
+                <p>Provided that if an urgent meeting of the Governing Board is required to be convened, ten days’ notice may be dispensed with by the Chairperson.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_5__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>No business other than that for which the meeting has been convened shall be transacted at a meeting of the Governing Board, except with the permission of the Chairperson.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_6" period="#tg_1">
+          <num>6.</num>
+          <heading>Quorum</heading>
+          <subrule eId="rule_6__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Five Members, if the Governing Board has eight or more Members, and three Members, if the Governing Board has less than eight Members, shall constitute the quorum for the transaction of business at a meeting of the Governing Board.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>All businesses which come up before any meeting of the Governing Board shall be decided by a majority vote of the Members present and voting and in the event of an equality of votes, the Chairperson, or in his absence, the Member presiding, shall have a second or casting vote.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_7" period="#tg_1">
+          <num>7.</num>
+          <heading>Leave of absence</heading>
+          <content>
+            <p>The Governing Board may grant leave of absence to a Member not present in the meeting and such leave of absence shall be recorded in the minutes of the meeting.</p>
+          </content>
+        </rule>
+        <rule eId="rule_8" period="#tg_1">
+          <num>8.</num>
+          <heading>Minutes of the meeting</heading>
+          <subrule eId="rule_8__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Boardshall cause the minutes of all the proceedings to be maintained in the books kept for the purpose which may be in the form of binders containing loose leaves, duly numbered.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>A copy of draft minutes of the proceedings of each meeting of the Governing Board shall be circulated as soon as possible for confirmation by the Members.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The confirmed minutes shall be signed by the Chairperson or the Member presiding at the succeeding meeting, and taken on record thereafter.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_9" period="#tg_1">
+          <num>9.</num>
+          <heading>Secretary</heading>
+          <subrule eId="rule_9__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Chairperson shall nominate a senior officer of the Board as Secretary to the Governing Board to keep custody of common seal, register of attendance of the meetings, agenda, minutes book, and other documents/records etc. pertaining to the meetings of the Governing Board and of Committees thereof.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_9__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Secretary shall arrange meetings, record minutes and generally ensure that these regulations are followed.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_IV">
+        <num>Chapter IV</num>
+        <heading>Charter of Conduct</heading>
+        <rule eId="rule_10" period="#tg_1">
+          <num>10.</num>
+          <heading>Member not to participate in meetings in certain cases</heading>
+          <intro>
+            <p>Every Member, who is directly or indirectly concerned or interested in any business coming up for consideration at a meeting of the Governing Board, shall, as soon as possible, after the relevant circumstances have come to his knowledge, disclose the nature of his interest at such meeting and such disclosure shall be recorded in the proceedings of the Governing Board and the Member shall not take part in any deliberation or decision of the Governing Board with respect to that business.</p>
+          </intro>
+          <hcontainer eId="rule_10__hcontainer_1" name="explanation">
+            <num>Explanation:</num>
+            <content>
+              <p>The expression “directly or indirectly” referred to in this regulation shall include any concern or interest of a Member either by himself or through his relatives within the meaning of definition of <ref href="/akn/in/act/2013/18/~sec_2__cl_77">section 2(77) of the Companies Act, 2013</ref> or by reason of being a partner or director of that concern.</p>
+            </content>
+          </hcontainer>
+        </rule>
+        <rule eId="rule_11" period="#tg_1">
+          <num>11.</num>
+          <heading>Obligation of a Member to give information of disqualification</heading>
+          <subrule eId="rule_11__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>A Member shall, as soon as possible, inform the Board if he becomes subject to any of the disqualifications specified in section 190 of the Code.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_11__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Board shall inform the Central Government, if it comes to the notice of the Board that any Member has attracted any of the disqualifications referred to in <ref href="#rule_11__subrule_1">sub-regulation (1)</ref>.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_12" period="#tg_1">
+          <num>12.</num>
+          <heading>Declaration of fidelity</heading>
+          <subrule eId="rule_12__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Chairperson and every Whole Time Member, before entering upon his duties, shall take an Oath of Office and Secrecy, in the format given at <ref href="#sched_1">Schedule I</ref>.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_12__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>Every Member, before joining upon his duties, shall sign a Charter of Conduct confirming his allegiance to the highest standards of ethics and integrity, in the format given at <ref href="#sched_2">Schedule II</ref>.</p>
+            </intro>
+            <proviso eId="rule_12__subrule_2__proviso_1">
+              <content>
+                <p>Provided that the Members already in office shall sign the Charter within two months of the Regulations coming into force.</p>
+              </content>
+            </proviso>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_V">
+        <num>Chapter V</num>
+        <heading>Contracts</heading>
+        <rule eId="rule_13" period="#tg_1">
+          <num>13.</num>
+          <heading>Manner and form in which contracts may be executed</heading>
+          <subrule eId="rule_13__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Any contract on behalf of the Board may be made in writing signed by a Member, Officer of the Board or any other person acting under its authority, express or implied and may in the same manner be varied or discharged.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_13__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Any document connected with any contract may be signed and verified on behalf of the Board by any Officer authorised by the Chairperson.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_13__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>All contracts made according to the provisions of this regulation shall be valid and binding on the Board.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_14" period="#tg_1">
+          <num>14.</num>
+          <heading>Affixation of Common Seal</heading>
+          <content>
+            <p>The Common Seal of the Board shall not be affixed to any instrument except in pursuance of a resolution of the Governing Board and in the presence of at least one Member who shall sign on such instrument in token of his presence and such signing shall be independent of the signing of any person who may sign the instrument as the executor.</p>
+          </content>
+        </rule>
+      </chapter>
+      <chapter eId="chp_VI">
+        <num>Chapter VI</num>
+        <heading>Miscellaneous</heading>
+        <rule eId="rule_15" period="#tg_1">
+          <num>15.</num>
+          <heading>Power to regulate procedure in certain circumstances</heading>
+          <content>
+            <p>In a situation not provided for in these Regulations, the Governing Board may, for reasons to be recorded in writing, determine the procedure in a particular case.</p>
+          </content>
+        </rule>
+        <rule eId="rule_16" period="#tg_1">
+          <num>16.</num>
+          <heading>Effect of any irregularity of procedure</heading>
+          <content>
+            <p>No act or proceedings of the Governing Board shall be invalid merely by reason of any irregularity in the procedure of the Governing Board not affecting the merits of the case.</p>
+          </content>
+        </rule>
+        <rule eId="rule_17" period="#tg_1">
+          <num>17.</num>
+          <heading>Meetings of Committees</heading>
+          <subrule eId="rule_17__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Subject to <ref href="#rule_17__subrule_2">sub-regulation (2)</ref>, these regulations shall apply mutatis mutandis to the meetings of Committees of the Governing Board.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_17__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Fifty percent of Members of the existing strength of the Committee shall constitute quorum for meetings of the Committee.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_18" period="#tg_1">
+          <num>18.</num>
+          <heading>Relaxation</heading>
+          <content>
+            <p>The Governing Board may relax any of these regulations in case of exigencies warranting such relaxation.</p>
+          </content>
+        </rule>
+      </chapter>
+    </body>
+    <conclusions>
+      <p>Dr. M. S. SAHOO, Chairperson</p>
+      <p>[ADVT III/4/Exty./403/16]</p>
+    </conclusions>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG007/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG007" />
+                <FRBRalias value="Insolvency and Bankruptcy Board of India (Procedure for Governing Board Meetings) Regulations, 2017: SCHEDULE I" name="title" />
+                <FRBRdate date="2017-01-31" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG007" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG007/eng@2019-07-23/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG007/eng@2019-07-23" />
+                <FRBRdate date="2019-07-23" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG007/eng@2019-07-23/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG007/eng@2019-07-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE I</p>
+            <p class="reference">[See regulation 12 (1)]</p>
+            <p class="heading">Oath of Office and Secrecy</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>I, …………………………………., having been appointed as ………….. of the Insolvency and Bankruptcy Board of India, do solemnly affirm that I will faithfully and conscientiously discharge my duties as …………………….. to the best of my ability, knowledge and judgment, without fear or favour, affection or ill-will.</p>
+                <p>I, ………………………….., having been appointed as …………… of the Insolvency and Bankruptcy Board of India, do solemnly affirm that I will not directly or indirectly communicate or reveal to any person any matter which shall be brought under my consideration or shall become known to me as …………………….. except as may be required for the due discharge of my duties as …………………….</p>
+                <p>Date :</p>
+                <p>Place:</p>
+                <p>(Signature)</p>
+                <p>(Oath to be administered by Hon’ble Minister / Secretary to Ministry of Corporate Affairs in case of Chairperson and by Chairperson in case of any other Member)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG007/!schedule_2" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG007" />
+                <FRBRalias value="Insolvency and Bankruptcy Board of India (Procedure for Governing Board Meetings) Regulations, 2017: SCHEDULE II" name="title" />
+                <FRBRdate date="2017-01-31" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG007" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG007/eng@2019-07-23/!schedule_2" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG007/eng@2019-07-23" />
+                <FRBRdate date="2019-07-23" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG007/eng@2019-07-23/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG007/eng@2019-07-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE II</p>
+            <p class="reference">[See regulation 12 (2)]</p>
+            <p class="heading">Charter of Conduct for Members of Board</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>This Charter aims to ensure that the Board conducts in a manner that does not compromise its ability to accomplish its mandate or undermine the public confidence in the ability of Member(s) to discharge his responsibilities.</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_2__para_1">
+              <num>1.</num>
+              <heading>Definitions</heading>
+              <intro>
+                <p>In this Charter, unless the context otherwise requires,-</p>
+              </intro>
+              <subclause eId="sched_2__para_1__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>“family” means spouse and dependent children below 18 years of age.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__para_1__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>“conflict of interests” means any personal interest or association of a Member, which is likely to influence the decision of the Board in a matter, as viewed by an independent third party.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__para_1__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>“regulated entity” means an Insolvency Professional, an Insolvency Professional Entity, an Insolvency Professional Agency, or an Information Utility.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__para_1__subcl_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>“Whole Time Member” means a Whole Time Member of the Board and includes the Chairperson of the Board.</p>
+                </content>
+              </subclause>
+            </paragraph>
+            <paragraph eId="sched_2__para_2">
+              <num>2.</num>
+              <content>
+                <p>Words and expressions used and not defined in this Charterbut defined in the Code shall have the meanings respectively assigned to them in the Code.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__para_3">
+              <num>3.</num>
+              <heading>Charter in addition to other provisions</heading>
+              <content>
+                <p>This Charteris in addition to the provisions of section 193 of the Insolvency and Bankruptcy Code, 2016, the Insolvency and Bankruptcy Board of India (Salary, Allowances and other Terms and Conditions of Service of Chairperson and members) Rules, 2016, and the Insolvency and Bankruptcy Board of India (Procedure for Governing Board Meetings) Regulations, 2017.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__para_4">
+              <num>4.</num>
+              <heading>General principles</heading>
+              <subparagraph eId="sched_2__para_4__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>A Member shall take all steps necessary to ensure that any conflict of interests to which he may be subject to does not affect any decision of the Board.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_4__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>A Member shall disclose his interests which may conflict with his duties.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_4__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>A Member shall not exploit to his personal advantage, any personal or professional relationship with regulated entities or any employee of such entities.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2__para_5">
+              <num>5.</num>
+              <heading>Outside or private activities</heading>
+              <subparagraph eId="sched_2__para_5__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>A Whole Time Member shall not hold any other office of profit.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_5__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>A Whole Time Member shall not engage in any other professional activity, which entails receipt of salary or professional fees.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2__para_6">
+              <num>6.</num>
+              <heading>Conflict in respect of agenda</heading>
+              <subparagraph eId="sched_2__para_6__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>A Member, who is directly or indirectly interested in any business coming up for consideration at a meeting of the Governing Board, shall disclose the nature of his interest at such meeting.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_6__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>A Member shall not take part in any deliberation or discussion of the Governing Board with respect to such business except to the extent of professional advice if sought by the Governing Board.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2__para_7">
+              <num>7.</num>
+              <heading>Members not to hear or decide in certain cases</heading>
+              <content>
+                <p>No Member shall hear or decide any matter where he has a conflict of interest.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__para_8">
+              <num>8.</num>
+              <heading>Availing services of regulated entities</heading>
+              <content>
+                <p>A Member shall disclose if he or his family has any dispute in respect of product or services availed from a regulated entity.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__para_9">
+              <num>9.</num>
+              <heading>Acceptance of gifts</heading>
+              <subparagraph eId="sched_2__para_9__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>A Whole Time Member shall not accept any gift by whatever name called, to the extent possible, from a regulated entity.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_9__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>A Whole Time Member shall hand over the gift, if he receives any and the value exceeds Rs.5000, to the IBBI.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2__para_10">
+              <num>10.</num>
+              <heading>Other disclosures</heading>
+              <intro>
+                <p>A Member shall disclose the following:</p>
+              </intro>
+              <clause eId="sched_2__para_10__cl_a">
+                <num>a)</num>
+                <content>
+                  <p>any post, other employment or fiduciary position which a Member holds, or has held in the past 5 years in connection with any regulated entity;</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__para_10__cl_b">
+                <num>b)</num>
+                <content>
+                  <p>any other significant relationship, including a professional, personal, financial or family relationship held in connection with a regulated entity.</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_2__para_11">
+              <num>11.</num>
+              <heading>Procedure for managing the conflict</heading>
+              <subparagraph eId="sched_2__para_11__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>A Member shall disclose a conflict of interests at the earliest possible opportunity.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_11__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>A Member shall seek determination from the Chairperson if he has a doubt whether there is a conflict of interests or not.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_11__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>The Chairperson shall seek determination from the Governing Board if he has a doubt whether there is a conflict of interests or not.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_11__subpara_4">
+                <num>4)</num>
+                <content>
+                  <p>If the Chairperson or the Governing Board, as the case may be, determines that there is a conflict of interests, the Member or the Chairperson shall refrain from dealing with the particular matter.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_11__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>The Chairperson or the Governing Board, as the case may be, shall assign that matter to another Member or a Committee of Members.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2__para_12">
+              <num>12.</num>
+              <heading>Procedure for public to raise conflict of interests</heading>
+              <subparagraph eId="sched_2__para_12__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Any person, who has reasonable ground to believe that a Member has an interest in a particular matter, may bring the same with material evidence to the notice of the Secretary.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_12__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>The Secretary shall place the details received under <ref href="#sched_2__para_12__subpara_1" bnl:basis="inferred">sub-clause (1)</ref> before the Chairperson in case of a Member and before the Governing Board in case of Chairperson.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_12__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>The Chairperson or the Governing Board, as the case may be, shall determine if the Member or the Chairperson has an interest which is likely to affect the decision by him.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_12__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>The Member or the Chairperson, as the case may be, shall refrain from dealing with that particular matter if the Chairperson or the Governing Board determines that there is a conflict of interests.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_12__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>The Chairperson or the Governing Board, as the case may be, shall assign that matter to another Member or a Committee of Members.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2__para_13">
+              <num>13.</num>
+              <heading>Maintenance of disclosures</heading>
+              <subparagraph eId="sched_2__para_13__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>The information as disclosed under this Charter shall be kept confidential and shall not be disclosed.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_13__subpara_2">
+                <num>(2)</num>
+                <intro>
+                  <p>Notwithstanding the provisions in <ref href="#sched_2__para_13__subpara_1" bnl:basis="inferred">clause (1)</ref>, the information may be disclosed only to the authorised persons in the following circumstances where there is:</p>
+                </intro>
+                <clause eId="sched_2__para_13__subpara_2__cl_a">
+                  <num>a.</num>
+                  <content>
+                    <p>a requirement for disclosure for the purposes of managing potential or actual conflicts; or</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__para_13__subpara_2__cl_b">
+                  <num>b.</num>
+                  <content>
+                    <p>any legal or regulatory obligation to disclose the information.</p>
+                  </content>
+                </clause>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_13__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>The disclosures by a Member may be scrutinized under the authority of the Chairperson with due regard to Members’ areas of responsibility.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_13__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>The disclosures by Chairperson may be scrutinized under the authority of the Governing Board with due regard to Chairperson’s responsibility.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_13__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>The Secretary shall keep and maintain custody of documents / records pertaining to any disclosure made by Members under this Charter.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

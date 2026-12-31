@@ -1,0 +1,450 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2009/563E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2009/563E" />
+          <FRBRalias value="The Competition Commission of India (Director General) Recruitment Rules, 2009" name="title" />
+          <FRBRdate date="2009-08-04" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="563E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2009/563E/eng@2023-07-18/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2009/563E/eng@2023-07-18" />
+          <FRBRdate date="2023-07-18" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2009/563E/eng@2023-07-18/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2009/563E/eng@2023-07-18.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2009-08-04" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="441" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2009-08-04" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20090804_1" date="2009-08-04" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_corrigendum_20090804_4" date="2009-08-04" source="#gsr_2009_614E" refersTo="#corrigendum" />
+        <eventRef eId="e_commencement_20230718_2" date="2023-07-18" source="#gsr_2023_518E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20230718_3" date="2023-07-18" source="#gsr_2023_518E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2009_614E" />
+            <destination href="#sched_1__para_12" />
+            <force period="#tg_4" />
+            <old>
+              <h:p>For pay band Rs. 37400-67000+Grade pay 1000</h:p>
+            </old>
+            <new>
+              <h:p>For pay band of Rs. 37,400-67000+ Grade Pay Rs. 10,000</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2023_518E" />
+            <destination href="#rule_3A" />
+            <force period="#tg_5" />
+            <new>
+              <h:p>3A. [Selection Committee and its procedure] (1) Selection of the Director General shall be made through the Search-cum-Selection Committee consisting of – (a) the Chairperson, Competition Commission of India - Chairperson; (b) an officer not below the rank of Joint Secretary to the Government of India in the Ministry of Corporate Affairs - Member; (c) an expert-person of eminence nominated by the Central Government - Member. (2) For the purpose of selection of the Director General, the Search-cum-Selection Committee shall- (a) devise its own procedure; and (b) recommend a panel of upto three names. (3) The Director General shall be appointed by the Competition Commission of India out of the panel recommended by the Search-cum-Selection Committee, after obtaining prior approval of the Central Government.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2023_518E" />
+            <destination href="#sched_1__para_4" />
+            <force period="#tg_5" />
+            <old href="#sched_1__para_4__ver_20090804">
+              <h:p>Pay band with grade pay or pay scale Pay band Rs. 37400-67000 + Grade pay 10000 or pay scale 67000 (annual increment @ 3%)- 79000</h:p>
+            </old>
+            <new href="#sched_1__para_4">
+              <h:p>Level in the pay matrix Level 15 (Rs. 1,82,200-2,24,100).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2023_518E" />
+            <destination href="#sched_1__para_10" />
+            <force period="#tg_5" />
+            <old href="#sched_1__para_10__ver_20090804">
+              <h:p>Two years</h:p>
+            </old>
+            <new href="#sched_1__para_10">
+              <h:p>Not applicable</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2023_518E" />
+            <destination href="#sched_1__para_12" />
+            <force period="#tg_5" />
+            <old href="#sched_1__para_12__ver_20090804">
+              <h:p>In case of recruitment by promotion/deputation/transfer, or grades from which promotion/deputation /transfer to be made For pay band of Rs. 37,400-67000+ Grade Pay Rs. 10,000 (1) Officers of the Central Government or State Government holding (a) analogous posts in Central Government/State Government on regular basis; or (b) Post in Central/State Government with two years regular service in the payband of Rs. 37,400-67,000 with grade pay of Rs. 8900 or equivalent; (c) Post in Central/State Government with three years regular service in the payband of Rs. 37,400-67,000 with grade pay of 8700 or equivalent; or For pay scale 67000- (annual increment @ 3%)- 79000 (1) Officers of the Central Government or State Government holding (a) analogous posts in Central Government/State Government on regular basis; or (b) Post in Central/State Government with three years regular service in the payband of Rs. 37,400-67,000 with grade pay of Rs. 10,000 or equivalent; Persons to be considered for appointment should be persons of integrity and outstanding ability and who have experience in investigation, and knowledge of accountancy, management, business, public administration, international trade, law or economics.</h:p>
+            </old>
+            <new href="#sched_1__para_12">
+              <h:p>In case of recruitment by promotion/deputation/transfer, or grades from which promotion/deputation /transfer to be made Officers of the Central Government or State Government,- (a) (i) holding analogous post on regular basis; or (ii) with three years regular service in the post in pay level -14 (Rs. 1,44,200-2,18,200) in the pay matrix or equivalent; and (b) should be persons of integrity and outstanding ability and who have experience in investigation, and knowledge of accountancy, management, business, public administration, international trade, law or economics.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2023_518E" />
+            <destination href="#sched_1__para_13" />
+            <force period="#tg_5" />
+            <old href="#sched_1__para_13__ver_20090804">
+              <h:p>If a Departmental Promotion Committee exists, what is its composition Not applicable However, Selection for the post of DG shall be made through the search-cum-Selection Committee consisting of — (a) Secretary, Ministry of Corporate Affairs —Chairman (b) Chairperson, Competition Commission of India or Member of the Commission nominated by him —Member (c) Expert-person of eminence nominated by the Central Government —Member</h:p>
+            </old>
+            <new href="#sched_1__para_13">
+              <h:p>If a Departmental Promotion Committee exists, what is its composition Not applicable</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_f" />
+            <source href="/akn/in/act/2003/12/~sec_16__subsec_4" />
+            <destination href="/akn/in/act/gsr/2009/563E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20090804_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20230718_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20090804_1" end="#e_amendment_20230718_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_corrigendum_20090804_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_amendment_20230718_3" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2009/563E/eng@2009-08-04" showAs="The Competition Commission of India (Director General) Recruitment Rules, 2009" />
+        <passiveRef eId="gsr_2009_614E" href="/akn/in/act/gsr/2009/614E" showAs="G.S.R. 614(E), 28 August 2009: corrigendum to G.S.R. 563(E), 4 August 2009 (corrigendum G.S.R. 614(E) of 28 August 2009: corrects the printed words of column (12) of the Schedule as from the day G.S.R. 563(E) was made)" />
+        <passiveRef eId="gsr_2023_518E" href="/akn/in/act/gsr/2023/518E" showAs="The Competition Commission of India (Director General) Recruitment Amendment Rules, 2023 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (No. 412) and the notification are both dated 18 July 2023)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="corrigendum" href="/ontology/event/in/corrigendum" showAs="correction of a printing error, effective from the original date" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2009-08-04">New Delhi, the 4th August, 2009</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 563(E).—In exercise of the powers conferred by clause (f) of sub-section (2) of Section 63 read with sub-section (4) of Section 16 of the Competition Act, 2002 (12 of 2003), the Central Government hereby makes the following rules namely :—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Competition Commission of India (Director General) Recruitment Rules, 2009.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Number of posts, classification and pay band with grade pay or pay scale</heading>
+        <content>
+          <p>The number of posts, their classification and the pay band with grade pay or pay scale attached thereto shall be as specified in columns (2) to (4) of <ref href="#sched_1">the Schedule</ref>, annexed to these rules.</p>
+        </content>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Method of recruitment, eligibility, etc</heading>
+        <content>
+          <p>The method of recruitment, eligibility and other matters relating there to shall be as specified in columns (5) to (14) of the said Schedule.</p>
+        </content>
+      </rule>
+      <rule eId="rule_3A" period="#tg_2">
+        <num>3A.</num>
+        <heading>Selection Committee and its procedure</heading>
+        <subrule eId="rule_3A__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Selection of the Director General shall be made through the Search-cum-Selection Committee consisting of –</p>
+          </intro>
+          <clause eId="rule_3A__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the Chairperson, Competition Commission of India - Chairperson;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3A__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>an officer not below the rank of Joint Secretary to the Government of India in the Ministry of Corporate Affairs - Member;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3A__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>an expert-person of eminence nominated by the Central Government - Member.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3A__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>For the purpose of selection of the Director General, the Search-cum-Selection Committee shall-</p>
+          </intro>
+          <clause eId="rule_3A__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>devise its own procedure; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_3A__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>recommend a panel of upto three names.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3A__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Director General shall be appointed by the Competition Commission of India out of the panel recommended by the Search-cum-Selection Committee, after obtaining prior approval of the Central Government.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Disqualification</heading>
+        <intro>
+          <p>No person,—</p>
+        </intro>
+        <clause eId="rule_4__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>who has entered into or contracted a marriage with a person having a spouse living, or</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>who, having a spouse living, has entered into or contracted a marriage with any person.</p>
+          </content>
+        </clause>
+        <hcontainer name="continuation" eId="rule_4__wrap_1">
+          <content>
+            <p>shall be eligible for appointment to the said post :</p>
+          </content>
+        </hcontainer>
+        <proviso eId="rule_4__proviso_1">
+          <content>
+            <p>Provided that the Central Government may, if satisfied that such marriage is permissible under the personal law applicable to such person and the other party to the marriage and that there are other grounds for so doing, exempt any person from the operation of this rule.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Power to relax</heading>
+        <content>
+          <p>Where the Central Government is of the opinion that it is necessary or expedient so to do, it may, by order and for reasons to be recorded in writing , relax any of the provisions of these rules with respect to any class or category of persons.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2009/563E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2009/563E" />
+                <FRBRalias value="The Competition Commission of India (Director General) Recruitment Rules, 2009: SCHEDULE" name="title" />
+                <FRBRdate date="2009-08-04" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="563E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2009/563E/eng@2023-07-18/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2009/563E/eng@2023-07-18" />
+                <FRBRdate date="2023-07-18" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2009/563E/eng@2023-07-18/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2009/563E/eng@2023-07-18.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE</p>
+          </preface>
+          <mainBody>
+            <paragraph eId="sched_1__para_1">
+              <num>(1)</num>
+              <content>
+                <p>Name of post</p>
+                <p>Director-General (DG)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_2">
+              <num>(2)</num>
+              <content>
+                <p>Number of posts</p>
+                <p>1 (one)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_3">
+              <num>(3)</num>
+              <content>
+                <p>Classification</p>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_4__ver_20090804" wId="sched_1__para_4" period="#tg_3">
+              <num>(4)</num>
+              <content>
+                <p>Pay band with grade pay or pay scale</p>
+                <p>Pay band Rs. 37400-67000 + Grade pay 10000 or pay scale 67000 (annual increment @ 3%)- 79000</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_4" wId="sched_1__para_4" period="#tg_2">
+              <num>(4)</num>
+              <content>
+                <p>Level in the pay matrix</p>
+                <p>Level 15 (Rs. 1,82,200-2,24,100).</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_5">
+              <num>(5)</num>
+              <content>
+                <p>Whether selection post or non-selection post</p>
+                <p>Selection</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_6">
+              <num>(6)</num>
+              <content>
+                <p>Whether benefit of added years of service is admissible under CCS (Pension) Rules</p>
+                <p>No</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_7">
+              <num>(7)</num>
+              <content>
+                <p>Age limit for direct recruits</p>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_8">
+              <num>(8)</num>
+              <content>
+                <p>Educational and other qualifications required for direct recruitment</p>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_9">
+              <num>(9)</num>
+              <content>
+                <p>Whether age and educational qualifications prescribed for direct recruits will apply in the case of promotees</p>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_10__ver_20090804" wId="sched_1__para_10" period="#tg_3">
+              <num>(10)</num>
+              <content>
+                <p>Period of probation, if any</p>
+                <p>Two years</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_10" wId="sched_1__para_10" period="#tg_2">
+              <num>(10)</num>
+              <content>
+                <p>Period of probation, if any</p>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_11">
+              <num>(11)</num>
+              <content>
+                <p>Method of recruitment : Whether by direct recruitment or by promotion and percentage of the vacancies to be filled by various methods</p>
+                <p>By deputation</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_12__ver_20090804" wId="sched_1__para_12" period="#tg_3">
+              <num>(12)</num>
+              <content>
+                <p>In case of recruitment by promotion/deputation/transfer, or grades from which promotion/deputation /transfer to be made</p>
+                <p>For pay band of Rs. 37,400-67000+ Grade Pay Rs. 10,000</p>
+                <p>(1) Officers of the Central Government or State Government holding</p>
+                <p>(a) analogous posts in Central Government/State Government on regular basis; or</p>
+                <p>(b) Post in Central/State Government with two years regular service in the payband of Rs. 37,400-67,000 with grade pay of Rs. 8900 or equivalent;</p>
+                <p>(c) Post in Central/State Government with three years regular service in the payband of Rs. 37,400-67,000 with grade pay of 8700 or equivalent; or</p>
+                <p>For pay scale 67000- (annual increment @ 3%)- 79000</p>
+                <p>(1) Officers of the Central Government or State Government holding</p>
+                <p>(a) analogous posts in Central Government/State Government on regular basis; or</p>
+                <p>(b) Post in Central/State Government with three years regular service in the payband of Rs. 37,400-67,000 with grade pay of Rs. 10,000 or equivalent;</p>
+                <p>Persons to be considered for appointment should be persons of integrity and outstanding ability and who have experience in investigation, and knowledge of accountancy, management, business, public administration, international trade, law or economics.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_12" wId="sched_1__para_12" period="#tg_2">
+              <num>(12)</num>
+              <content>
+                <p>In case of recruitment by promotion/deputation/transfer, or grades from which promotion/deputation /transfer to be made</p>
+                <p>Officers of the Central Government or State Government,-</p>
+                <p>(a) (i) holding analogous post on regular basis; or</p>
+                <p>(ii) with three years regular service in the post in pay level -14 (Rs. 1,44,200-2,18,200) in the pay matrix or equivalent; and</p>
+                <p>(b) should be persons of integrity and outstanding ability and who have experience in investigation, and knowledge of accountancy, management, business, public administration, international trade, law or economics.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_13__ver_20090804" wId="sched_1__para_13" period="#tg_3">
+              <num>(13)</num>
+              <content>
+                <p>If a Departmental Promotion Committee exists, what is its composition</p>
+                <p>Not applicable</p>
+                <p>However, Selection for the post of DG shall be made through the search-cum-Selection Committee consisting of —</p>
+                <p>(a) Secretary, Ministry of Corporate Affairs —Chairman</p>
+                <p>(b) Chairperson, Competition Commission of India or Member of the Commission nominated by him —Member</p>
+                <p>(c) Expert-person of eminence nominated by the Central Government —Member</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_13" wId="sched_1__para_13" period="#tg_2">
+              <num>(13)</num>
+              <content>
+                <p>If a Departmental Promotion Committee exists, what is its composition</p>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_14">
+              <num>(14)</num>
+              <content>
+                <p>Circumstances in which Union Public Service Commission is to be consulted in making recruitment</p>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

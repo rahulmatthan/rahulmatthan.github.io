@@ -1,0 +1,843 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="regulation" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/cci/2024/2/!main" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2024/2" />
+          <FRBRalias value="The Competition Commission of India (Lesser Penalty) Regulations, 2024" name="title" />
+          <FRBRalias value="L-3(4)/Reg-L.P./2023-24" name="notificationNumber" />
+          <FRBRdate date="2024-02-20" name="publication" />
+          <FRBRauthor href="#cci" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="2" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/cci/2024/2/eng@2024-02-20/!main" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2024/2/eng@2024-02-20" />
+          <FRBRdate date="2024-02-20" name="version" />
+          <FRBRauthor href="#cci" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/cci/2024/2/eng@2024-02-20/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2024/2/eng@2024-02-20.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2024-02-20" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="102" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2024-02-20" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20240220_1" date="2024-02-20" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_64" />
+            <source href="/akn/in/act/2003/12/~sec_46" />
+            <source href="/akn/in/act/2003/12/~sec_27__cl_b" />
+            <destination href="/akn/in/act/regulation/cci/2024/2" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20240220_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/cci/2024/2/eng@2024-02-20" showAs="The Competition Commission of India (Lesser Penalty) Regulations, 2024" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="cci" href="/ontology/organization/in/cci" showAs="Competition Commission of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docProponent">THE COMPETITION COMMISSION OF INDIA</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2024-02-20">New Delhi, the 20th February, 2024</docDate>
+      </p>
+      <p class="docTitle">THE COMPETITION COMMISSION OF INDIA (LESSER PENALTY) REGULATIONS, 2024</p>
+      <p>
+        <docNumber>(NO.02 OF 2024)</docNumber>
+      </p>
+    </preface>
+    <preamble>
+      <p>No. L-3(4)/Reg-L.P./2023-24.—In exercise of the powers conferred by sub- section (1) and clauses (ga), (gb) and (gc) of sub-section (2) of section 64, read with section 46 and clause (b) of section 27 of the Competition Act, 2002 (12 of 2003), the Competition Commission of India hereby makes the following regulations, namely: -</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>SHORT TITLE AND COMMENCEMENT</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These regulations may be called the Competition Commission of India (Lesser Penalty) Regulations, 2024.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>DEFINITIONS</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these regulations, unless the context otherwise requires, –</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Competition Act, 2002 (12 of 2003) as amended from time to time;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“admission” means statement or submission by a party that it has indulged in the alleged violation of the provisions of Section 3 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“applicant” means an enterprise, as defined in clause (h) of section 2 of the Act, who is or was a member of a cartel and includes an individual who has been involved in the cartel on behalf of an enterprise; and further includes an enterprise or association of enterprises or a person or association of persons, though not engaged in identical or similar trade if it participates or intends to participate in furtherance of such cartel and submits an application for lesser penalty and/or lesser penalty plus to the Commission;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“cartel” means a cartel as defined in clause (c) of section 2 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“Commission” means the Competition Commission of India established under sub-section (1) of section 7 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“designated authority” means an officer of the Commission who is authorized by the Chairperson to function as such, for the purpose of these regulations;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>“Director General” means the Director General as defined in clause (g) of section 2 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_h">
+            <num>(h)</num>
+            <content>
+              <p>“newly disclosed cartel” means a cartel as determined by the Commission having regard to the disclosures provided by the applicant in <ref href="#sched_1">Schedule I</ref> and <ref href="#sched_2">Schedule II</ref> of these regulations, including the material available with the Commission or the Director General, which enables the Commission to form a prima facie opinion under sub section (1) of section 26 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>“party” includes an enterprise or person defined in clauses (h) and (l) of section 2 of the Act, respectively, against whom inquiry or proceeding is instituted and shall include the Central Government, any State Government or any statutory authority and shall also include any person permitted to join the proceedings;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_j">
+            <num>(j)</num>
+            <content>
+              <p>“priority status” means the position of the applicant marked for giving the benefit of lesser penalty or lesser penalty plus in the queue of the applicants;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_k">
+            <num>(k)</num>
+            <content>
+              <p>“vital disclosure” means full and true disclosure of information or evidence by the applicant to the Commission, which is sufficient to enable the Commission to form a prima facie opinion about the existence of a cartel or which helps to establish the contravention of the provisions of section 3 of the Act.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used but not defined in these regulations shall have the same meanings respectively as assigned to them in the Act or the rules or regulations framed thereunder or in the Companies Act, 2013 (18 of 2013).</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>CONDITIONS FOR LESSER PENALTY OR LESSER PENALTY PLUS</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>An applicant, seeking the benefit of lesser penalty or lesser penalty plus under section 46 of the Act, shall-</p>
+          </intro>
+          <clause eId="rule_3__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>cease to have further participation in the cartel from the time of its disclosure unless otherwise directed by the Commission;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>provide vital disclosure in respect of alleged contravention of the provisions of section 3 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>provide all relevant information, documents and evidence as may be required by the Commission;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>co-operate genuinely, fully, continuously and expeditiously throughout the investigation and other proceedings before the Commission;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>not conceal, destroy, manipulate or remove the relevant documents in any manner that may contribute to the establishment of a cartel; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>not give any false evidence or omit to submit any material information knowing it to be material.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The applicant shall provide the names of the individuals who have been involved in the cartel on its behalf and for whom lesser penalty or lesser penalty plus, as the case may be, is sought by the applicant.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Where an applicant or its authorized representative, at the time of filing of application for lesser penalty or lesser penalty plus, as the case may be, fails to provide full and true disclosure of the information and evidence as referred and described in <ref href="#sched_1">Schedule I</ref> or <ref href="#sched_2">Schedule II</ref> or both or as required by the Commission from time to time, the Commission may reject its application.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Without prejudice to <ref href="#rule_3__subrule_1">sub-regulation (1)</ref>, the Commission may subject the applicant to further restrictions or conditions, as it may deem fit, after considering the facts and circumstances of the case.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>Where an applicant or its authorized representative fails to comply with the conditions mentioned in sub-regulations <ref href="#rule_3__subrule_1">(1)</ref> and <ref href="#rule_3__subrule_4">(4)</ref>, either before the Director General or before the Commission after receipt of the investigation report, the Commission may reject its application.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>Before rejecting the lesser penalty or lesser penalty plus application of the applicant under this regulation, the Commission shall provide an opportunity of being heard to such applicant.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>Notwithstanding rejection of application in terms of sub-regulations <ref href="#rule_3__subrule_3">(3)</ref> or <ref href="#rule_3__subrule_5">(5)</ref> above, the Commission or the Director General shall be free to use the information, documents and evidence submitted by the applicant, in the ongoing matter, in accordance with the provisions of section 46 of the Act.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_8">
+          <num>(8)</num>
+          <content>
+            <p>Upon rejection of application in terms of sub-regulations <ref href="#rule_3__subrule_3">(3)</ref> or <ref href="#rule_3__subrule_5">(5)</ref> above, the applicant may be subjected to inquiry for the contravention.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_9">
+          <num>(9)</num>
+          <intro>
+            <p>The discretion of the Commission, in regard to reduction in monetary penalty under these regulations, shall be exercised having due regard to –</p>
+          </intro>
+          <clause eId="rule_3__subrule_9__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the stage at which the applicant comes forward with the disclosure;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_9__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the evidence already in possession of the Commission;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_9__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>the quality of the information provided by the applicant;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_9__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>fulfilment of conditions specified in sub-regulation <ref href="#rule_3__subrule_1">(1)</ref> and <ref href="#rule_3__subrule_4">(4)</ref> above; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_9__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>the entire facts and circumstances of the case.</p>
+            </content>
+          </clause>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>GRANT OF LESSER PENALTY</heading>
+        <intro>
+          <p>Subject to the conditions laid down in <ref href="#rule_3">regulation 3</ref>, the applicant and individual(s) mentioned in <ref href="#rule_3__subrule_2">sub-regulation 2 of regulation 3</ref> shall be granted benefit of lesser penalty on the amount leviable under clause (b) of section 27 and section 48 of the Act, as the Commission may decide, in the following manner, namely:—</p>
+        </intro>
+        <clause eId="rule_4__cl_a">
+          <num>(a)</num>
+          <intro>
+            <p>The applicant and individual(s) mentioned in <ref href="#rule_3__subrule_2">sub-regulation (2) of regulation 3</ref> may be granted benefit of reduction in penalty upto or equal to one hundred percent, if the applicant is the first to make a vital disclosure by submitting evidence of a cartel, enabling the Commission to form a prima facie opinion regarding the existence of a cartel which is alleged to have contravened the provisions of section 3 of the Act and the Commission did not, at the time of application, have sufficient evidence to form such an opinion:</p>
+          </intro>
+          <proviso eId="rule_4__cl_a__proviso_1">
+            <content>
+              <p>Provided that the Commission may also grant benefit of reduction in penalty up to or equal to one hundred per cent, to the applicant and individual(s) mentioned in <ref href="#rule_3__subrule_2">sub-regulation (2) of regulation 3</ref>, if the applicant is the first to make a vital disclosure by submitting such evidence which establishes the contravention of the provisions of section 3 of the Act, by a cartel, in a matter under investigation and the Commission, or the Director General did not, at the time of application, have sufficient evidence to establish such a contravention.</p>
+            </content>
+          </proviso>
+        </clause>
+        <clause eId="rule_4__cl_b">
+          <num>(b)</num>
+          <intro>
+            <p>The applicant(s) and individual(s) who are subsequent to the first applicant may also be granted benefit of reduction in penalty on making a disclosure by submitting evidence, which in the opinion of the Commission, provides significant added value to the evidence already in possession of the Commission or the Director General, as the case may be, to establish the existence of the cartel, which is alleged to have contravened the provisions of section 3 of the Act.</p>
+          </intro>
+          <hcontainer eId="rule_4__cl_b__hcontainer_1" name="explanation">
+            <num>Explanation —</num>
+            <content>
+              <p>For the purposes of these regulations, ‘significant added value’ means the extent to which the evidence provided enhances the ability of the Commission or the Director General, as the case may be, to establish the existence of a cartel, which is alleged to have contravened the provisions of section 3 of the Act.</p>
+            </content>
+          </hcontainer>
+        </clause>
+        <clause eId="rule_4__cl_c">
+          <num>(c)</num>
+          <intro>
+            <p>The reduction in monetary penalty referred to in <ref href="#rule_4__cl_b">clause (b)</ref> shall be in the following order—</p>
+          </intro>
+          <subclause eId="rule_4__cl_c__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>the applicant and individual(s) mentioned in <ref href="#rule_3__subrule_2">sub-regulation (2) of regulation 3</ref> marked as second in the priority status may be granted reduction of monetary penalty up to or equal to fifty percent of the penalty imposed; and</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__cl_c__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>the applicant and individual(s) mentioned in <ref href="#rule_3__subrule_2">sub-regulation (2) of regulation 3</ref> marked as third or subsequent in the priority status may be granted reduction of penalty up to or equal to thirty percent of the penalty imposed.</p>
+            </content>
+          </subclause>
+        </clause>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>GRANT OF LESSER PENALTY PLUS</heading>
+        <subrule eId="rule_5__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In terms of sub-section (4) of section 46 of the Act and subject to the conditions laid down in regulations <ref href="#rule_3">3</ref> and <ref href="#rule_4">4</ref>, an applicant, who had earlier made a full, true and vital disclosure in respect of alleged contravention of provisions of section 3 of the Act under <ref href="#rule_6">regulation 6</ref> (first cartel), makes a full, true and vital disclosure in respect of existence of another cartel (second cartel) in which it is alleged to have violated section 3 of the Act, which enables the Commission to form a prima facie opinion regarding the existence of newly disclosed cartel under sub-section (1) of section 26 of the Act, may be granted an additional reduction in monetary penalty up to or equal to thirty per cent of the penalty imposed with regard to the first cartel besides obtaining benefit of reduction in penalty up to or equal to one hundred percent in respect of newly disclosed cartel in terms of sub-section (1) of section 46 of the Act.</p>
+          </intro>
+          <hcontainer eId="rule_5__subrule_1__hcontainer_1" name="illustration">
+            <heading>Illustration:</heading>
+            <content>
+              <p>In respect of Cartel A, X and Y are lesser penalty applicants having first and second marker status with reduction in penalty available of up to or equal to one hundred percent and fifty percent, respectively. Y, being aware of Cartel B, reports about it under <ref href="#rule_7">regulation 7</ref>. Subject to fulfilment of requisite conditions, for reporting Cartel B, Y shall be eligible for additional reduction in penalty of up to or equal to thirty percent in respect of Cartel A, besides obtaining first marker status in respect of Cartel B.</p>
+            </content>
+          </hcontainer>
+          <proviso eId="rule_5__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the individual(s) of such applicant who were part of its lesser penalty application in the first cartel may also be granted the benefit of lesser penalty plus as applicable to the applicant, if such individual(s) are also a part of both the newly disclosed cartel and the lesser penalty plus application filed in that regard.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_5__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>While determining the newly disclosed cartel in terms of sub-section (4) of section 46 of the Act, the Commission may have due regard to all relevant factors that distinguish the newly disclosed cartel from the existing cartel.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>The discretion of the Commission, in regard to reduction in monetary penalty under <ref href="#rule_5">regulation 5</ref>, shall be exercised having due regard to-</p>
+          </intro>
+          <clause eId="rule_5__subrule_3__cl_a">
+            <num>a)</num>
+            <content>
+              <p>likelihood of the newly disclosed cartel being detected by the Commission or the Director General without lesser penalty plus application, and</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_3__cl_b">
+            <num>b)</num>
+            <content>
+              <p>any other factor deemed relevant by the Commission.</p>
+            </content>
+          </clause>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>PROCEDURE FOR GRANT OF LESSER PENALTY</heading>
+        <subrule eId="rule_6__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>For the purpose of grant of lesser penalty, the applicant or its authorized representative may make an application containing all the material information as specified in the <ref href="#sched_1">Schedule I</ref> of these regulations, or may intimate in writing either in person or through e-mail or fax, to the designated authority, for furnishing the information and evidence relating to the existence of a cartel. The designated authority shall, thereafter, within ten working days, put up the matter before the Commission for its consideration.</p>
+          </intro>
+          <proviso eId="rule_6__subrule_1__proviso_1">
+            <content>
+              <p>Provided that an application under <ref href="#rule_6__subrule_1">sub regulation (1) of regulation 6</ref> for grant of lesser penalty can be made at any time during inquiry but not after the report of investigation directed under section 26 of the Act has been received by the Commission.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_6__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The date and time of receipt of the application by the Commission shall be the date and time as recorded by the designated authority or as recorded on the server or the facsimile transmission machine of the designated authority.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Commission shall thereupon mark the priority status of the applicant and the designated authority shall convey to the applicant through post or e-mail or fax that the ‘appropriate priority status has been marked’, and that it shall not entitle the applicant for grant of lesser penalty merely on that basis.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>If only an intimation is received under <ref href="#rule_6__subrule_1">sub-regulation (1)</ref> for furnishing the information and evidence relating to existence of a cartel, the Commission shall direct the applicant to submit a written application containing all the material information as specified in the <ref href="#sched_1">Schedule I</ref> of these regulations within a period not exceeding fifteen days.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>Where the application, along with the necessary documents, is not received within a period of fifteen days from the date of communication of direction under <ref href="#rule_6__subrule_4">sub-regulation (4)</ref> or during the further period as may be extended by the Commission, the priority status of the applicant and consequent benefit of grant of lesser penalty shall stand forfeited.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>Unless the evidence submitted by the first applicant has been evaluated, the next applicant shall not be evaluated by the Commission.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>Where the benefit of the priority status is not granted to the first applicant, the subsequent applicants shall move up in order of priority for grant of priority status by the Commission and the procedure prescribed above, as in the case of first applicant, shall apply mutatis mutandis.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_8">
+          <num>(8)</num>
+          <content>
+            <p>The decision of the Commission of granting or rejecting the application for lesser penalty shall be communicated to the applicant.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>PROCEDURE FOR GRANT OF LESSER PENALTY PLUS</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>For the purpose of grant of lesser penalty plus, the applicant or its authorized representative may make an application containing all the material information as specified in the <ref href="#sched_2">Schedule II</ref> to these regulations, or may intimate in writing either in person or through e-mail or fax, to the designated authority for furnishing the information and evidence relating to the existence of a newly disclosed cartel. The designated authority shall, thereafter, within ten working days, put up the matter before the Commission for its consideration.</p>
+          </intro>
+          <proviso eId="rule_7__subrule_1__proviso_1">
+            <content>
+              <p>Provided that an application under <ref href="#rule_7__subrule_1">sub regulation (1) of regulation 7</ref> for grant of lesser penalty plus can be made at any time before the receipt of investigation report of the Director General under section 26 of the Act in the first cartel by the Commission.</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_7__subrule_1__proviso_2">
+            <content>
+              <p>Provided further that in case of more than one applicant for lesser penalty plus in respect of a newly disclosed cartel, the Commission shall not examine the application of the next or subsequent applicant(s) for grant of the lesser penalty plus, unless the application of the first lesser penalty plus applicant has been rejected by the Commission.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The date and time of receipt of the application by the Commission shall be the date and time as recorded by the designated authority or as recorded on the server or the facsimile transmission machine of the designated authority.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Commission shall thereupon mark the priority status of the applicant, for lesser penalty plus in respect of the first cartel, and simultaneously for lesser penalty in respect of the newly disclosed cartel, and the designated authority shall convey to the applicant through post or e-mail or fax that the ‘appropriate priority status has been marked’, and that it shall not entitle the applicant for grant of lesser penalty plus and/or lesser penalty merely on that basis.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>If only an intimation is received under <ref href="#rule_7__subrule_1">sub-regulation (1)</ref> for furnishing the information and evidence relating to the existence of a newly disclosed cartel, the Commission shall direct the applicant to submit a written application containing all the material information as specified in the <ref href="#sched_2">Schedule II</ref> to these regulations within a period not exceeding fifteen days.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>Where the application, along with the necessary documents, is not received within a period of fifteen days from the date of communication of direction under <ref href="#rule_7__subrule_4">sub-regulation (4)</ref> or during the further period as may be extended by the Commission, the priority status of the applicant both for lesser penalty plus in respect of the first cartel and for lesser penalty in respect of the newly disclosed cartel along with their respective consequent benefits, shall stand forfeited.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>Where the benefit of the ‘lesser penalty plus’ is not granted to the first applicant by the Commission, the subsequent applicant(s), if any, shall be examined by the Commission in order of their priority status for grant of ‘lesser penalty plus’ status in respect of the first cartel and the procedure prescribed above, as in the case of first applicant, shall apply mutatis mutandis.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>The decision of the Commission of granting or rejecting the application for lesser penalty plus shall be communicated to the applicant.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>CONFIDENTIALITY</heading>
+        <subrule eId="rule_8__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Notwithstanding anything contained in the <ref href="/akn/in/act/regulation/cci/2009/2" bnl:deemed="/akn/in/act/regulation/cci/2024/8" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">Competition Commission of India (General) Regulations, 2009</ref>, the Commission or the Director General shall treat as confidential,—</p>
+          </intro>
+          <clause eId="rule_8__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the identity of the applicant; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_8__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the information, documents and evidence furnished by the applicant under <ref href="#rule_6">regulation 6</ref> and/or <ref href="#rule_7">regulation 7</ref>:</p>
+            </content>
+          </clause>
+          <proviso eId="rule_8__subrule_1__proviso_1">
+            <intro>
+              <p>Provided that the identity of the applicant or such information or documents or evidence may be disclosed if,—</p>
+            </intro>
+            <subclause eId="rule_8__subrule_1__proviso_1__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>the disclosure is required by law; or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_8__subrule_1__proviso_1__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>the applicant has agreed to such disclosure in writing; or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_8__subrule_1__proviso_1__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>there has been a public disclosure by the applicant</p>
+              </content>
+            </subclause>
+          </proviso>
+          <proviso eId="rule_8__subrule_1__proviso_2">
+            <content>
+              <p>Provided further that where the Director General deems it necessary to disclose the information, documents and evidence furnished under <ref href="#rule_6">regulation 6</ref> or <ref href="#rule_7">regulation 7</ref>, as the case may be, to any party for the purposes of investigation and the applicant has not agreed to such disclosure, the Director General may disclose such information, documents and evidence to such party for reasons to be recorded in writing and after taking prior approval of the Commission.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_8__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Except submissions made before the Commission under regulations <ref href="#rule_6">6</ref> and <ref href="#rule_7">7</ref> above within a period of fifteen days or during the further period as may be extended by the Commission, confidentiality of all further submissions made by the lesser penalty and/ or lesser penalty plus applicant before the Director General shall be governed in terms of provisions of <ref href="/akn/in/act/regulation/cci/2009/2/~rule_35" bnl:deemed="/akn/in/act/regulation/cci/2024/8/~rule_36" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">regulation 35</ref> of <ref href="/akn/in/act/regulation/cci/2009/2" bnl:deemed="/akn/in/act/regulation/cci/2024/8" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">Competition Commission of India (General) Regulations, 2009</ref>.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>INSPECTION AND CERTIFIED COPIES OF DOCUMENTS</heading>
+        <subrule eId="rule_9__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Notwithstanding the confidentiality under <ref href="#rule_8">regulation 8</ref>, the provisions of sub- regulations (1), (3) and (4) of <ref href="/akn/in/act/regulation/cci/2009/2/~rule_37" bnl:deemed="/akn/in/act/regulation/cci/2024/8/~rule_38" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">regulation 37</ref> and the provisions of <ref href="/akn/in/act/regulation/cci/2009/2/~rule_50" bnl:deemed="/akn/in/act/regulation/cci/2024/8/~rule_51" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">regulation 50</ref> of the <ref href="/akn/in/act/regulation/cci/2009/2" bnl:deemed="/akn/in/act/regulation/cci/2024/8" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">Competition Commission of India (General) Regulations, 2009</ref>, to the extent it relates to inspection and grant of certified copies, shall become applicable to the non-confidential version of the information, documents and evidence furnished by the applicant under <ref href="#rule_6">regulation 6</ref>, after the Commission forwards a copy of the report containing the findings of the Director General to the party concerned.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_9__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Notwithstanding the confidentiality under <ref href="#rule_8">regulation 8</ref>, the provisions of sub- regulations (1), (3) and (4) of <ref href="/akn/in/act/regulation/cci/2009/2/~rule_37" bnl:deemed="/akn/in/act/regulation/cci/2024/8/~rule_38" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">regulation 37</ref> and the provisions of <ref href="/akn/in/act/regulation/cci/2009/2/~rule_50" bnl:deemed="/akn/in/act/regulation/cci/2024/8/~rule_51" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">regulation 50</ref> of the <ref href="/akn/in/act/regulation/cci/2009/2" bnl:deemed="/akn/in/act/regulation/cci/2024/8" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">Competition Commission of India (General) Regulations, 2009</ref>, to the extent it relates to inspection and grant of certified copies, shall become applicable to the non-confidential version of the information, documents and evidence furnished by the applicant under <ref href="#rule_7">regulation 7</ref> in the second cartel, after the Commission forwards a copy of the report containing the findings of the Director General to the party concerned in the second cartel.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_9__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Any party conducting inspection or obtaining certified copies under this regulation shall not disclose such information, documents and evidence so obtained other than for the proceedings under the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>WITHDRAWAL</heading>
+        <subrule eId="rule_10__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The applicant may withdraw the application under <ref href="#rule_6">regulation 6</ref> and/or <ref href="#rule_7">regulation 7</ref>, as the case may be, any time prior to the receipt of the report of investigation, under section 26 of the Act in the concerned matter, by the Commission.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Where the applicant withdraws application under <ref href="#rule_6">regulation 6</ref> and/or <ref href="#rule_7">regulation 7</ref>, as the case may be, the Director General or the Commission shall be at liberty to use for the purposes of the Act any information or evidence or document submitted by the applicant except its admission.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_11" period="#tg_1">
+        <num>11.</num>
+        <heading>REMOVAL OF DIFFICULTY</heading>
+        <content>
+          <p>In the matter of interpretation or implementation of the provisions of these regulations, if any doubt or difficulty arises, the same shall be placed before the Commission and the decision of the Commission thereon, shall be binding.</p>
+        </content>
+      </rule>
+      <rule eId="rule_12" period="#tg_1">
+        <num>12.</num>
+        <heading>REPEAL AND SAVINGS</heading>
+        <subrule eId="rule_12__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The <ref href="/akn/in/act/regulation/cci/2009/4">Competition Commission of India (Lesser Penalty) Regulations, 2009</ref>, stand repealed from the date on which these regulations come into force.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>Notwithstanding such repeal –</p>
+          </intro>
+          <clause eId="rule_12__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>anything done or any action taken or purported to have been done or taken, or any proceedings or decision, inquiry or investigation commenced under the repealed regulations, prior to such repeal, shall be deemed to have been done or taken under the corresponding provisions of these regulations;</p>
+            </content>
+          </clause>
+          <clause eId="rule_12__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the operation of the repealed regulations or anything duly done or suffered thereunder, any right, privilege, obligation or liability acquired, accrued or incurred thereunder, or any investigation, legal proceeding or remedy ensued thereunder, shall remain unaffected as if the repealed regulations have never been repealed;</p>
+            </content>
+          </clause>
+          <clause eId="rule_12__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>after the repeal of the <ref href="/akn/in/act/regulation/cci/2009/4">Competition Commission of India (Lesser Penalty) Regulations, 2009</ref>, any reference thereto including in any regulations, direction or decision issued by the Commission shall be deemed to be a reference to the corresponding provisions of these regulations.</p>
+            </content>
+          </clause>
+        </subrule>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/2/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/2" />
+                <FRBRalias value="The Competition Commission of India (Lesser Penalty) Regulations, 2024: SCHEDULE I" name="title" />
+                <FRBRdate date="2024-02-20" name="publication" />
+                <FRBRauthor href="#cci" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="2" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/2/eng@2024-02-20/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/2/eng@2024-02-20" />
+                <FRBRdate date="2024-02-20" name="version" />
+                <FRBRauthor href="#cci" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/2/eng@2024-02-20/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/2/eng@2024-02-20.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE I</p>
+            <p class="heading">CONTENTS OF THE APPLICATION</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>[See sub-regulations <ref href="#rule_6__subrule_1">(1)</ref> and <ref href="#rule_6__subrule_4">(4)</ref> of regulation 6]</p>
+                <p>The application for lesser penalty shall, inter alia, include the following, namely: -</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>name, email, contact number and address of the applicant or its authorized representative as well as of all other enterprises in the cartel;</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>in case the applicant is based outside India, the address of the applicant in India for communication including the telephone numbers and the e- mail address, etc.;</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>a detailed description of the alleged cartel arrangement, including its aims and objectives and the details of activities and functions carried out for securing such aims and objectives;</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>the role of the applicant in the cartel and admission in terms of <ref href="#rule_2__subrule_1__cl_b" bnl:basis="inferred">sub-regulation (1)(b)</ref> to <ref href="#rule_2">regulation 2</ref>;</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>the goods or services involved;</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>the geographic market covered;</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_g">
+              <num>(g)</num>
+              <content>
+                <p>the commencement and duration of the cartel;</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_h">
+              <num>(h)</num>
+              <content>
+                <p>the estimated volume of business affected in India by the alleged cartel;</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_i">
+              <num>(i)</num>
+              <content>
+                <p>the names, positions, office locations and, wherever necessary, home addresses of all individuals who, in the knowledge of the applicant, are or have been associated with the alleged cartel, including those individuals which have been involved on behalf of the applicant;</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_j">
+              <num>(j)</num>
+              <content>
+                <p>the details of other Competition Authorities, forums or courts, if any, which have been approached or are intended to be approached in relation to the alleged cartel;</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_k">
+              <num>(k)</num>
+              <content>
+                <p>details of any previous contravention of the provisions of the Act by the applicant or any proceeding pending against the applicant before the Commission for alleged violation of provisions of the Act;</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_l">
+              <num>(l)</num>
+              <content>
+                <p>a descriptive list of evidence regarding the nature and content of evidence provided in support of the application for lesser penalty; and</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_m">
+              <num>(m)</num>
+              <content>
+                <p>any other material information as may be directed by the Commission.</p>
+              </content>
+            </clause>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/2/!schedule_2" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/2" />
+                <FRBRalias value="The Competition Commission of India (Lesser Penalty) Regulations, 2024: SCHEDULE II" name="title" />
+                <FRBRdate date="2024-02-20" name="publication" />
+                <FRBRauthor href="#cci" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="2" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/2/eng@2024-02-20/!schedule_2" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/2/eng@2024-02-20" />
+                <FRBRdate date="2024-02-20" name="version" />
+                <FRBRauthor href="#cci" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/2/eng@2024-02-20/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/2/eng@2024-02-20.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE II</p>
+            <p class="heading">CONTENTS OF THE APPLICATION</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>[See sub-regulations <ref href="#rule_7__subrule_1">(1)</ref> and <ref href="#rule_7__subrule_4">(4)</ref> of regulation 7]</p>
+                <p>The application for lesser penalty plus shall, inter alia, include the following, namely:-</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>name, email, contact number and address of the applicant or its authorized representative;</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>details of the ongoing matter or case(s) in which the applicant has already obtained any priority status;</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>disclosures pertaining to newly disclosed cartel as per the details sought in <ref href="#sched_1">Schedule I</ref> (two original copies);</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>whether there exists any similarity between the conduct or product or service or parties or matter referred to in (B) and (C) above, along with details thereof;</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>justification as to how the newly disclosed cartel is new or separate cartel arrangement from the first cartel in view of disclosure made in point (B) and (C) above; and</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>any other material information.</p>
+              </content>
+            </clause>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

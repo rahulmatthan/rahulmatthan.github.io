@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="regulation" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/cci/2024/5/!main" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2024/5" />
+          <FRBRalias value="The Competition Commission of India (Determination of Turnover or Income) Regulations, 2024" name="title" />
+          <FRBRalias value="B-14011/2/2024-ATD-II" name="notificationNumber" />
+          <FRBRdate date="2024-03-06" name="publication" />
+          <FRBRauthor href="#cci" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="5" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/cci/2024/5/eng@2024-03-06/!main" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2024/5/eng@2024-03-06" />
+          <FRBRdate date="2024-03-06" name="version" />
+          <FRBRauthor href="#cci" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/cci/2024/5/eng@2024-03-06/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2024/5/eng@2024-03-06.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2024-03-06" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="137" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2024-03-06" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20240306_1" date="2024-03-06" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_64" />
+            <source href="/akn/in/act/2003/12/~sec_27" />
+            <source href="/akn/in/act/2003/12/~sec_48" />
+            <destination href="/akn/in/act/regulation/cci/2024/5" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20240306_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/cci/2024/5/eng@2024-03-06" showAs="The Competition Commission of India (Determination of Turnover or Income) Regulations, 2024" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="cci" href="/ontology/organization/in/cci" showAs="Competition Commission of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docProponent">THE COMPETITION COMMISSION OF INDIA</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2024-03-06">New Delhi, the 6th March, 2024</docDate>
+      </p>
+      <p class="docTitle">The Competition Commission of India (Determination of Turnover or Income) Regulations, 2024</p>
+      <p>
+        <docNumber>(No. 05 of 2024)</docNumber>
+      </p>
+    </preface>
+    <preamble>
+      <p>No. B-14011/2/2024-ATD-II ––In exercise of the powers conferred by sub-section (1) and clause (fb) and (gd) of sub-section (2) of section 64 read with Explanation to clause (b) of section 27 and clause (c) of Explanation to section 48 of the Competition Act, 2002 (12 of 2003), the Competition Commission of India hereby makes the following regulations, namely: -</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short Title and Commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These regulations may be called the Competition Commission of India (Determination of Turnover or Income) Regulations, 2024.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these regulations, unless the context otherwise requires-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Commission” means the Competition Commission of India established under sub-section (1) of section 7 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Chartered Accountant” means a chartered accountant as defined in Explanation (a) to section 35 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Turnover” means turnover as defined under section 2(y) of the Act and as explained in Explanation 2 under section 27(b) of the Act.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used but not defined in these regulations shall have the same meanings respectively as assigned to them in the Act or the rules or regulations framed thereunder or in the Companies Act, 2013 (18 of 2013).</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Determination of turnover or income for enterprise for the purposes of Section 27 of the Act</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Turnover or income, as the case may be, includes value of sales (or revenue or receipts, by whatever name called), and other operating revenue, as per the audited financial statements maintained by such enterprise.</p>
+            <p>Explanation: For the purpose of this regulation, other income, indirect taxes, trade discounts and intra-group sales, if any, shall not be taken into account.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>In case an enterprise is required to prepare a consolidated financial statement under <ref href="/akn/in/act/2013/18/~sec_129">Section 129 of the Companies Act, 2013</ref> or under any law, turnover or income shall be based on such audited consolidated financial statements.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>In case audited financial statements are not available, turnover or income, shall be the amount certified by the statutory auditor of the enterprise, or a Chartered Accountant, and supported by an affidavit by any person duly authorised by the enterprise in this regard.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Turnover or income, if not maintained in Indian Rupees, shall be converted into Indian Rupees based on, the average of the foreign currency reference rates as published by the Reserve Bank of India, for each of the relevant financial year as certified by a Chartered Accountant and supported by an affidavit by any person duly authorised by the enterprise in this regard.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Determination of income for individual for the purposes of Sections 27 and 48 of the Act</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Income in case of an individual shall be the gross total income as per the Income Tax Returns (ITRs) as prescribed under the Income Tax Act, 1961 and the rules framed thereunder. Such gross total income shall exclude: (a) income from house property, and (b) income from capital gains.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>In case Income Tax Returns are not available or tax returns are filed in multiple jurisdictions or not filed in any jurisdiction, income shall be the total income as certified by a Chartered Accountant and supported by an affidavit by such individual.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>In case of an individual who is not required to file an Income Tax Returns, income shall be the total income as certified by a Chartered Accountant and supported by an affidavit by such individual.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Removal of Difficulties</heading>
+        <content>
+          <p>In a situation not provided for in these regulations, or in the matter of their interpretation, the decision of the Commission thereon shall be binding.</p>
+        </content>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

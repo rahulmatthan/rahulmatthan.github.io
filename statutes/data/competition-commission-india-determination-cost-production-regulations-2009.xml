@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="regulation" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/cci/2009/6/!main" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2009/6" />
+          <FRBRalias value="The Competition Commission of India (Determination of Cost of Production) Regulations, 2009" name="title" />
+          <FRBRalias value="L-3(5)/Reg-Cost/2009-10/CCI" name="notificationNumber" />
+          <FRBRdate date="2009-08-20" name="publication" />
+          <FRBRauthor href="#cci" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="6" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/cci/2009/6/eng@2025-05-06/!main" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2009/6/eng@2025-05-06" />
+          <FRBRdate date="2025-05-06" name="version" />
+          <FRBRauthor href="#cci" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/cci/2009/6/eng@2025-05-06/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2009/6/eng@2025-05-06.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2009-08-20" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="146" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2009-08-20" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20090820_1" date="2009-08-20" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_omission_20250506_2" date="2025-05-06" source="#reg_cci_2025_2" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="repeal" eId="mod_1" bnl:basis="stated">
+            <source href="#reg_cci_2025_2" />
+            <destination href="#rule_1" />
+            <destination href="#rule_2" />
+            <destination href="#rule_3" />
+            <destination href="#rule_4" />
+            <destination href="#rule_5" />
+            <destination href="#rule_6" />
+            <force period="#tg_2" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_64__subsec_2__cl_a" />
+            <destination href="/akn/in/act/regulation/cci/2009/6" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20090820_1" end="#e_omission_20250506_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_omission_20250506_2" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/cci/2009/6/eng@2009-08-20" showAs="The Competition Commission of India (Determination of Cost of Production) Regulations, 2009" />
+        <passiveRef eId="reg_cci_2025_2" href="/akn/in/act/regulation/cci/2025/2" showAs="The Competition Commission of India (Determination of Cost of Production) Regulations, 2025 (No. 2 of 2025), regulation 7(1): the 2009 regulations “stand repealed from the date on which these regulations come into force”; in force on publication, Gazette of 6 May 2025" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="cci" href="/ontology/organization/in/cci" showAs="Competition Commission of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2009-08-20">New Delhi, the 20th August, 2009</docDate>
+      </p>
+      <p>
+        <shortTitle>The Competition Commission of India (Determination of Cost of Production) Regulations, 2009 (No. 6 of 2009)</shortTitle>
+      </p>
+    </preface>
+    <preamble>
+      <p>No. L-3(5)/Reg-Cost/2009-10/CCI.—In exercise of powers conferred by clause (a) of sub-section (2) of Section 64 of the Competition Act, 2002 (12 of 2003), the Competition Commission of India hereby makes the following Regulations, namely :—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These regulations may be called the Competition Commission of India (Determination of Cost of Production) Regulations, 2009.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these regulations, unless the context otherwise requires -</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“average variable cost” means total variable cost divided by total output during the referred period ;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <intro>
+              <p>“Cost” as used in <ref href="#rule_3">Regulation 3</ref> and its derivation may have reference to :</p>
+            </intro>
+            <subclause eId="rule_2__subrule_1__cl_c__subcl_i">
+              <num>i.</num>
+              <content>
+                <p>“total cost” means the actual cost of production including items, such as cost of material consumed, direct wages and salaries, direct expenses, work overheads, quality control cost, research and development cost, packaging cost, finance and administrative overheads attributable to the product during the referred period ;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_c__subcl_ii">
+              <num>ii.</num>
+              <content>
+                <p>“total variable cost” means the total cost referred to in <ref href="#rule_2__subrule_1__cl_c__subcl_i">clause (i)</ref> minus the fixed cost and share of fixed overheads, if any, during the referred period;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_c__subcl_iii">
+              <num>iii.</num>
+              <content>
+                <p>“total avoidable cost” means the cost that could have been avoided if the enterprise had not produced the quantity of extra output during the referred period;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_c__subcl_iv">
+              <num>iv.</num>
+              <content>
+                <p>“average avoidable cost” is the total avoidable cost divided by the total output considered for estimating ‘total avoidable cost’;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_c__subcl_v">
+              <num>v.</num>
+              <content>
+                <p>long run average incremental cost” is the increment to long run average cost on account of an additional unit of product, where long run cost includes both capital and operating costs;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_c__subcl_vi">
+              <num>vi.</num>
+              <content>
+                <p>“market value” means the consideration which the customer pays or agrees to pay for a product which is sold or provided or can be sold or provided, as the case may be;</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Commission” means the Competition Commission of India established under sub-section (1) of section 7 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“product” means the goods or services, as the case may be, as defined in the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>‘marginal cost’ is the change in total cost that arises when the quantity produced changes by one unit.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used but not defined in these regulations shall have the same meaning respectively assigned to them in the Act or the Companies Act, 1956 (1 of 1956), as the case may be.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Determination of cost</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>“Cost” in the Explanation to section 4 of the Act shall, generally, be taken as average variable cost, as a proxy for marginal cost:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_1__proviso_1">
+            <content>
+              <p>Provided that in specific cases, for reasons to be recorded in writing, the Commission may, depending on the nature of the industry, market and technology used, consider any other relevant cost concept such as avoidable cost, long run average incremental cost, market value.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>In arriving at the figures of costs, the Commission /Director General may take the help of suitable experts.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Engagement of experts</heading>
+        <content>
+          <p>Where an enterprise disputes the cost determined by the Commission under <ref href="#rule_3">regulation 3</ref>, it may, for reasons to be submitted in writing, request the Commission to appoint expert (s) for determining the cost. On consideration of the request made by an enterprise, the Commission may, if it so decides, appoint expert(s) of its choice, at the cost of the enterprise making the request, to enable it to determine the cost.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Request for confidentiality</heading>
+        <content>
+          <p>Any request for confidentiality of the documents submitted to the Commission or the Director General, as the case may be, shall be duly considered in accordance with the procedure laid down in the <ref href="/akn/in/act/regulation/cci/2009/2" bnl:deemed="/akn/in/act/regulation/cci/2024/8" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">Competition Commission of India (General) Regulations, 2009</ref>.</p>
+        </content>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Removal of difficulty</heading>
+        <content>
+          <p>In a situation not provided for in the Act, rules or these regulations or in the matter of their interpretation, the procedure for determining the cost shall be determined by the Commission.</p>
+        </content>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

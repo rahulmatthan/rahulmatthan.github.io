@@ -1,0 +1,685 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2021/432E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2021/432E" />
+          <FRBRalias value="The Companies (Accounting Standards) Rules, 2021" name="title" />
+          <FRBRdate date="2021-06-23" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="432E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2021/432E/eng@2026-03-10/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2021/432E/eng@2026-03-10" />
+          <FRBRdate date="2026-03-10" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2021/432E/eng@2026-03-10/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2021/432E/eng@2026-03-10.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2021-06-23" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="344" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2021-06-23" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20210623_1" date="2021-06-23" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20260310_2" date="2026-03-10" source="#gsr_2026_169E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="insertion" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2026_169E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_AS22" />
+            <force period="#tg_2" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2026_169E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_AS22" />
+            <force period="#tg_2" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2026_169E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_AS22" />
+            <force period="#tg_2" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_133" />
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <destination href="/akn/in/act/gsr/2021/432E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20210623_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_amendment_20260310_2" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2021/432E/eng@2021-06-23" showAs="The Companies (Accounting Standards) Rules, 2021" />
+        <passiveRef eId="gsr_2026_169E" href="/akn/in/act/gsr/2026/169E" showAs="The Companies (Accounting Standards) Amendment Rules, 2026 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 163) is dated 10 March 2026 (the copy was digitally signed and uploaded on 12 March 2026))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+      <notes source="#lex-kernel">
+        <note eId="note_gap_AS1" marker="AS1">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 330 to 333.</p>
+        </note>
+        <note eId="note_gap_AS2" marker="AS2">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 333 to 336.</p>
+        </note>
+        <note eId="note_gap_AS3" marker="AS3">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 336 to 347.</p>
+        </note>
+        <note eId="note_fn_AS4_*" marker="*">
+          <p>All paragraphs of this Standard that deal with contingencies are applicable only to the extent not covered by other Accounting Standards prescribed by the Central Government. For example, the impairment of financial assets such as impairment of receivables (commonly known as provision for bad and doubtful debts) is governed by this Standard.</p>
+        </note>
+        <note eId="note_gap_AS4" marker="AS4">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 348 to 351.</p>
+        </note>
+        <note eId="note_gap_AS5" marker="AS5">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 351 to 354.</p>
+        </note>
+        <note eId="note_fn_AS7_*" marker="*">
+          <p>In respect of contracts entered into prior to the effective date of the notification prescribing Accounting Standard (AS) 7 as part of Companies (Accounting Standards) Rules, 2006, the applicability of this Standard would be determined on the basis of the Accounting Standard (AS) 7, revised by the ICAI in 2002.</p>
+        </note>
+        <note eId="note_gap_AS7" marker="AS7">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 354 to 362.</p>
+        </note>
+        <note eId="note_fn_AS9_3" marker="3">
+          <p>It is reiterated that this Accounting Standard (as is the case of other accounting standards) assumes that the three fundamental accounting assumptions i.e., going concern, consistency and accrual have been followed in the preparation and presentation of financial statements.</p>
+        </note>
+        <note eId="note_gap_AS9" marker="AS9">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 362 to 367.</p>
+        </note>
+        <note eId="note_gap_AS10" marker="AS10">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 367 to 378.</p>
+        </note>
+        <note eId="note_fn_AS11_*" marker="*">
+          <p>In respect of accounting for transactions in foreign currencies entered into by the reporting enterprise itself or through its branches before the effective date of the notification prescribing Accounting Standard (AS) 11 as part of Companies (Accounting Standards) Rules, 2006, the applicability of this Standard would be determined on the basis of the Accounting Standard (AS) 11 revised by the ICAI in 2003.</p>
+        </note>
+        <note eId="note_gap_AS11" marker="AS11">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 378 to 385.</p>
+        </note>
+        <note eId="note_gap_AS12" marker="AS12">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 385 to 389.</p>
+        </note>
+        <note eId="note_gap_AS13" marker="AS13">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 389 to 393.</p>
+        </note>
+        <note eId="note_gap_AS14" marker="AS14">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 393 to 399.</p>
+        </note>
+        <note eId="note_gap_AS15" marker="AS15">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 399 to 430.</p>
+        </note>
+        <note eId="note_gap_AS16" marker="AS16">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 430 to 433.</p>
+        </note>
+        <note eId="note_gap_AS17" marker="AS17">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 433 to 449.</p>
+        </note>
+        <note eId="note_gap_AS18" marker="AS18">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 449 to 455.</p>
+        </note>
+        <note eId="note_fn_AS19_19" marker="19">
+          <p>In respect of assets leased prior to the effective date of the notification prescribing Accounting Standard (AS) 19 as part of Companies (Accounting Standards) Rules, 2006, the applicability of this Standard would be determined on the basis of the Accounting Standard (AS) 19, issued by the ICAI in 2001.</p>
+        </note>
+        <note eId="note_gap_AS19" marker="AS19">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 455 to 464.</p>
+        </note>
+        <note eId="note_gap_AS20" marker="AS20">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 464 to 475.</p>
+        </note>
+        <note eId="note_fn_AS21_22" marker="22">
+          <p>It is clarified that AS 21 is mandatory if an enterprise presents consolidated financial statements. In other words, the accounting standard does not mandate an enterprise to present consolidated financial statements but, if the enterprise presents consolidated financial statements for complying with the requirements of any statute or otherwise, it should prepare and present consolidated financial statements in accordance with AS 21.</p>
+        </note>
+        <note eId="note_gap_AS21" marker="AS21">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 476 to 481.</p>
+        </note>
+        <note eId="note_gap_AS22" marker="AS22">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 481 to 491. From 10 March 2026, G.S.R. 169(E) (No. 163, 10 March 2026, pages 3 and 4) inserts in this Standard paragraph 2A after paragraph 2, paragraphs 32A to 32D, with their heading and examples, after paragraph 32, and paragraph 35, “Effective date”, after paragraph 34. Under the proviso printed with them, “a Small and Medium-sized Company may not apply the disclosure requirements laid down in paragraphs 32C and 32D”. Under paragraph 35(b), paragraphs 32B to 32D apply “for annual reporting periods beginning on or after 1 April 2025”, and the information they require need not be disclosed for any interim period ending on or before 31 March 2026. The insertion is recorded, not applied.</p>
+        </note>
+        <note eId="note_fn_AS23_28" marker="28">
+          <p>It is clarified that AS 23 is mandatory if an enterprise presents consolidated financial statements. In other words, if an enterprise presents consolidated financial statements, it should account for investments in associates in the consolidated financial statements in accordance with AS 23.</p>
+        </note>
+        <note eId="note_gap_AS23" marker="AS23">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 491 to 495.</p>
+        </note>
+        <note eId="note_gap_AS24" marker="AS24">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 495 to 503.</p>
+        </note>
+        <note eId="note_gap_AS25" marker="AS25">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 503 to 518.</p>
+        </note>
+        <note eId="note_gap_AS26" marker="AS26">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 519 to 537.</p>
+        </note>
+        <note eId="note_gap_AS27" marker="AS27">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 537 to 543.</p>
+        </note>
+        <note eId="note_gap_AS28" marker="AS28">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 543 to 573.</p>
+        </note>
+        <note eId="note_gap_AS29" marker="AS29">
+          <p>lex-kernel note: the text of this Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, No. 344, 23 June 2021, Part II, Section 3, Sub-section (i), G.S.R. 432(E), pages 573 to 585.</p>
+        </note>
+      </notes>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2021-06-23">New Delhi, the 23rd June, 2021</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 432(E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_133">section 133</ref> read with <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref> (18 of 2013) and in supersession of the Companies (Accounting Standards) Rules, 2006, published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), vide number G.S.R. 739 (E), dated the 07th December, 2006 [and amended from time to time vide numbers G.S.R. No. 212(E), dated the 27th March, 2008, G.S.R. 225(E), dated the 31st March, 2009, G.S.R. 378(E), dated the 11th May, 2011, G.S.R. 913(E), dated the 29th December, 2011, G.S.R. 914(E), dated the 29th December, 2011, G.S.R. 364(E), dated the 30th March, 2016 and G.S.R. 569(E) dated the 18th June, 2018], except as respects things done or omitted to be done before such supersession, the Central Government, after consultation with the National Financial Reporting Authority constituted under <ref href="/akn/in/act/2013/18/~sec_132">section 132 of the said Act</ref>, hereby makes the following rules, namely:—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Accounting Standards) Rules, 2021.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Accounting Standards” means the standards of accounting or any addendum thereto as specified in <ref href="#rule_3">rule 3</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Annexure” in relation to these rules means the Annexure containing the Accounting Standards (AS) appended to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Enterprise” means a ‘company’ as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_20">clause (20) of section 2 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <intro>
+              <p>“Small and Medium Sized Company” (SMC) means, a company-</p>
+            </intro>
+            <subclause eId="rule_2__subrule_1__cl_e__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>whose equity or debt securities are not listed or are not in the process of listing on any stock exchange, whether in India or outside India;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_e__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>which is not a bank, financial institution or an insurance company;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_e__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>whose turnover (excluding other income) does not exceed two hundred and fifty crore rupees in the immediately preceding accounting year;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_e__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>which does not have borrowings (including public deposits) in excess of fifty crore rupees at any time during the immediately preceding accounting year; and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_e__subcl_v">
+              <num>(v)</num>
+              <content>
+                <p>which is not a holding or subsidiary company of a company which is not a small and medium-sized company.</p>
+              </content>
+            </subclause>
+            <hcontainer eId="rule_2__subrule_1__cl_e__hcontainer_1" name="explanation">
+              <num>Explanation.-</num>
+              <content>
+                <p>For the purposes of this clause, a company shall qualify as a Small and Medium Sized Company, if the conditions mentioned therein are satisfied as at the end of the relevant accounting period.</p>
+              </content>
+            </hcontainer>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used and not defined in these rules but defined in the Act shall have the meanings respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Accounting Standards</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Central Government hereby specifies Accounting Standards 1 to 5, 7 and 9 to 29 as recommended by the Institute of Chartered Accountants of India, which are specified in the Annexure to these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Accounting Standards shall come into effect in respect of accounting periods commencing on or after the 1st day of April, 2021.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Obligation to comply with Accounting Standards</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Every company, other than companies on which Indian Accounting Standards as notified under <ref href="/akn/in/act/gsr/2015/111E">Companies (Indian Accounting Standards) Rules, 2015</ref> are applicable, and its auditor(s) shall comply with the Accounting Standards in the manner specified in the Annexure.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Accounting Standards shall be applied in the preparation of Financial Statements.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Qualification for exemption or relaxation in respect of SMC</heading>
+        <content>
+          <p>An existing company, which was proviously not a Small and Medium Sized Company (SMC) an subsequently becomes a SMC, shall not be qualified for exemption or relaxation in respect of Accounting Standards available to a SMC until the company remains a SMC for two consecutive accounting periods.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2021/432E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2021/432E" />
+                <FRBRalias value="The Companies (Accounting Standards) Rules, 2021: ANNEXURE" name="title" />
+                <FRBRdate date="2021-06-23" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="432E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2021/432E/eng@2026-03-10/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2021/432E/eng@2026-03-10" />
+                <FRBRdate date="2026-03-10" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2021/432E/eng@2026-03-10/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2021/432E/eng@2026-03-10.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">ANNEXURE</p>
+            <p class="reference">(See rule 3)</p>
+            <p class="heading">ACCOUNTING STANDARDS</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1__hcontainer_A" name="part">
+              <num>A.</num>
+              <heading>General Instructions</heading>
+              <paragraph eId="sched_1__hcontainer_A__para_1">
+                <num>1.</num>
+                <intro>
+                  <p>SMCs shall follow the following instructions while complying with Accounting Standards under these rules:-</p>
+                </intro>
+                <subparagraph eId="sched_1__hcontainer_A__para_1__subpara_1.1">
+                  <num>1.1</num>
+                  <content>
+                    <p>the SMC which does not disclose certain information pursuant to the exemptions or relaxations given to it shall disclose (by way of a note to its financial statements) the fact that it is an SMC and has complied with the Accounting Standards insofar as they are applicable to an SMC on the following lines:</p>
+                    <p>“The Company is a Small and Medium Sized Company (SMC) as defined in the Companies (Accounting Standards) Rules, 2021 notified under the Companies Act, 2013. Accordingly, the Company has complied with the Accounting Standards as applicable to a Small and Medium Sized Company.”</p>
+                  </content>
+                </subparagraph>
+                <subparagraph eId="sched_1__hcontainer_A__para_1__subpara_1.2">
+                  <num>1.2</num>
+                  <content>
+                    <p>Where a company, being a SMC, has qualified for any exemption or relaxation previously but no longer qualifies for the relevant exemption or relaxation in the current accounting period, the relevant standards or requirements become applicable from the current period and the figures for the corresponding period of the previous accounting period need not be revised merely by reason of its having ceased to be an SMC. The fact that the company was an SMC in the previous period and it had availed of the exemptions or relaxations available to SMCs shall be disclosed in the notes to the financial statements.</p>
+                  </content>
+                </subparagraph>
+                <subparagraph eId="sched_1__hcontainer_A__para_1__subpara_1.3">
+                  <num>1.3</num>
+                  <content>
+                    <p>If an SMC opts not to avail of the exemptions or relaxations available to an SMC in respect of any but not all of the Accounting Standards, it shall disclose the standard(s) in respect of which it has availed the exemption or relaxation.</p>
+                  </content>
+                </subparagraph>
+                <subparagraph eId="sched_1__hcontainer_A__para_1__subpara_1.4">
+                  <num>1.4</num>
+                  <content>
+                    <p>If an SMC desires to disclose the information not required to be disclosed pursuant to the exemptions or relaxations available to the SMCs, it shall disclose that information in compliance with the relevant accounting standard.</p>
+                  </content>
+                </subparagraph>
+                <subparagraph eId="sched_1__hcontainer_A__para_1__subpara_1.5">
+                  <num>1.5</num>
+                  <content>
+                    <p>The SMC may opt for availing certain exemptions or relaxations from compliance with the requirements prescribed in an Accounting Standard: Provided that such a partial exemption or relaxation and disclosure shall not be permitted to mislead any person or public.</p>
+                  </content>
+                </subparagraph>
+              </paragraph>
+              <paragraph eId="sched_1__hcontainer_A__para_2">
+                <num>2.</num>
+                <content>
+                  <p>Accounting Standards, which are prescribed, are intended to be in conformity with the provisions of applicable laws. However, if due to subsequent amendments in the law, a particular accounting standard is found to be not in conformity with such law, the provisions of the said law will prevail and the financial statements shall be prepared in conformity with such law.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_1__hcontainer_A__para_3">
+                <num>3.</num>
+                <content>
+                  <p>Accounting Standards are intended to apply only to items which are material.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_1__hcontainer_A__para_4">
+                <num>4.</num>
+                <content>
+                  <p>The accounting standards include paragraphs set in bold italic type and plain type, which have equal authority. Paragraphs in bold italic type indicate the main principles. An individual accounting standard shall be read in the context of the objective, if stated, in that accounting standard and in accordance with these General Instructions.</p>
+                </content>
+              </paragraph>
+            </hcontainer>
+            <hcontainer eId="sched_1__hcontainer_B" name="part">
+              <num>B.</num>
+              <heading>Accounting Standards</heading>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS1" name="accountingStandard">
+                <num>Accounting Standard (AS) 1</num>
+                <heading>Disclosure of Accounting Policies</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS1" marker="AS1" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS2" name="accountingStandard">
+                <num>Accounting Standard (AS) 2</num>
+                <heading>Valuation of Inventories</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS2" marker="AS2" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS3" name="accountingStandard">
+                <num>Accounting Standard (AS) 3</num>
+                <heading>Cash Flow Statements</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS3" marker="AS3" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS4" name="accountingStandard">
+                <num>Accounting Standard (AS) 4</num>
+                <heading>Contingencies and Events Occurring After the Balance Sheet Date<noteRef href="#note_fn_AS4_*" marker="*" placement="bottom" />
+                </heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS4" marker="AS4" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS5" name="accountingStandard">
+                <num>Accounting Standard (AS) 5</num>
+                <heading>Net Profit or Loss for the Period, Prior Period Items and Changes in Accounting Policies</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS5" marker="AS5" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS7" name="accountingStandard">
+                <num>Accounting Standard (AS) 7</num>
+                <heading>Construction Contracts<noteRef href="#note_fn_AS7_*" marker="*" placement="bottom" />
+                </heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS7" marker="AS7" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS9" name="accountingStandard">
+                <num>Accounting Standard (AS) 9</num>
+                <heading>Revenue Recognition<noteRef href="#note_fn_AS9_3" marker="3" placement="bottom" />
+                </heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS9" marker="AS9" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS10" name="accountingStandard">
+                <num>Accounting Standard (AS) 10</num>
+                <heading>Property, Plant and Equipment</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS10" marker="AS10" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS11" name="accountingStandard">
+                <num>Accounting Standard (AS) 11</num>
+                <heading>The Effects of Changes in Foreign Exchange Rates<noteRef href="#note_fn_AS11_*" marker="*" placement="bottom" />
+                </heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS11" marker="AS11" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS12" name="accountingStandard">
+                <num>Accounting Standard (AS) 12</num>
+                <heading>Accounting for Government Grants</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS12" marker="AS12" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS13" name="accountingStandard">
+                <num>Accounting Standard (AS) 13</num>
+                <heading>Accounting for Investments</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS13" marker="AS13" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS14" name="accountingStandard">
+                <num>Accounting Standard (AS) 14</num>
+                <heading>Accounting for Amalgamations</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS14" marker="AS14" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS15" name="accountingStandard">
+                <num>Accounting Standard (AS) 15</num>
+                <heading>Employee Benefits</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS15" marker="AS15" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS16" name="accountingStandard">
+                <num>Accounting Standard (AS) 16</num>
+                <heading>Borrowing Costs</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS16" marker="AS16" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS17" name="accountingStandard">
+                <num>Accounting Standard (AS) 17</num>
+                <heading>Segment Reporting</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS17" marker="AS17" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS18" name="accountingStandard">
+                <num>Accounting Standard (AS) 18</num>
+                <heading>Related Party Disclosures</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS18" marker="AS18" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS19" name="accountingStandard">
+                <num>Accounting Standard (AS) 19</num>
+                <heading>Leases<noteRef href="#note_fn_AS19_19" marker="19" placement="bottom" />
+                </heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS19" marker="AS19" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS20" name="accountingStandard">
+                <num>Accounting Standard (AS) 20</num>
+                <heading>Earnings Per Share</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS20" marker="AS20" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS21" name="accountingStandard">
+                <num>Accounting Standard (AS) 21</num>
+                <heading>Consolidated Financial Statements<noteRef href="#note_fn_AS21_22" marker="22" placement="bottom" />
+                </heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS21" marker="AS21" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS22" name="accountingStandard">
+                <num>Accounting Standard (AS) 22</num>
+                <heading>Accounting for Taxes on Income</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS22" marker="AS22" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS23" name="accountingStandard">
+                <num>Accounting Standard (AS) 23</num>
+                <heading>Accounting for Investments in Associates in Consolidated Financial Statements<noteRef href="#note_fn_AS23_28" marker="28" placement="bottom" />
+                </heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS23" marker="AS23" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS24" name="accountingStandard">
+                <num>Accounting Standard (AS) 24</num>
+                <heading>Discontinuing Operations</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS24" marker="AS24" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS25" name="accountingStandard">
+                <num>Accounting Standard (AS) 25</num>
+                <heading>Interim Financial Reporting</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS25" marker="AS25" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS26" name="accountingStandard">
+                <num>Accounting Standard (AS) 26</num>
+                <heading>Intangible Assets</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS26" marker="AS26" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS27" name="accountingStandard">
+                <num>Accounting Standard (AS) 27</num>
+                <heading>Financial Reporting of Interests in Joint Ventures</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS27" marker="AS27" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS28" name="accountingStandard">
+                <num>Accounting Standard (AS) 28</num>
+                <heading>Impairment of Assets</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS28" marker="AS28" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_AS29" name="accountingStandard">
+                <num>Accounting Standard (AS) 29</num>
+                <heading>Provisions, Contingent Liabilities and Contingent Assets</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_AS29" marker="AS29" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

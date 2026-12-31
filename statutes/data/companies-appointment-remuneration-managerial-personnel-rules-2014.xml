@@ -1,0 +1,3123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2014/249E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/249E" />
+          <FRBRalias value="The Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014" name="title" />
+          <FRBRdate date="2014-03-31" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="249E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23" />
+          <FRBRdate date="2023-01-23" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2014-03-31" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2014-03-31" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20140401_1" date="2014-04-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20140609_6" date="2014-06-09" source="#gsr_2014_390E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20140609_11" date="2014-06-09" source="#gsr_2014_390E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20160630_2" date="2016-06-30" source="#gsr_2016_646E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20160630_9" date="2016-06-30" source="#gsr_2016_646E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20160630_12" date="2016-06-30" source="#gsr_2016_646E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20180913_3" date="2018-09-13" source="#gsr_2018_875E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20180913_10" date="2018-09-13" source="#gsr_2018_875E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20180913_13" date="2018-09-13" source="#gsr_2018_875E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20200401_4" date="2020-04-01" source="#gsr_2020_13E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20200401_7" date="2020-04-01" source="#gsr_2020_13E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20230123_5" date="2023-01-23" source="#gsr_2023_41E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20230123_8" date="2023-01-23" source="#gsr_2023_41E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="insertion" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2014_390E" />
+            <destination href="#rule_8A__ver_20140609" />
+            <force period="#tg_12" />
+            <new>
+              <h:p>8A. [Appointment of Company Secretaries in companies not covered under rule 8] A company other than a company covered under rule 8 which has a paid up share capital of five crore rupees or more shall have a whole-time company secretary.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2016_646E" />
+            <destination href="#rule_3" />
+            <force period="#tg_13" />
+            <old href="#rule_3__ver_20140401">
+              <h:p>Chief Executive Officer (CEO), Company Secretary and Chief Financial Officer (CFO)</h:p>
+            </old>
+            <new href="#rule_3" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2016_646E" />
+            <destination href="#rule_5__subrule_1__subcl_v" />
+            <force period="#tg_13" />
+            <old href="#rule_5__subrule_1__subcl_v__ver_20140401">
+              <h:p>(v) the explanation on the relationship between average increase in remuneration and company performance;</h:p>
+            </old>
+            <new href="#rule_5__subrule_1__subcl_v" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2016_646E" />
+            <destination href="#rule_5__subrule_1__subcl_vi" />
+            <force period="#tg_13" />
+            <old href="#rule_5__subrule_1__subcl_vi__ver_20140401">
+              <h:p>(vi) comparison of the remuneration of the Key Managerial Personnel against the performance of the company;</h:p>
+            </old>
+            <new href="#rule_5__subrule_1__subcl_vi" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2016_646E" />
+            <destination href="#rule_5__subrule_1__subcl_vii" />
+            <force period="#tg_13" />
+            <old href="#rule_5__subrule_1__subcl_vii__ver_20140401">
+              <h:p>(vii) variations in the market capitalisation of the company, price earnings ratio as at the closing date of the current financial year and previous financial year and percentage increase over decrease in the market quotations of the shares of the company in comparison to the rate at which the company came out with the last public offer in case of listed companies, and in case of unlisted companies, the variations in the net worth of the company as at the close of the current financial year and previous financial year;</h:p>
+            </old>
+            <new href="#rule_5__subrule_1__subcl_vii" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2016_646E" />
+            <destination href="#rule_5__subrule_1__subcl_ix" />
+            <force period="#tg_13" />
+            <old href="#rule_5__subrule_1__subcl_ix__ver_20140401">
+              <h:p>(ix) comparison of the each remuneration of the Key Managerial Personnel against the performance of the company;</h:p>
+            </old>
+            <new href="#rule_5__subrule_1__subcl_ix" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_7" bnl:basis="stated">
+            <source href="#gsr_2016_646E" />
+            <destination href="#rule_5__subrule_1__subcl_x" />
+            <force period="#tg_13" />
+            <old href="#rule_5__subrule_1__subcl_x__ver_20140401">
+              <h:p>(x) the key parameters for any variable component of remuneration availed by the directors;</h:p>
+            </old>
+            <new href="#rule_5__subrule_1__subcl_x" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_8" bnl:basis="stated">
+            <source href="#gsr_2016_646E" />
+            <destination href="#rule_5__subrule_1__subcl_xi" />
+            <force period="#tg_13" />
+            <old href="#rule_5__subrule_1__subcl_xi__ver_20140401">
+              <h:p>(xi) the ratio of the remuneration of the highest paid director to that of the employees who are not directors but receive remuneration in excess of the highest paid director during the year; and</h:p>
+            </old>
+            <new href="#rule_5__subrule_1__subcl_xi" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_9" bnl:basis="stated">
+            <source href="#gsr_2016_646E" />
+            <destination href="#rule_5__subrule_2" />
+            <force period="#tg_14" />
+            <old href="#rule_5__subrule_2__ver_20140401">
+              <h:p> the name of every employee of the company, who-</h:p>
+            </old>
+            <new href="#rule_5__subrule_2">
+              <h:p> the names of the top ten employees in terms of remuneration drawn and the name of every employee, who-</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_10" bnl:basis="stated">
+            <source href="#gsr_2016_646E" />
+            <destination href="#rule_5__subrule_2__subcl_i" />
+            <force period="#tg_14" />
+            <old href="#rule_5__subrule_2__subcl_i__ver_20140401">
+              <h:p>sixty lakh rupees</h:p>
+            </old>
+            <new href="#rule_5__subrule_2__subcl_i">
+              <h:p>one crore and two lakh rupees</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_11" bnl:basis="stated">
+            <source href="#gsr_2016_646E" />
+            <destination href="#rule_5__subrule_2__subcl_ii" />
+            <force period="#tg_14" />
+            <old href="#rule_5__subrule_2__subcl_ii__ver_20140401">
+              <h:p>five lakh rupees per month</h:p>
+            </old>
+            <new href="#rule_5__subrule_2__subcl_ii">
+              <h:p> eight lakh and fifty thousand rupees per month</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_12" bnl:basis="stated">
+            <source href="#gsr_2018_875E" />
+            <destination href="#rule_6" />
+            <force period="#tg_15" />
+            <old href="#rule_6__ver_20140401">
+              <h:p>Applications to the Central Government</h:p>
+            </old>
+            <new href="#rule_6">
+              <h:p>Parameters for consideration of remuneration</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_13" bnl:basis="stated">
+            <source href="#gsr_2018_875E" />
+            <destination href="#rule_6" />
+            <force period="#tg_16" />
+            <old href="#rule_6__ver_20140401">
+              <h:p>Central Government or the</h:p>
+            </old>
+            <new href="#rule_6" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_14" bnl:basis="stated">
+            <source href="#gsr_2018_875E" />
+            <destination href="#rule_7__subrule_2" />
+            <force period="#tg_16" />
+            <old href="#rule_7__subrule_2__ver_20140401">
+              <h:p>(2) The companies other than listed companies and subsidiary of a listed company may without Central Government approval pay remuneration to its managerial personnel, in the event of no profit or inadequate profit beyond ceiling specified in Section II,Part II of Schedule V,subject to complying with the following conditions namely:- (i) payment of remuneration is approved by a resolution passed by the Board and, in the case of a company covered under sub-section (1) of section 178 also by the Nomination and Remuneration Committee, if any, and while doing so record in writing the clear reason and justification for payment of remuneration beyond the said limit; (ii) the company has not made any default in repayment of any of its debts (including public deposits) or debentures or interest payable thereon preference shares and dividend on preference shares for a continuous period of thirty days in the preceding financial year before the date of payment to such managerial personnel; (iii) the approval of shareholders by way of a special resolution at a general meeting of the company for payment of remuneration for a period not exceeding three years; (iv) astatement along-with a notice calling the general meeting referred to clause (iii) of sub-rule (2) above, shall contain the information as per sub clause (iv) of second proviso to clause (B) of section II of part-II of Schedule V of the Act including reasons and justification for payment of remuneration beyond the said limit; (v) the company has filed Balance Sheet and Annual Return which are due to be filed with the Registrar of Companies.</h:p>
+            </old>
+            <new href="#rule_7__subrule_2" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_15" bnl:basis="inferred">
+            <source href="#gsr_2020_13E" />
+            <destination href="#rule_8A" />
+            <force period="#tg_17" />
+            <old href="#rule_8A__ver_20140609">
+              <h:p>8A. [Appointment of Company Secretaries in companies not covered under rule 8] A company other than a company covered under rule 8 which has a paid up share capital of five crore rupees or more shall have a whole-time company secretary.</h:p>
+            </old>
+            <new href="#rule_8A">
+              <h:p>8A. Every private company which has a paid up share capital of ten crore rupees or more shall have a whole-time company secretary.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_16" bnl:basis="inferred">
+            <source href="#gsr_2020_13E" />
+            <destination href="#rule_9__subrule_1__cl_b" />
+            <force period="#tg_17" />
+            <old href="#rule_9__subrule_1__cl_b__ver_20140401">
+              <h:p>or more.</h:p>
+            </old>
+            <new href="#rule_9__subrule_1__cl_b">
+              <h:p>or more; or</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_17" bnl:basis="inferred">
+            <source href="#gsr_2020_13E" />
+            <destination href="#rule_9__subrule_1__cl_c" />
+            <force period="#tg_17" />
+            <new>
+              <h:p>(c) every company having outstanding loans or borrowings from banks or public financial institutions of one hundred crore rupees or more.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_18" bnl:basis="inferred">
+            <source href="#gsr_2020_13E" />
+            <destination href="#rule_9__subrule_1__hcontainer_1" />
+            <force period="#tg_17" />
+            <new>
+              <h:p>Explanation.- For the purposes of this sub-rule, it is hereby clarified that the paid up share capital, turnover, or outstanding loans or borrowings as the case may be, existing on the last date of latest audited financial statement shall be taken into account.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_19" bnl:basis="stated">
+            <source href="#gsr_2016_646E" />
+            <destination href="#sched_1__ver_20160630" />
+            <force period="#tg_14" />
+            <old href="#sched_1__ver_20140401" />
+            <new href="#sched_1__ver_20160630" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_20" bnl:basis="stated">
+            <source href="#gsr_2018_875E" />
+            <destination href="#sched_2__ver_20180913" />
+            <force period="#tg_15" />
+            <old href="#sched_2__ver_20140401" />
+            <new href="#sched_2__ver_20180913" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_21" bnl:basis="stated">
+            <source href="#gsr_2023_41E" />
+            <destination href="#sched_1" />
+            <force period="#tg_18" />
+            <old href="#sched_1__ver_20160630" />
+            <new href="#sched_1" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_22" bnl:basis="stated">
+            <source href="#gsr_2023_41E" />
+            <destination href="#sched_2" />
+            <force period="#tg_18" />
+            <old href="#sched_2__ver_20180913" />
+            <new href="#sched_2" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_196__subsec_4" />
+            <source href="/akn/in/act/2013/18/~sec_197__subsec_5" />
+            <source href="/akn/in/act/2013/18/~sec_197__subsec_12" />
+            <source href="/akn/in/act/2013/18/~sec_200" />
+            <source href="/akn/in/act/2013/18/~sec_198__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_203__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_204__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_205__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_2" />
+            <destination href="/akn/in/act/gsr/2014/249E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20140401_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20160630_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20180913_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20200401_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20230123_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20140609_6" end="#e_amendment_20200401_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20160630_2" end="#e_amendment_20230123_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_commencement_20180913_3" end="#e_amendment_20230123_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20160630_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20180913_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20200401_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_amendment_20140609_11" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_omission_20160630_12" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_amendment_20160630_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_15">
+          <timeInterval start="#e_amendment_20180913_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_16">
+          <timeInterval start="#e_omission_20180913_13" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_17">
+          <timeInterval start="#e_amendment_20200401_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_18">
+          <timeInterval start="#e_amendment_20230123_8" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2014/249E/eng@2014-04-01" showAs="The Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014" />
+        <passiveRef eId="gsr_2014_390E" href="/akn/in/act/gsr/2014/390E" showAs="The Companies (Appointment and Remuneration of Managerial Personnel) Amendment Rules, 2014 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the notification and the Gazette issue (Extraordinary No. 306) are both dated 9 June 2014; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2016_646E" href="/akn/in/act/gsr/2016/646E" showAs="The Companies (Appointment and Remuneration of Managerial Personnel) Amendment Rules, 2016 (rule 1(2): “They shall come into force from the date of their publication in the Official Gazette”; the notification and the Gazette issue (Extraordinary No. 451) are both dated 30 June 2016; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2018_875E" href="/akn/in/act/gsr/2018/875E" showAs="The Companies (Appointment and Remuneration of Managerial Personnel) Amendment Rules, 2018 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the notification is dated 12 September 2018 and the Gazette issue (Extraordinary No. 641) is dated 13 September 2018; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2020_13E" href="/akn/in/act/gsr/2020/13E" showAs="The Companies (Appointment and Remuneration of Managerial Personnel) Amendment Rules, 2020 (rule 1(2): “They shall be applicable in respect of financial years commencing on or after 1st April, 2020”: not a 'come into force' clause; read as in force from 1 April 2020 (the Gazette issue is dated 6 January 2020))" />
+        <passiveRef eId="gsr_2023_41E" href="/akn/in/act/gsr/2023/41E" showAs="The Companies (Appointment and Remuneration of Managerial Personnel) Amendment Rules, 2023 (rule 1(2): “They shall come into force with effect from 23rd January, 2023”)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2014-03-31">New Delhi, the 31st March, 2014</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R 249(E).— In exercise of the powers conferred under <ref href="/akn/in/act/2013/18/~sec_196__subsec_4">sub-section (4) of section 196</ref>, <ref href="/akn/in/act/2013/18/~sec_197__subsec_5">sub-section (5) of section 197</ref>, <ref href="/akn/in/act/2013/18/~sec_197__subsec_12">sub-section (12) of section 197</ref>, <ref href="/akn/in/act/2013/18/~sec_200">section 200</ref>, <ref href="/akn/in/act/2013/18/~sec_198__subsec_1">sub-section (1) of section 198</ref>, <ref href="/akn/in/act/2013/18/~sec_203__subsec_1">sub-section (1) of section 203</ref>, <ref href="/akn/in/act/2013/18/~sec_204__subsec_1">sub-section (1) of section 204</ref> and <ref href="/akn/in/act/2013/18/~sec_205__subsec_1">sub-section (1) of section 205 of the Companies Act, 2013</ref>,read with sub-sections <ref href="/akn/in/act/2013/18/~sec_469__subsec_1">(1)</ref> and <ref href="/akn/in/act/2013/18/~sec_469__subsec_2">(2)</ref> of section 469 of the Companies Act, 2013 (18 of 2013) and in supersession of the Companies (Central Government’s) General Rules and Forms, 1956 or any other relevant rules prescribed under the Companies Act, 1956 (1 of 1956) on matters covered under these rules, except as respects things done or omitted to be done before such supersession, the Central Government hereby makes the following rules, namely: -</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the 1st day of April, 2014.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>‘‘Act’’ means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>‘‘Annexure’’ means the Annexure to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>‘‘Fees’’ means the fees as specified in the Companies (Registration offices and fees) Rules, 2014;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>‘‘Form’’ or “e form” means a form set forth in Annexure to these rules which shall be used for the matter to which it relates;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>‘‘Regional Director’’ means the person appointed by the Central Government in the Ministry of Corporate Affairs as a Regional Director;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>‘‘section’’ means section of the Act.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used in these rules but not defined and defined in the Act or in Companies (Specification of definitions details) Rules, 2014 shall have the meanings respectively assigned to them in the Act and said rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3__ver_20140401" wId="rule_3" period="#tg_9">
+        <num>3.</num>
+        <heading>Filing of return of appointment</heading>
+        <content>
+          <p>A company shall file a return of appointment of a Managing Director, Whole Time Director or Manager, Chief Executive Officer (CEO), Company Secretary and Chief Financial Officer (CFO) within sixty daysof the appointment, with the Registrar in Form No. MR.1 along with such fee as may be specified for this purpose.</p>
+        </content>
+      </rule>
+      <rule eId="rule_3" wId="rule_3" period="#tg_2">
+        <num>3.</num>
+        <heading>Filing of return of appointment</heading>
+        <content>
+          <p>A company shall file a return of appointment of a Managing Director, Whole Time Director or Manager, within sixty daysof the appointment, with the Registrar in Form No. MR.1 along with such fee as may be specified for this purpose.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Sitting fees</heading>
+        <intro>
+          <p>A company may pay a sitting fee to a director for attending meetings of the Board or committees thereof, such sum as may be decided by the Board of directors thereof which shall not exceed one lakh rupees per meeting of the Board or committee thereof:</p>
+        </intro>
+        <proviso eId="rule_4__proviso_1">
+          <content>
+            <p>Provided that for Independent Directors and Women Directors, the sitting fee shall not be less than the sitting fee payable to other directors.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Disclosure in Board’s report</heading>
+        <subrule eId="rule_5__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Every listed company shall disclose in the Board’s report-</p>
+          </intro>
+          <subclause eId="rule_5__subrule_1__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>the ratio of the remuneration of each director to the median remuneration of the employees of the company for the financial year;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>the percentage increase in remuneration of each director, Chief Financial Officer,Chief Executive Officer, Company Secretary or Manager, if any, in the financial year;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>the percentage increase in the median remuneration of employees in the financial year;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>the number of permanent employees on the rolls of company;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_v__ver_20140401" wId="rule_5__subrule_1__subcl_v" period="#tg_9">
+            <num>(v)</num>
+            <content>
+              <p>the explanation on the relationship between average increase in remuneration and company performance;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_v" wId="rule_5__subrule_1__subcl_v" period="#tg_2" status="removed">
+            <num>(v)</num>
+            <content>
+              <p />
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_vi__ver_20140401" wId="rule_5__subrule_1__subcl_vi" period="#tg_9">
+            <num>(vi)</num>
+            <content>
+              <p>comparison of the remuneration of the Key Managerial Personnel against the performance of the company;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_vi" wId="rule_5__subrule_1__subcl_vi" period="#tg_2" status="removed">
+            <num>(vi)</num>
+            <content>
+              <p />
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_vii__ver_20140401" wId="rule_5__subrule_1__subcl_vii" period="#tg_9">
+            <num>(vii)</num>
+            <content>
+              <p>variations in the market capitalisation of the company, price earnings ratio as at the closing date of the current financial year and previous financial year and percentage increase over decrease in the market quotations of the shares of the company in comparison to the rate at which the company came out with the last public offer in case of listed companies, and in case of unlisted companies, the variations in the net worth of the company as at the close of the current financial year and previous financial year;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_vii" wId="rule_5__subrule_1__subcl_vii" period="#tg_2" status="removed">
+            <num>(vii)</num>
+            <content>
+              <p />
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_viii">
+            <num>(viii)</num>
+            <content>
+              <p>average percentile increase already made in the salaries of employees other than the managerial personnel in the last financial year and its comparison with the percentile increase in the managerial remuneration and justification thereof and point out if there are any exceptional circumstances for increase in the managerial remuneration;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_ix__ver_20140401" wId="rule_5__subrule_1__subcl_ix" period="#tg_9">
+            <num>(ix)</num>
+            <content>
+              <p>comparison of the each remuneration of the Key Managerial Personnel against the performance of the company;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_ix" wId="rule_5__subrule_1__subcl_ix" period="#tg_2" status="removed">
+            <num>(ix)</num>
+            <content>
+              <p />
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_x__ver_20140401" wId="rule_5__subrule_1__subcl_x" period="#tg_9">
+            <num>(x)</num>
+            <content>
+              <p>the key parameters for any variable component of remuneration availed by the directors;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_x" wId="rule_5__subrule_1__subcl_x" period="#tg_2" status="removed">
+            <num>(x)</num>
+            <content>
+              <p />
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_xi__ver_20140401" wId="rule_5__subrule_1__subcl_xi" period="#tg_9">
+            <num>(xi)</num>
+            <content>
+              <p>the ratio of the remuneration of the highest paid director to that of the employees who are not directors but receive remuneration in excess of the highest paid director during the year; and</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_xi" wId="rule_5__subrule_1__subcl_xi" period="#tg_2" status="removed">
+            <num>(xi)</num>
+            <content>
+              <p />
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_xii">
+            <num>(xii)</num>
+            <content>
+              <p>affirmation that the remuneration is as per the remuneration policy of the company.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <hcontainer eId="rule_5__hcontainer_1" name="explanation">
+          <num>Explanation.-</num>
+          <intro>
+            <p>For the purposes of this rule.-</p>
+          </intro>
+          <subclause eId="rule_5__hcontainer_1__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>the expression “median” means the numerical value separating the higher half of a population from the lower half and the median of a finite list of numbers may be found by arranging all the observations from lowest value to highest value and picking the middle one;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__hcontainer_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>if there is an even number of observations, the median shall be the average of the two middle values.</p>
+            </content>
+          </subclause>
+        </hcontainer>
+        <subrule eId="rule_5__subrule_2__ver_20140401" wId="rule_5__subrule_2" period="#tg_9">
+          <num>(2)</num>
+          <intro>
+            <p>The board’s report shall include a statement showing the name of every employee of the company,who-</p>
+          </intro>
+          <subclause eId="rule_5__subrule_2__ver_20140401__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>if employed throughout the financial year, was in receipt of remuneration for that year which, in the aggregate, was not less than sixty lakh rupees;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_2__ver_20140401__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>if employed for a part of the financial year, was in receipt of remuneration for any part of that year, at a rate which, in the aggregate, was not less than five lakh rupees per month;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_2__ver_20140401__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>if employed throughout the financial year or part thereof, was in receipt of remuneration in that year which, in the aggregate, or as the case may be, at a rate which, in the aggregate, is in excess of that drawn by the managing director or whole-time director or manager and holds by himself or along with his spouse and dependent children, not less than two percent of the equity shares of the company.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_5__subrule_2" wId="rule_5__subrule_2" period="#tg_2">
+          <num>(2)</num>
+          <intro>
+            <p>The board’s report shall include a statement showing the names of the top ten employees in terms of remuneration drawn and the name of every employee, who-</p>
+          </intro>
+          <subclause eId="rule_5__subrule_2__subcl_i__ver_20140401" wId="rule_5__subrule_2__subcl_i" period="#tg_9">
+            <num>(i)</num>
+            <content>
+              <p>if employed throughout the financial year, was in receipt of remuneration for that year which, in the aggregate, was not less than sixty lakh rupees;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_2__subcl_i" wId="rule_5__subrule_2__subcl_i" period="#tg_2">
+            <num>(i)</num>
+            <content>
+              <p>if employed throughout the financial year, was in receipt of remuneration for that year which, in the aggregate, was not less than one crore and two lakh rupees;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_2__subcl_ii__ver_20140401" wId="rule_5__subrule_2__subcl_ii" period="#tg_9">
+            <num>(ii)</num>
+            <content>
+              <p>if employed for a part of the financial year, was in receipt of remuneration for any part of that year, at a rate which, in the aggregate, was not less than five lakh rupees per month;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_2__subcl_ii" wId="rule_5__subrule_2__subcl_ii" period="#tg_2">
+            <num>(ii)</num>
+            <content>
+              <p>if employed for a part of the financial year, was in receipt of remuneration for any part of that year, at a rate which, in the aggregate, was not less than eight lakh and fifty thousand rupees per month;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_2__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>if employed throughout the financial year or part thereof, was in receipt of remuneration in that year which, in the aggregate, or as the case may be, at a rate which, in the aggregate, is in excess of that drawn by the managing director or whole-time director or manager and holds by himself or along with his spouse and dependent children, not less than two percent of the equity shares of the company.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_5__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>The statement referred to in <ref href="#rule_5__subrule_2">sub-rule (2)</ref> shall also indicate -</p>
+          </intro>
+          <subclause eId="rule_5__subrule_3__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>designation of the employee;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_3__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>remuneration received;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_3__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>nature of employment, whether contractual or otherwise;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_3__subcl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>qualifications and experience of the employee;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_3__subcl_v">
+            <num>(v)</num>
+            <content>
+              <p>date of commencement of employment;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_3__subcl_vi">
+            <num>(vi)</num>
+            <content>
+              <p>the age of such employee;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_3__subcl_vii">
+            <num>(vii)</num>
+            <content>
+              <p>the last employment held by such employee before joining the company;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_3__subcl_viii">
+            <num>(viii)</num>
+            <content>
+              <p>the percentage of equity shares held by the employee in the company within the meaning of</p>
+              <p>
+                <ref href="#rule_5__subrule_2__subcl_iii">clause (iii) of sub-rule (2)</ref> above; and</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_3__subcl_ix">
+            <num>(ix)</num>
+            <content>
+              <p>whether any such employee is a relative of any director or manager of the company and if so,</p>
+              <p>name of such director or manager:</p>
+            </content>
+          </subclause>
+          <proviso eId="rule_5__subrule_3__proviso_1">
+            <content>
+              <p>Provided that the particulars of employees posted and working in a country outside India, not being directors or their relatives, drawing more than sixty lakh rupees per financial year or five lakh rupees per month, as the case may be, as may be decided by the Board, shall not becirculated to the members in the Board’s report, but such particulars shall be filed with the Registrar of Companies while filing the financial statement and Board Reports:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_5__subrule_3__proviso_2">
+            <content>
+              <p>Provided further that such particularsshall be made available to any shareholder on a specific request made by him in writing before the date of such Annual General Meeting wherein financial statements for the relevant financial year are proposed to be adopted by shareholdersand such particulars shall be made available by the company within three days from the date of receipt of such request from shareholders:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_5__subrule_3__proviso_3">
+            <content>
+              <p>Provided also that in case of request received even after the date of completion of Annual General Meeting, such particulars shall be made available to the shareholders within seven days from the date of receipt of such request.</p>
+            </content>
+          </proviso>
+        </subrule>
+      </rule>
+      <rule eId="rule_6__ver_20140401" wId="rule_6" period="#tg_10">
+        <num>6.</num>
+        <heading>Applications to the Central Government</heading>
+        <intro>
+          <p>The Central Government or the company shall have regard to the following matters, namely:-</p>
+        </intro>
+        <subrule eId="rule_6__ver_20140401__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>the Financial and operating performance of the company during the three preceding financial years.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__ver_20140401__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>the relationship between remuneration and performance.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__ver_20140401__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>the principle of proportionality of remuneration within the company, ideally by a rating methodology which compares the remuneration of directors to that of other directors on the board who receives remuneration and employees or executives of the company.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__ver_20140401__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>whether remuneration policy for directors differs from remuneration policy for other employees and if so, an explanation for the difference.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__ver_20140401__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>the securities held by the director, including options and details of the shares pledged as at the end of the preceding financial year.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" wId="rule_6" period="#tg_3">
+        <num>6.</num>
+        <heading>Parameters for consideration of remuneration</heading>
+        <intro>
+          <p>The company shall have regard to the following matters, namely:-</p>
+        </intro>
+        <subrule eId="rule_6__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>the Financial and operating performance of the company during the three preceding financial years.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>the relationship between remuneration and performance.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>the principle of proportionality of remuneration within the company, ideally by a rating methodology which compares the remuneration of directors to that of other directors on the board who receives remuneration and employees or executives of the company.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>whether remuneration policy for directors differs from remuneration policy for other employees and if so, an explanation for the difference.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>the securities held by the director, including options and details of the shares pledged as at the end of the preceding financial year.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Fees</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Every application made to the Central Government under the provisions of Chapter XIII shall be made in Form No. MR.2and shall be accompanied by fee as may be specified for the purpose.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_2__ver_20140401" wId="rule_7__subrule_2" period="#tg_10">
+          <num>(2)</num>
+          <intro>
+            <p>The companies other than listed companies and subsidiary of a listed company may without Central Government approval pay remuneration to its managerial personnel, in the event of no profit or inadequate profit beyond ceiling specified in Section II,Part II of Schedule V,subject to complying with the following conditions namely:-</p>
+          </intro>
+          <subclause eId="rule_7__subrule_2__ver_20140401__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>payment of remuneration is approved by a resolution passed by the Board and, in the case of a company covered under <ref href="/akn/in/act/2013/18/~sec_178__subsec_1">sub-section (1) of section 178</ref> also by the Nomination and Remuneration Committee, if any, and while doing so record in writing the clear reason and justification for payment of remuneration beyond the said limit;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_7__subrule_2__ver_20140401__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>the company has not made any default in repayment of any of its debts (including public deposits) or debentures or interest payable thereon preference shares and dividend on preference shares for a continuous period of thirty days in the preceding financial year before the date of payment to such managerial personnel;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_7__subrule_2__ver_20140401__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>the approval of shareholders by way of a special resolution at a general meeting of the company for payment of remuneration for a period not exceeding three years;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_7__subrule_2__ver_20140401__subcl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>astatement along-with a notice calling the general meeting referred to clause (iii) of sub-rule (2) above, shall contain the information as per <ref href="#rule_7__subrule_2__ver_20140401__subcl_iv">sub clause (iv)</ref> of second proviso to clause (B) of section II of part-II of Schedule V of the Act including reasons and justification for payment of remuneration beyond the said limit;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_7__subrule_2__ver_20140401__subcl_v">
+            <num>(v)</num>
+            <content>
+              <p>the company has filed Balance Sheet and Annual Return which are due to be filed with the Registrar of Companies.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_7__subrule_2" wId="rule_7__subrule_2" period="#tg_3" status="removed">
+          <num>(2)</num>
+          <content>
+            <p />
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Every such application seekingapproval shall be made to the CentralGovernment within a period of ninety days from the date of such appointment.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Appointment of Key Managerial Personnel</heading>
+        <content>
+          <p>Every listed company and every other public company having a paid-up share capital of tencrore rupees or more shall have whole-time key managerial personnel.</p>
+        </content>
+      </rule>
+      <rule eId="rule_8A__ver_20140609" wId="rule_8A" period="#tg_6">
+        <num>8A.</num>
+        <heading>Appointment of Company Secretaries in companies not covered under <ref href="#rule_8">rule 8</ref>
+        </heading>
+        <content>
+          <p>A company other than a company covered under <ref href="#rule_8">rule 8</ref> which has a paid up share capital of five crore rupees or more shall have a whole-time company secretary.</p>
+        </content>
+      </rule>
+      <rule eId="rule_8A" wId="rule_8A" period="#tg_4">
+        <num>8A.</num>
+        <content>
+          <p>Every private company which has a paid up share capital of ten crore rupees or more shall have a whole-time company secretary.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Secretarial Audit Report</heading>
+        <subrule eId="rule_9__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_204__subsec_1">sub-section (1) of section 204</ref>, the other class of companies shall be as under-</p>
+          </intro>
+          <clause eId="rule_9__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>everypublic company having a paid-up share capital offifty crore rupees or more; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_9__subrule_1__cl_b__ver_20140401" wId="rule_9__subrule_1__cl_b" period="#tg_11">
+            <num>(b)</num>
+            <content>
+              <p>every public company havinga turnover oftwo hundred fifty crore rupees or more.</p>
+            </content>
+          </clause>
+          <clause eId="rule_9__subrule_1__cl_b" wId="rule_9__subrule_1__cl_b" period="#tg_4">
+            <num>(b)</num>
+            <content>
+              <p>every public company havinga turnover oftwo hundred fifty crore rupees or more; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_9__subrule_1__cl_c" period="#tg_4">
+            <num>(c)</num>
+            <content>
+              <p>every company having outstanding loans or borrowings from banks or public financial institutions of one hundred crore rupees or more.</p>
+            </content>
+          </clause>
+          <hcontainer eId="rule_9__subrule_1__hcontainer_1" name="explanation" period="#tg_4">
+            <num>Explanation.-</num>
+            <content>
+              <p>For the purposes of this sub-rule, it is hereby clarified that the paid up share capital, turnover, or outstanding loans or borrowings as the case may be, existing on the last date of latest audited financial statement shall be taken into account.</p>
+            </content>
+          </hcontainer>
+        </subrule>
+        <subrule eId="rule_9__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The format of the Secretarial Audit Report shall be in Form No.MR.3.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Duties of Company Secretary</heading>
+        <intro>
+          <p>The duties of Company Secretary shall also discharge, the following duties, namely:-</p>
+        </intro>
+        <subrule eId="rule_10__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>to provide to the directors of the company, collectively and individually, such guidance as they may require, with regard to their duties, responsibilities and powers;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>to facilitate the convening of meetings and attend Board, committee and general meetings and maintain the minutes of these meetings;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>to obtain approvals from the Board, general meeting, the government and such other authorities as required under the provisions of the Act;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>to representbefore various regulators, and other authorities under the Act in connection with discharge of various duties under the Act;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>to assist the Board in the conduct of the affairs of the company;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>to assist and advise the Board in ensuring good corporate governance and in complying with the corporate governance requirements and best practices; and</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>to discharge such other duties as have been specified under the Act or rules; and</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_8">
+          <num>(8)</num>
+          <content>
+            <p>such other duties as may be assigned by the Board from time to time.</p>
+          </content>
+        </subrule>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1__ver_20140401" wId="sched_1" period="#tg_9">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/!schedule_1_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E" />
+                <FRBRalias value="The Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014: Form No. MR.1 Return of appointment of key" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="249E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_1_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_1_20140401.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. MR.1 Return of appointment of key</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__ver_20140401__intro">
+              <content>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_196">Section 196</ref> read with managerial personnel <ref href="/akn/in/act/2013/18/~sec_197">Section 197</ref> and Schedule V of the Companies Act, 2013 and pursuant to <ref href="#rule_3">Rule 3 of the Companies (Appointment and Remuneration of Managerial Personnel) Rules</ref> 2014]</p>
+                <p>Form language o English o Hindi Refer instruction kit for filing the form.</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__ver_20140401__para_1">
+              <num>1.</num>
+              <clause eId="sched_1__ver_20140401__para_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Corporate identity number (CIN) of company Pre-Fill</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20140401__para_1__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Global location number (GLN) of company</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_2">
+              <num>2.</num>
+              <clause eId="sched_1__ver_20140401__para_2__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Name of the company</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20140401__para_2__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Address of the registered office of the company</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_3">
+              <num>3.</num>
+              <clause eId="sched_1__ver_20140401__para_3__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Director identification number (DIN) or income-tax permanent account number (PAN) or memberhsip number</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20140401__para_3__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>*Name</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_4">
+              <num>4.</num>
+              <content>
+                <p>Designation o Manager o Managing Director o Whole Time Director o CEO o CFO o Secretary</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_5">
+              <num>5.</num>
+              <content>
+                <p>*Date of the resolution by the board of directors (DD/MM/YYYY)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_6">
+              <num>6.</num>
+              <content>
+                <p>*Effective date of appointment (DD/MM/YYYY)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_7">
+              <num>7.</num>
+              <intro>
+                <p>Terms and conditions including remuneration-</p>
+              </intro>
+              <clause eId="sched_1__ver_20140401__para_7__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Remuneration Per month Per Annum</p>
+                  <p>i. Salary (In Rs)</p>
+                  <p>ii. Perquisites(In Rs.)</p>
+                  <p>iii. Others (In Rs.)</p>
+                  <p>iv. Total of (i) to (iii) (In Rs.)</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20140401__para_7__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>*Tenure of appointment From (DD/MM/YYYY)</p>
+                  <p>To (DD/MM/YYYY)</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20140401__para_7__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>Other terms, if any</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_8">
+              <num>8.</num>
+              <content>
+                <p>*(a) Whether the age of the appointee is more than 70 yearsO Yes O No (b) If yes, date of passing of special resolution by the shareholders approving the</p>
+                <p>appointment</p>
+                <p>(c) SRN of related Form No. MGT.14 (for filing of Special Resolution)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_9">
+              <num>9.</num>
+              <content>
+                <p>*(a) Whether the appointee had been convicted or detained under any of the Acts mentioned inPart I of Schedule V O Yes O No (b) If yes, Date of obtaining Central Government’s approval</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_10">
+              <num>10.</num>
+              <content>
+                <p>*(a) Whether the approval for such appointment has been obtained from the members ingeneral</p>
+                <p>meetingO Yes O No</p>
+                <p>(b) If yes, date of passing the resolution</p>
+                <p>(c) SRN of Form No. MGT.14 (for filing of Special Resolution)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_11">
+              <num>11.</num>
+              <content>
+                <p>* (a) Whether the appointee has been disqualified for appointment of director under <ref href="/akn/in/act/2013/18/~sec_164">section 164</ref>of</p>
+                <p>the Act O Yes O No</p>
+                <p>(b)If yes, give details</p>
+              </content>
+            </paragraph>
+            <hcontainer eId="sched_1__ver_20140401__wrap_1" name="wrap">
+              <content>
+                <p>Attachments 1) *Copy of Board resolution; Attach 2) Copy of shareholders resolution; Attach</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20140401__wrap_2" name="wrap">
+              <content>
+                <p>Attach 3) Copy of the Central government approval, if any; Attach 4) Copy of letter of consent to act as Managing Director/Whole time</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20140401__wrap_3" name="wrap">
+              <content>
+                <p>Director/Manager/CEO/CFO/Secretary; Attach</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20140401__wrap_4" name="wrap">
+              <content>
+                <p>5) Copy of certificate by the Nomination and Remuneration Committee of the company, if any,</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20140401__wrap_5" name="wrap">
+              <content>
+                <p>to the effect that the remuneration is as per remuneration policy of the company Attach</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20140401__wrap_6" name="wrap">
+              <content>
+                <p>6) Optional attachments, if any.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20140401__wrap_7" name="wrap">
+              <content>
+                <p>Declaration</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20140401__wrap_8" name="wrap">
+              <content>
+                <p>I am authorized by the Board of Directors of the Company vide resolution number* dated * to sign this form and declare that all the requirements of Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I also declare that all the information given herein above is true, correct and complete including the attachments to this form and nothing material has been suppressed. *To be digitally signed by DSC</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20140401__wrap_9" name="wrap">
+              <content>
+                <p>*Designation</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20140401__wrap_10" name="wrap">
+              <content>
+                <p>*DIN of the director; or DIN or PAN of themanager or CEO or CFO; or Membership numberof the company secretary _____________________________________________________________________________________ _ Note: Attention is drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> which provide for punishment for false statement / certificate and punishment for false evidence respectively.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1__ver_20160630" wId="sched_1" period="#tg_7">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/!schedule_1_20160630" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E" />
+                <FRBRalias value="The Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014: Form No. MR-1 Return of appointment of" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="249E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_1_20160630" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_1_20160630.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. MR-1 Return of appointment of</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__ver_20160630__intro">
+              <content>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_196">Section 196</ref> read with <ref href="/akn/in/act/2013/18/~sec_197">Section 197</ref> and managerial personnel Schedule V of the Companies Act and pursuant to <ref href="#rule_3">Rule 3 of the Companies (Appointment and Remuneration of Managerial Personnel) Rules</ref> 2014]</p>
+                <p>Form language o English o Hindi Refer instruction kit for filing the form.</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__ver_20160630__para_1">
+              <num>1.</num>
+              <clause eId="sched_1__ver_20160630__para_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Corporate identity number (CIN) of company Pre-Fill</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20160630__para_1__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Global location number (GLN) of company</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160630__para_2">
+              <num>2.</num>
+              <clause eId="sched_1__ver_20160630__para_2__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Name of the company</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20160630__para_2__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Address of the registered office of the company</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160630__para_3">
+              <num>3.</num>
+              <clause eId="sched_1__ver_20160630__para_3__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Director identification number (DIN) or income-tax permanent account number (PAN) or membership number</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20160630__para_3__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>*Name</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160630__para_4">
+              <num>4.</num>
+              <content>
+                <p>*Designation o Manager o Managing Director o Whole Time Director</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160630__para_5">
+              <num>5.</num>
+              <content>
+                <p>*Date of the resolution by the board of directors (DD/MM/YYYY)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160630__para_6">
+              <num>6.</num>
+              <content>
+                <p>*Effective date of appointment (DD/MM/YYYY)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160630__para_7">
+              <num>7.</num>
+              <intro>
+                <p>Terms and conditions including remuneration-</p>
+              </intro>
+              <clause eId="sched_1__ver_20160630__para_7__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Remuneration Per month Per Annum</p>
+                  <p>i. Salary (In Rs)</p>
+                  <p>ii. Perquisites (In Rs.)</p>
+                  <p>iii. Others (In Rs.)</p>
+                  <p>iv. Total of (i) to (iii) (In Rs.)</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20160630__para_7__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>*Tenure of appointment From (DD/MM/YYYY) To (DD/MM/YYYY)</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20160630__para_7__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>Other terms, if any 8. *(a) Whether the age of the appointee is more than 70 years O Yes O No (b) If yes, date of passing of special resolution by the shareholders approving the appointment (c) SRN of related Form No. MGT-14 (for filing of Special Resolution)</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160630__para_9">
+              <num>9.</num>
+              <content>
+                <p>*(a) Whether the appointee had been convicted or detained under any of the Acts mentioned inPart I of Schedule V</p>
+                <p>O Yes ONo</p>
+                <p>(b) If yes, Date of obtaining Central Government’s approval</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160630__para_10">
+              <num>10.</num>
+              <content>
+                <p>*(a) Whether the approval for such appointment has been obtained from the members in general meeting O Yes</p>
+                <p>O No</p>
+                <p>(b) If yes, date of passing the resolution</p>
+                <p>(c) SRN of Form No. MGT-14 (for filing of Special Resolution)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160630__para_11">
+              <num>11.</num>
+              <content>
+                <p>* (a) Whether the appointee has been disqualified for appointment of director under <ref href="/akn/in/act/2013/18/~sec_164">section 164</ref> of the ActO</p>
+                <p>Yes O No</p>
+                <p>(b)If yes, give details</p>
+              </content>
+            </paragraph>
+            <hcontainer eId="sched_1__ver_20160630__wrap_1" name="wrap">
+              <content>
+                <p>Attachments 1) *Copy of Board resolution; Attach</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_2" name="wrap">
+              <content>
+                <p>2) Copy of shareholders resolution; Attach</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_3" name="wrap">
+              <content>
+                <p>3) Copy of the Central government approval, if Attach</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_4" name="wrap">
+              <content>
+                <p>any; Attach</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_5" name="wrap">
+              <content>
+                <p>4)*Copy of letter of consent to act as Managing</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_6" name="wrap">
+              <content>
+                <p>Director/Whole time Director/Manager;</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_7" name="wrap">
+              <content>
+                <p>5) Copy of certificate by the Nomination and Attach Remuneration Committee of the company, if any,</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_8" name="wrap">
+              <content>
+                <p>to the effect that the remuneration is as per</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_9" name="wrap">
+              <content>
+                <p>Attach</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_10" name="wrap">
+              <content>
+                <p>remuneration policy of the company</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_11" name="wrap">
+              <content>
+                <p>6) Optional attachments, if any.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_12" name="wrap">
+              <content>
+                <p>Declaration</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_13" name="wrap">
+              <content>
+                <p>I am authorized by the Board of Directors of the Company vide resolution no.* dated* to sign this form and declare that all the requirements of Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I also declare that all the information given herein above is true, correct and complete including the attachments to this form and nothing material has been suppressed.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_14" name="wrap">
+              <content>
+                <p>*To be digitally signed by DSC</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_15" name="wrap">
+              <content>
+                <p>*Designation</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_16" name="wrap">
+              <content>
+                <p>*DIN of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of the company secretary</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_17" name="wrap">
+              <content>
+                <p>Certificate by practicing professional</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_18" name="wrap">
+              <content>
+                <p>I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I have</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_19" name="wrap">
+              <content>
+                <p>gone through the provisions of the Companies Act, 2013 and Rules thereunder for the subject matter of this form and</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_20" name="wrap">
+              <content>
+                <p>matters incidental thereto and I have verified the above particulars (including attachment(s)) from the original records</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_21" name="wrap">
+              <content>
+                <p>maintained by the Company which is subject matter of this form and found them to be true, correct and complete and</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_22" name="wrap">
+              <content>
+                <p>no information material to this form has been suppressed. I further certify that; a. The said records have been properly prepared, signed by the required officers of the Company and maintained as per the relevant provisions of the Companies Act, 2013 and were found to be in order;</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_23" name="wrap">
+              <content>
+                <p>b. All the required attachments have been completely and legibly attached to this form.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_24" name="wrap">
+              <content>
+                <p>*To be digitally signed by □ Chartered accountant (in whole-time practice) or DSC BOX</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_25" name="wrap">
+              <content>
+                <p>□ Cost accountant (in whole-time practice) or</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_26" name="wrap">
+              <content>
+                <p>□ Company secretary (in whole-time practice)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_27" name="wrap">
+              <content>
+                <p>Whether associate or fellow □ Associate □ Fellow Membership number Certificate of Practise number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160630__wrap_28" name="wrap">
+              <content>
+                <p>________________________________________________________________________________________ Note: Attention is drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> which provide for punishment for false statement / certificate and punishment for false evidence respectively.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_5">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E" />
+                <FRBRalias value="The Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014: Form No. MR-1" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="249E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. MR-1</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>Form language Return of appointment of managerial personnel English Hindi [Pursuant to <ref href="/akn/in/act/2013/18/~sec_196">Section 196</ref> read with <ref href="/akn/in/act/2013/18/~sec_197">Section 197</ref> and</p>
+                <p>Schedule V of the Companies Act, 2013 and pursuant to</p>
+                <p>
+                  <ref href="#rule_3">Rule 3</ref> of the Companies (Appointment and</p>
+                <p>Remuneration of Managerial Personnel) Rules, 2014]</p>
+                <p>Refer instruction kit for filing the form</p>
+                <p>All fields marked in * are mandatory</p>
+                <p>Entity details</p>
+                <p>1 *Corporate Identity Number (CIN)</p>
+                <p>2 (a) *Name of the company (b) *Address of the registered office of the company (c) *Whether the company is a public company or subsidiary of a public company</p>
+                <p>(Yes/ No)</p>
+                <p>KMP Details</p>
+                <p>3 Particulars of the proposed appointee or the person in whose respect the application is filed</p>
+                <p>(b) *Whether the appointee had been convicted or detained under any of the Acts mentioned in Part I of Schedule V years</p>
+                <p>(c)* Whether the appointee is a Non-Resident in Part I of Schedule V</p>
+                <p>(b) If yes, give details</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>*Name</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>*Director Identification number (DIN) or income-tax permanent account number (PAN) or membership number</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>*Designation</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_1__wrap_1" name="wrap">
+              <content>
+                <p>4 *Date of the resolution by the board of directors (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_2" name="wrap">
+              <content>
+                <p>5 *Effective date of appointment (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_3" name="wrap">
+              <content>
+                <p>6 Terms and conditions including remuneration</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_1__cl_a_dup">
+              <num>(a)</num>
+              <content>
+                <p>Remuneration Per month Per annum</p>
+                <p>Particulars</p>
+                <p>(v) Salary (in Rs.)</p>
+                <p>(vi) Perquisites (in Rs.)</p>
+                <p>(vii) Others (in Rs.)</p>
+                <p>(viii) Total of (i) to (iii) (in Rs.)</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_b_dup">
+              <num>(b)</num>
+              <content>
+                <p>Tenure of appointment *From (DD/MM/YYYY)</p>
+                <p>*To (DD/MM/YYYY)</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_1__wrap_4" name="wrap">
+              <content>
+                <p>7 (a) *Whether the age of the appointee is more than 70 years</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_5" name="wrap">
+              <content>
+                <p>(Yes/No)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_6" name="wrap">
+              <content>
+                <p>(Yes/No)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_7" name="wrap">
+              <content>
+                <p>(Yes/No)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_8" name="wrap">
+              <content>
+                <p>8 (a) Whether the approval for such appointment has been obtained from the</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_9" name="wrap">
+              <content>
+                <p>members in general meeting</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_10" name="wrap">
+              <content>
+                <p>(Yes/No)</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_1__cl_a_dup_dup">
+              <num>(a)</num>
+              <subclause eId="sched_1__cl_a_dup_dup__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>If yes, date of passing the resolution (DD/MM/YYYY)</p>
+                </content>
+              </subclause>
+            </clause>
+            <clause eId="sched_1__cl_b_dup_dup">
+              <num>(b)</num>
+              <content>
+                <p>SRN of related Form No. MGT-14 (for filing of Special Resolution)</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_c_dup">
+              <num>(c)</num>
+              <content>
+                <p>SRN of MR-2 for obtaining Central Government's approval (as applicable)</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_1__wrap_11" name="wrap">
+              <content>
+                <p>9 (a) Whether the appointee has been disqualified for appointment of director</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_12" name="wrap">
+              <content>
+                <p>under <ref href="/akn/in/act/2013/18/~sec_164">section 164 of the Act</ref>
+                </p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_13" name="wrap">
+              <content>
+                <p>(Yes/No)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_14" name="wrap">
+              <content>
+                <p>Attachments</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_1__cl_a_dup_dup_dup">
+              <num>(a)</num>
+              <content>
+                <p>* Copy of Board resolution Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_b_dup_dup_dup">
+              <num>(b)</num>
+              <content>
+                <p>Copy of certificate by the Nomination and</p>
+                <p>Remuneration Committee of the company, if Max 2 MB Choose Remove Download</p>
+                <p>any, to the effect that the remuneration is as File per remuneration policy of the company</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_c_dup_dup">
+              <num>(c)</num>
+              <content>
+                <p>Optional attachment(s), if any Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_1__wrap_15" name="wrap">
+              <content>
+                <p>Declaration</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_16" name="wrap">
+              <content>
+                <p>I am authorised by the Board of Directors of the Company vide resolution no* Dated* ……………………………..(DD/MM/YYYY) to sign this is form and declare that all the requirements of Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_17" name="wrap">
+              <content>
+                <p>I also declare that all the information given herein above is true, correct and complete including the attachments to this form and nothing material has been suppressed.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_18" name="wrap">
+              <content>
+                <p>*To be digitally signed by DSC BOX</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_19" name="wrap">
+              <content>
+                <p>*Designation</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_20" name="wrap">
+              <content>
+                <p>(Director/Manager/Company Secretary/CFO/CEO)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_21" name="wrap">
+              <content>
+                <p>*Director identification number of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of the Company secretary</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_22" name="wrap">
+              <content>
+                <p>Certificate by practicing professional</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_23" name="wrap">
+              <content>
+                <p>I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder for the subject matter of this form and matters incidental thereto and I have verified the above particulars (including attachment(s)) from the original/certified records maintained by the Company/applicant which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_24" name="wrap">
+              <content>
+                <p>I further certify that:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_25" name="wrap">
+              <content>
+                <p>1) The said records have been properly prepared, signed by the required officers of the Company and maintained as per the relevant provisions of the Companies Act, 2013 and were found to be in order;</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_26" name="wrap">
+              <content>
+                <p>2) All the required attachments have been completely and legibly attached to this form</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_27" name="wrap">
+              <content>
+                <p>To be digitally signed by DSC BOX Chartered accountant (in whole time practice)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_28" name="wrap">
+              <content>
+                <p>Company secretary (in whole-time practice)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_29" name="wrap">
+              <content>
+                <p>Cost accountant (in whole time practice)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_30" name="wrap">
+              <content>
+                <p>Whether associate or fellow:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_31" name="wrap">
+              <content>
+                <p>Associate Fellow</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_32" name="wrap">
+              <content>
+                <p>Membership number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_33" name="wrap">
+              <content>
+                <p>Certificate of Practice number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_34" name="wrap">
+              <content>
+                <p>Save Submit</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> of the Companies Act, 2013 which provide for punishment for false statement / certificate and punishment for false evidence respectively.</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date (DD/MM/YYYY) This eForm has been taken on file maintained by the Registrar of Companies through electronic mode and on the basis of statement of correctness given by the company.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2__ver_20140401" wId="sched_2" period="#tg_10">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/!schedule_2_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E" />
+                <FRBRalias value="The Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014: Form MR.2" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="249E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_2_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_2_20140401.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form MR.2</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__ver_20140401__intro">
+              <content>
+                <p>[Pursuant to section <ref href="/akn/in/act/2013/18/~sec_196">196</ref>,<ref href="/akn/in/act/2013/18/~sec_197">197</ref>,<ref href="/akn/in/act/2013/18/~sec_200">200</ref>,<ref href="/akn/in/act/2013/18/~sec_201">201</ref>(1),203(1) and Schedule V of the Companies Act 2013 &amp; <ref href="#rule_7">Rule 7</ref>of the Companies(Appointment and Remuneration of Managerial Personnel) Rules 2014] Form of application to the Central Government for approval of appointment or reappointment and remuneration or increase in remuneration or waiver for excess or over payment to managing director or whole time director or manager and commission or remuneration to directors</p>
+                <p>Form language o English o Hindi</p>
+                <p>Refer instruction kit for filing the form.</p>
+                <p>Pre-fill 1. (a) *Corporate identification number (CIN) of the company (b) Global location number (GLN) of the company</p>
+                <p>2. (a) Name of the company (b) Address of registered office of the company (c) *email ID of the company</p>
+                <p>3. Date of incorporation Calendar Calender (DD/MM/YYYY)</p>
+                <p>4. (a)*This form is being filed for seeking Central Government’s approval for Appointment or reappointment without complying with the Part I of Schedule V Payment of remuneration exceeding 11 percent of Net Profit Waiver of excess remuneration paid during a particular financial year Payment of remuneration exceeding the limits provided in Schedule V (b) Whether the application has been filed in time</p>
+                <p>O Yes O No</p>
+                <p>5. (1) Particulars of the proposed appointee or the person in whose respect the application is filed Director Identification Number (DIN) or</p>
+                <p>Pre-fill</p>
+                <p>Income tax permanent account number (Income tax PAN)</p>
+                <p>Name Address</p>
+                <p>Father’s name</p>
+                <p>Nationality Date of birth Calendar Calender (DD/MM/YYYY)</p>
+                <p>Place of birth Educational, professional qualifications and brief profits of the appointee or the person in whose respect the Application is filed</p>
+                <p>Experience Years Months</p>
+                <p>(2) In case the proposed appointee is a foreign citizen, furnish the following details also-(i) ISO Country code (ii) Country (iii) Passport number (iv) Validity of passport (v) Occupation</p>
+                <p>6. (a) Whether o Appointment o Reappointment (b) Effective date of appointment or reappointment Calender (DD/MM/YYYY)</p>
+                <p>Calendar</p>
+                <p>(c) Designation offered</p>
+                <p>7. (a) Which of the clause(s) of Part I of Schedule V to the Companies Act, 2013 is or are not satisfied (b) Section and the Act under which the appointee was convicted or detained (c) Details of the offence committed due to which the proposed appointee is disqualified</p>
+                <p>8. (a) Whether the proposed appointee or the person in whose respect the application is filed suffers from any of the disqualification mentioned in <ref href="/akn/in/act/2013/18/~sec_164__subsec_2">section 164(2) of the Act</ref>. o Yes o No (b) If yes, furnish the details thereof</p>
+                <p>9. Justification of such appointment</p>
+                <p>10. Details of resolution passed for such appointment (a) Date of passing Board resolution Calendar Calender (DD/MM/YYYY) (b) Date of Nomination Committee and Remuneration Committee’s resolution (c) Date of Members’ Resolution</p>
+                <p>11. Financial position of the company-</p>
+                <p>(2) Net profit &amp; loss as computed under <ref href="/akn/in/act/2013/18/~sec_198">section 198</ref> of the act and details of remuneration paid in the immediately preceding three financial years –(Amount in Rupees) Particulars Figures for the year Figures for the year Figures for the year ended ended ended</p>
+                <p>Profit or loss as computed under <ref href="/akn/in/act/2013/18/~sec_198">section 198 of the Act</ref>
+                </p>
+                <p>11% of the above profit</p>
+                <p>Total remuneration paid to all managerial personnel</p>
+                <p>12. Managerial remuneration paid during the last three years to be stated separately for each director or managing director or whole-time director or manager *Number of persons as above to whom remuneration has been paid (Details of maximum 5 persons can be provided here. In case of more than 5, provide details as an optional attachment) (First furnish details pertaining to all executive directors and thereafter for all non-executive directors) Pre-fill</p>
+                <p>(ii) Details of remuneration (including perquisites and commission) drawn by him from the company in any other capacity:</p>
+                <p>(c) Date of shareholders’ resolution Calender Calendar(D D/MM/YYYY)</p>
+                <p>(b) 11% of such profit</p>
+                <p>(c) Remuneration proposed</p>
+                <p>(d) Details in respect of proposed remuneration Others Total % to Whether Period Salary Perquisites Commission, Retirals cost to net approval of and bonus and Benefits the profits Government allowances performance company under obtained linked section incentive 198</p>
+                <p>(e) Justification of proposal</p>
+              </content>
+            </hcontainer>
+            <subclause eId="sched_2__ver_20140401__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>DIN/PAN (ii) Name (iii) Designation</p>
+                <p>(iv) In case of director, specify whether executive or non-executive o Executive o Non-executive</p>
+                <p>(v) Remuneration paid to the managerial person by the applicant company during the immediately preceding three financial years, is as follows:</p>
+                <p>Others Total % to Whether Period Salary Perquisites Commission, Retirals cost to net approval of and bonus and Benefits the profits Government allowances performance company under obtained linked section incentive 198</p>
+                <p>From To</p>
+              </content>
+            </subclause>
+            <hcontainer eId="sched_2__ver_20140401__wrap_1" name="wrap">
+              <content>
+                <p>(DD/MM/YYY) (DD/MM/YYY) (1) (2) (3) (4) (5) (6) (7) (8) (9)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_2" name="wrap">
+              <content>
+                <p>13. (i) Details of remuneration per annum (including perquisites and commission) as on the date of application drawn in any other company, by the appointee or the person in whose respect application is filed:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_3" name="wrap">
+              <content>
+                <p>CIN of the company Name of the company Designation Amount (in Rs.)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_4" name="wrap">
+              <content>
+                <p>(Pre fill all)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_5" name="wrap">
+              <content>
+                <p>Designation Period of payment Amount (in Rs.)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_6" name="wrap">
+              <content>
+                <p>14. Details of the resolution(s) passed: Calender Calendar (DD/MM/YYYY) (a) Date of board resolution (b) Date of Nomination and Remuneration committee’s resolution Calender Calendar (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_7" name="wrap">
+              <content>
+                <p>Type of resolution o Ordinary o Special In case of special resolution, SRN of Form No. MGT.14</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_8" name="wrap">
+              <content>
+                <p>15. Whether the company has made any default in repayment of its debts (including public deposit) or debentures or interest payable thereon for a continuous period of thirty days as prescribed in Part II of Schedule V o Yes o No</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_9" name="wrap">
+              <content>
+                <p>If Yes, furnish the details thereof</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_10" name="wrap">
+              <content>
+                <p>16. In case of payment of remuneration in excess of 11% of the Net Profit (a) Current year’s estimated profit or loss (computed under <ref href="/akn/in/act/2013/18/~sec_198">section 198</ref>)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_11" name="wrap">
+              <content>
+                <p>From To</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_12" name="wrap">
+              <content>
+                <p>(DD/MM/YYY) (DD/MM/YYY) (1) (2) (3) (4) (5) (6) (7) (8) (9)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_13" name="wrap">
+              <content>
+                <p>17. In case company has no profits or its profits are inadequate, (a) Whether the company proposes to pay minimum remuneration in the absence of or inadequacy of profits or remuneration in excess of the limits prescribed under <ref href="/akn/in/act/2013/18/~sec_197">section 197</ref>.( Radio button) o Yes o No</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__hcontainer_1" name="note">
+              <num>Note :</num>
+              <content>
+                <p>Separate application fees to be paid in respect of application under the above point</p>
+                <p>(b) Effective capital as computed under Schedule V to the Companies Act, as on last day of preceding financial year (whichever is applicable)</p>
+                <p>(c) Reason(s) for losses or inadequacy of profits</p>
+                <p>(d) Remuneration Proposed, details thereof</p>
+                <p>Period Salary Perquisites Commission, Bonus Retirals Others Total</p>
+                <p>&amp; and Performance</p>
+                <p>Allowances Linked Incentives</p>
+                <p>From To (DD/MM/YYYY) (DD/MM/YYYY)</p>
+                <p>(e) If the proposed remuneration is more than one year such remuneration for each year or part thereof for the period of proposal be furnished.</p>
+                <p>Period Salary Perquisites Commission, Bonus Retirals Others Total</p>
+                <p>&amp; and Performance</p>
+                <p>Allowances Linked Incentives</p>
+                <p>From To (DD/MM/YYYY) (DD/MM/YYYY)</p>
+                <p>(f) Details of the clause(s) of Schedule V of the Companies Act, 2013 which is or are not satisfied due to which the present application is being made (g) Details in respect of proposed increase in remuneration</p>
+                <p>(h) Justification of the proposal</p>
+                <p>Waiver</p>
+                <p>18. In case of waiver,</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_2__ver_20140401__para_1">
+              <num>1.</num>
+              <content>
+                <p>Details of excess remuneration paid:</p>
+                <p>Period Total Remuneration Entitlement under the Excess Remuneration to</p>
+                <p>paid provisions of Companies waived off</p>
+                <p>Act,2013</p>
+                <p>From To</p>
+                <p>(DD/MM/YYYY) (DD/MM/YYYY)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_2">
+              <num>2.</num>
+              <content>
+                <p>Circumstances under which such amount were paid in excess of the limits</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_3">
+              <num>3.</num>
+              <content>
+                <p>Reasons for claiming waiver</p>
+              </content>
+            </paragraph>
+            <hcontainer eId="sched_2__ver_20140401__wrap_14" name="wrap">
+              <content>
+                <p>Attachments</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_15" name="wrap">
+              <content>
+                <p>1. Copy of the calculation sheet of effective capital as computed Attach under Schedule V to the Companies Act, 2013 as per previous</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_16" name="wrap">
+              <content>
+                <p>Attach year’s audited balance sheet;</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_17" name="wrap">
+              <content>
+                <p>2. *Copy(s) of the resolution of Board of directors; Attach 3. Copy of the resolution of Nomination and Remuneration committee</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_18" name="wrap">
+              <content>
+                <p>along with its composition and designation and certificate by the said</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_19" name="wrap">
+              <content>
+                <p>committee to the effect that the remuneration is as per remuneration</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_20" name="wrap">
+              <content>
+                <p>policy of the company; Attach 4. Copy of resolution of shareholder(s) along with notice and explanatory statement;</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_2__ver_20140401__para_5">
+              <num>5.</num>
+              <content>
+                <p>*Certificate from the auditor or company secretary or company secretary in Attach practice with regard to the compliance of <ref href="/akn/in/act/2013/18/~sec_196">section 196 of the Act</ref>;</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_6">
+              <num>6.</num>
+              <content>
+                <p>Certificate of no-default in repayment of debts (including public deposit or</p>
+                <p>debentures or interest payable thereon) for a continuous period of thirty days</p>
+                <p>in the preceding financial year before the date on appointment of such managerial</p>
+                <p>Attach person, from director or company secretary of the company</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_7">
+              <num>7.</num>
+              <content>
+                <p>No objection certificate from the financial institutions(s) or bank(s) to</p>
+                <p>Attach whom the company has defaulted;</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_8">
+              <num>8.</num>
+              <content>
+                <p>Copy of the order of BIFR or NCLT together with the copy of a scheme of revival or rehabilitation Attach</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_9">
+              <num>9.</num>
+              <content>
+                <p>Copy of draft agreement between the company and the proposed appointee;</p>
+                <p>Attach 10.*Newspaper clipping in which notices pursuant to section clause (b) of sub-section (2)</p>
+                <p>Attach of <ref href="/akn/in/act/2013/18/~sec_201">section 201</ref> have been published Attach 11. Copy of employment visa/ passport, in case the proposed appointee is a foreign citizen;</p>
+                <p>Attach 12. Copies of educational or professional qualification certificate;</p>
+                <p>Attach 13. Statement as per item (iv) of third proviso of section II of Part II of Schedule V to</p>
+                <p>Attach the Companies Act, 2013</p>
+                <p>Attach 14. Projections of the Turnover and net profits for next three years;</p>
+                <p>Attach 15. Calculation of estimated profit under <ref href="/akn/in/act/2013/18/~sec_198">section 198 of the Act</ref>;</p>
+                <p>Attach 16. Auditors Certificate pursuant to <ref href="/akn/in/act/2013/18/~sec_164__subsec_2">Section 164(2) of the Companies Act, 2013</ref>;</p>
+                <p>17. An application under <ref href="/akn/in/act/2013/18/~sec_460">Section 460 of the Act</ref> for condonation of delay; Attach</p>
+                <p>18. *Full and proper justification in favour of the proposal along with bio-data of the appointee; Attach</p>
+                <p>19. Documentary proof regarding compliance of the provisions of <ref href="/akn/in/act/2013/18/~sec_196">Section 196</ref> of the</p>
+                <p>Attach Companies Act, 2013 at the time of appointment/ re-appointment of the proposed appointee</p>
+                <p>Attach 20. Certificate by the secretary of the company or CA/CS in whole time practice to be notified erstwhile;</p>
+                <p>Attach 21. Details, if applicant company is a subsidiary of listed company;</p>
+                <p>22.Certificate from CA/CS in whole time practice along with calculation of excess remuneration paid to Attach</p>
+                <p>the appointee;</p>
+                <p>23. Optional attachment, if any</p>
+                <p>Declaration</p>
+              </content>
+            </paragraph>
+            <hcontainer eId="sched_2__ver_20140401__wrap_21" name="wrap">
+              <content>
+                <p>I am authorized by the Board of Directors of the Company vide resolution no. *</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_22" name="wrap">
+              <content>
+                <p>Dated * Calendar to sign this form and declare that all the requirements of Companies Act, 2013 and the rules</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_23" name="wrap">
+              <content>
+                <p>made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_24" name="wrap">
+              <content>
+                <p>further declare that:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_25" name="wrap">
+              <content>
+                <p>1. Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information material</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_26" name="wrap">
+              <content>
+                <p>to the subject matter of this form has been suppressed or concealed and is as per the original records maintained by the</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_27" name="wrap">
+              <content>
+                <p>company.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_28" name="wrap">
+              <content>
+                <p>2. All the required attachments have been completely and legibly attached to this form *To be digitally signed by Drop down DSC box Designation (to be given) (Drop down- values: Director, Manager, Company Secretary, CEO, CFO) *Director identification number of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of the Company secretary</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20140401__wrap_29" name="wrap">
+              <content>
+                <p>______________________________________________________________________ Note: Attention is also drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> which provide for punishment for false statement and punishment for false evidence respectively. ___</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2__ver_20180913" wId="sched_2" period="#tg_8">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/!schedule_2_20180913" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E" />
+                <FRBRalias value="The Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014: “Form No. MR-2 Form of application to the Central Government" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="249E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_2_20180913" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_2_20180913.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">“Form No. MR-2 Form of application to the Central Government</p>
+            <p class="heading">[Pursuant to section 196 and Schedule V of for approval of appointment of managing</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__ver_20180913__intro">
+              <content>
+                <p>the Companies Act 2013 and <ref href="#rule_7">Rule 7</ref> of director or whole time director or manager</p>
+                <p>Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014]</p>
+                <p>Form language o English o Hindi Refer instruction kit for filing the form.</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_2__ver_20180913__para_1">
+              <num>1.</num>
+              <clause eId="sched_2__ver_20180913__para_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Corporate identification number (CIN) of the company Pre-fill (b) Global location number (GLN) of the company</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20180913__para_2">
+              <num>2.</num>
+              <clause eId="sched_2__ver_20180913__para_2__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Name of the company</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__ver_20180913__para_2__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Address of registered office of the company</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__ver_20180913__para_2__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>*email ID of the company (DD/MM/YYYY) *Date of incorporation</p>
+                  <p>Calendar</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20180913__para_3">
+              <num>3.</num>
+              <content>
+                <p />
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20180913__para_4">
+              <num>4.</num>
+              <clause eId="sched_2__ver_20180913__para_4__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*This form is being filed for seeking Central Government’s approval for</p>
+                  <p>Appointment or reappointment without complying with the Part I of Schedule V</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__ver_20180913__para_4__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Whether the application has been filed in time O Yes O No</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20180913__para_5">
+              <num>5.</num>
+              <subparagraph eId="sched_2__ver_20180913__para_5__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Particulars of the proposed appointee or the person in whose respect the application is filed Director Identification Number (DIN) or Income tax permanent account number Pre-fill (Income tax PAN)</p>
+                  <p>Name</p>
+                  <p>Address</p>
+                  <p>Father’s name</p>
+                  <p>Nationality</p>
+                  <p>Date of birth (DD/MM/YYYY)</p>
+                  <p>Calendar</p>
+                  <p>Place of birth</p>
+                  <p>Educational, professional qualifications and brief profits of the appointee or the person in whose respect the Application is filed</p>
+                  <p>Experience Years Months</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_5__subpara_2">
+                <num>(2)</num>
+                <intro>
+                  <p>In case the proposed appointee is a foreign citizen, furnish the following details also-</p>
+                </intro>
+                <subclause eId="sched_2__ver_20180913__para_5__subpara_2__subcl_i">
+                  <num>(i)</num>
+                  <content>
+                    <p>ISO Country code</p>
+                  </content>
+                </subclause>
+                <subclause eId="sched_2__ver_20180913__para_5__subpara_2__subcl_ii">
+                  <num>(ii)</num>
+                  <content>
+                    <p>Country</p>
+                  </content>
+                </subclause>
+                <subclause eId="sched_2__ver_20180913__para_5__subpara_2__subcl_iii">
+                  <num>(iii)</num>
+                  <content>
+                    <p>Passport number</p>
+                  </content>
+                </subclause>
+                <subclause eId="sched_2__ver_20180913__para_5__subpara_2__subcl_iv">
+                  <num>(iv)</num>
+                  <content>
+                    <p>Validity of passport</p>
+                  </content>
+                </subclause>
+                <subclause eId="sched_2__ver_20180913__para_5__subpara_2__subcl_v">
+                  <num>(v)</num>
+                  <content>
+                    <p>Occupation</p>
+                  </content>
+                </subclause>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20180913__para_6">
+              <num>6.</num>
+              <clause eId="sched_2__ver_20180913__para_6__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Whether</p>
+                  <p>o Appointment o Reappointment</p>
+                  <p>Calendar</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__ver_20180913__para_6__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Effective date of appointment or reappointment (DD/MM/YYYY)</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__ver_20180913__para_6__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>Designation offered</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20180913__para_7">
+              <num>7.</num>
+              <clause eId="sched_2__ver_20180913__para_7__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Which of the clause(s) of Part I of Schedule V to the Companies Act, 2013 is or are not satisfied</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__ver_20180913__para_7__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Section and the Act under which the appointee was convicted or detained</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__ver_20180913__para_7__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>Details of the offence committed due to which the proposed appointee is disqualified 8. (a) Whether the proposed appointee or the person in whose respect the application is filed suffers from any of the disqualification mentioned in <ref href="/akn/in/act/2013/18/~sec_164__subsec_2">section 164(2) of the Act</ref>. o Yes o No</p>
+                  <p>Pre-fill</p>
+                  <p>(b) If yes, furnish the details thereof</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20180913__para_9">
+              <num>9.</num>
+              <content>
+                <p>Justification of such appointment</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20180913__para_10">
+              <num>10.</num>
+              <intro>
+                <p>Details of resolution passed for such appointment</p>
+                <p>Calendar</p>
+              </intro>
+              <clause eId="sched_2__ver_20180913__para_10__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Date of passing Board resolution (DD/MM/YYYY)</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__ver_20180913__para_10__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Date of Nomination Committee and Remuneration Committee’s resolution</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__ver_20180913__para_10__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>Date of Members’ Resolution</p>
+                </content>
+              </clause>
+              <hcontainer name="continuation" eId="sched_2__ver_20180913__para_10__wrap_1">
+                <content>
+                  <p>Attachments</p>
+                </content>
+              </hcontainer>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Whether the applicant company is a public company or subsidiary of public company, if so details thereof</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>Certified copy of the resolution passed by the Board of Directors in favour of proposal;</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Certified copy of resolution passed by the Nomination and Remuneration Committee along with its minutes. The composition (i.e. the name and designation of each member including Chairman) of the Nomination and Remuneration Committee (i.e. member including Chairman as an Executive or Non-Executive Director or Independent Non-Executive Director or Non-Independent Non-Executive Director of the Company);</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Certified copy of the Shareholders’ Resolution of the Company in favour of proposal along with notice and explanatory statement pursuant to <ref href="/akn/in/act/2013/18/~sec_102">Section 102 of the Companies Act, 2013</ref>;</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Auditors Certificate pursuant to <ref href="/akn/in/act/2013/18/~sec_164">Section 164</ref> (2) of the Companies Act, 2013;</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>A certificate from the Company Secretary of the Company / Company Secretary in whole time practice that the Nomination &amp; Remuneration Committee has complied with the provisions of sub sections <ref href="/akn/in/act/2013/18/~sec_178__subsec_1">(1)</ref>, <ref href="/akn/in/act/2013/18/~sec_178__subsec_2">(2)</ref>, <ref href="/akn/in/act/2013/18/~sec_178__subsec_3">(3)</ref> and <ref href="/akn/in/act/2013/18/~sec_178__subsec_4">(4)</ref> of Section 178 of the Companies Act, 2013.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>A certificate from the Company Secretary of the Company / Company Secretary in whole time practice with regard to the compliance of <ref href="/akn/in/act/2013/18/~sec_196">section 196 of the Companies Act, 2013</ref>.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>A certificate from the Company Secretary of the Company / Company Secretary in whole time practice with regard to the compliance of <ref href="/akn/in/act/2013/18/~sec_203">section 203</ref> (3) of the Companies Act, 2013;</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>A certificate duly signed by the Company Secretary of the company that it has complied with all the regulations of SEBI (LODR) Regulation, 2015 entered with Stock Exchanges as per circular issued by SEBI for time to time (in case of listed company).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Copy of each of the notices preferably paper cutting, published in the daily English Newspaper in English Language and daily Vernacular Language Newspaper in Principal Language of the district in which the Registered Office of the Company is situated in pursuance of <ref href="/akn/in/act/2013/18/~sec_201">Section 201</ref> (2) of the Companies Act, 2013;</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>Full and proper justification in favour of the proposal along with bio-data of the appointee;</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>Copy of CG-1 Form along with challan, made for condonation of delay under <ref href="/akn/in/act/2013/18/~sec_460">Section 460 of the Act</ref>, if the application for appointment has not been made to the Central Government within 90 days of date of appointment;</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Certified copy of Passport and Employment Visa/OCI/PIO Card in respect of the appointee for the period of his tenure in India, if the appointee is a foreign national.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Copies of educational or professional qualification certificate(s)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_15">
+                <num>(15)</num>
+                <content>
+                  <p>Copy of the Central Government earlier approval or rejection letter(s) etc., if any, in respect of the preceding three years.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__ver_20180913__para_10__subpara_16">
+                <num>(16)</num>
+                <content>
+                  <p>Optional attachment, if any.</p>
+                  <p>Declaration</p>
+                  <p>I am authorized by the Board of Directors of the Company vide resolution no. *</p>
+                  <p>Dated * to sign this form and declare that all the requirements of Companies Act, 2013 and the rules</p>
+                  <p>made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I</p>
+                  <p>further declare that:</p>
+                  <p>1. Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information material to the subject matter of this form has been suppressed or concealed and is as per the original records maintained by the company.</p>
+                  <p>2. All the required attachments have been completely and legibly attached to this form</p>
+                  <p>*To be digitally signed by</p>
+                  <p>Designation (to be given) Drop down DSC box</p>
+                  <p>(Drop down- values: Director, Manager, Company Secretary, CEO, CFO)</p>
+                  <p>*Director identification number of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of the Company secretary</p>
+                  <p>Certificate by practicing professional</p>
+                  <p>It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder for the</p>
+                  <p>subject matter of this form and matters incidental thereto and I have verified the above particulars (including</p>
+                  <p>attachment(s)) from the original records maintained by the Company which is subject matter of this form and found them</p>
+                  <p>to be true, correct and complete and no information material to this form has been suppressed.</p>
+                  <p>*To be digitally signed DSC box</p>
+                  <p>Chartered accountant (in whole-time practice) or</p>
+                  <p>Cost accountant (in whole-time practice) or</p>
+                  <p>Company secretary (in whole-time practice)</p>
+                  <p>*Whether associate or fellow Associate Fellow</p>
+                  <p>*Membership number * Certificate of practice number</p>
+                  <p>Note: Attention is also drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> which provide for punishment for false</p>
+                  <p>statement and punishment for false evidence respectively.</p>
+                  <p>Modify Check form Pre Scrutiny Submit</p>
+                  <p>For office use only:</p>
+                  <p>E form Service request number (SRN) e Form filing date DD/MM/YYYY Digital signature of the Authorizing officer This e-Form is hereby approved</p>
+                  <p>This e-Form is hereby rejected</p>
+                  <p>Date of signing (DD/MM/YYYY)"</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" wId="sched_2" period="#tg_5">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E" />
+                <FRBRalias value="The Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014: Form No. MR-2" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="249E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. MR-2</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>Form language Form of application to the Central Government for approval of appointment of managing director or English Hindi whole-time director or manager [Pursuant to <ref href="/akn/in/act/2013/18/~sec_196">section 196</ref> Schedule V of the Companies Act, 2013 &amp; <ref href="#rule_7">Rule 7 of Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014</ref>
+                </p>
+                <p>Refer instruction kit for filing the form</p>
+                <p>All fields marked in * are mandatory</p>
+                <p>Entity details</p>
+                <p>1 *Corporate Identity Number (CIN)</p>
+                <p>2 (a) *Name of the company (b) *Whether company is a public company or subsidiary of company</p>
+                <p>(Yes/No)</p>
+                <p>(c) *Whether company is a listed company</p>
+                <p>(Yes/No)</p>
+                <p>(d) Number of stock exchange(s) on which it is listed</p>
+                <p>(e) Name of the stock exchange</p>
+                <p>(f) *Address of the registered office of the company</p>
+                <p>(g) *Email ID of the company</p>
+                <p>3 *This form is being filed for seeking Central Government's approval for:</p>
+                <p>Appointment without complying with the Part I of Schedule V</p>
+                <p>Age is more than 70 years and no Special Resolution is passed</p>
+                <p>Person is Non-Resident</p>
+                <p>KMP Details</p>
+                <p>4 Particulars of the proposed appointee or the person in whose respect the application is filed</p>
+                <p>(b) Section and the Act under which the appointee was convicted or detained</p>
+                <p>(b) Justification of such appointment</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>*Name</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>*Director Identification Number (DIN) or Income tax permanent account number (Income tax PAN)</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>*Designation</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>*Father's Name</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>*Nationality</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>*Educational, professional qualifications and brief profile of the appointee or the person in whose respect the Application is filed</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_g">
+              <num>(g)</num>
+              <content>
+                <p>*Experience (Years)</p>
+                <p>(0 to 99)</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_h">
+              <num>(h)</num>
+              <content>
+                <p>*Experience (Months)</p>
+                <p>(0 to 11)</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_2__wrap_1" name="wrap">
+              <content>
+                <p>Foreign Citizen Details</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_2" name="wrap">
+              <content>
+                <p>5 In case the proposed appointee is a foreign citizen, furnish the following details:</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_2__cl_a_dup">
+              <num>(a)</num>
+              <content>
+                <p>Country</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_b_dup">
+              <num>(b)</num>
+              <content>
+                <p>Passport number</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_c_dup">
+              <num>(c)</num>
+              <content>
+                <p>Validity of passport</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_d_dup">
+              <num>(d)</num>
+              <content>
+                <p>Occupation</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_2__wrap_3" name="wrap">
+              <content>
+                <p>Other Details</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_4" name="wrap">
+              <content>
+                <p>6 (a) Which of the clause(s) of Part I of Schedule V to the Companies Act, 2013 is/are not satisfied</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_5" name="wrap">
+              <content>
+                <p>The Indian Stamp Act, 1899 (2 of 1899)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_6" name="wrap">
+              <content>
+                <p>The Central Excise Act, 1944 (1 of 1944)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_7" name="wrap">
+              <content>
+                <p>The Industries (Development and Regulation) Act, 1951 (65 of 1951);</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_8" name="wrap">
+              <content>
+                <p>The Prevention of Food Adulteration Act, 1954 (37 of 1954);</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_9" name="wrap">
+              <content>
+                <p>The Essential Commodities Act, 1955 (10 of 1955);</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_10" name="wrap">
+              <content>
+                <p>The Companies Act,2013 (18 of 2013) or any previous company law</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_11" name="wrap">
+              <content>
+                <p>The Securities Contracts (Regulation) Act, 1956 (42 of 1956);</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_12" name="wrap">
+              <content>
+                <p>The Wealth-tax Act, 1957 (27 of 1957);</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_13" name="wrap">
+              <content>
+                <p>The Income-tax Act, 1961 (43 of 1961);</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_14" name="wrap">
+              <content>
+                <p>The Indian Stamp Act, 1899 (2 of 1899) The Customs Act, 1962 (52 of 1962);</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_15" name="wrap">
+              <content>
+                <p>The Competition Act, 2002 (12 of 2003);</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_16" name="wrap">
+              <content>
+                <p>The Foreign Exchange Management Act, 1999 (42 of 1999);</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_17" name="wrap">
+              <content>
+                <p>The Essential Commodities Act, 1955 (10 of 1955);</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_18" name="wrap">
+              <content>
+                <p>The Sick Industrial Companies (Special Provisions) Act, 1985 (1 of 1986);</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_19" name="wrap">
+              <content>
+                <p>The Securities Contracts (Regulation) Act, 1956 (42 of 1956);</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_20" name="wrap">
+              <content>
+                <p>The Foreign Trade (Development and Regulation) Act, 1922 (22 of 1922);</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_21" name="wrap">
+              <content>
+                <p>The Prevention of Money-Laundering Act, 2002 (15 of 2003)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_22" name="wrap">
+              <content>
+                <p>The Insolvency and Bankruptcy Code, 2016 (31 of 2016)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_23" name="wrap">
+              <content>
+                <p>The Goods and Services Tax Act,20t7 (12 of 2017)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_24" name="wrap">
+              <content>
+                <p>The Fugitive Economic Offenders Act, 2018 (17 of 2018)]</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_25" name="wrap">
+              <content>
+                <p>The Conservation of Foreign Exchange and Prevention of Smuggling Activities Act, 1974 (52 of 1974)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_26" name="wrap">
+              <content>
+                <p>7 Whether the proposed appointee or the person in whose respect the application is filed suffers from any of the disqualification mentioned in <ref href="/akn/in/act/2013/18/~sec_164">section 164 of the Act</ref>
+                </p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_27" name="wrap">
+              <content>
+                <p>(Yes/No)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_28" name="wrap">
+              <content>
+                <p>8 (a) Details of the offence committed due to which the proposed appointee is disqualified (pertaining to data field 6(a) and 7)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_29" name="wrap">
+              <content>
+                <p>9 Details of resolution passed for such appointment</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_2__cl_a_dup_dup">
+              <num>(a)</num>
+              <content>
+                <p>*Date of the resolution by the board of directors (DD/MM/YYYY)</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_b_dup_dup">
+              <num>(b)</num>
+              <content>
+                <p>*SRN of MGT-14 filed</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_2__wrap_30" name="wrap">
+              <content>
+                <p>10 Date of Remuneration and Nomination Committee’s resolution (as applicable) (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_31" name="wrap">
+              <content>
+                <p>11 Details of application pending before NCLT/NCLAT</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_32" name="wrap">
+              <content>
+                <p>*Whether any application is pending before the Hon’ble National Company Law Tribunal/National Company Law Appellate Tribunal under Insolvency and Bankruptcy Code, 2016</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_33" name="wrap">
+              <content>
+                <p>(Yes/No)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_34" name="wrap">
+              <content>
+                <p>Details of such application Attachment</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_2__cl_a_dup_dup_dup">
+              <num>(a)</num>
+              <content>
+                <p>Certified copy of resolution passed by the Nomination and</p>
+                <p>Max 2 MB Choose Remove Download</p>
+                <p>Remuneration Committee along with its minutes. The File</p>
+                <p>composition (i.e. the name and designation of each member</p>
+                <p>including Chairman) of the Nomination and Remuneration</p>
+                <p>Committee (i.e. member including Chairman as an Executive</p>
+                <p>or Non-Executive Director or Independent Non-Executive</p>
+                <p>Director or Non-Independent Non-Executive Director of the</p>
+                <p>Company) - as applicable</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_b_dup_dup_dup">
+              <num>(b)</num>
+              <content>
+                <p>*Certified copy of the resolution passed by the Board of Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+                <p>Directors in favor of proposal</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_c_dup_dup">
+              <num>(c)</num>
+              <content>
+                <p>*Copy of each of the notices preferably paper cutting, Max 2 MB Choose Remove Download published in the daily English Newspaper in English</p>
+                <p>File</p>
+                <p>Language and daily Vernacular Language Newspaper in</p>
+                <p>Principal Language of the district in which the Registered</p>
+                <p>Office of the Company is situated in pursuance of <ref href="/akn/in/act/2013/18/~sec_201">Section 201</ref> (2)</p>
+                <p>of the Companies Act, 2013</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_d_dup_dup">
+              <num>(d)</num>
+              <content>
+                <p>*Certified copy of Passport and Employment Visa/OCI/PIO</p>
+                <p>Max 2 MB Choose Remove Download Card in respect of the appointee for the period of his</p>
+                <p>File</p>
+                <p>tenure in India, if the appointee is a foreign national</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_e_dup">
+              <num>(e)</num>
+              <content>
+                <p>Copy of the Central Government earlier approval or</p>
+                <p>rejection letter(s) etc., if any, in respect of the preceding Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+                <p>three years</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_f_dup">
+              <num>(f)</num>
+              <content>
+                <p>*Certified copy of the Shareholders’ Resolution of the</p>
+                <p>Company in favour of proposal along with notice and Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+                <p>explanatory statement pursuant to <ref href="/akn/in/act/2013/18/~sec_102">Section 102 of the Act</ref>
+                </p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_g_dup">
+              <num>(g)</num>
+              <content>
+                <p>Certified copy of the Scrutinizers Report on the Postal Ballot</p>
+                <p>Max 2 MB Choose Remove Download (including e-voting) results under <ref href="/akn/in/act/2013/18/~sec_108">Section 108</ref> of the Companies</p>
+                <p>File</p>
+                <p>Act, 2013 read with Rule 20(4) of the Companies (Management</p>
+                <p>Administration) Rules, 2014 (In case, the members’ resolution</p>
+                <p>passed through electronic mode)</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_h_dup">
+              <num>(h)</num>
+              <content>
+                <p>*Certified copy of the consent for holding general meeting on</p>
+                <p>shorter notice under <ref href="/akn/in/act/2013/18/~sec_101">Section 101</ref> read with <ref href="/akn/in/act/2013/18/~sec_136">Section 136</ref> of the Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+                <p>Companies Act, 2013 along with list of shareholders’ of the</p>
+                <p>Company (In case, the general meeting of the company was not</p>
+                <p>held within clear twenty one day’s notice either in writing or</p>
+                <p>through electronic mode in such manner as may be prescribed)</p>
+                <p>Max 2 MB Choose Remove Download</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_i">
+              <num>(i)</num>
+              <content>
+                <p>* Auditors Certificate pursuant to <ref href="/akn/in/act/2013/18/~sec_164">Section 164</ref> (2) of the File</p>
+                <p>Companies Act, 2013</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_j">
+              <num>(j)</num>
+              <content>
+                <p>Optional attachment(s), if any Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+                <p>Declaration by Company Secretary of the Company / Company Secretary in whole time practice</p>
+                <p>1 Nomination &amp; Remuneration Committee has complied with the provisions of sub sections (1) (2) (3) and (4) of <ref href="/akn/in/act/2013/18/~sec_178">Section 178 of the Companies Act, 2013</ref>
+                </p>
+                <p>2 Compliance with <ref href="/akn/in/act/2013/18/~sec_196">section 196 of the Companies Act, 2013</ref>
+                </p>
+                <p>3 Compliance with <ref href="/akn/in/act/2013/18/~sec_203">section 203</ref> (3) of the Companies Act, 2013</p>
+                <p>4 Complied with all the regulations of SEBI (LODR) Regulation, 2015 entered with Stock Exchanges as per circular issued by SEBI for time to time (in case of listed company).</p>
+                <p>* To be digitally signed by DSC BOX</p>
+                <p>* Membership Number</p>
+                <p>Declaration</p>
+                <p>I am authorised by the Board of Directors of the Company vide resolution no* ……………………… dated* (DD/MM/YYYY) to sign this form and declare that all the requirements of Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with.</p>
+                <p>I further declare that:</p>
+                <p>1 Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information material to the subject matter of this form has been suppressed or concealed and is as per the original records maintained by the company.</p>
+                <p>2 All the required attachments have been completely and legibly attached to this form.</p>
+                <p>DSC BOX</p>
+                <p>*To be digitally signed by</p>
+                <p>*Designation</p>
+                <p>(Director/Manager/Company secretary/CFO/CEO)</p>
+                <p>*Director identification number of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of the company secretary</p>
+                <p>Certificate by practicing professional</p>
+                <p>I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and rules thereunder for the subject matter of this form and matter incidental thereto and I have verified the above particulars (including attachment(s)) from the original/certified records maintained by the Company/applicant which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed.</p>
+                <p>I further certify that:</p>
+                <p>The said records have been properly prepared, signed by the required officers of the Company and maintained as per the relevant provisions of the Companies Act, 2013 and were found to be in order;</p>
+                <p>All the required attachments have been completely and legibly attached to this form</p>
+                <p>To be digitally signed by DSC BOX</p>
+                <p>Certified By</p>
+                <p>Chartered accountant (in whole time practice)</p>
+                <p>Company secretary (in whole-time practice) Cost accountant (in whole time practice)</p>
+                <p>Membership Type</p>
+                <p>Associate Fellow</p>
+                <p>Membership number</p>
+                <p>Certificate of Practice number</p>
+                <p>Save Submit</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_2__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is drawn to provisions of section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> of the Companies Act, 2013 which provide for punishment for false statement / certificate and punishment for false evidence respectively.</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date (DD/MM/YYYY)</p>
+                <p>Digital signature of the authorising officer</p>
+                <p>DSC BOX</p>
+                <p>This eForm is hereby approved</p>
+                <p>DSC BOX</p>
+                <p>This eForm is hereby rejected</p>
+                <p>Date of signing (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E" />
+                <FRBRalias value="The Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014: Form No. MR-3" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="249E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. MR-3</p>
+            <p class="heading">SECRETARIAL AUDIT REPORT</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__intro">
+              <content>
+                <p>FOR THE FINANCIAL YEAR ENDED … … … [Pursuant to <ref href="/akn/in/act/2013/18/~sec_204__subsec_1">section 204(1) of the Companies Act, 2013</ref> and rule No.9 of the Companies (Appointment and Remuneration Personnel) Rules, 2014]</p>
+                <p>SECRETARIAL AUDIT REPORT</p>
+                <p>FOR THE FINANCIAL YEAR ENDED … … … To, The Members, ……….… Limited I/We have conducted the secretarial audit of the compliance of applicable statutory provisions and the adherence to good corporate practices by……. (name of the company).(hereinafter called the company). Secretarial Audit was conducted in a manner that provided me/us a reasonable basis for evaluating the corporate conducts/statutory compliances and expressing my opinion thereon.</p>
+                <p>Based on my/our verification of the .....………………………….. (name of the company’s) books, papers, minute books, forms and returns filed and other records maintained by the company and also the information provided by the Company, its officers, agents and authorized representatives during the conduct of secretarial audit, I/We hereby report that in my/our opinion, the company has, during the audit period covering the financial year ended on _____, _____ complied with the statutory provisions listed hereunder and also that the Company has proper Board-processes and compliance-mechanism in place to the extent, in the manner and subject to the reporting made hereinafter:</p>
+                <p>I/we have examined the books, papers, minute books, forms and returns filed and other records maintained by ………….. (“the Company”) for the financial year ended on __, ______ according to the provisions of:</p>
+              </content>
+            </hcontainer>
+            <subclause eId="sched_3__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>The Companies Act, 2013 (the Act) and the rules made thereunder;</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>The Securities Contracts (Regulation) Act, 1956 (‘SCRA’) and the rules made thereunder;</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>The Depositories Act, 1996 and the Regulations and Bye-laws framed thereunder;</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>Foreign Exchange Management Act, 1999 and the rules and regulations made thereunder to the extent of Foreign Direct Investment, Overseas Direct Investment and External Commercial Borrowings;</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_v">
+              <num>(v)</num>
+              <intro>
+                <p>The following Regulations and Guidelines prescribed under the Securities and Exchange Board of India Act, 1992 (‘SEBI Act’):-</p>
+              </intro>
+              <clause eId="sched_3__subcl_v__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>The Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011;</p>
+                </content>
+              </clause>
+              <clause eId="sched_3__subcl_v__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>The Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 1992;</p>
+                </content>
+              </clause>
+              <clause eId="sched_3__subcl_v__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>The Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2009;</p>
+                </content>
+              </clause>
+              <clause eId="sched_3__subcl_v__cl_d">
+                <num>(d)</num>
+                <content>
+                  <p>The Securities and Exchange Board of India (Employee Stock Option Scheme and Employee Stock Purchase Scheme) Guidelines, 1999;</p>
+                </content>
+              </clause>
+              <clause eId="sched_3__subcl_v__cl_e">
+                <num>(e)</num>
+                <content>
+                  <p>The Securities and Exchange Board of India (Issue and Listing of Debt Securities) Regulations, 2008;</p>
+                </content>
+              </clause>
+              <clause eId="sched_3__subcl_v__cl_f">
+                <num>(f)</num>
+                <content>
+                  <p>The Securities and Exchange Board of India (Registrars to an Issue and Share Transfer Agents) Regulations, 1993 regarding the Companies Act and dealing with client;</p>
+                </content>
+              </clause>
+              <clause eId="sched_3__subcl_v__cl_g">
+                <num>(g)</num>
+                <content>
+                  <p>The Securities and Exchange Board of India (Delisting of Equity Shares) Regulations, 2009; and</p>
+                </content>
+              </clause>
+              <clause eId="sched_3__subcl_v__cl_h">
+                <num>(h)</num>
+                <content>
+                  <p>The Securities and Exchange Board of India (Buyback of Securities) Regulations, 1998;</p>
+                </content>
+              </clause>
+            </subclause>
+            <subclause eId="sched_3__subcl_vi">
+              <num>(vi)</num>
+              <intro>
+                <p>.............................................................. (Mention the other laws as may be applicable specifically to the company) I/we have also examined compliance with the applicable clauses of the following:</p>
+              </intro>
+              <subclause eId="sched_3__subcl_vi__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>Secretarial Standards issued by The Institute of Company Secretaries of India.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_3__subcl_vi__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>The Listing Agreements entered into by the Company with ….. Stock Exchange(s), if applicable; During the period under review the Company has complied with the provisions of the Act, Rules, Regulations, Guidelines, Standards, etc. mentioned above subject to the following observations:</p>
+                </content>
+              </subclause>
+            </subclause>
+            <hcontainer eId="sched_3__hcontainer_1" name="note">
+              <num>Note:</num>
+              <intro>
+                <p>Please report specific non compliances / observations / audit qualification, reservation or adverse remarks in respect of the above para wise. I/we further report that The Board of Directors of the Company is duly constituted with proper balance of Executive Directors, Non-Executive Directors and Independent Directors. The changes in the composition of the Board of Directors that took place during the period under review were carried out in compliance with the provisions of the Act.</p>
+                <p>Adequate notice is given to all directors to schedule the Board Meetings, agenda and detailed notes on agenda were sent at least seven days in advance, and a system exists for seeking and obtaining further information and clarifications on the agenda items before the meeting and for meaningful participation at the meeting. Majority decision is carried through while the dissenting members’ views are captured and recorded as part of the minutes. I/we further report that there are adequate systems and processes in the company commensurate with the size and operations of the company to monitor and ensure compliance with applicable laws, rules, regulations and guidelines. Note: Please report specific observations / qualification, reservation or adverse remarks in respect of the Board Structures/system and processes relating to the Audit period. I/we further report thatduring the audit period the company has ................................. (Give details of specific events / actions having a major bearing on the company’s affairs in pursuance of the above referred laws, rules, regulations, guidelines, standards, etc. referred to above). For example:</p>
+              </intro>
+              <subclause eId="sched_3__hcontainer_1__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>Public/Right/Preferential issue of shares / debentures/sweat equity, etc.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_3__hcontainer_1__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>Redemption / buy-back of securities (iii) Major decisions taken by the members in pursuance to <ref href="/akn/in/act/2013/18/~sec_180">section 180 of the Companies Act, 2013</ref> (iv) Merger / amalgamation / reconstruction, etc.</p>
+                  <p>(v) Foreign technical collaborations</p>
+                  <p>Place : Signature: Date : Name of Company Secretary in practice / Firm:</p>
+                  <p>ACS/FCS No.</p>
+                  <p>C P No.:</p>
+                </content>
+              </subclause>
+            </hcontainer>
+            <hcontainer eId="sched_3__hcontainer_2" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Parawise details of the Audit finding, if necessary, may be placed as annexure to the report.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

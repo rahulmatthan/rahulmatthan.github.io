@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="so" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/so/2016/2264E/!main" />
+          <FRBRuri value="/akn/in/act/so/2016/2264E" />
+          <FRBRalias value="The Companies (Removal of Difficulties) Third Order, 2016" name="title" />
+          <FRBRdate date="2016-06-30" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="so" />
+          <FRBRnumber value="2264E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/so/2016/2264E/eng@2016-06-30/!main" />
+          <FRBRuri value="/akn/in/act/so/2016/2264E/eng@2016-06-30" />
+          <FRBRdate date="2016-06-30" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/so/2016/2264E/eng@2016-06-30/!main.xml" />
+          <FRBRuri value="/akn/in/act/so/2016/2264E/eng@2016-06-30.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2016-06-30" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii)" showAs="Gazette of India" number="1636" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_commencement_20140401_1" date="2014-04-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_original" date="2016-06-30" source="#original" type="generation" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_470__subsec_1" />
+            <destination href="/akn/in/act/so/2016/2264E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20140401_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/so/2016/2264E/eng@2016-06-30" showAs="The Companies (Removal of Difficulties) Third Order, 2016" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docAuthority">MINISTRY OF CORPORATE AFFAIRS</p>
+      <p class="docType">ORDER</p>
+      <p>
+        <docDate date="2016-06-30">New Delhi, the 30th June, 2016</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>S.O. 2264(E).— Whereas, the Companies Act, 2013 (18 of 2013) (hereinafter referred to as the said Act) received the assent of the President on 29th August, 2013 and <ref href="/akn/in/act/2013/18/~sec_1">section 1</ref> thereof came into force on the same date;</p>
+      <p>And, whereas, the provisions contained in <ref href="/akn/in/act/2013/18/~sec_139">section 139</ref>, which provides for appointment of auditors has come into force on the 1st April, 2014;</p>
+      <p>And, whereas, <ref href="/akn/in/act/2013/18/~sec_139__subsec_2">sub-section (2) of section 139 of the said Act</ref> provides that no listed company and the prescribed class of companies shall appoint or re-appoint-</p>
+      <p>(a) an individual as auditor for more than one term of five consecutive years; and</p>
+      <p>(b) an audit firm as auditor for more than two terms of five consecutive years;</p>
+      <p>And, whereas, first proviso to sub-section (2) provides for period for which the individual auditor or audit firm who or which have completed term provided under such sub-section shall not be eligible for re-appointment as auditor in the same company;</p>
+      <p>And, whereas, the third proviso to sub-section (2) provides that every company, existing on or before the commencement of this Act which is required to comply with provisions of sub-section (2) shall comply with the requirements of such sub-section within three years from the date of commencement of the said Act;</p>
+      <p>And, whereas, as per provisions of <ref href="/akn/in/act/2013/18/~sec_139__subsec_1">sub-section (1) of section 139</ref>, the companies are required to appoint auditor at the annual general meeting who shall hold office from the conclusion of that meeting till the conclusion of sixth annual general meeting;</p>
+      <p>And, whereas, difficulties have arisen regarding compliance with the provisions of third proviso to <ref href="/akn/in/act/2013/18/~sec_139__subsec_2">sub-section (2) of section 139</ref> in so far as they relate to the period within which companies would comply with provisions of <ref href="/akn/in/act/2013/18/~sec_139__subsec_2">sub-section (2) of section 139 of the said Act</ref>;</p>
+      <p>Now, therefore, in exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_470__subsec_1">sub-section (1) of section 470 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following Order to remove the above said difficulties, namely:-</p>
+    </preamble>
+    <body>
+      <paragraph eId="para_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subparagraph eId="para_1__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>This Order may be called the Companies (Removal of Difficulties) Third Order, 2016.</p>
+          </content>
+        </subparagraph>
+        <subparagraph eId="para_1__subpara_2">
+          <num>(2)</num>
+          <content>
+            <p>It shall be deemed to have come into force from 1st April, 2014.</p>
+          </content>
+        </subparagraph>
+      </paragraph>
+      <paragraph eId="para_2" period="#tg_1">
+        <num>2.</num>
+        <content>
+          <p>In the Companies Act, 2013, in <ref href="/akn/in/act/2013/18/~sec_139">section 139</ref>, in sub-section (2), for the third proviso, the following proviso shall be substituted, namely:-</p>
+          <blockContainer class="quoted" eId="para_2__quote_1__blockContainer_1">
+            <p>“Provided also that every company, existing on or before the commencement of this Act which is required to comply with the provisions of this sub-section, shall comply with requirements of this sub-section within a period which shall not be later than the date of the first annual general meeting of the company held, within the period specified under sub-section (1) of section 96, after three years from the date of commencement of this Act.”.</p>
+          </blockContainer>
+        </content>
+      </paragraph>
+    </body>
+    <conclusions>
+      <p>[F. No. 1/33/2013-CL-V]</p>
+      <p>AMARDEEP SINGH BHATIA, Jt. Secy.</p>
+    </conclusions>
+  </act>
+</akomaNtoso>

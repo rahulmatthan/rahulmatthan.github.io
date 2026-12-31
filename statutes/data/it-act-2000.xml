@@ -22,7 +22,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!main.xml" />
           <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRdate date="2026-12-31" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -30,29 +30,29 @@
       <lifecycle source="#lex-kernel">
         <eventRef eId="e_original" date="2000-06-09" source="#original" type="generation" />
         <eventRef eId="e_commencement_20001017_1" date="2000-10-17" source="#gsr_788E" type="generation" refersTo="#commencement" />
-        <eventRef eId="e_commencement_20091027_2" date="2009-10-27" source="#act_2009_10" type="generation" refersTo="#commencement" />
-        <eventRef eId="e_omission_20091027_3" date="2009-10-27" source="#act_2009_10" type="repeal" refersTo="#omission" />
         <eventRef eId="e_commencement_20020919_4" date="2002-09-19" source="#so_2002_1015E" type="generation" refersTo="#commencement" />
-        <eventRef eId="e_omission_20270513_5" date="2027-05-13" source="#dpdp_s44_2" type="repeal" refersTo="#omission" />
-        <eventRef eId="e_commencement_20231130_6" date="2023-11-30" source="#act_2023_18" type="generation" refersTo="#commencement" />
-        <eventRef eId="e_commencement_20170526_7" date="2017-05-26" source="#act_2017_7" type="generation" refersTo="#commencement" />
-        <eventRef eId="e_omission_20170526_8" date="2017-05-26" source="#act_2017_7" type="repeal" refersTo="#omission" />
-        <eventRef eId="e_omission_20231130_9" date="2023-11-30" source="#act_2023_18" type="repeal" refersTo="#omission" />
-        <eventRef eId="e_commencement_20030226_10" date="2003-02-26" source="#act_2002_55" type="generation" refersTo="#commencement" />
-        <eventRef eId="e_omission_20220926_11" date="2022-09-26" source="#so_2022_4720E" type="repeal" refersTo="#omission" />
         <eventRef eId="e_amendment_20020919_12" date="2002-09-19" source="#so_2002_1015E" type="amendment" refersTo="#amendment" />
         <eventRef eId="e_omission_20020919_13" date="2002-09-19" source="#so_2002_1015E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20030226_10" date="2003-02-26" source="#act_2002_55" type="generation" refersTo="#commencement" />
         <eventRef eId="e_amendment_20030226_14" date="2003-02-26" source="#act_2002_55" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20091027_2" date="2009-10-27" source="#act_2009_10" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_omission_20091027_3" date="2009-10-27" source="#act_2009_10" type="repeal" refersTo="#omission" />
         <eventRef eId="e_amendment_20091027_15" date="2009-10-27" source="#act_2009_10" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_amendment_20170526_16" date="2017-05-26" source="#act_2017_7" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_amendment_20220926_17" date="2022-09-26" source="#so_2022_4720E" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_amendment_20231130_18" date="2023-11-30" source="#act_2023_18" type="amendment" refersTo="#amendment" />
         <eventRef eId="e_amendment_20150128_19" date="2015-01-28" source="#gsr_2015_61E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_judgment_20150324_24" date="2015-03-24" source="#jdg_shreya" type="amendment" refersTo="#judgment" />
         <eventRef eId="e_omission_20150706_20" date="2015-07-06" source="#gsr_2015_539E" type="repeal" refersTo="#omission" />
         <eventRef eId="e_amendment_20160427_21" date="2016-04-27" source="#gsr_2016_446E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20170526_7" date="2017-05-26" source="#act_2017_7" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_omission_20170526_8" date="2017-05-26" source="#act_2017_7" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_amendment_20170526_16" date="2017-05-26" source="#act_2017_7" type="amendment" refersTo="#amendment" />
         <eventRef eId="e_amendment_20190305_22" date="2019-03-05" source="#so_2019_1119E" type="amendment" refersTo="#amendment" />
         <eventRef eId="e_amendment_20201006_23" date="2020-10-06" source="#so_2020_3472E" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_judgment_20150324_24" date="2015-03-24" source="#jdg_shreya" type="amendment" refersTo="#judgment" />
+        <eventRef eId="e_omission_20220926_11" date="2022-09-26" source="#so_2022_4720E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_amendment_20220926_17" date="2022-09-26" source="#so_2022_4720E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20231130_6" date="2023-11-30" source="#act_2023_18" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_omission_20231130_9" date="2023-11-30" source="#act_2023_18" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_amendment_20231130_18" date="2023-11-30" source="#act_2023_18" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20270513_5" date="2027-05-13" source="#dpdp_s44_2" type="repeal" refersTo="#omission" />
         <eventRef eId="e_amendment_20270513_25" date="2027-05-13" source="#dpdp_s44_2" type="amendment" refersTo="#amendment" />
       </lifecycle>
       <analysis source="#lex-kernel">
@@ -3149,7 +3149,7 @@
       </chapter>
       <chapter eId="chp_VIII">
         <num>CHAPTER VIII</num>
-        <heading>DUTIES OFSUBSCRIBERS</heading>
+        <heading>DUTIES OF SUBSCRIBERS</heading>
         <section eId="sec_40" period="#tg_4">
           <num>40.</num>
           <heading>Generating key pair</heading>
@@ -3219,7 +3219,7 @@
           <subsection eId="sec_42__subsec_1">
             <num>(1)</num>
             <content>
-              <p>Every subscriber shall exercise reasonable care to retain control of the private key corresponding to the public key listed in his Digital Signature Certificate and take all steps to prevent its disclosure .</p>
+              <p>Every subscriber shall exercise reasonable care to retain control of the private key corresponding to the public key listed in his Digital Signature Certificate and take all steps to prevent its disclosure.</p>
             </content>
           </subsection>
           <subsection eId="sec_42__subsec_2">
@@ -3345,7 +3345,7 @@
             <subclause eId="sec_43__hcontainer_1__subcl_iii">
               <num>(iii)</num>
               <content>
-                <p>"computer virus" means any computer instruction, information, data or programme that destroys, damages, degrades or adversely affects the performance ofacomputer resource or attaches itself to another computer resource and operates when a programme, data or instruction is executed or some other event takes place in that computer resource;</p>
+                <p>"computer virus" means any computer instruction, information, data or programme that destroys, damages, degrades or adversely affects the performance of a computer resource or attaches itself to another computer resource and operates when a programme, data or instruction is executed or some other event takes place in that computer resource;</p>
               </content>
             </subclause>
             <subclause eId="sec_43__hcontainer_1__subcl_iv">
@@ -3471,7 +3471,7 @@
             <clause eId="sec_46__subsec_5__cl_a">
               <num>(a)</num>
               <content>
-                <p>all proceedings before it shall be deemed to be judicial proceedings within the meaning of sections 193 and 228 of the Indian Penal Code;<authorialNote marker="†" placement="side" eId="sec_46__subsec_5__cl_a__authorialNote_5" class="marginal">
+                <p>all proceedings before it shall be deemed to be judicial proceedings within the meaning of sections <ref href="/akn/in/act/1860/45/~sec_193" bnl:deemed="/akn/in/act/2023/45/~sec_229" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">193</ref> and <ref href="/akn/in/act/1860/45/~sec_228" bnl:deemed="/akn/in/act/2023/45/~sec_267" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">228</ref> of the <ref href="/akn/in/act/1860/45" bnl:deemed="/akn/in/act/2023/45" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Indian Penal Code</ref>;<authorialNote marker="†" placement="side" eId="sec_46__subsec_5__cl_a__authorialNote_5" class="marginal">
                     <p>4:</p>
                   </authorialNote>
                 </p>
@@ -3480,7 +3480,7 @@
             <clause eId="sec_46__subsec_5__cl_b">
               <num>(b)</num>
               <content>
-                <p>shall be deemed to be a civil court for the purposes of sections 345 and 346 of the Code of Criminal Procedure, 1973.<authorialNote marker="†" placement="side" eId="sec_46__subsec_5__cl_b__authorialNote_6" class="marginal">
+                <p>shall be deemed to be a civil court for the purposes of sections <ref href="/akn/in/act/1974/2/~sec_345" bnl:deemed="/akn/in/act/2023/46/~sec_384" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">345</ref> and <ref href="/akn/in/act/1974/2/~sec_346" bnl:deemed="/akn/in/act/2023/46/~sec_385" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">346</ref> of the <ref href="/akn/in/act/1974/2" bnl:deemed="/akn/in/act/2023/46" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Code of Criminal Procedure, 1973</ref>.<authorialNote marker="†" placement="side" eId="sec_46__subsec_5__cl_b__authorialNote_6" class="marginal">
                     <p>2</p>
                   </authorialNote>
                 </p>
@@ -3535,7 +3535,7 @@
           <subsection eId="sec_48__subsec_2">
             <num>(2)</num>
             <content>
-              <p>The Central Government shall specify, by notification), the matters and places in relation to which the Appellate Tribunal may exercise jurisdiction.</p>
+              <p>The Central Government shall specify, by notification, the matters and places in relation to which the Appellate Tribunal may exercise jurisdiction.</p>
             </content>
           </subsection>
         </section>
@@ -3732,9 +3732,9 @@
           <subsection eId="sec_58__subsec_3">
             <num>(3)</num>
             <content>
-              <p>Every proceeding before the Appellate Tribunal shall be deemed to be a judicial proceeding within the meaning of sections 193 and 228, and for the purposes of section 196 of the Indian Penal Code and the Appellate Tribunal shall be deemed to<authorialNote marker="†" placement="side" eId="sec_58__subsec_3__authorialNote_9" class="marginal">
+              <p>Every proceeding before the Appellate Tribunal shall be deemed to be a judicial proceeding within the meaning of sections <ref href="/akn/in/act/1860/45/~sec_193" bnl:deemed="/akn/in/act/2023/45/~sec_229" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">193</ref> and <ref href="/akn/in/act/1860/45/~sec_228" bnl:deemed="/akn/in/act/2023/45/~sec_267" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">228</ref>, and for the purposes of <ref href="/akn/in/act/1860/45/~sec_196" bnl:deemed="/akn/in/act/2023/45/~sec_233" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">section 196</ref> of the <ref href="/akn/in/act/1860/45" bnl:deemed="/akn/in/act/2023/45" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Indian Penal Code</ref> and the Appellate Tribunal shall be deemed to<authorialNote marker="†" placement="side" eId="sec_58__subsec_3__authorialNote_9" class="marginal">
                   <p>45 of 1860.</p>
-                </authorialNote> be a civil court for the purposes of section 195 and Chapter XXVI of the Code of Criminal Procedure, 1973.<authorialNote marker="†" placement="side" eId="sec_58__subsec_3__authorialNote_10" class="marginal">
+                </authorialNote> be a civil court for the purposes of <ref href="/akn/in/act/1974/2/~sec_195" bnl:deemed="/akn/in/act/2023/46/~sec_215" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">section 195</ref> and <ref href="/akn/in/act/1974/2/~chp_XXVI" bnl:deemed="/akn/in/act/2023/46/~chp_XXVIII" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Chapter XXVI</ref> of the <ref href="/akn/in/act/1974/2" bnl:deemed="/akn/in/act/2023/46" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Code of Criminal Procedure, 1973</ref>.<authorialNote marker="†" placement="side" eId="sec_58__subsec_3__authorialNote_10" class="marginal">
                   <p>2 of 1974.</p>
                 </authorialNote>
               </p>
@@ -3750,9 +3750,11 @@
         </section>
         <section eId="sec_60" period="#tg_7">
           <num>60.</num>
-          <heading>36 of 1963. Limitation</heading>
+          <heading>Limitation</heading>
           <content>
-            <p>The provisions of the Limitation Act, 1963, shall, as far as may be, apply to an appeal made to the Appellate Tribunal.</p>
+            <p>The provisions of the Limitation Act, 1963<authorialNote marker="†" placement="side" eId="sec_60__authorialNote_11" class="marginal">
+                <p>36 of 1963.</p>
+              </authorialNote>, shall, as far as may be, apply to an appeal made to the Appellate Tribunal.</p>
           </content>
         </section>
         <section eId="sec_61" period="#tg_7">
@@ -3845,13 +3847,13 @@
             <clause eId="sec_66__hcontainer_1__cl_a">
               <num>(a)</num>
               <content>
-                <p>the word “dishonestly” shall have the meaning assigned to it in <ref href="#sec_24">section 24</ref> 45 of 1860. of the Indian Penal Code;</p>
+                <p>the word “dishonestly” shall have the meaning assigned to it in <ref href="#sec_24">section 24</ref> 45 of 1860. of the <ref href="/akn/in/act/1860/45" bnl:deemed="/akn/in/act/2023/45" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Indian Penal Code</ref>;</p>
               </content>
             </clause>
             <clause eId="sec_66__hcontainer_1__cl_b">
               <num>(b)</num>
               <content>
-                <p>the word “fraudulently” shall have the meaning assigned to it in <ref href="#sec_25">section 25</ref> 45 of 1860. of the Indian Penal Code.</p>
+                <p>the word “fraudulently” shall have the meaning assigned to it in <ref href="#sec_25">section 25</ref> 45 of 1860. of the <ref href="/akn/in/act/1860/45" bnl:deemed="/akn/in/act/2023/45" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Indian Penal Code</ref>.</p>
               </content>
             </clause>
           </hcontainer>
@@ -4438,7 +4440,7 @@
           <subsection eId="sec_77A__subsec_2">
             <num>(2)</num>
             <content>
-              <p>The person accused of an offence under this Act may file an application for compounding in the court in which offence is pending for trial and the provisions of 2 of 1974. sections 265B and 265C of the Code of Criminal Procedure, 1973 shall apply.</p>
+              <p>The person accused of an offence under this Act may file an application for compounding in the court in which offence is pending for trial and the provisions of 2 of 1974. sections <ref href="/akn/in/act/1974/2/~sec_265B" bnl:deemed="/akn/in/act/2023/46/~sec_290" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">265B</ref> and <ref href="/akn/in/act/1974/2/~sec_265C" bnl:deemed="/akn/in/act/2023/46/~sec_291" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">265C</ref> of the <ref href="/akn/in/act/1974/2" bnl:deemed="/akn/in/act/2023/46" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Code of Criminal Procedure, 1973</ref> shall apply.</p>
             </content>
           </subsection>
         </section>
@@ -4453,7 +4455,7 @@
           <num>78.</num>
           <heading>Power to investigate offences</heading>
           <content>
-            <p>Notwithstanding anything contained in the Code of Criminal Procedure, 1973,<authorialNote marker="†" placement="side" eId="sec_78__authorialNote_11" class="marginal">
+            <p>Notwithstanding anything contained in the <ref href="/akn/in/act/1974/2" bnl:deemed="/akn/in/act/2023/46" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Code of Criminal Procedure, 1973</ref>,<authorialNote marker="†" placement="side" eId="sec_78__authorialNote_12" class="marginal">
                 <p>2 of 1974</p>
               </authorialNote> a police officer not below the rank of Inspector shall investigate any offence under this Act.</p>
           </content>
@@ -4565,7 +4567,9 @@
           <subsection eId="sec_80__subsec_1">
             <num>(1)</num>
             <intro>
-              <p>Notwithstanding anything contained in the Code of Criminal Procedure, 1973, any police officer, not below the rank of a Inspector, or any other officer of the Central Government or a State Government authorised by the Central Government in this behalf may enter any public place and search and arrest without warrant any person found therein who is reasonably suspected or having committed or of committing or of being about to commit any offence under this Act.</p>
+              <p>Notwithstanding anything contained in the <ref href="/akn/in/act/1974/2" bnl:deemed="/akn/in/act/2023/46" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Code of Criminal Procedure, 1973</ref>,<authorialNote marker="†" placement="side" eId="sec_80__subsec_1__authorialNote_13" class="marginal">
+                  <p>2 of 1974.</p>
+                </authorialNote> any police officer, not below the rank of a Inspector, or any other officer of the Central Government or a State Government authorised by the Central Government in this behalf may enter any public place and search and arrest without warrant any person found therein who is reasonably suspected or having committed or of committing or of being about to commit any offence under this Act.</p>
             </intro>
             <hcontainer eId="sec_80__subsec_1__hcontainer_1" name="explanation">
               <num>Explanation.—</num>
@@ -4583,7 +4587,7 @@
           <subsection eId="sec_80__subsec_3">
             <num>(3)</num>
             <content>
-              <p>The provisions of the Code of Criminal Procedure, 1973 shall, subject to the<authorialNote marker="†" placement="side" eId="sec_80__subsec_3__authorialNote_12" class="marginal">
+              <p>The provisions of the <ref href="/akn/in/act/1974/2" bnl:deemed="/akn/in/act/2023/46" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Code of Criminal Procedure, 1973</ref> shall, subject to the<authorialNote marker="†" placement="side" eId="sec_80__subsec_3__authorialNote_14" class="marginal">
                   <p>2 of 1974.</p>
                 </authorialNote> provisions of this section, apply, so far as may be, in relation to any entry, search or arrest, made under this section.</p>
             </content>
@@ -4628,7 +4632,7 @@
           <num>82.</num>
           <heading>Controller, Deputy Controller and Assistant Controller to be public servants</heading>
           <content>
-            <p>The Controller, the Deputy Controller and the Assistant Controllers shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code.</p>
+            <p>The Controller, the Deputy Controller and the Assistant Controllers shall be deemed to be public servants within the meaning of <ref href="/akn/in/act/1860/45/~sec_21" bnl:deemed="/akn/in/act/2023/45/~sec_2__cl_28" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">section 21</ref> of the <ref href="/akn/in/act/1860/45" bnl:deemed="/akn/in/act/2023/45" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Indian Penal Code</ref>.</p>
           </content>
         </section>
         <section eId="sec_83" period="#tg_1">
@@ -4744,7 +4748,7 @@
           <subsection eId="sec_87__subsec_2">
             <num>(2)</num>
             <intro>
-              <p>In particular, and without prejudice to the generality of the foregoing power,<authorialNote marker="†" placement="side" eId="sec_87__subsec_2__authorialNote_13" class="marginal">
+              <p>In particular, and without prejudice to the generality of the foregoing power,<authorialNote marker="†" placement="side" eId="sec_87__subsec_2__authorialNote_15" class="marginal">
                   <p>make rules.</p>
                 </authorialNote> such rules may provide for all or any of the following matters, namely:—</p>
             </intro>
@@ -4918,7 +4922,7 @@
             <clause eId="sec_87__subsec_2__cl_u">
               <num>(u)</num>
               <content>
-                <p>the form in which appeal may be filed and the fee thereof under sub section (3) of section 57;</p>
+                <p>the form in which appeal may be filed and the fee thereof under <ref href="#sec_57__subsec_3">sub section (3) of section 57</ref>;</p>
               </content>
             </clause>
             <clause eId="sec_87__subsec_2__cl_v">
@@ -5204,7 +5208,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5269,7 +5273,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!schedule_2.xml" />
                 <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5422,7 +5426,7 @@
           </mainBody>
         </doc>
       </attachment>
-      <attachment eId="sched_3" period="#tg_3">
+      <attachment eId="sched_3" period="#tg_3" status="removed">
         <doc name="schedule">
           <meta>
             <identification source="#lex-kernel">
@@ -5445,7 +5449,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!schedule_3.xml" />
                 <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5463,7 +5467,7 @@
           </mainBody>
         </doc>
       </attachment>
-      <attachment eId="sched_4" period="#tg_3">
+      <attachment eId="sched_4" period="#tg_3" status="removed">
         <doc name="schedule">
           <meta>
             <identification source="#lex-kernel">
@@ -5486,7 +5490,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!schedule_4.xml" />
                 <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

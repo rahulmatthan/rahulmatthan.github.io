@@ -1,0 +1,1120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2016/1108E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2016/1108E" />
+          <FRBRalias value="The Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016" name="title" />
+          <FRBRdate date="2016-11-30" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="1108E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24" />
+          <FRBRdate date="2020-09-24" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2016-11-30" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="828" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2016-11-30" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20161201_1" date="2016-12-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20190319_4" date="2019-03-19" source="#gsr_2019_222E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20200924_2" date="2020-09-24" source="#gsr_2020_583E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20200924_3" date="2020-09-24" source="#gsr_2020_583E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2020_583E" />
+            <destination href="#rule_4__subrule_3" />
+            <force period="#tg_4" />
+            <old href="#rule_4__subrule_3__ver_20161201">
+              <h:p>The applicant shall dispatch forthwith, a copy of the application filed with the Adjudicating Authority, by registered post or speed post to the registered office of the corporate debtor.</h:p>
+            </old>
+            <new href="#rule_4__subrule_3">
+              <h:p>The applicant shall serve a copy of the application to the registered office of the corporate debtor and to the Board, by registered post or speed post or by hand or by electronic means, before filing with the Adjudicating Authority.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2020_583E" />
+            <destination href="#rule_6__subrule_2" />
+            <force period="#tg_4" />
+            <old href="#rule_6__subrule_2__ver_20161201">
+              <h:p>The applicant under sub-rule (1) shall dispatch forthwith, a copy of the application filed with the Adjudicating Authority, by registered post or speed post to the registered office of the corporate debtor.</h:p>
+            </old>
+            <new href="#rule_6__subrule_2">
+              <h:p>The applicant under sub-rule (1) shall serve a copy of the application to the registered office of the corporate debtor and to the Board, by registered post or speed post or by hand or by electronic means, before filing with the Adjudicating Authority.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2020_583E" />
+            <destination href="#rule_7__subrule_2" />
+            <force period="#tg_4" />
+            <old href="#rule_7__subrule_2__ver_20161201">
+              <h:p>The applicant under sub-rule(1) shall dispatch forthwith, a copy of the application filed with the Adjudicating Authority, by registered post or speed post to the registered office of the corporate debtor.</h:p>
+            </old>
+            <new href="#rule_7__subrule_2">
+              <h:p>the applicant under sub-rule (1) shall serve a copy of the application to the Board by registered post or speed post or by hand or by electronic means, before filing with the Adjudicating Authority.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2020_583E" />
+            <destination href="#sched_5A" />
+            <force period="#tg_4" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2019_222E" />
+            <destination href="#sched_1" />
+            <force period="#tg_5" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2019_222E" />
+            <destination href="#sched_1" />
+            <force period="#tg_5" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_7" bnl:basis="stated">
+            <source href="#gsr_2019_222E" />
+            <destination href="#sched_5" />
+            <force period="#tg_5" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_8" bnl:basis="stated">
+            <source href="#gsr_2019_222E" />
+            <destination href="#sched_5" />
+            <force period="#tg_5" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_9" bnl:basis="stated">
+            <source href="#gsr_2019_222E" />
+            <destination href="#sched_6" />
+            <force period="#tg_5" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_10" bnl:basis="stated">
+            <source href="#gsr_2019_222E" />
+            <destination href="#sched_6" />
+            <force period="#tg_5" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_11" bnl:basis="stated">
+            <source href="#gsr_2020_583E" />
+            <destination href="#sched_1" />
+            <force period="#tg_4" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_12" bnl:basis="stated">
+            <source href="#gsr_2020_583E" />
+            <destination href="#sched_1" />
+            <force period="#tg_4" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_13" bnl:basis="stated">
+            <source href="#gsr_2020_583E" />
+            <destination href="#sched_2" />
+            <force period="#tg_4" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_14" bnl:basis="stated">
+            <source href="#gsr_2020_583E" />
+            <destination href="#sched_5" />
+            <force period="#tg_4" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_15" bnl:basis="stated">
+            <source href="#gsr_2020_583E" />
+            <destination href="#sched_5" />
+            <force period="#tg_4" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_16" bnl:basis="stated">
+            <source href="#gsr_2020_583E" />
+            <destination href="#sched_5" />
+            <force period="#tg_4" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_17" bnl:basis="stated">
+            <source href="#gsr_2020_583E" />
+            <destination href="#sched_6" />
+            <force period="#tg_4" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_18" bnl:basis="stated">
+            <source href="#gsr_2020_583E" />
+            <destination href="#sched_6" />
+            <force period="#tg_4" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_7" />
+            <source href="/akn/in/act/2016/31/~sec_8" />
+            <source href="/akn/in/act/2016/31/~sec_9" />
+            <source href="/akn/in/act/2016/31/~sec_10" />
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_1" />
+            <destination href="/akn/in/act/gsr/2016/1108E" />
+          </legalSystemMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_inferred" bnl:basis="inferred">
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_2__cl_c" />
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_2__cl_d" />
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_2__cl_e" />
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_2__cl_f" />
+            <destination href="/akn/in/act/gsr/2016/1108E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20161201_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20200924_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20161201_1" end="#e_amendment_20200924_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_amendment_20200924_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_amendment_20190319_4" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2016/1108E/eng@2016-12-01" showAs="The Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016" />
+        <passiveRef eId="gsr_2019_222E" href="/akn/in/act/gsr/2019/222E" showAs="The Insolvency and Bankruptcy (Application to Adjudicating Authority) Amendment Rules, 2019 (rule 1(2): “These rules shall come into force from the date of their publication in the Official Gazette”; the notification is dated 14 March 2019 and the Gazette issue (Extraordinary No. 195) 19 March 2019)" />
+        <passiveRef eId="gsr_2020_583E" href="/akn/in/act/gsr/2020/583E" showAs="The Insolvency and Bankruptcy (Application to Adjudicating Authority) (Amendment) Rules, 2020 (rule 1(2): “These rules shall come into force from the date of their publication in the Official Gazette”; the notification and the Gazette issue (Extraordinary No. 474) are both dated 24 September 2020)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+      <notes source="#lex-kernel">
+        <note eId="note_L1" marker="L1">
+          <p>Not applied: G.S.R. 222(E), in force 19 March 2019, amends Form 1 (paragraph 2(a)(i)). It substitutes the heading: the application is to be made “under Chapter II of Part II / under Chapter IV of Part II of the Code”. The text of the form shown here is as made on 30 November 2016 and does not include this change.</p>
+        </note>
+        <note eId="note_L2" marker="L2">
+          <p>Not applied: G.S.R. 222(E), in force 19 March 2019, amends Form 1 (paragraph 2(a)(ii)). It inserts serial number 6 in Part-II, after serial number 5: details of the corporate debtor as per the notification under section 55(2) of the Code. The text of the form shown here is as made on 30 November 2016 and does not include this change.</p>
+        </note>
+        <note eId="note_L3" marker="L3">
+          <p>Not applied: G.S.R. 222(E), in force 19 March 2019, amends Form 5 (paragraph 2(b)(i)). It substitutes the heading: the application is to be made “under Chapter II of Part II / under Chapter IV of Part II of the Code”. The text of the form shown here is as made on 30 November 2016 and does not include this change.</p>
+        </note>
+        <note eId="note_L4" marker="L4">
+          <p>Not applied: G.S.R. 222(E), in force 19 March 2019, amends Form 5 (paragraph 2(b)(ii)). It inserts serial number 8 in Part-II, after serial number 7: details of the corporate debtor as per the notification under section 55(2) of the Code. The text of the form shown here is as made on 30 November 2016 and does not include this change.</p>
+        </note>
+        <note eId="note_L5" marker="L5">
+          <p>Not applied: G.S.R. 222(E), in force 19 March 2019, amends Form 6 (paragraph 2(c)(i)). It substitutes the heading: the application is to be made “under Chapter II of Part II / under Chapter IV of Part II of the Code”. The text of the form shown here is as made on 30 November 2016 and does not include this change.</p>
+        </note>
+        <note eId="note_L6" marker="L6">
+          <p>Not applied: G.S.R. 222(E), in force 19 March 2019, amends Form 6 (paragraph 2(c)(ii)). It inserts serial number 9 in Part-I, after serial number 8: details of the corporate debtor as per the notification under section 55(2) of the Code. The text of the form shown here is as made on 30 November 2016 and does not include this change.</p>
+        </note>
+        <note eId="note_L7" marker="L7">
+          <p>Not applied: G.S.R. 583(E), in force 24 September 2020, amends Form 1 (paragraph 2(iv)(a)). It substitutes the paragraph on the fee, after Part-V: it adds that a copy of the application has been served on the registered office of the corporate debtor and on the Board. The text of the form shown here is as made on 30 November 2016 and does not include this change.</p>
+        </note>
+        <note eId="note_L8" marker="L8">
+          <p>Not applied: G.S.R. 583(E), in force 24 September 2020, amends Form 1 (paragraph 2(iv)(b)). It inserts Annex V after Annex IV in the Instructions: proofs of serving a copy of the application on the corporate debtor and on the Board. The text of the form shown here is as made on 30 November 2016 and does not include this change.</p>
+        </note>
+        <note eId="note_L9" marker="L9">
+          <p>Not applied: G.S.R. 583(E), in force 24 September 2020, amends Form 2 (paragraph 2(v)). It substitutes item (iii): a statement and table of the assignments the insolvency professional has in hand. The text of the form shown here is as made on 30 November 2016 and does not include this change.</p>
+        </note>
+        <note eId="note_L10" marker="L10">
+          <p>Not applied: G.S.R. 583(E), in force 24 September 2020, amends Form 5 (paragraph 2(vi)(a)). It substitutes the paragraph on the fee, after Part-V: it adds that a copy of the application has been served on the registered office of the corporate debtor and on the Board. The text of the form shown here is as made on 30 November 2016 and does not include this change.</p>
+        </note>
+        <note eId="note_L11" marker="L11">
+          <p>Not applied: G.S.R. 583(E), in force 24 September 2020, amends Form 5 (paragraph 2(vi)(b)(I)). It substitutes Annex III in the Instructions: “Form 5A, if available, from the banks/financial institutions that maintains relevant accounts of the operational creditor”. The text of the form shown here is as made on 30 November 2016 and does not include this change.</p>
+        </note>
+        <note eId="note_L12" marker="L12">
+          <p>Not applied: G.S.R. 583(E), in force 24 September 2020, amends Form 5 (paragraph 2(vi)(b)(II)). It inserts Annex VII after Annex VI in the Instructions: proofs of serving a copy of the application on the corporate debtor and on the Board. The text of the form shown here is as made on 30 November 2016 and does not include this change.</p>
+        </note>
+        <note eId="note_L13" marker="L13">
+          <p>Not applied: G.S.R. 583(E), in force 24 September 2020, amends Form 6 (paragraph 2(viii)(a)). It substitutes the paragraph on the fee, after Part III: it adds that a copy of the application has been served on the Board. The text of the form shown here is as made on 30 November 2016 and does not include this change.</p>
+        </note>
+        <note eId="note_L14" marker="L14">
+          <p>Not applied: G.S.R. 583(E), in force 24 September 2020, amends Form 6 (paragraph 2(viii)(b)). It inserts Annex X after Annex IX in the Instructions: proof that a copy of the application has been served on the Board. The text of the form shown here is as made on 30 November 2016 and does not include this change.</p>
+        </note>
+      </notes>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2016-11-30">New Delhi, the 30th November, 2016</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 1108(E).—In exercise of the powers conferred by clauses (c), (d), (e) and (f) of sub-section (1) of section 239 read with sections 7, 8, 9 and 10 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016), the Central Government hereby makes the following Rules, namely-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force from the 1st day of December, 2016.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Application</heading>
+        <content>
+          <p>These Rules shall apply to matters relating to the corporate insolvency resolution process.</p>
+        </content>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these Rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_3__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Code” means the Insolvency and Bankruptcy Code, 2016 (31 of 2016);</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“corporate insolvency resolution process” means the insolvency resolution process for corporate persons under Chapter II of Part II of the Code;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“credit information company” shall have the meaning as assigned to it under the Credit Information Companies (Regulation) Act, 2005 (30 of 2005);</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“financial contract” means a contract between a corporate debtor and a financial creditor setting out the terms of the financial debt, including the tenure of the debt, interest payable and date of repayment;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“Form” means a Form appended to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“identification number” means the limited liability partnership identification number or the corporate identity number, as the case may be, of the corporate person;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>“Schedule” means <ref href="#sched_7" bnl:basis="inferred">the Schedule</ref> appended to these rules.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>All the words and expressions used herein and not defined shall have the meanings respectively assigned to them under the Code.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Application by financial creditor</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>A financial creditor, either by itself or jointly, shall make an application for initiating the corporate insolvency resolution process against a corporate debtor under section 7 of the Code in Form 1, accompanied with documents and records required therein and as specified in the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Corporate Persons) Regulations, 2016.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Where the applicant under <ref href="#rule_4__subrule_1">sub-rule (1)</ref> is an assignee or transferee of a financial contract, the application shall be accompanied with a copy of the assignment or transfer agreement and other relevant documentation to demonstrate the assignment or transfer.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_3__ver_20161201" wId="rule_4__subrule_3" period="#tg_3">
+          <num>(3)</num>
+          <content>
+            <p>The applicant shall dispatch forthwith, a copy of the application filed with the Adjudicating Authority, by registered post or speed post to the registered office of the corporate debtor.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_3" wId="rule_4__subrule_3" period="#tg_2">
+          <num>(3)</num>
+          <content>
+            <p>The applicant shall serve a copy of the application to the registered office of the corporate debtor and to the Board, by registered post or speed post or by hand or by electronic means, before filing with the Adjudicating Authority.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>In case the application is made jointly by financial creditors, they may nominate one amongst them to act on their behalf.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Demand notice by operational creditor</heading>
+        <subrule eId="rule_5__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>An operational creditor shall deliver to the corporate debtor, the following documents, namely.-</p>
+          </intro>
+          <clause eId="rule_5__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>a demand notice in Form 3; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>a copy of an invoice attached with a notice in Form 4.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_5__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The demand notice or the copy of the invoice demanding payment referred to in sub-section (2) of section 8 of the Code, may be delivered to the corporate debtor,</p>
+          </intro>
+          <clause eId="rule_5__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>at the registered office by hand, registered post or speed post with acknowledgement due; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>by electronic mail service to a whole time director or designated partner or key managerial personnel, if any, of the corporate debtor.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_5__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>A copy of demand notice or invoice demanding payment served under this rule by an operational creditor shall also be filed with an information utility, if any.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Application by operational creditor</heading>
+        <subrule eId="rule_6__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>An operational creditor, shall make an application for initiating the corporate insolvency resolution process against a corporate debtor under section 9 of the Code in Form 5, accompanied with documents and records required therein and as specified in the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Corporate Persons) Regulations, 2016.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_2__ver_20161201" wId="rule_6__subrule_2" period="#tg_3">
+          <num>(2)</num>
+          <content>
+            <p>The applicant under <ref href="#rule_6__subrule_1">sub-rule (1)</ref> shall dispatch forthwith, a copy of the application filed with the Adjudicating Authority, by registered post or speed post to the registered office of the corporate debtor.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_2" wId="rule_6__subrule_2" period="#tg_2">
+          <num>(2)</num>
+          <content>
+            <p>The applicant under <ref href="#rule_6__subrule_1">sub-rule (1)</ref> shall serve a copy of the application to the registered office of the corporate debtor and to the Board, by registered post or speed post or by hand or by electronic means, before filing with the Adjudicating Authority.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Application by corporate applicant</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>A corporate applicant, shall make an application for initiating the corporate insolvency resolution process against a corporate debtor under section 10 of the Code in Form 6, accompanied with documents and records required therein and as specified in the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Corporate Persons) Regulations, 2016.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_2__ver_20161201" wId="rule_7__subrule_2" period="#tg_3">
+          <num>(2)</num>
+          <content>
+            <p>The applicant under sub-rule(1) shall dispatch forthwith, a copy of the application filed with the Adjudicating Authority, by registered post or speed post to the registered office of the corporate debtor.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_2" wId="rule_7__subrule_2" period="#tg_2">
+          <num>(2)</num>
+          <content>
+            <p>the applicant under <ref href="#rule_7__subrule_1">sub-rule (1)</ref> shall serve a copy of the application to the Board by registered post or speed post or by hand or by electronic means, before filing with the Adjudicating Authority.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Withdrawal of application</heading>
+        <content>
+          <p>The Adjudicating Authority may permit withdrawal of the application made under rules <ref href="#rule_4">4</ref>, <ref href="#rule_6">6</ref> or <ref href="#rule_7">7</ref>, as the case may be, on a request made by the applicant before its admission.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Interim resolution professional</heading>
+        <subrule eId="rule_9__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The applicant, wherever he is required to propose or proposes to appoint an insolvency resolution professional, shall obtain a written communication in Form 2 from the insolvency professional for appointment as an interim resolution professional and enclose it with the application made under rules <ref href="#rule_4">4</ref>, <ref href="#rule_6">6</ref> or <ref href="#rule_7">7</ref>, as the case may be.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_9__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The application under <ref href="#rule_9__subrule_1">sub-rule (1)</ref> shall be accompanied by a certificate confirming the eligibility of the proposed insolvency professional for appointment as a resolution professional in accordance with the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Corporate Persons) Regulations, 2016.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Filing of application and application fee</heading>
+        <subrule eId="rule_10__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Till such time the rules of procedure for conduct of proceedings under the Code are notified, the application made under sub-section (1) of section 7, sub-section (1) of section 9 or sub-section (1) of section 10 of the Code shall be filed before the Adjudicating Authority in accordance with rules 20, 21, 22, 23, 24 and 26 of Part III of the <ref href="/akn/in/act/gsr/2016/716E">National Company Law Tribunal Rules, 2016</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>An applicant under these rules shall immediately after becoming aware, notify the Adjudicating Authority of any winding-up petition presented against the corporate debtor.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The application shall be accompanied by such fee as specified in <ref href="#sched_7" bnl:basis="inferred">the Schedule</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>The application and accompanying documents shall be filed in electronic form, as and when such facility is made available and as prescribed by the Adjudicating Authority:</p>
+          </intro>
+          <proviso eId="rule_10__subrule_4__proviso_1">
+            <content>
+              <p>Provided that till such facility is made available, the applicant may submit the accompanying documents, and wherever they are bulky, in electronic form, in scanned, legible portable document format in a data storage device such as a compact disc or a USB flash drive acceptable to the Adjudicating Authority.</p>
+            </content>
+          </proviso>
+        </subrule>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E" />
+                <FRBRalias value="The Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016: Form 1" name="title" />
+                <FRBRdate date="2016-11-30" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1108E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24" />
+                <FRBRdate date="2020-09-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form 1</p>
+            <p class="reference">(See sub-rule (1) of rule 4)</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>APPLICATION BY FINANCIAL CREDITOR(S) TO INITIATE CORPORATE INSOLVENCY RESOLUTION PROCESS UNDER THE CODE.<noteRef href="#note_L1" marker="L1" placement="bottom" />
+                  <noteRef href="#note_L2" marker="L2" placement="bottom" />
+                  <noteRef href="#note_L7" marker="L7" placement="bottom" />
+                  <noteRef href="#note_L8" marker="L8" placement="bottom" />
+                </p>
+                <p>(Under section 7 of the Insolvency and Bankruptcy Code, 2016 read with <ref href="#rule_4">Rule 4 of the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016</ref>)</p>
+                <p>[Date]</p>
+                <p>To,</p>
+                <p>The National Company Law Tribunal</p>
+                <p>[Address]</p>
+                <p>From,</p>
+                <p>[Names and addresses of the registered offices of the financial creditors]</p>
+                <p>In the matter of [name of the corporate debtor]</p>
+                <p>Subject: Application to initiate corporate insolvency resolution process in the matter of [name of the corporate debtor] under the Insolvency and Bankruptcy Code, 2016.</p>
+                <p>Madam/Sir,</p>
+                <p>[Names of the financial creditor(s)], hereby submit this application to initiate a corporate insolvency resolution process in the matter of [name of corporate debtor]. The details for the purpose of this application are set out below:</p>
+                <p>Part-I</p>
+                <p>PARTICULARS OF APPLICANT (PLEASE PROVIDE FOR EACH FINANCIAL CREDITOR MAKING THE APPLICATION)</p>
+                <p>1. NAME OF FINANCIAL CREDITOR</p>
+                <p>2. DATE OF INCORPORATION OF FINANCIAL CREDITOR</p>
+                <p>3. IDENTIFICATION NUMBER OF FINANCIAL CREDITOR</p>
+                <p>4. ADDRESS OF THE REGISTERED OFFICE OF THE FINANCIAL CREDITOR</p>
+                <p>5. NAME AND ADDRESS OF THE PERSON AUTHORISED TO SUBMIT APPLICATION ON ITS BEHALF (ENCLOSE AUTHORISATION)</p>
+                <p>6. NAME AND ADDRESS OF PERSON RESIDENT IN INDIA AUTHORISED TO ACCEPT THE SERVICE OF PROCESS ON ITS BEHALF (ENCLOSE AUTHORISATION)</p>
+                <p>Part-II</p>
+                <p>PARTICULARS OF THE CORPORATE DEBTOR</p>
+                <p>1. NAME OF THE CORPORATE DEBTOR</p>
+                <p>2. IDENTIFICATION NUMBER OF CORPORATE DEBTOR</p>
+                <p>3. DATE OF INCORPORATION OF CORPORATE DEBTOR</p>
+                <p>4. NOMINAL SHARE CAPITAL AND THE PAID-UP SHARE CAPITAL OF THE CORPORATE DEBTOR AND/OR DETAILS OF GUARANTEE CLAUSE AS PER MEMORANDUM OF ASSOCIATION (AS APPLICABLE)</p>
+                <p>5. ADDRESS OF THE REGISTERED OFFICE OF THE CORPORATE DEBTOR</p>
+                <p>Part-III</p>
+                <p>PARTICULARS OF THE PROPOSED INTERIM RESOLUTION PROFESSIONAL</p>
+                <p>1. NAME, ADDRESS, EMAIL ADDRESS AND THE REGISTRATION NUMBER OF THE PROPOSED INTERIM RESOLUTION PROFESSIONAL</p>
+                <p>Part - IV</p>
+                <p>PARTICULARS OF FINANCIAL DEBT</p>
+                <p>1. TOTAL AMOUNT OF DEBT GRANTED DATE(S) OF DISBURSEMENT</p>
+                <p>2. AMOUNT CLAIMED TO BE IN DEFAULT AND THE DATE ON WHICH THE DEFAULT OCCURRED (ATTACH THE WORKINGS FOR COMPUTATION OF AMOUNT AND DAYS OF DEFAULT IN TABULAR FORM)</p>
+                <p>Part-V</p>
+                <p>PARTICULARS OF FINANCIAL DEBT [DOCUMENTS, RECORDS AND EVIDENCE OF DEFAULT]</p>
+                <p>1. PARTICULARS OF SECURITY HELD, IF ANY, THE DATE OF ITS CREATION, ITS ESTIMATED VALUE AS PER THE CREDITOR. ATTACH A COPY OF A CERTIFICATE OF REGISTRATION OF CHARGE ISSUED BY THE REGISTRAR OF COMPANIES (IF THE CORPORATE DEBTOR IS A COMPANY)</p>
+                <p>2. PARTICULARS OF AN ORDER OF A COURT, TRIBUNAL OR ARBITRAL PANEL ADJUDICATING ON THE DEFAULT, IF ANY (ATTACH A COPY OF THE ORDER)</p>
+                <p>3. RECORD OF DEFAULT WITH THE INFORMATION UTILITY, IF ANY (ATTACH A COPY OF SUCH RECORD)</p>
+                <p>4. DETAILS OF SUCCESSION CERTIFICATE, OR PROBATE OF A WILL, OR LETTER OF ADMINISTRATION, OR COURT DECREE (AS MAY BE APPLICABLE), UNDER THE INDIAN SUCCESSION ACT, 1925 (10 OF 1925) (ATTACH A COPY)</p>
+                <p>5. THE LATEST AND COMPLETE COPY OF THE FINANCIAL CONTRACT REFLECTING ALL AMENDMENTS AND WAIVERS TO DATE (ATTACH A COPY)</p>
+                <p>6. A RECORD OF DEFAULT AS AVAILABLE WITH ANY CREDIT INFORMATION COMPANY (ATTACH A COPY)</p>
+                <p>7. COPIES OF ENTRIES IN A BANKERS BOOK IN ACCORDANCE WITH THE BANKERS BOOKS EVIDENCE ACT, 1891 (18 OF 1891) (ATTACH A COPY)</p>
+                <p>8. LIST OF OTHER DOCUMENTS ATTACHED TO THIS APPLICATION IN ORDER TO PROVE THE EXISTENCE OF FINANCIAL DEBT, THE AMOUNT AND DATE OF DEFAULT</p>
+                <p>I, hereby certify that, to the best of my knowledge, [name of proposed insolvency professional], is fully qualified and permitted to act as an insolvency professional in accordance with the Insolvency and Bankruptcy Code, 2016 and the associated rules and regulations.</p>
+                <p>[Name of the financial creditor] has paid the requisite fee for this application through [state means of payment] on [date].</p>
+                <p>Yours sincerely,</p>
+                <p>Signature of person authorised to act on behalf of the financial creditor</p>
+                <p>Name in block letters</p>
+                <p>Position with or in relation to the financial creditor</p>
+                <p>Address of person signing</p>
+                <p>Instructions</p>
+                <p>Please attach the following to this application:</p>
+                <p>Annex I Copies of all documents referred to in this application.</p>
+                <p>Annex II Written communication by the proposed interim resolution professional as set out in Form 2.</p>
+                <p>Annex III Proof that the specified application fee has been paid.</p>
+                <p>Annex IV Where the application is made jointly, the particulars specified in this form shall be furnished in respect of all the joint applicants along with a copy of authorisation to the financial creditor to file and act on this application on behalf of all the applicants.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E" />
+                <FRBRalias value="The Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016: FORM 2" name="title" />
+                <FRBRdate date="2016-11-30" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1108E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24" />
+                <FRBRdate date="2020-09-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM 2</p>
+            <p class="reference">(See sub-rule (1) of rule 9)</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>(Under <ref href="#rule_9">rule 9 of the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016</ref>)<noteRef href="#note_L9" marker="L9" placement="bottom" />
+                </p>
+                <p>WRITTEN COMMUNICATION BY PROPOSED INTERIM RESOLUTION PROFESSIONAL</p>
+                <p>[Date]</p>
+                <p>To,</p>
+                <p>The National Company Law Tribunal</p>
+                <p>[Address]</p>
+                <p>From,</p>
+                <p>[Name and address of the registered office of the proposed interim resolution professional]</p>
+                <p>In the matter of [name of the corporate debtor]</p>
+                <p>Subject: Written communication in connection with an application to initiate corporate insolvency resolution process in respect of [name of the corporate debtor]</p>
+                <p>Madam/Sir,</p>
+                <p>I, [name of proposed interim resolution professional], an insolvency professional registered with [name of insolvency professional agency] having registration number [registration number] have been proposed as the interim resolution professional by [name of applicant financial creditor] in connection with the proposed corporate insolvency resolution process of [name of the corporate debtor].</p>
+                <p>In accordance with <ref href="#rule_9">rule 9 of the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016</ref>, I hereby:</p>
+                <p>(i) agree to accept appointment as the interim resolution professional if an order admitting the present application is passed;</p>
+                <p>(ii) state that the registration number allotted to me by the Board is [insert registration number] and that I am currently qualified to practice as an insolvency professional;</p>
+                <p>(iii) disclose that I am currently serving as an interim resolution professional / resolution professional / liquidator in [insert number of proceedings] proceedings;</p>
+                <p>(iv) certify that there are no disciplinary proceedings pending against me with the Board or [name of the insolvency professional agency he is a member of];</p>
+                <p>(v) affirm that I am eligible to be appointed as a resolution professional in respect of the corporate debtor in accordance with the provisions of the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Corporate Persons) Regulations, 2016;</p>
+                <p>(vi) make the following disclosures in accordance with the code of conduct for insolvency professionals as set out in the Insolvency and Bankruptcy Board of India (Insolvency Professionals) Regulations, 2016;</p>
+                <p>(Signature of the insolvency professional)</p>
+                <p>(Name in block letters)</p>
+                <p>(Name of insolvency professional entity, if applicable)</p>
+                <p>[Optional certification, if required by the applicant making an application under these Rules]</p>
+                <p>I, hereby, certify that the facts averred by the applicant in the present application are true, accurate and complete and a default has occurred in respect of the relevant corporate debtor. I have reached this conclusion based on the following facts and/or opinion:-</p>
+                <p>[Please give details].</p>
+                <p>(Signature of the insolvency professional)</p>
+                <p>(Name in block letters)</p>
+                <p>(Name of insolvency professional entity, if applicable)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E" />
+                <FRBRalias value="The Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016: FORM 3" name="title" />
+                <FRBRdate date="2016-11-30" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1108E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24" />
+                <FRBRdate date="2020-09-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM 3</p>
+            <p class="reference">(See clause (a) of sub-rule (1) of rule 5)</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__intro">
+              <content>
+                <p>FORM OF DEMAND NOTICE / INVOICE DEMANDING PAYMENT UNDER THE INSOLVENCY AND BANKRUPTCY CODE, 2016</p>
+                <p>(Under <ref href="#rule_5">rule 5 of the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016</ref>)</p>
+                <p>[Date]</p>
+                <p>To,</p>
+                <p>[Name and address of the registered office of the corporate debtor]</p>
+                <p>From,</p>
+                <p>[Name and address of the registered office of the operational creditor]</p>
+                <p>Subject: Demand notice/invoice demanding payment in respect of unpaid operational debt due from [corporate debtor] under the Code.</p>
+                <p>Madam/Sir,</p>
+                <p>1. This letter is a demand notice/invoice demanding payment of an unpaid operational debt due from [name of corporate debtor].</p>
+                <p>2. Please find particulars of the unpaid operational debt below:</p>
+                <p>PARTICULARS OF OPERATIONAL DEBT</p>
+                <p>1. TOTAL AMOUNT OF DEBT, DETAILS OF TRANSACTIONS ON ACCOUNT OF WHICH DEBT FELL DUE, AND THE DATE FROM WHICH SUCH DEBT FELL DUE</p>
+                <p>2. AMOUNT CLAIMED TO BE IN DEFAULT AND THE DATE ON WHICH THE DEFAULT OCCURRED (ATTACH THE WORKINGS FOR COMPUTATION OF DEFAULT IN TABULAR FORM)</p>
+                <p>3. PARTICULARS OF SECURITY HELD, IF ANY, THE DATE OF ITS CREATION, ITS ESTIMATED VALUE AS PER THE CREDITOR. ATTACH A COPY OF A CERTIFICATE OF REGISTRATION OF CHARGE ISSUED BY THE REGISTRAR OF COMPANIES (IF THE CORPORATE DEBTOR IS A COMPANY)</p>
+                <p>4. DETAILS OF RETENTION OF TITLE ARRANGEMENTS (IF ANY) IN RESPECT OF GOODS TO WHICH THE OPERATIONAL DEBT REFERS</p>
+                <p>5. RECORD OF DEFAULT WITH THE INFORMATION UTILITY (IF ANY)</p>
+                <p>6. PROVISION OF LAW, CONTRACT OR OTHER DOCUMENT UNDER WHICH DEBT HAS BECOME DUE</p>
+                <p>7. LIST OF DOCUMENTS ATTACHED TO THIS APPLICATION IN ORDER TO PROVE THE EXISTENCE OF OPERATIONAL DEBT AND THE AMOUNT IN DEFAULT</p>
+                <p>3. If you dispute the existence or amount of unpaid operational debt (in default) please provide the undersigned, within ten days of the receipt of this letter, of the pendency of the suit or arbitration proceedings in relation to such dispute filed before the receipt of this letter/notice.</p>
+                <p>4. If you believe that the debt has been repaid before the receipt of this letter, please demonstrate such repayment by sending to us, within ten days of receipt of this letter, the following:</p>
+                <p>(a) an attested copy of the record of electronic transfer of the unpaid amount from the bank account of the corporate debtor; or</p>
+                <p>(b) an attested copy of any record that [name of the operational creditor] has received the payment.</p>
+                <p>5. The undersigned, hereby, attaches a certificate from an information utility confirming that no record of a dispute raised in relation to the relevant operational debt has been filed by any person at any information utility. (if applicable)</p>
+                <p>6. The undersigned request you to unconditionally repay the unpaid operational debt (in default) in full within ten days from the receipt of this letter failing which we shall initiate a corporate insolvency resolution process in respect of [name of corporate debtor].</p>
+                <p>Yours sincerely,</p>
+                <p>Signature of person authorised to act on behalf of the operational creditor</p>
+                <p>Name in block letters</p>
+                <p>Position with or in relation to the operational creditor</p>
+                <p>Address of person signing</p>
+                <p>Instructions</p>
+                <p>1. Please serve a copy of this form on the corporate debtor, ten days in advance of filing an application under section 9 of the Code.</p>
+                <p>2. Please append a copy of such served notice to the application made by the operational creditor to the Adjudicating Authority.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E" />
+                <FRBRalias value="The Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016: Form 4" name="title" />
+                <FRBRdate date="2016-11-30" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1108E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24" />
+                <FRBRdate date="2020-09-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_4.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form 4</p>
+            <p class="reference">(See clause (b) of sub-rule(1) of rule 5)</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_4__intro">
+              <content>
+                <p>FORM OF NOTICE WITH WHICH INVOICE DEMANDING PAYMENT IS TO BE ATTACHED</p>
+                <p>(Under <ref href="#rule_5">Rule 5 of the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016</ref>)</p>
+                <p>[Date]</p>
+                <p>To,</p>
+                <p>[Name and address of registered office of the corporate debtor]</p>
+                <p>From,</p>
+                <p>[Name and address of the operational creditor]</p>
+                <p>Subject: Notice attached to invoice demanding payment</p>
+                <p>Madam/Sir,</p>
+                <p>[Name of operational creditor], hereby provides notice for repayment of the unpaid amount of INR [insert amount] that is in default as reflected in the invoice attached to this notice.</p>
+                <p>In the event you do not repay the debt due to us within ten days of receipt of this notice, we may file an application before the Adjudicating Authority for initiating a corporate insolvency resolution process under section 9 of the Code.</p>
+                <p>Yours sincerely,</p>
+                <p>Signature of person authorised to act on behalf of the operational creditor</p>
+                <p>Name in block letters</p>
+                <p>Position with or in relation to the operational creditor</p>
+                <p>Address of person signing</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_5" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/!schedule_5" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E" />
+                <FRBRalias value="The Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016: Form 5" name="title" />
+                <FRBRdate date="2016-11-30" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1108E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_5" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24" />
+                <FRBRdate date="2020-09-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_5.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form 5</p>
+            <p class="reference">(See sub-rule (1) of rule 6)</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_5__intro">
+              <content>
+                <p>APPLICATION BY OPERATIONAL CREDITOR TO INITIATE CORPORATE INSOLVENCY RESOLUTION PROCESS UNDER THE CODE.<noteRef href="#note_L3" marker="L3" placement="bottom" />
+                  <noteRef href="#note_L4" marker="L4" placement="bottom" />
+                  <noteRef href="#note_L10" marker="L10" placement="bottom" />
+                  <noteRef href="#note_L11" marker="L11" placement="bottom" />
+                  <noteRef href="#note_L12" marker="L12" placement="bottom" />
+                </p>
+                <p>(Under <ref href="#rule_6">rule 6 of the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016</ref>)</p>
+                <p>[Date]</p>
+                <p>To,</p>
+                <p>The National Company Law Tribunal</p>
+                <p>[Address]</p>
+                <p>From,</p>
+                <p>[Name and address for correspondence of the operational creditor]</p>
+                <p>In the matter of [name of the corporate debtor]</p>
+                <p>Subject: Application to initiate corporate insolvency resolution process in respect of [name of the corporate debtor] under the Insolvency and Bankruptcy Code, 2016.</p>
+                <p>Madam/Sir,</p>
+                <p>[Name of the operational creditor], hereby submits this application to initiate a corporate insolvency resolution process in the case of [name of corporate debtor]. The details for the purpose of this application are set out below:</p>
+                <p>Part - I</p>
+                <p>PARTICULARS OF APPLICANT</p>
+                <p>1. NAME OF OPERATIONAL CREDITOR</p>
+                <p>2. IDENTIFICATION NUMBER OF OPERATIONAL CREDITOR (IF ANY)</p>
+                <p>3. ADDRESS FOR CORRESPONDENCE OF THE OPERATIONAL CREDITOR</p>
+                <p>Part - II</p>
+                <p>PARTICULARS OF CORPORATE DEBTOR</p>
+                <p>1. NAME OF THE CORPORATE DEBTOR</p>
+                <p>2. IDENTIFICATION NUMBER OF CORPORATE DEBTOR</p>
+                <p>3. DATE OF INCORPORATION OF CORPORATE DEBTOR</p>
+                <p>4. NOMINAL SHARE CAPITAL AND THE PAID-UP SHARE CAPITAL OF THE CORPORATE DEBTOR AND/OR DETAILS OF GUARANTEE CLAUSE AS PER MEMORANDUM OF ASSOCIATION (AS APPLICABLE)</p>
+                <p>5. ADDRESS OF THE REGISTERED OFFICE OF THE CORPORATE DEBTOR</p>
+                <p>6. NAME, ADDRESS AND AUTHORITY OF PERSON SUBMITTING APPLICATION ON BEHALF OF OPERATIONAL CREDITOR (ENCLOSE AUTHORISATION)</p>
+                <p>7. NAME AND ADDRESS OF PERSON RESIDENT IN INDIA AUTHORISED TO ACCEPT THE SERVICE OF PROCESS ON ITS BEHALF (ENCLOSE AUTHORISATION)</p>
+                <p>Part-III</p>
+                <p>PARTICULARS OF THE PROPOSED INTERIM RESOLUTION PROFESSIONAL [IF PROPOSED]</p>
+                <p>1. NAME, ADDRESS, EMAIL ADDRESS AND THE REGISTRATION NUMBER OF THE PROPOSED INSOLVENCY PROFESSIONAL</p>
+                <p>Part-IV</p>
+                <p>PARTICULARS OF OPERATIONAL DEBT</p>
+                <p>1. TOTAL AMOUNT OF DEBT, DETAILS OF TRANSACTIONS ON ACCOUNT OF WHICH DEBT FELL DUE, AND THE DATE FROM WHICH SUCH DEBT FELL DUE</p>
+                <p>2. AMOUNT CLAIMED TO BE IN DEFAULT AND THE DATE ON WHICH THE DEFAULT OCCURRED (ATTACH THE WORKINGS FOR COMPUTATION OF AMOUNT AND DATES OF DEFAULT IN TABULAR FORM)</p>
+                <p>Part-V</p>
+                <p>PARTICULARS OF OPERATIONAL DEBT [DOCUMENTS, RECORDS AND EVIDENCE OF DEFAULT]</p>
+                <p>1. PARTICULARS OF SECURITY HELD, IF ANY, THE DATE OF ITS CREATION, ITS ESTIMATED VALUE AS PER THE CREDITOR. ATTACH A COPY OF A CERTIFICATE OF REGISTRATION OF CHARGE ISSUED BY THE REGISTRAR OF COMPANIES (IF THE CORPORATE DEBTOR IS A COMPANY)</p>
+                <p>2. DETAILS OF RESERVATION / RETENTION OF TITLE ARRANGEMENTS (IF ANY) IN RESPECT OF GOODS TO WHICH THE OPERATIONAL DEBT REFERS</p>
+                <p>3. PARTICULARS OF AN ORDER OF A COURT, TRIBUNAL OR ARBITRAL PANEL ADJUDICATING ON THE DEFAULT, IF ANY (ATTACH A COPY OF THE ORDER)</p>
+                <p>4. RECORD OF DEFAULT WITH THE INFORMATION UTILITY, IF ANY (ATTACH A COPY OF SUCH RECORD)</p>
+                <p>5. DETAILS OF SUCCESSION CERTIFICATE, OR PROBATE OF A WILL, OR LETTER OF ADMINISTRATION, OR COURT DECREE (AS MAY BE APPLICABLE), UNDER THE INDIAN SUCCESSION ACT, 1925 (10 OF 1925) (ATTACH A COPY)</p>
+                <p>6. PROVISION OF LAW, CONTRACT OR OTHER DOCUMENT UNDER WHICH OPERATIONAL DEBT HAS BECOME DUE</p>
+                <p>7. A STATEMENT OF BANK ACCOUNT WHERE DEPOSITS ARE MADE OR CREDITS RECEIVED NORMALLY BY THE OPERATIONAL CREDITOR IN RESPECT OF THE DEBT OF THE CORPORATE DEBTOR (ATTACH A COPY)</p>
+                <p>8. LIST OF OTHER DOCUMENTS ATTACHED TO THIS APPLICATION IN ORDER TO PROVE THE EXISTENCE OF OPERATIONAL DEBT AND THE AMOUNT IN DEFAULT</p>
+                <p>I, [Name of the operational creditor / person authorised to act on behalf of the operational creditor] hereby certify that, to the best of my knowledge, [name of proposed insolvency professional], is fully qualified and permitted to act as an insolvency professional in accordance with the Code and the rules and regulations made thereunder. [WHERE APPLICABLE]</p>
+                <p>[Name of the operational creditor] has paid the requisite fee for this application through [state means of payment] on [date].</p>
+                <p>Yours sincerely,</p>
+                <p>Signature of person authorised to act on behalf of the operational creditor</p>
+                <p>Name in block letters</p>
+                <p>Position with or in relation to the operational creditor</p>
+                <p>Address of person signing</p>
+                <p>Instructions</p>
+                <p>Please attach the following to this application:</p>
+                <p>Annex I Copy of the invoice / demand notice as in Form 3 of the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016 served on the corporate debtor.</p>
+                <p>Annex II Copies of all documents referred to in this application.</p>
+                <p>Annex III Copy of the relevant accounts from the banks/financial institutions maintaining accounts of the operational creditor confirming that there is no payment of the relevant unpaid operational debt by the operational debtor, if available.</p>
+                <p>Annex IV Affidavit in support of the application in accordance with the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016.</p>
+                <p>Annex V Written communication by the proposed interim resolution professional as set out in Form 2 of the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016. [WHERE APPLICABLE]</p>
+                <p>Annex VI Proof that the specified application fee has been paid.</p>
+                <p>Note: Where workmen/employees are operational creditors, the application may be made either in an individual capacity or in a joint capacity by one of them who is duly authorised for the purpose.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_5A" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/!schedule_5A" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E" />
+                <FRBRalias value="The Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016: Form 5A" name="title" />
+                <FRBRdate date="2016-11-30" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1108E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_5A" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24" />
+                <FRBRdate date="2020-09-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_5A.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form 5A</p>
+            <p class="reference">[Under section 9(3)(c) of the Code]</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_5A__intro">
+              <content>
+                <p>(To be issued on the letter head of the Bank / Financial Institution)</p>
+                <p>To whomsoever it may concern</p>
+                <p>Based on a request of ……….(name and address of person), having an account(s) bearing No…… at …. branch of bank/financial institution, it is certified that the following amounts have been credited in the last three years to this account on behalf of corporate debtor (name and address of the corporate debtor from whom the amount is supposed to be credited).</p>
+                <p>Date of credit Amount of credit (Rs.)</p>
+                <p>(Signature and Name of issuing authority)</p>
+                <p>Date :</p>
+                <p>Place :</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_6" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/!schedule_6" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E" />
+                <FRBRalias value="The Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016: Form 6" name="title" />
+                <FRBRdate date="2016-11-30" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1108E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_6" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24" />
+                <FRBRdate date="2020-09-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_6.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form 6</p>
+            <p class="reference">(See sub-rule(1) of rule 7)</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_6__intro">
+              <content>
+                <p>APPLICATION BY CORPORATE APPLICANT TO INITIATE CORPORATE INSOLVENCY RESOLUTION PROCESS UNDER THE CODE.<noteRef href="#note_L5" marker="L5" placement="bottom" />
+                  <noteRef href="#note_L6" marker="L6" placement="bottom" />
+                  <noteRef href="#note_L13" marker="L13" placement="bottom" />
+                  <noteRef href="#note_L14" marker="L14" placement="bottom" />
+                </p>
+                <p>(Under <ref href="#rule_7">rule 7 of the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016</ref>)</p>
+                <p>[Date]</p>
+                <p>To,</p>
+                <p>The National Company Law Tribunal</p>
+                <p>[Address]</p>
+                <p>From,</p>
+                <p>[Name and address for correspondence of the corporate applicant]</p>
+                <p>In the matter of [name of the corporate debtor]</p>
+                <p>Subject: Application to initiate corporate insolvency resolution process in respect of [name of the corporate debtor] under the Code.</p>
+                <p>Madam/Sir,</p>
+                <p>We, hereby submit this application to initiate a corporate insolvency resolution process in respect of [name of corporate debtor]. The details for the purpose of this application are set out below:</p>
+                <p>Part-I</p>
+                <p>PARTICULARS OF THE CORPORATE APPLICANT</p>
+                <p>1. NAME ADDRESS, EMAIL ADDRESS, IDENTIFICATION NUMBER AND ADDRESS FOR COMMUNICATION OF THE CORPORATE APPLICANT</p>
+                <p>2. NAME ADDRESS, EMAIL ADDRESS, IDENTIFICATION NUMBER AND ADDRESS OF THE REGISTERED OFFICE OF CORPORATE DEBTOR</p>
+                <p>3. NAMES AND ADDRESSES OF ALL DIRECTORS, PROMOTERS, DESIGNATED PARTNERS OF THE CORPORATE DEBTOR (AS APPLICABLE)</p>
+                <p>4. DATE OF INCORPORATION OF CORPORATE DEBTOR</p>
+                <p>5. NOMINAL SHARE CAPITAL AND THE PAID-UP SHARE CAPITAL OF THE CORPORATE DEBTOR AND/OR DETAILS OF GUARANTEE CLAUSE AS PER MEMORANDUM OF ASSOCIATION (AS APPLICABLE)</p>
+                <p>6. NAME, ADDRESS AND AUTHORITY OF PERSON SUBMITTING APPLICATION ON BEHALF OF CORPORATE APPLICANT (ENCLOSE AUTHORISATION)</p>
+                <p>7. NAME AND ADDRESS OF PERSON RESIDENT IN INDIA AUTHORISED TO ACCEPT THE SERVICE OF PROCESS ON ITS BEHALF (ENCLOSE AUTHORISATION)</p>
+                <p>8. DOCUMENTATION TO SHOW THAT THE CORPORATE APPLICANT IS AUTHORISED TO INITIATE THE CORPORATE INSOLVENCY RESOLUTION PROCESS</p>
+                <p>Part - II</p>
+                <p>PARTICULARS OF PROPOSED INTERIM RESOLUTION PROFESSIONAL</p>
+                <p>1. NAME, ADDRESS, EMAIL ADDRESS AND THE REGISTRATION NUMBER OF THE PROPOSED INTERIM RESOLUTION PROFESSIONAL</p>
+                <p>Part - III</p>
+                <p>PARTICULARS OF FINANCIAL / OPERATIONAL DEBT [CREDITOR WISE, AS APPLICABLE]</p>
+                <p>1. NAME(S) OF FINANCIAL / OPERATIONAL CREDITOR(S)</p>
+                <p>2. ADDRESS OF CORRESPONDENCE OF THE FINANCIAL / OPERATIONAL CREDITOR(S)</p>
+                <p>3. TOTAL DEBT RAISED AND AMOUNT IN DEFAULT</p>
+                <p>4. DATE WHEN THE FINANCIAL / OPERATIONAL DEBT WAS INCURRED</p>
+                <p>5. PARTICULARS OF SECURITY HELD, IF ANY, THE DATE OF ITS CREATION, ITS ESTIMATED VALUE AS PER THE CREDITOR. ATTACH A COPY OF A CERTIFICATE OF REGISTRATION OF CHARGE ISSUED BY THE REGISTRAR OF COMPANIES (IF THE CORPORATE DEBTOR IS A COMPANY)</p>
+                <p>6. DETAILS OF RETENTION OF TITLE ARRANGEMENTS (IF ANY) IN RESPECT OF GOODS TO WHICH THE OPERATIONAL DEBT REFERS</p>
+                <p>7. RECORD OF DEFAULT WITH THE INFORMATION UTILITY, IF ANY</p>
+                <p>8. LIST OF DOCUMENTS ATTACHED TO THIS APPLICATION IN ORDER TO PROVE THE EXISTENCE OF FINANCIAL / OPERATIONAL DEBT AND THE AMOUNT IN DEFAULT</p>
+                <p>I, certify that, to the best of my knowledge, [name of proposed insolvency professional], is fully qualified and permitted to act as an insolvency professional in accordance with the Code and the associated rules and regulations.</p>
+                <p>[Name of the corporate applicant] has paid the requisite fee for this application through [state means of payment] on [date].</p>
+                <p>Yours sincerely,</p>
+                <p>Signature of person authorised to act on behalf of the corporate applicant</p>
+                <p>Name in block letters</p>
+                <p>Position with or in relation to the corporate applicant</p>
+                <p>Address of person signing</p>
+                <p>Instructions</p>
+                <p>Please attach the following to this application:</p>
+                <p>Annex I In case of financial debt, record of default obtained through the information utility or all documents listed in serial number 8 of part –III of this application.</p>
+                <p>Annex II In case of operational debt, (i) copy of invoice / demand notice served by an operational creditor on the corporate debtor and (ii) record of default obtained through the information utility or all documents listed in serial number 8 of part-III of this application.</p>
+                <p>Annex III Written communication by the proposed interim resolution professional as set out in Form 2 of the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016.</p>
+                <p>Annex IV Copy of the relevant books of accounts of the corporate debtor evidencing the default to creditors.</p>
+                <p>Annex V Copies of audited financial statements of the corporate debtor for the last two financial years and the provisional financial statements for the current financial year made upto a date not earlier than fourteen days from the date of the application.</p>
+                <p>Annex VI A statement of affairs made up to a date not earlier than fourteen days from the date of application including the following document, namely:-</p>
+                <p>(a) a list of the corporate debtor’s assets and liabilities, divided into such categories as are appropriate for easy identification, with estimated values assigned to each category;</p>
+                <p>(b) in the case of any property on which a claim against the corporate debtor is wholly or partly secured, particulars of the claim and its amount, and of how and when the security was created;</p>
+                <p>(c) the names and addresses of the financial creditors and operational creditors of the corporate debtor, with the amounts due to each of them;</p>
+                <p>(d) particulars of any debts owed by or to the corporate debtor to or by persons connected with it;</p>
+                <p>(e) whether any, and if so what, guarantees have been given in relation to the debts of the corporate debtor by other persons, specifying which, if any, of the guarantors is a related party to the corporate debtor and the corporate applicant; and</p>
+                <p>(f) the names and addresses of the members and partners of the corporate debtor, as the case may be, with details of their respective shareholdings.</p>
+                <p>Annex VII A copy of:</p>
+                <p>(a) relevant extract of any constitutional document or shareholders’ agreement that records the authority of the corporate applicant to make this application, where the corporate applicant is a member or partner of the corporate debtor; or</p>
+                <p>(b) relevant extract of an employment agreement, constitutional document or fillings made to the Registrar of Companies confirming the authority of the corporate applicant to make this application, where the corporate applicant is an individual in charge of managing the operations and resources of the corporate debtor or has control and supervision over the financial affairs of the corporate debtor.</p>
+                <p>Annex VIII Affidavit in support of the application in accordance with the Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016.</p>
+                <p>Annex IX Proof that the specified application fee has been paid.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_7" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/!schedule_7" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E" />
+                <FRBRalias value="The Insolvency and Bankruptcy (Application to Adjudicating Authority) Rules, 2016: SCHEDULE" name="title" />
+                <FRBRdate date="2016-11-30" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1108E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_7" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24" />
+                <FRBRdate date="2020-09-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24/!schedule_7.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1108E/eng@2020-09-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE</p>
+            <p class="reference">[See sub-rule (3) of rule 10]</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_7__intro">
+              <content>
+                <p>S. No. Applicant Fee payable (in ₹)</p>
+                <p>1. Application by financial creditor (whether solely or jointly) 25000</p>
+                <p>2. Application by operational creditor 2000</p>
+                <p>3. Application by corporate debtor 25000</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

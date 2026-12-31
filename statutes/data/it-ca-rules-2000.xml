@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRdate date="2026-12-31" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -31,18 +31,18 @@
       <lifecycle source="#lex-kernel">
         <eventRef eId="e_original" date="2000-10-17" source="#original" type="generation" />
         <eventRef eId="e_commencement_20001017_1" date="2000-10-17" source="#original" type="generation" refersTo="#commencement" />
-        <eventRef eId="e_commencement_20111025_2" date="2011-10-25" source="#gsr_2011_782E" type="generation" refersTo="#commencement" />
-        <eventRef eId="e_commencement_20090806_3" date="2009-08-06" source="#gsr_2009_566E" type="generation" refersTo="#commencement" />
-        <eventRef eId="e_commencement_20150826_4" date="2015-08-26" source="#gsr_2015_662E" type="generation" refersTo="#commencement" />
         <eventRef eId="e_amendment_20031121_5" date="2003-11-21" source="#gsr_2003_902E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20040427_12" date="2004-04-27" source="#gsr_2004_285E" type="amendment" refersTo="#amendment" />
         <eventRef eId="e_amendment_20040820_6" date="2004-08-20" source="#gsr_2004_535E" type="amendment" refersTo="#amendment" />
         <eventRef eId="e_amendment_20060120_7" date="2006-01-20" source="#gsr_2006_32E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20090806_3" date="2009-08-06" source="#gsr_2009_566E" type="generation" refersTo="#commencement" />
         <eventRef eId="e_amendment_20090806_8" date="2009-08-06" source="#gsr_2009_566E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20111025_2" date="2011-10-25" source="#gsr_2011_782E" type="generation" refersTo="#commencement" />
         <eventRef eId="e_amendment_20111025_9" date="2011-10-25" source="#gsr_2011_782E" type="amendment" refersTo="#amendment" />
         <eventRef eId="e_amendment_20111025_10" date="2011-10-25" source="#gsr_2011_783E" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_amendment_20150826_11" date="2015-08-26" source="#gsr_2015_662E" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_amendment_20040427_12" date="2004-04-27" source="#gsr_2004_285E" type="amendment" refersTo="#amendment" />
         <eventRef eId="e_amendment_20150128_13" date="2015-01-28" source="#gsr_2015_62E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20150826_4" date="2015-08-26" source="#gsr_2015_662E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20150826_11" date="2015-08-26" source="#gsr_2015_662E" type="amendment" refersTo="#amendment" />
         <eventRef eId="e_amendment_20150826_14" date="2015-08-26" source="#gsr_2015_662E_forms" type="amendment" refersTo="#amendment" />
         <eventRef eId="e_amendment_20160427_15" date="2016-04-27" source="#gsr_2016_447E" type="amendment" refersTo="#amendment" />
         <eventRef eId="e_amendment_20190305_16" date="2019-03-05" source="#gsr_2019_176E" type="amendment" refersTo="#amendment" />
@@ -345,7 +345,7 @@
       </p>
     </preface>
     <preamble>
-      <p>G.S.R.789(E) — In exercise of the powers conferred by section 87 of the Information Technology Act, 2000 (21 of 2000), the Central Government hereby makes the following rules regulating the application and other guidelines for Certifying Authorities, namely:-</p>
+      <p>G.S.R.789(E) — In exercise of the powers conferred by <ref href="/akn/in/act/2000/21/~sec_87">section 87 of the Information Technology Act, 2000</ref> (21 of 2000), the Central Government hereby makes the following rules regulating the application and other guidelines for Certifying Authorities, namely:-</p>
     </preamble>
     <body>
       <rule eId="rule_1" period="#tg_1">
@@ -391,7 +391,7 @@
         <clause eId="rule_2__cl_d">
           <num>(d)</num>
           <content>
-            <p>"Controller" means Controller of Certifying Authorities appointed under sub-section (1) of Section 17 of the Act;</p>
+            <p>"Controller" means Controller of Certifying Authorities appointed under <ref href="/akn/in/act/2000/21/~sec_17__subsec_1">sub-section (1) of Section 17 of the Act</ref>;</p>
           </content>
         </clause>
         <clause eId="rule_2__cl_e">
@@ -457,7 +457,7 @@
         <clause eId="rule_2__cl_m">
           <num>(m)</num>
           <content>
-            <p>words and expressions used herein and not defined but defined in Schedule-IV shall have the meaning respectively assigned to them in that schedule.</p>
+            <p>words and expressions used herein and not defined but defined in <ref href="#sched_4">Schedule-IV</ref> shall have the meaning respectively assigned to them in that schedule.</p>
           </content>
         </clause>
       </rule>
@@ -1092,7 +1092,7 @@
         <subrule eId="rule_19__subrule_2">
           <num>(2)</num>
           <content>
-            <p>Information Technology Security Guidelines and Security Guidelines for Certifying Authorities aimed at protecting the integrity, confidentiality and availability of service of Certifying Authority are given in Schedule-II and Schedule-III respectively.</p>
+            <p>Information Technology Security Guidelines and Security Guidelines for Certifying Authorities aimed at protecting the integrity, confidentiality and availability of service of Certifying Authority are given in <ref href="#sched_2">Schedule-II</ref> and <ref href="#sched_3">Schedule-III</ref> respectively.</p>
           </content>
         </subrule>
         <subrule eId="rule_19__subrule_3">
@@ -1295,7 +1295,7 @@
           </intro>
           <proviso eId="rule_23__cl_a__proviso_1">
             <content>
-              <p>Provided that the application Form contains, inter alia, the particulars given in the modal Form given in Schedule-IV;</p>
+              <p>Provided that the application Form contains, inter alia, the particulars given in the modal Form given in <ref href="#sched_4">Schedule-IV</ref>;</p>
             </content>
           </proviso>
         </clause>
@@ -1826,7 +1826,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -2171,7 +2171,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_2.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -4260,7 +4260,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_3.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -4307,7 +4307,7 @@
               <num>2.</num>
               <content>
                 <p>Security Management</p>
-                <p>The Certifying Authority shall define Information Technology security policies for its operation on the lines defined in Schedule-II and Schedule-III. The policy shall be communicated to all personnel and widely published throughout the organisation to ensure that the personnel follow the policies.</p>
+                <p>The Certifying Authority shall define Information Technology security policies for its operation on the lines defined in <ref href="#sched_2">Schedule-II</ref> and <ref href="#sched_3">Schedule-III</ref>. The policy shall be communicated to all personnel and widely published throughout the organisation to ensure that the personnel follow the policies.</p>
               </content>
             </paragraph>
             <paragraph eId="sched_3__para_3">
@@ -4319,13 +4319,13 @@
               <subparagraph eId="sched_3__para_3__subpara_1">
                 <num>(1)</num>
                 <content>
-                  <p>The site location, design, construction and physical security of the operational site of Certifying Authority shall be in accordance with para 4 of the Information Technology Security Guidelines given at Schedule-II.</p>
+                  <p>The site location, design, construction and physical security of the operational site of Certifying Authority shall be in accordance with para 4 of the Information Technology Security Guidelines given at <ref href="#sched_2">Schedule-II</ref>.</p>
                 </content>
               </subparagraph>
               <subparagraph eId="sched_3__para_3__subpara_2">
                 <num>(2)</num>
                 <content>
-                  <p>Physical access to the operational site housing computer servers, PKI server, communications and network devices shall be controlled and restricted to the authorized individuals only in accordance with para 4.4 of the Information Technology Security Guidelines given at Schedule-II.</p>
+                  <p>Physical access to the operational site housing computer servers, PKI server, communications and network devices shall be controlled and restricted to the authorized individuals only in accordance with para 4.4 of the Information Technology Security Guidelines given at <ref href="#sched_2">Schedule-II</ref>.</p>
                 </content>
               </subparagraph>
               <subparagraph eId="sched_3__para_3__subpara_3">
@@ -4336,13 +4336,13 @@
                 <subclause eId="sched_3__para_3__subpara_3__subcl_i">
                   <num>(i)</num>
                   <content>
-                    <p>ensure that the operational site housing PKI servers, communications and networks is protected with fire suppression system in accordance with para 4.2 of the Information Technology Security Guidelines given at Schedule-II.</p>
+                    <p>ensure that the operational site housing PKI servers, communications and networks is protected with fire suppression system in accordance with para 4.2 of the Information Technology Security Guidelines given at <ref href="#sched_2">Schedule-II</ref>.</p>
                   </content>
                 </subclause>
                 <subclause eId="sched_3__para_3__subpara_3__subcl_ii">
                   <num>(ii)</num>
                   <content>
-                    <p>ensure that power and air-conditioning facilities are installed in accordance with para 4.1 of the Information Technology Security Guidelines given at Schedule-II.</p>
+                    <p>ensure that power and air-conditioning facilities are installed in accordance with para 4.1 of the Information Technology Security Guidelines given at <ref href="#sched_2">Schedule-II</ref>.</p>
                   </content>
                 </subclause>
                 <subclause eId="sched_3__para_3__subpara_3__subcl_iii">
@@ -4409,7 +4409,7 @@
               <subparagraph eId="sched_3__para_3__subpara_6">
                 <num>(6)</num>
                 <content>
-                  <p>A Certifying Authority site must be manually or electronically monitored for unauthorised intrusion at all times in accordance with the Information Technology Security Guidelines given at Schedule-II.</p>
+                  <p>A Certifying Authority site must be manually or electronically monitored for unauthorised intrusion at all times in accordance with the Information Technology Security Guidelines given at <ref href="#sched_2">Schedule-II</ref>.</p>
                 </content>
               </subparagraph>
               <subparagraph eId="sched_3__para_3__subpara_7">
@@ -4445,7 +4445,7 @@
               <subparagraph eId="sched_3__para_3__subpara_12">
                 <num>(12)</num>
                 <content>
-                  <p>System software shall be verified for integrity in accordance with para 15 of the Information Technology Security Guidelines given at Schedule-II.</p>
+                  <p>System software shall be verified for integrity in accordance with para 15 of the Information Technology Security Guidelines given at <ref href="#sched_2">Schedule-II</ref>.</p>
                 </content>
               </subparagraph>
             </paragraph>
@@ -4453,7 +4453,7 @@
               <num>4.</num>
               <content>
                 <p>Media Storage</p>
-                <p>A Certifying Authority must ensure that storage media used by his system are protected from environment threats such as temperature, humidity and magnetic and are transported and managed in accordance with para 8.3 and para 8.4 of the Information Technology Security Guidelines given at Schedule-II.</p>
+                <p>A Certifying Authority must ensure that storage media used by his system are protected from environment threats such as temperature, humidity and magnetic and are transported and managed in accordance with para 8.3 and para 8.4 of the Information Technology Security Guidelines given at <ref href="#sched_2">Schedule-II</ref>.</p>
               </content>
             </paragraph>
             <paragraph eId="sched_3__para_5">
@@ -4514,7 +4514,7 @@
               <subparagraph eId="sched_3__para_8__subpara_1">
                 <num>(1)</num>
                 <content>
-                  <p>Certifying Authority's systems shall be protected to ensure network access control to critical systems and services from other systems in accordance with para 17, para 18, para 19 and para 20 of the Information Technology Security Guidelines given at Schedule-II.</p>
+                  <p>Certifying Authority's systems shall be protected to ensure network access control to critical systems and services from other systems in accordance with para 17, para 18, para 19 and para 20 of the Information Technology Security Guidelines given at <ref href="#sched_2">Schedule-II</ref>.</p>
                 </content>
               </subparagraph>
               <subparagraph eId="sched_3__para_8__subpara_2">
@@ -4778,7 +4778,7 @@
                 <num>9.3</num>
                 <heading>Retention Period for Audit Log</heading>
                 <content>
-                  <p>The Certifying Authority must retain its audit logs onsite for at least twelve months and subsequently retain them in the manner described in para 10 of the Information Technology Security Guidelines as given in Schedule-II.</p>
+                  <p>The Certifying Authority must retain its audit logs onsite for at least twelve months and subsequently retain them in the manner described in para 10 of the Information Technology Security Guidelines as given in <ref href="#sched_2">Schedule-II</ref>.</p>
                 </content>
               </hcontainer>
               <hcontainer eId="sched_3__para_9__hcontainer_4" name="division">
@@ -5253,7 +5253,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_4.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5626,7 +5626,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_5.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -6124,112 +6124,102 @@
             </hcontainer>
             <hcontainer eId="sched_5__wrap_78" name="wrap">
               <content>
-                <p>INFORMATION Includes data, text, images, sound, voice, codes, computer programmes, software and databases or micro-film or computer generated micro fiche. INFORMATION ASSETS Means all information resources utilized in the course of any organisation's business and includes all information, application software (developed or purchased), and technology (hardware, system software and networks). INTERMEDIARY With respect to any particular electronic message means any person who on behalf of another person receives, stores or transmits that message or provides any service with respect to that message. INFORMATION TECHNOLOGY SECURITY All aspects related to defining, achieving and maintaining confidentiality, integrity, availability. accountability, authenticity, and reliability. INFORMATION TECHNOLOGY SECURITY POLICY Rules, directives and practices that govern how information assets, including sensitive information, are managed, protected and distributed within an organization and its Information Technology systems.</p>
+                <p>INFORMATION Includes data, text, images, sound, voice, codes, computer programmes, software and databases or micro-film or computer generated micro fiche. INFORMATION ASSETS Means all information resources utilized in the course of any organisation's business and includes all information, application software (developed or purchased), and technology (hardware, system software and networks). INTERMEDIARY With respect to any particular electronic message means any person who on behalf of another person receives, stores or transmits that message or provides any service with respect to that message. INFORMATION TECHNOLOGY SECURITY All aspects related to defining, achieving and maintaining confidentiality, integrity, availability. accountability, authenticity, and reliability. INFORMATION TECHNOLOGY SECURITY POLICY Rules, directives and practices that govern how information assets, including sensitive information, are managed, protected and distributed within an organization and its Information Technology systems. KEY A sequence of symbols that controls the operation of a cryptographic transformation (e.g. encipherment, decipherment, cryptographic check function computation, signature generation, or signature verification). KEY GENERATION The trustworthy process of creating a private key/public key pair. KEY MANAGEMENT The administration and use of the generation, registration, certification, deregistration, distribution, installation, storage, archiving, revocation, derivation and destruction of keying material in accordance with a security policy. KEY PAIR In an asymmetric crypto system, means a private key and its mathematically related public key, which are so related that the public key can verify a digital signature created by the private key. LICENCE Means a licence granted to a Certifying Authority. LOCAL AREA NETWORK (LAN) A geographically small network of computers and supporting components used by a group or department to share related software and hardware resources. LOW-SENSITIVE Applies to information that, if compromised, could reasonably be expected to cause injury outside the national interest, for example, disclosure of an exact salary figure. MANAGEMENT OF DIGITAL SIGNATURE CERTIFICATE (SEE CERTIFICATE MANAGEMENT) MEDIA The material or configuration on which data is recorded. Examples include magnetic tapes and disks. MESSAGE A digital representation of information; a computer-based record. A subset of RECORD. (See also RECORD) NAME A set of identifying attributes purported to describe an entity of a certain type. NETWORK A set of related, remotely connected devices and communications facilities including more than one computer system with the capability to transmit data among them through the communications facilities. NETWORK ADMINISTRATOR The person at a computer network installation who designs, controls, and manages the use of the computer network. NODE In a network, a point at which one or more functional units connect channels or data circuits. NOMINATED WEBSITE A website designated by the Certifying Authority for display of information such as fee schedule, Certification Practice Statement, Certificate Policy etc. NON-REPUDIATION Provides proof of the origin or delivery of data in order to protect the sender against a false denial by the recipient that the data has been received or to protect the recipient against false denial by the sender that the data has been sent. Note: Only a trier of fact (someone with the authority to resolve disputes) can make an ultimate determination of non-repudiation. By way of illustration, a digital signature verified pursuant to this Certification Practice Statement can provide proof in support of a determination of non-repudiation by a trier of fact, but does not by itself constitute non-repudiation. NOTARY A natural person authorized by an executive governmental agency to perform notarial services such as taking acknowledgments, administering oaths or affirmations, witnessing or attesting signatures, and noting protests of negotiable instruments. ON-LINE Communications that provide a real-time connection. OPERATIONS ZONE An area where access is limited to personnel who work there and to properly escorted visitors. Operations Zones should be monitored at least periodically, based on a threat risk assessment (TRA), and should preferably be accessible from a Reception Zone. OPERATIONAL CERTIFICATE A Digital Signature Certificate which is within its operational period at the present date and time or at a different specified date and time, depending on the context. OPERATIONAL MANAGEMENT Refers to all business/service unit management (i.e. the user management) as well as Information Technology management. OPERATIONAL PERIOD The period starting with the date and time a Digital Signature Certificate is issued (or on a later date and time certain if stated in the Digital Signature Certificate) and ending with the date and time on which the Digital Signature Certificate expires or is earlier suspended or revoked. ORGANIZATION An entity with which a user is affiliated. An organization may also be a user. ORIGINATOR A person who sends, generates, stores or transmits any electronic message or causes any electronic message to be sent, generated, stored or transmitted to any other person but does not include an intermediary. PASSWORD (PASS PHRASE; PIN NUMBER) Confidential authentication information usually composed of a string of characters used to provide access to a computer resource. PARTICULARLY SENSITIVE Applies to information that, if compromised, could reasonably be expected to cause serious injury outside the national interest, for example loss of reputation or competitive advantage. PC CARD (SEE ALSO SMART CARD) A hardware token compliant with standards promulgated by the Personal Computer Memory Card International Association (PCMCIA) providing expansion capabilities to computers, including the facilitation of information security. PERSON Means any company or association or individual or body of individuals, whether incorporated or not. PERSONAL PRESENCE The act of appearing (physically rather than virtually or figuratively) before a Certifying Authority or its designee and proving one's identity as a prerequisite to Digital Signature Certificate issuance under certain circumstances. PKI (PUBLIC KEY INFRASTRUCTURE)/PKI SERVER A set of policies, processes, server platforms, software and workstations used for the purpose of administering Digital Signature Certificates and public-private key pairs, including the ability to generate, issue, maintain, and revoke public key certificates. PKI HIERARCHY A set of Certifying Authorities whose functions are organized according to the principle of delegation of authority and related to each other as subordinate and superior Certifying Authority. PLEDGE (See SOFTWARE PUBLISHER'S PLEDGE) POLICY A brief document that states the high-level organization position, states the scope, and establishes who is responsible for compliance with the policy and the corresponding standards. Following is an abbreviated example of what a policy may contain • Introduction • Definitions • Policy Statement identifying the need for "something" (e.g. data security) • Scope • People playing a role and their responsibilities • Statement of Enforcement, including, responsibility PRIVATE KEY The key of a key pair used to create a digital signature.</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_79" name="wrap">
               <content>
-                <p>A sequence of symbols that controls the operation of a cryptographic transformation (e.g. encipherment, decipherment, cryptographic check function computation, signature generation, or signature verification). KEY GENERATION The trustworthy process of creating a private key/public key pair. KEY MANAGEMENT The administration and use of the generation, registration, certification, deregistration, distribution, installation, storage, archiving, revocation, derivation and destruction of keying material in accordance with a security policy. KEY PAIR In an asymmetric crypto system, means a private key and its mathematically related public key, which are so related that the public key can verify a digital signature created by the private key. LICENCE Means a licence granted to a Certifying Authority. LOCAL AREA NETWORK (LAN) A geographically small network of computers and supporting components used by a group or department to share related software and hardware resources. LOW-SENSITIVE Applies to information that, if compromised, could reasonably be expected to cause injury outside the national interest, for example, disclosure of an exact salary figure. MANAGEMENT OF DIGITAL SIGNATURE CERTIFICATE (SEE CERTIFICATE MANAGEMENT) MEDIA The material or configuration on which data is recorded. Examples include magnetic tapes and disks. MESSAGE A digital representation of information; a computer-based record. A subset of RECORD. (See also RECORD) NAME A set of identifying attributes purported to describe an entity of a certain type. NETWORK A set of related, remotely connected devices and communications facilities including more than one computer system with the capability to transmit data among them through the communications facilities. NETWORK ADMINISTRATOR The person at a computer network installation who designs, controls, and manages the use of the computer network. NODE In a network, a point at which one or more functional units connect channels or data circuits. NOMINATED WEBSITE A website designated by the Certifying Authority for display of information such as fee schedule, Certification Practice Statement, Certificate Policy etc. NON-REPUDIATION Provides proof of the origin or delivery of data in order to protect the sender against a false denial by the recipient that the data has been received or to protect the recipient against false denial by the sender that the data has been sent. Note: Only a trier of fact (someone with the authority to resolve disputes) can make an ultimate determination of non-repudiation. By way of illustration, a digital signature verified pursuant to this Certification Practice Statement can provide proof in support of a determination of non-repudiation by a trier of fact, but does not by itself constitute non-repudiation. NOTARY A natural person authorized by an executive governmental agency to perform notarial services such as taking acknowledgments, administering oaths or affirmations, witnessing or attesting signatures, and noting protests of negotiable instruments. ON-LINE Communications that provide a real-time connection. OPERATIONS ZONE An area where access is limited to personnel who work there and to properly escorted visitors. Operations Zones should be monitored at least periodically, based on a threat risk assessment (TRA), and should preferably be accessible from a Reception Zone. OPERATIONAL CERTIFICATE A Digital Signature Certificate which is within its operational period at the present date and time or at a different specified date and time, depending on the context. OPERATIONAL MANAGEMENT Refers to all business/service unit management (i.e. the user management) as well as Information Technology management. OPERATIONAL PERIOD The period starting with the date and time a Digital Signature Certificate is issued (or on a later date and time certain if stated in the Digital Signature Certificate) and ending with the date and time on which the Digital Signature Certificate expires or is earlier suspended or revoked. ORGANIZATION An entity with which a user is affiliated. An organization may also be a user. ORIGINATOR A person who sends, generates, stores or transmits any electronic message or causes any electronic message to be sent, generated, stored or transmitted to any other person but does not include an intermediary. PASSWORD (PASS PHRASE; PIN NUMBER) Confidential authentication information usually composed of a string of characters used to provide access to a computer resource. PARTICULARLY SENSITIVE Applies to information that, if compromised, could reasonably be expected to cause serious injury outside the national interest, for example loss of reputation or competitive advantage. PC CARD (SEE ALSO SMART CARD) A hardware token compliant with standards promulgated by the Personal Computer Memory Card International Association (PCMCIA) providing expansion capabilities to computers, including the facilitation of information security. PERSON Means any company or association or individual or body of individuals, whether incorporated or not. PERSONAL PRESENCE The act of appearing (physically rather than virtually or figuratively) before a Certifying Authority or its designee and proving one's identity as a prerequisite to Digital Signature Certificate issuance under certain circumstances. PKI (PUBLIC KEY INFRASTRUCTURE)/PKI SERVER A set of policies, processes, server platforms, software and workstations used for the purpose of administering Digital Signature Certificates and public-private key pairs, including the ability to generate, issue, maintain, and revoke public key certificates. PKI HIERARCHY A set of Certifying Authorities whose functions are organized according to the principle of delegation of authority and related to each other as subordinate and superior Certifying Authority. PLEDGE (See SOFTWARE PUBLISHER'S PLEDGE) POLICY A brief document that states the high-level organization position, states the scope, and establishes who is responsible for compliance with the policy and the corresponding standards. Following is an abbreviated example of what a policy may contain • Introduction • Definitions • Policy Statement identifying the need for "something" (e.g. data security) • Scope • People playing a role and their responsibilities • Statement of Enforcement, including, responsibility PRIVATE KEY The key of a key pair used to create a digital signature.</p>
+                <p>PROCEDURE</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_80" name="wrap">
               <content>
-                <p>PROCEDURE</p>
+                <p>A set of steps performed to ensure that a guideline is met.</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_81" name="wrap">
               <content>
-                <p>A set of steps performed to ensure that a guideline is met.</p>
+                <p>PROGRAM</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_82" name="wrap">
               <content>
-                <p>PROGRAM</p>
+                <p>A detailed and explicit set of instructions for accomplishing some purpose, the set being expressed in some language suitable for input to a computer, or in machine language.</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_83" name="wrap">
               <content>
-                <p>A detailed and explicit set of instructions for accomplishing some purpose, the set being expressed in some language suitable for input to a computer, or in machine language.</p>
+                <p>PROXY SERVER</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_84" name="wrap">
               <content>
-                <p>PROXY SERVER</p>
+                <p>A server that sits between a client application such as a web browser and a real server. It intercepts all requests to the real server to see if it can fulfill the request itself. If not, it forwards the request to the real server.</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_85" name="wrap">
               <content>
-                <p>A server that sits between a client application such as a web browser and a real server. It intercepts all requests to the real server to see if it can fulfill the request itself. If not, it forwards the request to the real server.</p>
+                <p>PUBLIC ACCESS ZONE</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_86" name="wrap">
               <content>
-                <p>PUBLIC ACCESS ZONE</p>
+                <p>Generally surrounds or forms part of a government facility. Examples include the grounds surrounding a building, and public corridors and elevator lobbies in multiple-occupancy buildings. Boundary designators such as signs and direct or remote surveillance may be used to discourage unauthorized activity.</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_87" name="wrap">
               <content>
-                <p>Generally surrounds or forms part of a government facility. Examples include the grounds surrounding a building, and public corridors and elevator lobbies in multiple-occupancy buildings. Boundary designators such as signs and direct or remote surveillance may be used to discourage unauthorized activity.</p>
+                <p>PUBLIC KEY</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_88" name="wrap">
               <content>
-                <p>PUBLIC KEY</p>
+                <p>The key of a key pair used to verify a digital signature and listed in the Digital Signature Certificate.</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_89" name="wrap">
               <content>
-                <p>The key of a key pair used to verify a digital signature and listed in the Digital Signature Certificate.</p>
+                <p>PUBLIC KEY CERTIFICATE (See CERTIFICATE)</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_90" name="wrap">
               <content>
-                <p>PUBLIC KEY CERTIFICATE (See CERTIFICATE)</p>
+                <p>PUBLIC KEY CRYPTOGRAPHY (See CRYPTOGRAPHY) A type of cryptography that uses a key pair of mathematically related cryptographic keys. The public key can be made available to anyone who wishes to use it and can encrypt information or verify a digital signature; the private key is kept secret by its holder and can decrypt information or generate a digital signature.</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_91" name="wrap">
               <content>
-                <p>PUBLIC KEY CRYPTOGRAPHY (See CRYPTOGRAPHY) A type of cryptography that uses a key pair of mathematically related cryptographic keys. The public key can be made available to anyone who wishes to use it and can encrypt information or verify a digital signature; the private key is kept secret by its holder and can decrypt information or generate a digital signature.</p>
+                <p>PUBLIC KEY INFRASTRUCTURE (PKI) The architecture, organization, techniques, practices, and procedures that collectively support the implementation and operation of a certificate-based public key cryptographic system. It includes a set of policies, processes, server platforms, software and workstations, used for the purpose of administering Digital Signature Certificate and keys.</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_92" name="wrap">
               <content>
-                <p>PUBLIC KEY INFRASTRUCTURE (PKI) The architecture, organization, techniques, practices, and procedures that collectively support the implementation and operation of a certificate-based public key cryptographic system. It includes a set of policies, processes, server platforms, software and workstations, used for the purpose of administering Digital Signature Certificate and keys.</p>
+                <p>PUBLIC/PRIVATE KEY PAIR (See PUBLIC KEY; PRIVATE KEY; KEY PAIR) RECIPIENT (of a DIGITAL SIGNATURE)</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_93" name="wrap">
               <content>
-                <p>PUBLIC/PRIVATE KEY PAIR (See PUBLIC KEY; PRIVATE KEY; KEY PAIR) RECIPIENT (of a DIGITAL SIGNATURE)</p>
+                <p>A person who receives a digital signature and who is in a position to rely on it, whether or not such reliance occurs. (See also RELYING PARTY)</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_94" name="wrap">
               <content>
-                <p>A person who receives a digital signature and who is in a position to rely on it, whether or not such reliance occurs. (See also RELYING PARTY)</p>
+                <p>RECORD Information that is inscribed on a tangible medium (a document) or stored in an electronic or other medium and retrievable in perceivable form. The term "record" is a superset of the two terms "document" and "message". (See also DOCUMENT; MESSAGE)</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_95" name="wrap">
               <content>
-                <p>RECORD Information that is inscribed on a tangible medium (a document) or stored in an electronic or other medium and retrievable in perceivable form. The term "record" is a superset of the two terms "document" and "message". (See also DOCUMENT; MESSAGE)</p>
+                <p>RE-ENROLLMENT (See also RENEWAL) RELY/RELIANCE (on a CERTIFICATE and DIGITAL SIGNATURE)</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_96" name="wrap">
               <content>
-                <p>RE-ENROLLMENT (See also RENEWAL) RELY/RELIANCE (on a CERTIFICATE and DIGITAL SIGNATURE)</p>
+                <p>To accept a digital signature and act in manner that could be detrimental to oneself were the digital signature to be ineffective. (See also RELYING PARTY; RECIPIENT)</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_97" name="wrap">
               <content>
-                <p>To accept a digital signature and act in manner that could be detrimental to oneself were the digital signature to be ineffective. (See also RELYING PARTY; RECIPIENT)</p>
-              </content>
-            </hcontainer>
-            <hcontainer eId="sched_5__wrap_98" name="wrap">
-              <content>
-                <p>RELYING PARTY A recipient who acts in reliance on a certificate and digital signature. (See also RECIPIENT: RELY OR RELIANCE (on a CERTIFICATE and DIGITAL SIGNATURE)) RENEWAL The process of obtaining a new Digital Signature Certificate of the same class and type for the same subject once an existing Digital Signature Certificate has expired. REPOSITORY A database of Digital Signature Certificates and other relevant information accessible on-line. REPUDIATION (See also NON-REPUDIATION) The denial or attempted denial by an entity involved in a communication of having participated in all or part of the communication. REVOKE A CERTIFICATE The process of permanently ending the operational period or a Digital Signature Certificate from a specified time forward. RISK The potential of damage to a system or associated assets that exists as a result of the combination of security threat and vulnerability. RISK ANALYSIS The process of identifying security risks, determining their magnitude, and identifying areas needing safeguards. RISK ASSESSMENT An analysis of system assets and vulnerabilities to establish an expected loss from certain events based on estimated probabilities of the occurrence of those events. RISk MANAGEMENT The total process of identifying, controlling, and eliminating or minimizing uncertain events that may affect Information Technology system resources.</p>
-              </content>
-            </hcontainer>
-            <hcontainer eId="sched_5__wrap_99" name="wrap">
-              <content>
-                <p>A public key cryptographic system invented by Rivest, Shamir &amp; Adelman. SECRET SHARE A portion of a cryptographic secret split among a number of physical tokens. SECRET SHARE HOLDER An authorized holder of a physical token containing a secret share. SECURE CHANNEL A cryptographically enhanced communications path that protects messages against perceived security threats. SECURE SYSTEM Means computer hardware, software, and procedure that—</p>
+                <p>RELYING PARTY A recipient who acts in reliance on a certificate and digital signature. (See also RECIPIENT: RELY OR RELIANCE (on a CERTIFICATE and DIGITAL SIGNATURE)) RENEWAL The process of obtaining a new Digital Signature Certificate of the same class and type for the same subject once an existing Digital Signature Certificate has expired. REPOSITORY A database of Digital Signature Certificates and other relevant information accessible on-line. REPUDIATION (See also NON-REPUDIATION) The denial or attempted denial by an entity involved in a communication of having participated in all or part of the communication. REVOKE A CERTIFICATE The process of permanently ending the operational period or a Digital Signature Certificate from a specified time forward. RISK The potential of damage to a system or associated assets that exists as a result of the combination of security threat and vulnerability. RISK ANALYSIS The process of identifying security risks, determining their magnitude, and identifying areas needing safeguards. RISK ASSESSMENT An analysis of system assets and vulnerabilities to establish an expected loss from certain events based on estimated probabilities of the occurrence of those events. RISk MANAGEMENT The total process of identifying, controlling, and eliminating or minimizing uncertain events that may affect Information Technology system resources. RSA A public key cryptographic system invented by Rivest, Shamir &amp; Adelman. SECRET SHARE A portion of a cryptographic secret split among a number of physical tokens. SECRET SHARE HOLDER An authorized holder of a physical token containing a secret share. SECURE CHANNEL A cryptographically enhanced communications path that protects messages against perceived security threats. SECURE SYSTEM Means computer hardware, software, and procedure that—</p>
               </content>
             </hcontainer>
             <clause eId="sched_5__cl_a">
@@ -6265,92 +6255,87 @@
                 <p>The unambiguous value in the subject name field of a Digital Signature Certificate, which is bound to the public key.</p>
               </content>
             </clause>
-            <hcontainer eId="sched_5__wrap_100" name="wrap">
+            <hcontainer eId="sched_5__wrap_98" name="wrap">
               <content>
                 <p>SUBSCRIBER A person in whose name the Digital Signature Certificate is issued.</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_101" name="wrap">
+            <hcontainer eId="sched_5__wrap_99" name="wrap">
               <content>
                 <p>SUBSCRIBER AGREEMENT The agreement executed between a subscriber and a Certifying Authority for the provision of designated public certification services in accordance with this Certification Practice Statement. SUBSCRIBER INFORMATION Information supplied to a certification authority as part of a Digital signature Certificate application. (See also CERTIFICATE APPLICATION)</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_102" name="wrap">
+            <hcontainer eId="sched_5__wrap_100" name="wrap">
               <content>
                 <p>SUSPEND A CERTIFICATE A temporary "hold" placed on the effectiveness of the operational period of a Digital Signature Certificate without permanently revoking the Digital Signature Certificate. A Digital Signature Certificate suspension is invoked by, e.g., a CRL entry with a reason code. (See also REVOKE A CERTIFICATE)</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_103" name="wrap">
+            <hcontainer eId="sched_5__wrap_101" name="wrap">
               <content>
                 <p>SYSTEM ADMINISTRATOR The person at a computer installation who designs, controls, and manages the use of the computer system. SYSTEM SECURITY</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_104" name="wrap">
+            <hcontainer eId="sched_5__wrap_102" name="wrap">
               <content>
                 <p>A system function that restricts the use of objects to certain users. SYSTEM SOFTWARE Application-independent software that supports the running of application software. It is a software that is part of or made available with a computer system and that determines how application programs are run; for example, an operating system. TEST CERTIFICATE</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_105" name="wrap">
+            <hcontainer eId="sched_5__wrap_103" name="wrap">
               <content>
                 <p>A Digital Signature Certificate issued by a Certifying Authority for the limited purpose of internal technical testing. Test certificates may be used by authorized persons only.</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_106" name="wrap">
+            <hcontainer eId="sched_5__wrap_104" name="wrap">
               <content>
                 <p>THREAT A circumstance or event with the potential to cause harm to a system, including the destruction, unauthorized disclosure, or modification of data and/or denial of service. TIME-OUT A security feature that logs off a user if any entry is not made at the terminal within a specified period of time.</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_107" name="wrap">
+            <hcontainer eId="sched_5__wrap_105" name="wrap">
               <content>
                 <p>TIME STAMP A notation that indicates (at least) the correct date and time of an action, and identity of the person or device that sent or received the time stamp. TOKEN A hardware security token containing a user's private key(s), public key certificate, and, optionally, a cache of other certificates, including all certificates in the user's certification chain.</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_108" name="wrap">
+            <hcontainer eId="sched_5__wrap_106" name="wrap">
               <content>
                 <p>TRANSACTION A computer-based transfer of business information, which consists of specific processes to facilitate communication over global networks. TRUST Generally, the assumption that an entity will behave substantially as expected. Trust may apply only for a specific function. The key role of this term in an authentication framework is to describe the relationship between an authenticating entity and a Certifying Authority. An authenticating entity must be certain that it can trust the Certifying Authority to create only valid and reliable Digital Signature Certificates, and users of those Digital Signature Certificates rely upon the authenticating entity's determination of trust.</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_109" name="wrap">
+            <hcontainer eId="sched_5__wrap_107" name="wrap">
               <content>
                 <p>TRUSTED POSITION A role that includes access to or control over cryptographic operations that may materially affect the issuance, use, suspension, or revocation of Digital Certificates, including operations that restrict access to a repository.</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_110" name="wrap">
+            <hcontainer eId="sched_5__wrap_108" name="wrap">
               <content>
                 <p>TRUSTED THIRD PARTY In general, an independent, unbiased third party that contributes to the ultimate security and trustworthiness of computer-based information transfers. A trusted third party does not connote the existence of a trustor-trustee or other fiduciary relationship. (Cf., TRUST)</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_111" name="wrap">
+            <hcontainer eId="sched_5__wrap_109" name="wrap">
               <content>
                 <p>TRUSTWORTHY SYSTEM Computer hardware, software, and procedures that are reasonably secure from intrusion and misuse; provide a reasonable level of availability, reliability, and correct operation; are reasonably suited to performing their intended functions; and enforce the applicable security policy. A trustworthy system is not necessarily a "trusted system" as recognized in classified government nomenclature.</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_112" name="wrap">
+            <hcontainer eId="sched_5__wrap_110" name="wrap">
               <content>
                 <p>TYPE (OF CERTIFICATE) The defining properties of a Digital Signature Certificate, which limit its intended purpose to a class of applications uniquely, associated with that type. UNAMBIGUOUS NAME (See DISTINGUISHED NAME)</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_113" name="wrap">
+            <hcontainer eId="sched_5__wrap_111" name="wrap">
               <content>
-                <p>UNIFORM RESOURCE LOCATOR (URL) A standardized device for identifying and locating certain records and other resources located on the World Wide Web. USER An authorized entity that uses a certificate as applicant, subscriber, recipient or relying party, but not including the certifying Authority issuing the Digital Signature Certificate. (See also CERTIFICATE APPLICANT; ENTITY; PERSON; SUBSCRIBER) VALID CERTIFICATE A Digital Signature Certificate issued by a Certifying Authority and accepted by the subscriber listed in</p>
+                <p>UNIFORM RESOURCE LOCATOR (URL) A standardized device for identifying and locating certain records and other resources located on the World Wide Web. USER An authorized entity that uses a certificate as applicant, subscriber, recipient or relying party, but not including the certifying Authority issuing the Digital Signature Certificate. (See also CERTIFICATE APPLICANT; ENTITY; PERSON; SUBSCRIBER) VALID CERTIFICATE A Digital Signature Certificate issued by a Certifying Authority and accepted by the subscriber listed in it. VALIDATE A CERTIFICATE (i.e., of an END-USER SUBSCRIBER CERTIFICATE)</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_114" name="wrap">
-              <content>
-                <p>VALIDATE A CERTIFICATE (i.e., of an END-USER SUBSCRIBER CERTIFICATE)</p>
-              </content>
-            </hcontainer>
-            <hcontainer eId="sched_5__wrap_115" name="wrap">
+            <hcontainer eId="sched_5__wrap_112" name="wrap">
               <content>
                 <p>The process performed by a recipient or relying party to confirm that an end-user subscriber Digital Signature Certificate is valid and was operational at the date and time a pertinent digital signature was created. VALIDATION (OF CERTIFICATE APPLICATION)</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_116" name="wrap">
+            <hcontainer eId="sched_5__wrap_113" name="wrap">
               <content>
                 <p>The process performed by the Certifying Authority or its agent following submission of a Digital Signature Certificate application as a prerequisite to approval of the application and the issuance of a Digital Signature Certificate. (See also AUTHENTICATION; SOFTWARE VALIDATION) VALIDATION (OF SOFTWARE) (See SOFTWARE VALIDATION)</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_117" name="wrap">
+            <hcontainer eId="sched_5__wrap_114" name="wrap">
               <content>
                 <p>VERIFY (A DIGITAL SIGNATURE) In relation to a digital signature, electronic record or public key, with its grammatical variations and cognate expressions means to determine whether—</p>
               </content>
@@ -6367,39 +6352,39 @@
                 <p>the initial electronic record is retained intact or has been altered since such electronic record was so affixed with the digital signature.</p>
               </content>
             </clause>
-            <hcontainer eId="sched_5__wrap_118" name="wrap">
+            <hcontainer eId="sched_5__wrap_115" name="wrap">
               <content>
                 <p>VIRUS Means any computer instruction, information, data or programme that destroys, damages, degrades or adversely affects the performance of a computer resource or attaches itself to another computer resource and operate when a programme, data or instruction is executed or some other event takes place in that computer resource. VULNERABILITY</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_119" name="wrap">
+            <hcontainer eId="sched_5__wrap_116" name="wrap">
               <content>
                 <p>A weakness that could be exploited to cause damage to the system or the assets it contains. WEB BROWSER</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_120" name="wrap">
+            <hcontainer eId="sched_5__wrap_117" name="wrap">
               <content>
                 <p>A software application used to locate and display web pages. WORLD WIDE WEB (WWW) A hypertext-based, distributed information system in which users may create, edit, or browse hypertext documents. A graphical document publishing and retrieval medium; a collection of linked documents that reside on the Internet. WRITING</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_121" name="wrap">
+            <hcontainer eId="sched_5__wrap_118" name="wrap">
               <content>
                 <p>Information in a record that is accessible and usable for subsequent reference. X.509 The ITU-T (International Telecommunications Union-T) standard for Digital Signature Certificates. X.509 v3 refers to certificates containing or capable of containing extensions.</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_122" name="wrap">
+            <hcontainer eId="sched_5__wrap_119" name="wrap">
               <content>
                 <p>ACRONYSM</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_123" name="wrap">
+            <hcontainer eId="sched_5__wrap_120" name="wrap">
               <content>
-                <p>Authority Revocation List Certification Authority</p>
+                <p>ARL Authority Revocation List CA Certification Authority</p>
               </content>
             </hcontainer>
-            <hcontainer eId="sched_5__wrap_124" name="wrap">
+            <hcontainer eId="sched_5__wrap_121" name="wrap">
               <content>
-                <p>Certification Policy Certification Practice Statement</p>
+                <p>CP Certification Policy CPS Certification Practice Statement</p>
               </content>
             </hcontainer>
           </mainBody>

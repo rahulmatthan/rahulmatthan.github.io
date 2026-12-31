@@ -1,0 +1,364 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2017/1176E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2017/1176E" />
+          <FRBRalias value="The Companies (Restriction on Number of Layers) Rules, 2017" name="title" />
+          <FRBRdate date="2017-09-20" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="1176E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14" />
+          <FRBRdate date="2025-07-14" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2017-09-20" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="793" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2017-09-20" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20170921_1" date="2017-09-21" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20250714_2" date="2025-07-14" source="#gsr_2025_427E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20250714_3" date="2025-07-14" source="#gsr_2025_427E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2025_427E" />
+            <destination href="#sched_1" />
+            <force period="#tg_4" />
+            <old href="#sched_1__ver_20170921" />
+            <new href="#sched_1" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_2__cl_87" />
+            <source href="/akn/in/act/2013/18/~sec_450" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_2" />
+            <destination href="/akn/in/act/gsr/2017/1176E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20170921_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20250714_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20170921_1" end="#e_amendment_20250714_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_amendment_20250714_3" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2017/1176E/eng@2017-09-21" showAs="The Companies (Restriction on Number of Layers) Rules, 2017" />
+        <passiveRef eId="gsr_2025_427E" href="/akn/in/act/gsr/2025/427E" showAs="The Companies (Restriction on Number of Layers) Amendment Rules, 2025 (rule 1(2): “They shall come into force on the 14th day of July, 2025.”)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2017-09-20">New Delhi, the 20th September, 2017</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 1176(E).—In exercise of the powers conferred under proviso to <ref href="/akn/in/act/2013/18/~sec_2__cl_87">clause (87) of section 2</ref>, <ref href="/akn/in/act/2013/18/~sec_450">section 450</ref> read with sub-sections <ref href="/akn/in/act/2013/18/~sec_469__subsec_1">(1)</ref> and <ref href="/akn/in/act/2013/18/~sec_469__subsec_2">(2)</ref> of section 469 of the Companies Act, 2013 (18 of 2013), the Central Government hereby makes the following rules, namely:—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and Commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Restriction on number of layers) Rules, 2017.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Restriction on number of layers for certain classes of holding companies</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>On and from the date of commencement of these rules, no company, other than a company belonging to a class specified in <ref href="#rule_2__subrule_2">sub-rule (2)</ref>, shall have more than two layers of subsidiaries:</p>
+          </intro>
+          <proviso eId="rule_2__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the provisions of this sub-rule shall not affect a company from acquiring a company incorporated outside India with subsidiaries beyond two layers as per the laws of such country:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_2__subrule_1__proviso_2">
+            <content>
+              <p>Provided further that for computing the number of layers under this rule, one layer which consists of one or more wholly owned subsidiary or subsidiaries shall not be taken into account.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The provisions of this rule shall not apply to the following classes of companies, namely:—</p>
+          </intro>
+          <clause eId="rule_2__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>a banking company as defined in clause (c) of section 5 of the Banking Regulation Act, 1949 (10 of 1949);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>a non-banking financial company as defined in clause (f) of Section 45-I of the Reserve Bank of India Act, 1934 (2 of 1934) which is registered with the Reserve Bank of India and considered as systematically important non-banking financial company by the Reserve Bank of India;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>an insurance company being a company which carries on the business of insurance in accordance with provisions of the Insurance Act, 1938 (4 of 1938) and the Insurance Regulatory Development Authority Act, 1999 (41 of 1999);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_2__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>a Government company referred to in <ref href="/akn/in/act/2013/18/~sec_2__cl_45">clause (45) of section 2 of the Act</ref>.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The provisions of this rule shall not be in derogation of the proviso to <ref href="/akn/in/act/2013/18/~sec_186__subsec_1">sub-section (1) of section 186 of the Act</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_2__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>Every company, other than a company referred to in <ref href="#rule_2__subrule_2">sub-rule (2)</ref>, existing on or before the commencement of these rules, which has number of layers of subsidiaries in excess of the layers specified in <ref href="#rule_2__subrule_1">sub-rule (1)</ref> -</p>
+          </intro>
+          <subclause eId="rule_2__subrule_4__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>shall file, with the Registrar a return in Form CRL-1 disclosing the details specified therein, within a period of one hundred and fifty days from the date of publication of these rules in the Official Gazette;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_2__subrule_4__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>shall not, after the date of commencement of these rules, have any additional layer of subsidiaries over and above the layers existing on such date; and</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_2__subrule_4__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>shall not, in case one or more layers are reduced by it subsequent to the commencement of these rules, have the number of layers beyond the number of layers it has after such reduction or maximum layers allowed in <ref href="#rule_2__subrule_1">sub-rule (1)</ref>, whichever is more.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_2__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>If any company contravenes any provision of these rules the company and every officer of the company who is in default shall be punishable with fine which may extend to ten thousand rupees and where the contravention is a continuing one, with a further fine which may extend to one thousand rupees for every day after the first during which such contravention continues.</p>
+          </content>
+        </subrule>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1__ver_20170921" wId="sched_1" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2017/1176E/!schedule_1_20170921" />
+                <FRBRuri value="/akn/in/act/gsr/2017/1176E" />
+                <FRBRalias value="The Companies (Restriction on Number of Layers) Rules, 2017: Annexure" name="title" />
+                <FRBRdate date="2017-09-20" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1176E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14/!schedule_1_20170921" />
+                <FRBRuri value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14/!schedule_1_20170921.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Annexure</p>
+            <p class="heading">Form CRL-1</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__ver_20170921__intro">
+              <content>
+                <p>Return regarding number of layers</p>
+                <p>(see <ref href="#rule_2__subrule_4__subcl_i">clause (i) of sub-rule (4)</ref>of <ref href="#rule_2">Rule 2</ref>)</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__ver_20170921__para_1">
+              <num>1.</num>
+              <clause eId="sched_1__ver_20170921__para_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Name of the company: _______________</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20170921__para_1__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>CIN of the company: _______________</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20170921__para_2">
+              <num>2.</num>
+              <content>
+                <p>Number of layers of subsidiaries as on the date of commencement of these rules _____</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20170921__para_3">
+              <num>3.</num>
+              <intro>
+                <p>Layer wise details of subsidiary companies</p>
+                <p>SN Name of subsidiary CIN of subsidiary Name of holding CIN of holding Per centage of</p>
+                <p>company company company shares held by holding company Layer 1 1 SL1-1 2 SL1-2 3 SL1-3 Layer 2 …….. .. SL2-1 .. SL2-2 .. SL2-3 Layer 3.. ….. .. SL3-1 .. SL3-2 .. SL3-3 .Layer 4. ……. .. SL4-1 .. SL4-2 .. SL4-3 .. …… ..Upto last ….. ….. …. … …. layer</p>
+                <p>I (Name of director of the company signing the Form) am authorised by the Board of Directors of the company vide</p>
+                <p>resolution number _______ dated ________ (DD/MM/YYYY) to sign this form and declare that —</p>
+              </intro>
+              <subparagraph eId="sched_1__ver_20170921__para_3__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>the information of the subsidiaries and the layers as contained in the form is true, correct and complete and no information has been suppressed or concealed.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__ver_20170921__para_3__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>I have read the provisions of section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> of Companies Act, 2013 which provide for punishment for false statement and punishment for false evidence respectively.</p>
+                </content>
+              </subparagraph>
+              <wrapUp>
+                <p>To be digitally signed by</p>
+                <p>Director DSC</p>
+                <p>Director Identification Number of the Director</p>
+                <p>Date: Place: [F. No. 01/13/2013 CL-V (Vol.III)]</p>
+                <p>AMARDEEP SINGH BHATIA, Jt. Secy.</p>
+              </wrapUp>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2017/1176E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2017/1176E" />
+                <FRBRalias value="The Companies (Restriction on Number of Layers) Rules, 2017: Form No. CRL-1" name="title" />
+                <FRBRdate date="2017-09-20" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1176E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. CRL-1</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>Form language</p>
+                <p>Return regarding number of layers English Hindi [Pursuant to proviso to <ref href="/akn/in/act/2013/18/~sec_2__cl_87">section 2(87) of the Companies Act, 2013</ref> and rule 2(4)(i) of the Companies (Restriction on number of layer) Rules, 2017]</p>
+                <p>Refer instruction kit for filing the form All fields marked * are mandatory</p>
+                <p>Company Information</p>
+                <p>1 *Corporate Identity Number (CIN)</p>
+                <p>2 (a) *Name of the company (b) *Address of the registered office of the company (c) *E-mail ID of the company</p>
+                <p>Subsidiaries Information</p>
+                <p>3 *Number of layers of subsidiaries as on the date of commencement of these rules</p>
+                <p>4 Number of subsidiaries in each layer</p>
+                <p>*Layer 1</p>
+                <p>*Total 5 Subsidiaries Company Details</p>
+                <p>Subsidiary Company details Holding Company details</p>
+                <p>Select type Enter the Enter the % of share held Sr.no Name of Select type of Name of of registration registration by Holding Subsidiary registration Holding registration number number company</p>
+                <p>SL1-1</p>
+                <p>SL1-2</p>
+                <p>Attachments</p>
+                <p>Optional attachment(s) – if any Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+                <p>Declaration</p>
+                <p>I am authorised by the Board of Directors of the Company vide resolution number*</p>
+                <p>dated (DD/MM/YYYY)* to sign this form and declare that all th e requirements of the Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I further declare that the information of the subsidiaries and the layers as contained in the form is true, correct and complete and no information has been suppressed or concealed.</p>
+                <p>* To be digitally signed by DSC BOX</p>
+                <p>*Desigantion (Director/Manager/Company Secretary/CEO/CFO)</p>
+                <p>*Director identification number of the director; or DIN or PAN of the Manager/ CEO/CFO; or Membership number of the Company Secretary</p>
+                <p>Save Submit</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is also drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> of the Companies Act, 2013 which provide for punishment for false statement / certificate and punishment for false evidence respectively.</p>
+                <p>This eForm has been taken on file maintained by the registrar of companies through electronic mode and on the basis of statement of correctness given by the company.</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="so" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/so/2016/3676E/!main" />
+          <FRBRuri value="/akn/in/act/so/2016/3676E" />
+          <FRBRalias value="The Companies (Removal of Difficulties) Fourth Order, 2016" name="title" />
+          <FRBRdate date="2016-12-07" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="so" />
+          <FRBRnumber value="3676E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/so/2016/3676E/eng@2016-12-15/!main" />
+          <FRBRuri value="/akn/in/act/so/2016/3676E/eng@2016-12-15" />
+          <FRBRdate date="2016-12-15" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/so/2016/3676E/eng@2016-12-15/!main.xml" />
+          <FRBRuri value="/akn/in/act/so/2016/3676E/eng@2016-12-15.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2016-12-07" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii)" showAs="Gazette of India" number="2888" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2016-12-07" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20161215_1" date="2016-12-15" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_470__subsec_1" />
+            <destination href="/akn/in/act/so/2016/3676E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20161215_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/so/2016/3676E/eng@2016-12-15" showAs="The Companies (Removal of Difficulties) Fourth Order, 2016" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docAuthority">MINISTRY OF CORPORATE AFFAIRS</p>
+      <p class="docType">ORDER</p>
+      <p>
+        <docDate date="2016-12-07">New Delhi, the 7th December, 2016</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>S.O. 3676(E).—Whereas <ref href="/akn/in/act/2013/18/~sec_434__subsec_1__cl_c">clause (c) of sub-section (1) of section 434 of the Companies Act, 2013</ref> (hereinafter referred to as the 2013 Act) provides that on a date which may be notified by the Central Government for the purpose of transfer of pending proceedings, all proceedings under the Companies Act, 1956 (hereinafter referred to as the 1956 Act) including proceedings relating to arbitration, compromise, arrangements and reconstruction and winding up of companies, pending immediately before such date before any District Court or High Court, shall stand transferred to the Tribunal and the Tribunal may proceed to deal with such proceedings from the stage before their transfer;</p>
+      <p>And, whereas, the proviso thereof further provides that only such proceedings relating to the winding up of companies shall be transferred to the Tribunal that are at a stage as may be prescribed by the Central Government;</p>
+      <p>And, whereas, <ref href="/akn/in/act/2013/18/~sec_434__subsec_1__cl_c">clause (c) of sub-section (1) of section 434</ref> of the 2013 Act shall come into force from the 15th December, 2016;</p>
+      <p>And, whereas, provisions of sections 6 to 32, 60 to 67 of the Insolvency and Bankruptcy Code, 2016 (hereinafter referred to as the Code) have been brought into force on 1st December, 2016 and sections 33 to 54 of the Code and the provisions of Chapter XV and Chapter XX of the 2013 Act shall be notified to come into force from 15th December, 2016;</p>
+      <p>And, whereas, it has been decided that (i) proceedings under the 1956 Act with High Courts on all cases other than winding-up as on 15th December, 2016 shall stand transferred to the Benches of the Tribunals exercising respective territorial jurisdiction and (ii) all cases of winding up under the 1956 Act which are pending before the High Courts as on 15th December, 2016 and wherein petitions have not been served to the respondents as per rule 26 of Companies (Court) Rules, 1959 shall be transferred to Tribunal, and all remaining cases of winding up pending on that date would continue with the respective High Courts;</p>
+      <p>And, whereas, difficulties have arisen regarding continuation of provisions of the 1956 Act for (i) those proceedings relating to cases other than winding-up that are reserved for orders for allowing or otherwise and (ii) those winding up cases which would not be transferred to Tribunal and be proceeded with by High Courts on account of commencement of the corresponding provisions under the 2013 Act or under the Code;</p>
+      <p>And, whereas, difficulties have also arisen regarding transfer of proceedings relating to cases other than winding-up where hearings have been completed and only pronouncement of order is pending or is reserved since their transfer to Tribunal may result into delay and rights of parties to the proceedings are likely to be affected prejudicially;</p>
+      <p>Now, therefore, in exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_470__subsec_1">sub-section (1) of section 470 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following Order to remove the above said difficulties, namely:-</p>
+    </preamble>
+    <body>
+      <paragraph eId="para_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subparagraph eId="para_1__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>This Order may be called the Companies (Removal of Difficulties) Fourth Order, 2016.</p>
+          </content>
+        </subparagraph>
+        <subparagraph eId="para_1__subpara_2">
+          <num>(2)</num>
+          <content>
+            <p>It shall come into force with effect from the 15th December, 2016.</p>
+          </content>
+        </subparagraph>
+      </paragraph>
+      <paragraph eId="para_2" period="#tg_1">
+        <num>2.</num>
+        <intro>
+          <p>In the Companies Act, 2013, in <ref href="/akn/in/act/2013/18/~sec_434">Section 434</ref>, in sub-section (1), in clause (c), after the proviso, the following provisos shall be inserted, namely:-</p>
+          <p>“Provided further that only such proceedings relating to cases other than winding-up, for which orders for allowing or otherwise of the proceedings are not reserved by the High Courts shall be transferred to the Tribunal:</p>
+        </intro>
+        <proviso eId="para_2__proviso_1">
+          <intro>
+            <p>Provided further that –</p>
+          </intro>
+          <clause eId="para_2__proviso_1__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>all proceedings under the Companies Act, 1956 other than the cases relating to winding up of companies that are reserved for orders for allowing or otherwise such proceedings; or</p>
+            </content>
+          </clause>
+          <clause eId="para_2__proviso_1__cl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>the proceedings relating to winding up of companies which have not been transferred from the High Courts;</p>
+            </content>
+          </clause>
+          <wrapUp>
+            <p>shall be dealt with in accordance with provisions of the Companies Act, 1956 and the Companies (Court) Rules, 1959”.</p>
+          </wrapUp>
+        </proviso>
+      </paragraph>
+    </body>
+    <conclusions>
+      <p>[F. No. 16/61/2016-Legal]</p>
+      <p>AMARDEEP SINGH BHATIA, Jt. Secy.</p>
+    </conclusions>
+  </act>
+</akomaNtoso>

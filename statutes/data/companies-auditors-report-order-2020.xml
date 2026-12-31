@@ -1,0 +1,663 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="so" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/so/2020/849E/!main" />
+          <FRBRuri value="/akn/in/act/so/2020/849E" />
+          <FRBRalias value="The Companies (Auditor's Report) Order, 2020" name="title" />
+          <FRBRdate date="2020-02-25" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="so" />
+          <FRBRnumber value="849E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/so/2020/849E/eng@2020-12-18/!main" />
+          <FRBRuri value="/akn/in/act/so/2020/849E/eng@2020-12-18" />
+          <FRBRdate date="2020-12-18" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/so/2020/849E/eng@2020-12-18/!main.xml" />
+          <FRBRuri value="/akn/in/act/so/2020/849E/eng@2020-12-18.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2020-02-25" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii)" showAs="Gazette of India" number="CG-DL-E-29022020-216479" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2020-02-25" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20200225_1" date="2020-02-25" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20200326_3" date="2020-03-26" source="#so_2020_1219E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20200326_4" date="2020-03-26" source="#so_2020_1219E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20201218_2" date="2020-12-18" source="#so_2020_4588E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20201218_5" date="2020-12-18" source="#so_2020_4588E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="inferred">
+            <source href="#so_2020_1219E" />
+            <destination href="#para_2__ver_20200326" />
+            <force period="#tg_5" />
+            <old href="#para_2__ver_20200225">
+              <h:p>1st April, 2019</h:p>
+            </old>
+            <new href="#para_2__ver_20200326">
+              <h:p>1st April, 2020</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#so_2020_4588E" />
+            <destination href="#para_2" />
+            <force period="#tg_6" />
+            <old href="#para_2__ver_20200326">
+              <h:p>1st April, 2020</h:p>
+            </old>
+            <new href="#para_2">
+              <h:p>1st April, 2021</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_143__subsec_11" />
+            <destination href="/akn/in/act/so/2020/849E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20200225_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20201218_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20200225_1" end="#e_amendment_20200326_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20200326_4" end="#e_amendment_20201218_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_amendment_20200326_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_amendment_20201218_5" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/so/2020/849E/eng@2020-02-25" showAs="The Companies (Auditor's Report) Order, 2020" />
+        <passiveRef eId="so_2020_1219E" href="/akn/in/act/so/2020/1219E" showAs="The Companies (Auditor's Report) (Amendment) Order, 2020 (no commencement clause: in force on publication in the Gazette, dated 26 March 2020)" />
+        <passiveRef eId="so_2020_4588E" href="/akn/in/act/so/2020/4588E" showAs="The Companies (Auditor's Report) Second Amendment Order, 2020 (para 1(2): on publication in the Official Gazette (Extraordinary No. 4032, dated 18 December 2020; the 19th is the upload stamp))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docAuthority">MINISTRY OF CORPORATE AFFAIRS</p>
+      <p class="docType">ORDER</p>
+      <p>
+        <docDate date="2020-02-25">New Delhi, the 25th February, 2020</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>S.O. 849(E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_143__subsec_11">sub-section (11) of section 143 of the Companies Act, 2013</ref> (18 of 2013 ) and in supersession of the Companies (Auditor's Report) Order, 2016, published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii), vide number S.O. 1228 (E), dated the 29th March, 2016, except as respects things done or omitted to be done before such supersession, the Central Government, after consultation with the National Financial Reporting Authority constituted under <ref href="/akn/in/act/2013/18/~sec_132">section 132 of the Companies Act, 2013</ref>, hereby makes the following Order, namely:—</p>
+    </preamble>
+    <body>
+      <paragraph eId="para_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title, application and commencement</heading>
+        <subparagraph eId="para_1__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>This Order may be called the Companies (Auditor's Report) Order, 2020.</p>
+          </content>
+        </subparagraph>
+        <subparagraph eId="para_1__subpara_2">
+          <num>(2)</num>
+          <intro>
+            <p>It shall apply to every company including a foreign company as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_42">clause (42) of section 2 of the Companies Act, 2013</ref> (18 of 2013) [hereinafter referred to as the Companies Act], except–</p>
+          </intro>
+          <clause eId="para_1__subpara_2__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>a banking company as defined in clause (c) of section 5 of the Banking Regulation Act, 1949 (10 of 1949);</p>
+            </content>
+          </clause>
+          <clause eId="para_1__subpara_2__cl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>an insurance company as defined under the Insurance Act,1938 (4 of 1938);</p>
+            </content>
+          </clause>
+          <clause eId="para_1__subpara_2__cl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>a company licensed to operate under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Companies Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="para_1__subpara_2__cl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>a One Person Company as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_62">clause (62) of section 2 of the Companies Act</ref> and a small company as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_85">clause (85) of section 2 of the Companies Act</ref>; and</p>
+            </content>
+          </clause>
+          <clause eId="para_1__subpara_2__cl_v">
+            <num>(v)</num>
+            <content>
+              <p>a private limited company, not being a subsidiary or holding company of a public company, having a paid up capital and reserves and surplus not more than one crore rupees as on the balance sheet date and which does not have total borrowings exceeding one crore rupees from any bank or financial institution at any point of time during the financial year and which does not have a total revenue as disclosed in Scheduled III to the Companies Act (including revenue from discontinuing operations) exceeding ten crore rupees during the financial year as per the financial statements.</p>
+            </content>
+          </clause>
+        </subparagraph>
+        <subparagraph eId="para_1__subpara_3">
+          <num>(3)</num>
+          <content>
+            <p>It shall come into force on the date of its publication in the Official Gazette.</p>
+          </content>
+        </subparagraph>
+      </paragraph>
+      <paragraph eId="para_2__ver_20200225" wId="para_2" period="#tg_3">
+        <num>2.</num>
+        <heading>Auditor's report to contain matters specified in paragraphs <ref href="#para_3">3</ref> and <ref href="#para_4">4</ref>
+        </heading>
+        <intro>
+          <p>Every report made by the auditor under <ref href="/akn/in/act/2013/18/~sec_143">section 143 of the Companies Act</ref> on the accounts of every company audited by him, to which this Order applies, for the financial years commencing on or after the 1st April, 2019, shall in addition, contain the matters specified in paragraphs <ref href="#para_3">3</ref> and <ref href="#para_4">4</ref>, as may be applicable:</p>
+        </intro>
+        <proviso eId="para_2__ver_20200225__proviso_1">
+          <content>
+            <p>Provided this Order shall not apply to the auditor’s report on consolidated financial statements except <ref href="#para_3__cl_xxi">clause (xxi) of paragraph 3</ref>.</p>
+          </content>
+        </proviso>
+      </paragraph>
+      <paragraph eId="para_2__ver_20200326" wId="para_2" period="#tg_4">
+        <num>2.</num>
+        <heading>Auditor's report to contain matters specified in paragraphs <ref href="#para_3">3</ref> and <ref href="#para_4">4</ref>
+        </heading>
+        <intro>
+          <p>Every report made by the auditor under <ref href="/akn/in/act/2013/18/~sec_143">section 143 of the Companies Act</ref> on the accounts of every company audited by him, to which this Order applies, for the financial years commencing on or after the 1st April, 2020, shall in addition, contain the matters specified in paragraphs <ref href="#para_3">3</ref> and <ref href="#para_4">4</ref>, as may be applicable:</p>
+        </intro>
+        <proviso eId="para_2__ver_20200326__proviso_1">
+          <content>
+            <p>Provided this Order shall not apply to the auditor’s report on consolidated financial statements except <ref href="#para_3__cl_xxi">clause (xxi) of paragraph 3</ref>.</p>
+          </content>
+        </proviso>
+      </paragraph>
+      <paragraph eId="para_2" wId="para_2" period="#tg_2">
+        <num>2.</num>
+        <heading>Auditor's report to contain matters specified in paragraphs <ref href="#para_3">3</ref> and <ref href="#para_4">4</ref>
+        </heading>
+        <intro>
+          <p>Every report made by the auditor under <ref href="/akn/in/act/2013/18/~sec_143">section 143 of the Companies Act</ref> on the accounts of every company audited by him, to which this Order applies, for the financial years commencing on or after the 1st April, 2021, shall in addition, contain the matters specified in paragraphs <ref href="#para_3">3</ref> and <ref href="#para_4">4</ref>, as may be applicable:</p>
+        </intro>
+        <proviso eId="para_2__proviso_1">
+          <content>
+            <p>Provided this Order shall not apply to the auditor’s report on consolidated financial statements except <ref href="#para_3__cl_xxi">clause (xxi) of paragraph 3</ref>.</p>
+          </content>
+        </proviso>
+      </paragraph>
+      <paragraph eId="para_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Matters to be included in auditor's report</heading>
+        <intro>
+          <p>The auditor's report on the accounts of a company to which this Order applies shall include a statement on the following matters, namely:-</p>
+        </intro>
+        <clause eId="para_3__cl_i">
+          <num>(i)</num>
+          <subclause eId="para_3__cl_i__subcl_a">
+            <num>(a)</num>
+            <point eId="para_3__cl_i__subcl_a__point_A">
+              <num>(A)</num>
+              <content>
+                <p>whether the company is maintaining proper records showing full particulars, including quantitative details and situation of Property, Plant and Equipment;</p>
+              </content>
+            </point>
+            <point eId="para_3__cl_i__subcl_a__point_B">
+              <num>(B)</num>
+              <content>
+                <p>whether the company is maintaining proper records showing full particulars of intangible assets;</p>
+              </content>
+            </point>
+          </subclause>
+          <subclause eId="para_3__cl_i__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>whether these Property, Plant and Equipment have been physically verified by the management at reasonable intervals; whether any material discrepancies were noticed on such verification and if so, whether the same have been properly dealt with in the books of account;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_i__subcl_c">
+            <num>(c)</num>
+            <intro>
+              <p>whether the title deeds of all the immovable properties (other than properties where the company is the lessee and the lease agreements are duly executed in favour of the lessee) disclosed in the financial statements are held in the name of the company, if not, provide the details thereof in the format below:-</p>
+            </intro>
+            <hcontainer name="table" eId="para_3__cl_i__subcl_c__table_1">
+              <content>
+                <table eId="para_3__cl_i__subcl_c__table_1__table_1">
+                  <tr>
+                    <th>
+                      <p>Description of property</p>
+                    </th>
+                    <th>
+                      <p>Gross carrying value</p>
+                    </th>
+                    <th>
+                      <p>Held in name of</p>
+                    </th>
+                    <th>
+                      <p>Whether promoter, director or their relative or employee</p>
+                    </th>
+                    <th>
+                      <p>Period held – indicate range, where appropriate</p>
+                    </th>
+                    <th>
+                      <p>Reason for not being held in name of company*</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>-</p>
+                    </td>
+                    <td>
+                      <p>--</p>
+                    </td>
+                    <td>
+                      <p>-</p>
+                    </td>
+                    <td>
+                      <p>-</p>
+                    </td>
+                    <td>
+                      <p>-</p>
+                    </td>
+                    <td>
+                      <p>*also indicate if in dispute</p>
+                    </td>
+                  </tr>
+                </table>
+              </content>
+            </hcontainer>
+          </subclause>
+          <subclause eId="para_3__cl_i__subcl_d">
+            <num>(d)</num>
+            <content>
+              <p>whether the company has revalued its Property, Plant and Equipment (including Right of Use assets) or intangible assets or both during the year and, if so, whether the revaluation is based on the valuation by a Registered Valuer; specify the amount of change, if change is 10% or more in the aggregate of the net carrying value of each class of Property, Plant and Equipment or intangible assets;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_i__subcl_e">
+            <num>(e)</num>
+            <content>
+              <p>whether any proceedings have been initiated or are pending against the company for holding any benami property under the Benami Transactions (Prohibition) Act, 1988 (45 of 1988) and rules made thereunder, if so, whether the company has appropriately disclosed the details in its financial statements;</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_3__cl_ii">
+          <num>(ii)</num>
+          <subclause eId="para_3__cl_ii__subcl_a">
+            <num>(a)</num>
+            <content>
+              <p>whether physical verification of inventory has been conducted at reasonable intervals by the management and whether, in the opinion of the auditor, the coverage and procedure of such verification by the management is appropriate; whether any discrepancies of 10% or more in the aggregate for each class of inventory were noticed and if so, whether they have been properly dealt with in the books of account;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_ii__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>whether during any point of time of the year, the company has been sanctioned working capital limits in excess of five crore rupees, in aggregate, from banks or financial institutions on the basis of security of current assets; whether the quarterly returns or statements filed by the company with such banks or financial institutions are in agreement with the books of account of the Company, if not, give details;</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_3__cl_iii">
+          <num>(iii)</num>
+          <intro>
+            <p>whether during the year the company has made investments in, provided any guarantee or security or granted any loans or advances in the nature of loans, secured or unsecured, to companies, firms, Limited Liability Partnerships or any other parties, if so,-</p>
+          </intro>
+          <subclause eId="para_3__cl_iii__subcl_a">
+            <num>(a)</num>
+            <intro>
+              <p>whether during the year the company has provided loans or provided advances in the nature of loans, or stood guarantee, or provided security to any other entity [not applicable to companies whose principal business is to give loans], if so, indicate-</p>
+            </intro>
+            <point eId="para_3__cl_iii__subcl_a__point_A">
+              <num>(A)</num>
+              <content>
+                <p>the aggregate amount during the year, and balance outstanding at the balance sheet date with respect to such loans or advances and guarantees or security to subsidiaries, joint ventures and associates;</p>
+              </content>
+            </point>
+            <point eId="para_3__cl_iii__subcl_a__point_B">
+              <num>(B)</num>
+              <content>
+                <p>the aggregate amount during the year, and balance outstanding at the balance sheet date with respect to such loans or advances and guarantees or security to parties other than subsidiaries, joint ventures and associates;</p>
+              </content>
+            </point>
+          </subclause>
+          <subclause eId="para_3__cl_iii__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>whether the investments made, guarantees provided, security given and the terms and conditions of the grant of all loans and advances in the nature of loans and guarantees provided are not prejudicial to the company’s interest;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_iii__subcl_c">
+            <num>(c)</num>
+            <content>
+              <p>in respect of loans and advances in the nature of loans, whether the schedule of repayment of principal and payment of interest has been stipulated and whether the repayments or receipts are regular;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_iii__subcl_d">
+            <num>(d)</num>
+            <content>
+              <p>if the amount is overdue, state the total amount overdue for more than ninety days, and whether reasonable steps have been taken by the company for recovery of the principal and interest;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_iii__subcl_e">
+            <num>(e)</num>
+            <content>
+              <p>whether any loan or advance in the nature of loan granted which has fallen due during the year, has been renewed or extended or fresh loans granted to settle the overdues of existing loans given to the same parties, if so, specify the aggregate amount of such dues renewed or extended or settled by fresh loans and the percentage of the aggregate to the total loans or advances in the nature of loans granted during the year [not applicable to companies whose principal business is to give loans];</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_iii__subcl_f">
+            <num>(f)</num>
+            <content>
+              <p>whether the company has granted any loans or advances in the nature of loans either repayable on demand or without specifying any terms or period of repayment, if so, specify the aggregate amount, percentage thereof to the total loans granted, aggregate amount of loans granted to Promoters, related parties as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_76">clause (76) of section 2 of the Companies Act, 2013</ref>;</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_3__cl_iv">
+          <num>(iv)</num>
+          <content>
+            <p>in respect of loans, investments, guarantees, and security, whether provisions of sections <ref href="/akn/in/act/2013/18/~sec_185">185</ref> and <ref href="/akn/in/act/2013/18/~sec_186">186</ref> of the Companies Act have been complied with, if not, provide the details thereof;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_v">
+          <num>(v)</num>
+          <content>
+            <p>in respect of deposits accepted by the company or amounts which are deemed to be deposits, whether the directives issued by the Reserve Bank of India and the provisions of <ref href="/akn/in/act/2013/18/~sec_73">sections 73 to 76</ref> or any other relevant provisions of the Companies Act and the rules made thereunder, where applicable, have been complied with, if not, the nature of such contraventions be stated; if an order has been passed by Company Law Board or National Company Law Tribunal or Reserve Bank of India or any court or any other tribunal, whether the same has been complied with or not;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_vi">
+          <num>(vi)</num>
+          <content>
+            <p>whether maintenance of cost records has been specified by the Central Government under <ref href="/akn/in/act/2013/18/~sec_148__subsec_1">sub-section (1) of section 148 of the Companies Act</ref> and whether such accounts and records have been so made and maintained;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_vii">
+          <num>(vii)</num>
+          <subclause eId="para_3__cl_vii__subcl_a">
+            <num>(a)</num>
+            <content>
+              <p>whether the company is regular in depositing undisputed statutory dues including Goods and Services Tax, provident fund, employees' state insurance, income-tax, sales-tax, service tax, duty of customs, duty of excise, value added tax, cess and any other statutory dues to the appropriate authorities and if not, the extent of the arrears of outstanding statutory dues as on the last day of the financial year concerned for a period of more than six months from the date they became payable, shall be indicated;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_vii__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>where statutory dues referred to in <ref href="#para_3__cl_vii__subcl_a">sub-clause (a)</ref> have not been deposited on account of any dispute, then the amounts involved and the forum where dispute is pending shall be mentioned (a mere representation to the concerned Department shall not be treated as a dispute);</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_3__cl_viii">
+          <num>(viii)</num>
+          <content>
+            <p>whether any transactions not recorded in the books of account have been surrendered or disclosed as income during the year in the tax assessments under the Income Tax Act, 1961 (43 of 1961), if so, whether the previously unrecorded income has been properly recorded in the books of account during the year;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_ix">
+          <num>(ix)</num>
+          <subclause eId="para_3__cl_ix__subcl_a">
+            <num>(a)</num>
+            <intro>
+              <p>whether the company has defaulted in repayment of loans or other borrowings or in the payment of interest thereon to any lender, if yes, the period and the amount of default to be reported as per the format below:-</p>
+            </intro>
+            <hcontainer name="table" eId="para_3__cl_ix__subcl_a__table_1">
+              <content>
+                <table eId="para_3__cl_ix__subcl_a__table_1__table_1">
+                  <tr>
+                    <th>
+                      <p>Nature of borrowing, including debt securities</p>
+                    </th>
+                    <th>
+                      <p>Name of lender*</p>
+                    </th>
+                    <th>
+                      <p>Amount not paid on due date</p>
+                    </th>
+                    <th>
+                      <p>Whether principal or interest</p>
+                    </th>
+                    <th>
+                      <p>No. of days delay or unpaid</p>
+                    </th>
+                    <th>
+                      <p>Remarks, if any</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p />
+                    </td>
+                    <td>
+                      <p>*lender wise details to be provided in case of defaults to banks, financial institutions and Government.</p>
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                  </tr>
+                </table>
+              </content>
+            </hcontainer>
+          </subclause>
+          <subclause eId="para_3__cl_ix__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>whether the company is a declared wilful defaulter by any bank or financial institution or other lender;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_ix__subcl_c">
+            <num>(c)</num>
+            <content>
+              <p>whether term loans were applied for the purpose for which the loans were obtained; if not, the amount of loan so diverted and the purpose for which it is used may be reported;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_ix__subcl_d">
+            <num>(d)</num>
+            <content>
+              <p>whether funds raised on short term basis have been utilised for long term purposes, if yes, the nature and amount to be indicated;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_ix__subcl_e">
+            <num>(e)</num>
+            <content>
+              <p>whether the company has taken any funds from any entity or person on account of or to meet the obligations of its subsidiaries, associates or joint ventures, if so, details thereof with nature of such transactions and the amount in each case;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_ix__subcl_f">
+            <num>(f)</num>
+            <content>
+              <p>whether the company has raised loans during the year on the pledge of securities held in its subsidiaries, joint ventures or associate companies, if so, give details thereof and also report if the company has defaulted in repayment of such loans raised;</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_3__cl_x">
+          <num>(x)</num>
+          <subclause eId="para_3__cl_x__subcl_a">
+            <num>(a)</num>
+            <content>
+              <p>whether moneys raised by way of initial public offer or further public offer (including debt instruments) during the year were applied for the purposes for which those are raised, if not, the details together with delays or default and subsequent rectification, if any, as may be applicable, be reported;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_x__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>whether the company has made any preferential allotment or private placement of shares or convertible debentures (fully, partially or optionally convertible) during the year and if so, whether the requirements of <ref href="/akn/in/act/2013/18/~sec_42">section 42</ref> and <ref href="/akn/in/act/2013/18/~sec_62">section 62 of the Companies Act, 2013</ref> have been complied with and the funds raised have been used for the purposes for which the funds were raised, if not, provide details in respect of amount involved and nature of non-compliance;</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_3__cl_xi">
+          <num>(xi)</num>
+          <subclause eId="para_3__cl_xi__subcl_a">
+            <num>(a)</num>
+            <content>
+              <p>whether any fraud by the company or any fraud on the company has been noticed or reported during the year, if yes, the nature and the amount involved is to be indicated;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_xi__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>whether any report under <ref href="/akn/in/act/2013/18/~sec_143__subsec_12">sub-section (12) of section 143 of the Companies Act</ref> has been filed by the auditors in Form ADT-4 as prescribed under rule 13 of Companies (Audit and Auditors) Rules, 2014 with the Central Government;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_xi__subcl_c">
+            <num>(c)</num>
+            <content>
+              <p>whether the auditor has considered whistle-blower complaints, if any, received during the year by the company;</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_3__cl_xii">
+          <num>(xii)</num>
+          <subclause eId="para_3__cl_xii__subcl_a">
+            <num>(a)</num>
+            <content>
+              <p>whether the Nidhi Company has complied with the Net Owned Funds to Deposits in the ratio of 1: 20 to meet out the liability;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_xii__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>whether the Nidhi Company is maintaining ten per cent. unencumbered term deposits as specified in the Nidhi Rules, 2014 to meet out the liability;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_xii__subcl_c">
+            <num>(c)</num>
+            <content>
+              <p>whether there has been any default in payment of interest on deposits or repayment thereof for any period and if so, the details thereof;</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_3__cl_xiii">
+          <num>(xiii)</num>
+          <content>
+            <p>whether all transactions with the related parties are in compliance with sections <ref href="/akn/in/act/2013/18/~sec_177">177</ref> and <ref href="/akn/in/act/2013/18/~sec_188">188</ref> of Companies Act where applicable and the details have been disclosed in the financial statements, etc., as required by the applicable accounting standards;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_xiv">
+          <num>(xiv)</num>
+          <subclause eId="para_3__cl_xiv__subcl_a">
+            <num>(a)</num>
+            <content>
+              <p>whether the company has an internal audit system commensurate with the size and nature of its business;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_xiv__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>whether the reports of the Internal Auditors for the period under audit were considered by the statutory auditor;</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_3__cl_xv">
+          <num>(xv)</num>
+          <content>
+            <p>whether the company has entered into any non-cash transactions with directors or persons connected with him and if so, whether the provisions of <ref href="/akn/in/act/2013/18/~sec_192">section 192</ref> of Companies Act have been complied with;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_xvi">
+          <num>(xvi)</num>
+          <subclause eId="para_3__cl_xvi__subcl_a">
+            <num>(a)</num>
+            <content>
+              <p>whether the company is required to be registered under section 45-IA of the Reserve Bank of India Act, 1934 (2 of 1934) and if so, whether the registration has been obtained;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_xvi__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>whether the company has conducted any Non-Banking Financial or Housing Finance activities without a valid Certificate of Registration (CoR) from the Reserve Bank of India as per the Reserve Bank of India Act, 1934;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_xvi__subcl_c">
+            <num>(c)</num>
+            <content>
+              <p>whether the company is a Core Investment Company (CIC) as defined in the regulations made by the Reserve Bank of India, if so, whether it continues to fulfil the criteria of a CIC, and in case the company is an exempted or unregistered CIC, whether it continues to fulfil such criteria;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_xvi__subcl_d">
+            <num>(d)</num>
+            <content>
+              <p>whether the Group has more than one CIC as part of the Group, if yes, indicate the number of CICs which are part of the Group;</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_3__cl_xvii">
+          <num>(xvii)</num>
+          <content>
+            <p>whether the company has incurred cash losses in the financial year and in the immediately preceding financial year, if so, state the amount of cash losses;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_xviii">
+          <num>(xviii)</num>
+          <content>
+            <p>whether there has been any resignation of the statutory auditors during the year, if so, whether the auditor has taken into consideration the issues, objections or concerns raised by the outgoing auditors;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_xix">
+          <num>(xix)</num>
+          <content>
+            <p>on the basis of the financial ratios, ageing and expected dates of realisation of financial assets and payment of financial liabilities, other information accompanying the financial statements, the auditor’s knowledge of the Board of Directors and management plans, whether the auditor is of the opinion that no material uncertainty exists as on the date of the audit report that company is capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_xx">
+          <num>(xx)</num>
+          <subclause eId="para_3__cl_xx__subcl_a">
+            <num>(a)</num>
+            <content>
+              <p>whether, in respect of other than ongoing projects, the company has transferred unspent amount to a Fund specified in Schedule VII to the Companies Act within a period of six months of the expiry of the financial year in compliance with second proviso to <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">sub-section (5) of section 135 of the said Act</ref>;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_xx__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>whether any amount remaining unspent under <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">sub-section (5) of section 135 of the Companies Act</ref>, pursuant to any ongoing project, has been transferred to special account in compliance with the provision of <ref href="/akn/in/act/2013/18/~sec_135__subsec_6">sub-section (6) of section 135 of the said Act</ref>;</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_3__cl_xxi">
+          <num>(xxi)</num>
+          <content>
+            <p>whether there have been any qualifications or adverse remarks by the respective auditors in the Companies (Auditor's Report) Order (CARO) reports of the companies included in the consolidated financial statements, if yes, indicate the details of the companies and the paragraph numbers of the CARO report containing the qualifications or adverse remarks.</p>
+          </content>
+        </clause>
+      </paragraph>
+      <paragraph eId="para_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Reasons to be stated for unfavourable or qualified answers</heading>
+        <subparagraph eId="para_4__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>Where, in the auditor's report, the answer to any of the questions referred to in <ref href="#para_3">paragraph 3</ref> is unfavourable or qualified, the auditor's report shall also state the basis for such unfavourable or qualified answer, as the case may be.</p>
+          </content>
+        </subparagraph>
+        <subparagraph eId="para_4__subpara_2">
+          <num>(2)</num>
+          <content>
+            <p>Where the auditor is unable to express any opinion on any specified matter, his report shall indicate such fact together with the reasons as to why it is not possible for him to give his opinion on the same.</p>
+          </content>
+        </subparagraph>
+      </paragraph>
+    </body>
+    <conclusions>
+      <p>[F. No. 17/45/2015-CL-V Part I]</p>
+      <p>K.V.R. MURTY, Jt. Secy.</p>
+    </conclusions>
+  </act>
+</akomaNtoso>

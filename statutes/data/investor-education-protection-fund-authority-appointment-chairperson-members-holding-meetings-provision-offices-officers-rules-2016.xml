@@ -1,0 +1,778 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2016/26E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2016/26E" />
+          <FRBRalias value="The Investor Education and Protection Fund Authority (Appointment of Chairperson and Members, Holding Meetings and Provision for Offices and Officers) Rules, 2016" name="title" />
+          <FRBRdate date="2016-01-14" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="26E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2016/26E/eng@2016-09-05/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2016/26E/eng@2016-09-05" />
+          <FRBRdate date="2016-09-05" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2016/26E/eng@2016-09-05/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2016/26E/eng@2016-09-05.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2016-01-14" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="26" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2016-01-14" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20160114_1" date="2016-01-14" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20160905_2" date="2016-09-05" source="#gsr_2016_853E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20160905_3" date="2016-09-05" source="#gsr_2016_853E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="insertion" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2016_853E" />
+            <destination href="#rule_3A" />
+            <force period="#tg_3" />
+            <new>
+              <h:p>3A. “The Authority shall be a body corporate by the name aforesaid having perpetual succession and a common seal with power to acquire, hold and dispose of property, both movable and immovable, and to contract and shall, by the said name, sue or be sued.</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_125__subsec_5" />
+            <source href="/akn/in/act/2013/18/~sec_125__subsec_6" />
+            <source href="/akn/in/act/2013/18/~sec_125__subsec_7" />
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <destination href="/akn/in/act/gsr/2016/26E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20160114_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20160905_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_amendment_20160905_3" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2016/26E/eng@2016-01-14" showAs="The Investor Education and Protection Fund Authority (Appointment of Chairperson and Members, Holding Meetings and Provision for Offices and Officers) Rules, 2016" />
+        <passiveRef eId="gsr_2016_853E" href="/akn/in/act/gsr/2016/853E" showAs="The Investor Education and Protection Fund Authority (Appointment of Chairperson and Members, Holding Meetings and Provision for Offices and Officers) Amendment Rules, 2016 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary No. 617) is dated 5 September 2016, the notification's date; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2016-01-13">New Delhi, the 13th January, 2016</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 26(E).—In exercise of the powers conferred by sub-sections <ref href="/akn/in/act/2013/18/~sec_125__subsec_5">(5)</ref>, <ref href="/akn/in/act/2013/18/~sec_125__subsec_6">(6)</ref> and <ref href="/akn/in/act/2013/18/~sec_125__subsec_7">(7)</ref> of section 125 read with <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following rules, namely:-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title, extent and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Investor Education and Protection Fund Authority (Appointment of Chairperson and Members, holding of meetings and provision for offices and officers) Rules, 2016.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,—</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act. 2013;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Authority” means the Investor Education and Protection Fund Authority constituted under <ref href="/akn/in/act/2013/18/~sec_125__subsec_5">sub-section (5) of section 125 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Chairperson” means the chairperson of the authority appointed under <ref href="#rule_5">rule (5)</ref> of these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Company” means company as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_20">sub-section (20) of section 2 of the Act</ref> and includes ‘corresponding new bank’ as defined in sub-section (d) of section 2 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970) and clause (b) of section 2 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“Fund” means the Investor Education and Protection Fund (IEPF) established under <ref href="/akn/in/act/2013/18/~sec_125">section 125 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“Investor” means any person, who has committed money in shares, or debentures, bond or deposits under a scheme or plan of a company registered under the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>“Member” means members of the Authority appointed under <ref href="/akn/in/act/2013/18/~sec_125__subsec_6">sub-section (6) of section 125 of the Act</ref>; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_h">
+            <num>(h)</num>
+            <content>
+              <p>“Section” means the section of the Act.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used in these rules and not defined herein but defined in the Act or in the Companies (Specification of Definitions Details) Rules, 2014, shall have the same meanings respectively assigned to them in the Act or in the said rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Establishment of the Authority</heading>
+        <content>
+          <p>The Authority shall be established on such date as may be notified by the Central Government.</p>
+        </content>
+      </rule>
+      <rule eId="rule_3A" period="#tg_2">
+        <num>3A.</num>
+        <content>
+          <p>“The Authority shall be a body corporate by the name aforesaid having perpetual succession and a common seal with power to acquire, hold and dispose of property, both movable and immovable, and to contract and shall, by the said name, sue or be sued.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Composition of the Authority</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The Authority shall consist of the following, namely:-</p>
+          </intro>
+          <clause eId="rule_4__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>Chairperson (b) six members (c) Chief Executive Officer</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Chief Executive Officer shall be the convenor of the Authority.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Chairperson of the Authority</heading>
+        <content>
+          <p>The Secretary, Ministry of Corporate Affairs shall be the ex-officio Chairperson of the Authority.</p>
+        </content>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Chief Executive Officer of the Authority</heading>
+        <content>
+          <p>The Central Government shall appoint a person to be the Chief Executive Officer of the Authority.</p>
+        </content>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Members of the Authority</heading>
+        <intro>
+          <p>The Central Government may appoint the following as the members of the Authority, namely:—</p>
+        </intro>
+        <subclause eId="rule_7__subcl_i">
+          <num>(i)</num>
+          <content>
+            <p>a person not below the rank of Executive Director to be nominated by the Reserve Bank of India as ex-officio member;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_7__subcl_ii">
+          <num>(ii)</num>
+          <content>
+            <p>a person not below the rank of Executive Director to be nominated by the Securities and Exchange Board of India as ex-officio member;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_7__subcl_iii">
+          <num>(iii)</num>
+          <content>
+            <p>four persons having special knowledge and experience of not less than fifteen years, in finance, management, accountancy or law with one person from each discipline and such person shall have special knowledge, or professional experience, which shall in the opinion of the Central Government shall be useful to the Authority.</p>
+          </content>
+        </subclause>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>The term of office of members of the Authority</heading>
+        <subrule eId="rule_8__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The members of the Authority appointed under <ref href="#rule_7__subcl_iii">clause (iii) of rule 7</ref> shall hold office for a period of three years and shall be eligible for reappointment;</p>
+          </intro>
+          <proviso eId="rule_8__subrule_1__proviso_1">
+            <content>
+              <p>Provided that no member shall hold office for more than three terms.</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_8__subrule_1__proviso_2">
+            <content>
+              <p>Provided further that a member shall be eligible for reappointment after expiration of cooling off period of three years after his term.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_8__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Notwithstanding anything contained in <ref href="#rule_8__subrule_1">sub-rule (1)</ref>, the Central Government shall have the right to terminate the services of a member appointed under <ref href="#rule_7__subcl_iii">clause (iii) of rule 7</ref>, at any time before the expiry of the period specified under <ref href="#rule_8__subrule_1">sub-rule (1)</ref>, by giving him notice of not less than three months in writing for reasons mentioned in <ref href="#rule_8__subrule_4">sub-rule (4)</ref>, and a member shall also have the right to relinquish his office, at any time before the expiry of the period specified under <ref href="#rule_8__subrule_1">sub-rule (1)</ref>, by giving to the Central Government notice of not less than three months in writing.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The members appointed under <ref href="#rule_7__subcl_iii">clause (iii) of rule 7</ref> shall hold office for a period of three years or till attaining the age of 65 years whichever is earlier.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>The Central Government shall remove a member from office if he—</p>
+          </intro>
+          <clause eId="rule_8__subrule_4__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>is, or at any time has been, adjudicated as insolvent;</p>
+            </content>
+          </clause>
+          <clause eId="rule_8__subrule_4__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>is of unsound mind and stands so declared by a competent court;</p>
+            </content>
+          </clause>
+          <clause eId="rule_8__subrule_4__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>has been convicted of an offence which, in the opinion of the Central Government, involves a moral turpitude;</p>
+            </content>
+          </clause>
+          <clause eId="rule_8__subrule_4__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>has, in the opinion of the Central Government, so abused his position as to render his continuation in office detrimental to the public interest.</p>
+            </content>
+          </clause>
+          <proviso eId="rule_8__subrule_4__proviso_1">
+            <content>
+              <p>Provided that no member shall be removed under this sub-rule unless he has been given a reasonable opportunity of being heard in the matter.</p>
+            </content>
+          </proviso>
+        </subrule>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>The number of officers and employees of the Authority</heading>
+        <content>
+          <p>The Authority shall have such number of officers and other employees for rendering secretarial assistance and for its day to day functions as are set out in <ref href="#sched_1">Schedule I</ref> to these rules.</p>
+        </content>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Functions of the Authority</heading>
+        <subrule eId="rule_10__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Subject to the provision of the Act, the Authority shall have the duty to administer the Fund for Investor Education and Protection.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The general management of the affairs of the Authority shall vest in the Chief Executive Officer, who may exercise powers, which may be authorised by the Authority.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Chief Executive Officer shall function under superintendence and direction of the Chairperson.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>Without prejudice to the generality of the provisions, the functions of the Authority shall include the following, namely:-</p>
+          </intro>
+          <clause eId="rule_10__subrule_4__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>The Authority may constitute permanent Committees for overseeing its functions;</p>
+            </content>
+          </clause>
+          <clause eId="rule_10__subrule_4__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>Each Committee shall comprise two members, Chief Executive Officer and concerned functional head, who shall be the secretary of the Committee. The Committee shall be headed by an ex-officio member;</p>
+            </content>
+          </clause>
+          <clause eId="rule_10__subrule_4__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>The Committee may invite experts with special knowledge and expertise, as and when required to assist it on any specific issue;</p>
+            </content>
+          </clause>
+          <clause eId="rule_10__subrule_4__cl_d">
+            <num bnl:basis="inferred" bnl:printed="(b)">(d)<authorialNote eId="rule_10__subrule_4__cl_d__note_num" marker="*" placement="side">
+                <p>Printed (b) in the English text of G.S.R. 26(E), a second time after (c); the Hindi text letters this clause (d). Read as (d).</p>
+              </authorialNote>
+            </num>
+            <content>
+              <p>The Authority may outsource, if required, work related to Funds and Shares Management.</p>
+            </content>
+          </clause>
+          <clause eId="rule_10__subrule_4__cl_e">
+            <num bnl:basis="inferred" bnl:printed="(c)">(e)<authorialNote eId="rule_10__subrule_4__cl_e__note_num" marker="*" placement="side">
+                <p>Printed (c) in the English text of G.S.R. 26(E), a second time after (c); the Hindi text letters this clause (e). Read as (e).</p>
+              </authorialNote>
+            </num>
+            <content>
+              <p>The broad functional divisions of the Authority shall be as per <ref href="#sched_2">Schedule II</ref> to these rules.</p>
+            </content>
+          </clause>
+        </subrule>
+      </rule>
+      <rule eId="rule_11" period="#tg_1">
+        <num>11.</num>
+        <heading>Meetings</heading>
+        <subrule eId="rule_11__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Authority and its Committees shall meet at such times and places as it may consider necessary.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Authority and its Committees shall determine its own procedure for holding of meetings.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>If the Authority or its Committees has to hold a meeting elsewhere than in New Delhi, the approval of the Chairperson of the Authority shall be obtained indicating the reasons thereof.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>The Authority and the Committees shall meet at least once in a quarter and at least four such meetings shall be held in a financial year:</p>
+          </intro>
+          <proviso eId="rule_11__subrule_4__proviso_1">
+            <content>
+              <p>Provided that not more than one hundred and twenty days shall intervene between two consecutive meetings.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_11__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The meeting of the Authority shall be presided over by the Chairperson.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>If for any reason, the Chairperson is unable to attend a meeting, any other Member chosen by the Members present from amongst themselves at the meeting shall preside over the meeting.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>In case of difference in opinion on any question before the Authority, or any of its Committees, the views of the majority shall be taken as the final decision.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_8">
+          <num>(8)</num>
+          <content>
+            <p>More than fifty percent appointed Members of the Authority shall constitute the quorum for the transaction of business at a meeting of the Authority.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_9">
+          <num>(9)</num>
+          <content>
+            <p>Two members of a Committee shall constitute the quorum for the transaction of business at a meeting of the Committee.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_10">
+          <num>(10)</num>
+          <content>
+            <p>For journeys performed by a non-official member of the Authority or Committee or a special invitee in connection with the work of the Authority or Committee, the actual expenditure for attending the meeting shall be reimbursed, subject to maximum of such expenditure limit applicable to a Senior Administrative Grade officer of Government of India.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_12" period="#tg_1">
+        <num>12.</num>
+        <heading>Member not to participate in meetings in certain cases</heading>
+        <content>
+          <p>A member, who has any pecuniary interest, direct or indirect in any matter that is brought up for consideration at a meeting of the Authority and its Committees, shall, as soon as possible after relevant circumstances have come to his knowledge, disclose the nature of his interest at such meeting and such disclosure shall be recorded in the proceedings of the Authority and its Committees, and the member shall not take any part in any deliberation or decision of the Authority and its Committees with respect to that matter.</p>
+        </content>
+      </rule>
+      <rule eId="rule_13" period="#tg_1">
+        <num>13.</num>
+        <heading>Vacancies, etc., not to invalidate proceedings of Authority</heading>
+        <intro>
+          <p>No act or proceeding of the Authority and its Committees shall be invalid merely by reason of-</p>
+        </intro>
+        <clause eId="rule_13__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>any vacancy in, or any defect in the constitution of the Authority and its Committees;</p>
+          </content>
+        </clause>
+        <clause eId="rule_13__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>any defect in the appointment of a person acting as a member of the Authority and its Committees;</p>
+          </content>
+        </clause>
+        <clause eId="rule_13__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>any laches in the procedure of the Authority and its Committees not affecting the merits of the case.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_14" period="#tg_1">
+        <num>14.</num>
+        <heading>Protection of action taken in good faith</heading>
+        <content>
+          <p>No suit, prosecution or other legal proceedings shall lie against the Central Government or Authority or any officer of the Central Government or any member, officer or other employee of the Authority for anything, which is in good faith done or intended to be done under these rules.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/26E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2016/26E" />
+                <FRBRalias value="The Investor Education and Protection Fund Authority (Appointment of Chairperson and Members, Holding Meetings and Provision for Offices and Officers) Rules, 2016: Schedule I" name="title" />
+                <FRBRdate date="2016-01-14" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="26E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/26E/eng@2016-09-05/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2016/26E/eng@2016-09-05" />
+                <FRBRdate date="2016-09-05" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/26E/eng@2016-09-05/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/26E/eng@2016-09-05.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Schedule I</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>S. No. Designation Pay Scale Number of posts</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__para_1">
+              <num>1.</num>
+              <content>
+                <p>General Manager PB-4 + GP Rs. 8700 01 2. Assistant General Manager PB-3 + GP Rs. 5400 01 3. Senior Accounts Officer PB-3 + GP Rs. 5400 01 4. Assistant Accounts Officer PB-2 + GP Rs. 4800 02</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/26E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2016/26E" />
+                <FRBRalias value="The Investor Education and Protection Fund Authority (Appointment of Chairperson and Members, Holding Meetings and Provision for Offices and Officers) Rules, 2016: Schedule II" name="title" />
+                <FRBRdate date="2016-01-14" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="26E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/26E/eng@2016-09-05/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2016/26E/eng@2016-09-05" />
+                <FRBRdate date="2016-09-05" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/26E/eng@2016-09-05/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/26E/eng@2016-09-05.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Schedule II</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>Functional Divisions of the Authority</p>
+              </content>
+            </hcontainer>
+            <subparagraph eId="sched_2__subpara_1">
+              <num>(1)</num>
+              <intro>
+                <p>Administration:</p>
+              </intro>
+              <subclause eId="sched_2__subpara_1__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>Establishing, equipping, maintaining and operating administrative functions as may be necessary or deemed expedient for fulfilling the objects of the Fund.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_1__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>Authority and committees of Authority related matters.</p>
+                </content>
+              </subclause>
+            </subparagraph>
+            <subparagraph eId="sched_2__subpara_2">
+              <num>(2)</num>
+              <intro>
+                <p>Investment/ Funds Management:</p>
+              </intro>
+              <subclause eId="sched_2__subpara_2__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>Maintaining funds standing to the credit of Fund, investing the same in interest bearing account of any nationalised bank.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_2__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>Opening of depository account of authority and transferring into the account securities of investor and transferring to investors account securities upon settlement of the claim.</p>
+                </content>
+              </subclause>
+            </subparagraph>
+            <subparagraph eId="sched_2__subpara_3">
+              <num>(3)</num>
+              <intro>
+                <p>Claims and Settlement:</p>
+              </intro>
+              <subclause eId="sched_2__subpara_3__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>Making refunds to eligible investors after following due procedure in respect of claims lodged by investors in accordance with <ref href="/akn/in/act/2013/18/~sec_125__subsec_3__cl_a">clause (a) of sub-section (3) of section 125 of the Act</ref> and rules made thereunder.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_3__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>Distribution of disgorged amount as per the order of the court or the Authority.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_3__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>Distribution of disgorged amount in consultation with Legal and Enforcement Division, to eligible and identified security holders who have suffered losses due to any wrong actions of any person in accordance with the order of Tribunal or order of the Authority, as the case may be. The amount to be distributed shall be limited to amount disgorged in respect of any particular order and no other funds can be used for distribution.</p>
+                </content>
+              </subclause>
+            </subparagraph>
+            <subparagraph eId="sched_2__subpara_4">
+              <num>(4)</num>
+              <intro>
+                <p>Legal and Enforcement:</p>
+              </intro>
+              <subclause eId="sched_2__subpara_4__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>Initiation of legal cases against non-compliant companies or persons.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_4__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>Handling disputes and legal cases arising out of claims or settlement or any other dispute.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_4__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>Reimbursement of funds from Fund for meeting legal expenses incurred in pursuing class action suits under section <ref href="/akn/in/act/2013/18/~sec_37">37</ref> and <ref href="/akn/in/act/2013/18/~sec_245">245</ref> of the Act by members, debenture holders or depositors as sanctioned by Tribunal in accordance with the procedure prescribed in this regard.</p>
+                </content>
+              </subclause>
+            </subparagraph>
+            <subparagraph eId="sched_2__subpara_5">
+              <num>(5)</num>
+              <intro>
+                <p>Investor Education and Protection:</p>
+              </intro>
+              <subclause eId="sched_2__subpara_5__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>Registering associations or institutions or professional bodies or chambers of commerce and industry or other organisations engaged in investor education and protection activities.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_5__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>Sanctioning grants to the registered entities for seminars, programmes, projects or activities in the field of corporate governance, Investors’ Education and Protection including research activities.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_5__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>Monitoring of the utilisation of the grants to ensure the achievements of the objectives of the sanctioning of the grants.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_5__subcl_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>Cooperating and collaborating with institutions engaged in Investor Education, corporate governance, awareness, and protection activities.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_5__subcl_v">
+                <num>(v)</num>
+                <content>
+                  <p>Conducting on its own or in collaboration with entities engaged in Investor education and protection or academic institutions or other regulated entities like Stock Exchanges, Depositories, Banks and Mutual funds nationwide investors’ education and awareness programmes including seminars and symposia.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_5__subcl_vi">
+                <num>(vi)</num>
+                <content>
+                  <p>Setting up of institutional arrangements or infrastructure for taking up programmes; projects and action plans keeping in view the objectives and expenditure relating thereto, including research and training activities.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_5__subcl_vii">
+                <num>(vii)</num>
+                <content>
+                  <p>Publishing and disseminating information for investors’ benefit and objects and achievements of the Fund.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_5__subcl_viii">
+                <num>(viii)</num>
+                <content>
+                  <p>Advising Central Government on the issues related to Investors’ interest.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_5__subcl_ix">
+                <num>(ix)</num>
+                <content>
+                  <p>Sponsor specific studies or research or analysis for the development of capital market.</p>
+                </content>
+              </subclause>
+            </subparagraph>
+            <subparagraph eId="sched_2__subpara_6">
+              <num>(6)</num>
+              <intro>
+                <p>Finance, Accounts and Audit:</p>
+              </intro>
+              <subclause eId="sched_2__subpara_6__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>Maintenance of accounts of inflow and outflow of funds.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_6__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>Reconciliation of accounts of investors.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_6__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>Preparation of all accounting reports, audit work and annual report.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_6__subcl_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>Returns to Central Government.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_6__subcl_v">
+                <num>(v)</num>
+                <content>
+                  <p>Preparation of budget of authority and its monitoring.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_6__subcl_vi">
+                <num>(vi)</num>
+                <content>
+                  <p>Accounting for all claims of investor in respective accounts.</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_2__subpara_6__subcl_vii">
+                <num>(vii)</num>
+                <content>
+                  <p>Procedure for accounting of investors’ funds and securities.</p>
+                </content>
+              </subclause>
+            </subparagraph>
+            <subparagraph eId="sched_2__subpara_7">
+              <num>(7)</num>
+              <content>
+                <p>The Chairperson may re-allocate functions, merge or sub-divide divisions as per administrative requirement.</p>
+              </content>
+            </subparagraph>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

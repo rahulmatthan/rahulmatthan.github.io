@@ -1,0 +1,2772 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="regulation" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051" />
+          <FRBRalias value="Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019" name="title" />
+          <FRBRalias value="IBBI/2019-20/GN/REG051" name="notificationNumber" />
+          <FRBRdate date="2019-11-20" name="publication" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="REG051" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02" />
+          <FRBRdate date="2026-06-02" name="version" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2019-11-20" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="412" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2019-11-20" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20191201_1" date="2019-12-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20240131_3" date="2024-01-31" source="#ibbi_pg_bankruptcy_a24" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20240131_6" date="2024-01-31" source="#ibbi_pg_bankruptcy_a24" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20240131_8" date="2024-01-31" source="#ibbi_pg_bankruptcy_a24" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20260225_4" date="2026-02-25" source="#ibbi_pg_bankruptcy_a26" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20260225_7" date="2026-02-25" source="#ibbi_pg_bankruptcy_a26" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20260602_2" date="2026-06-02" source="#ibbi_pg_bankruptcy_a26b" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20260602_5" date="2026-06-02" source="#ibbi_pg_bankruptcy_a26b" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20260602_9" date="2026-06-02" source="#ibbi_pg_bankruptcy_a26b" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#ibbi_pg_bankruptcy_a24" />
+            <destination href="#rule_3__subrule_1__hcontainer_1__cl_a" />
+            <force period="#tg_8" />
+            <old href="#rule_3__subrule_1__hcontainer_1__cl_a__ver_20191201">
+              <h:p>is not an associate of the guarantor;</h:p>
+            </old>
+            <new href="#rule_3__subrule_1__hcontainer_1__cl_a">
+              <h:p>is not an associate of the guarantor; and</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#ibbi_pg_bankruptcy_a24" />
+            <destination href="#rule_3__subrule_1__hcontainer_1__cl_b" />
+            <force period="#tg_8" />
+            <old href="#rule_3__subrule_1__hcontainer_1__cl_b__ver_20191201">
+              <h:p>is not a related party of the corporate debtor; and</h:p>
+            </old>
+            <new href="#rule_3__subrule_1__hcontainer_1__cl_b">
+              <h:p>is not a related party of the corporate debtor.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_3" bnl:basis="stated">
+            <source href="#ibbi_pg_bankruptcy_a24" />
+            <destination href="#rule_3__subrule_1__hcontainer_1__cl_c" />
+            <force period="#tg_9" />
+            <old href="#rule_3__subrule_1__hcontainer_1__cl_c__ver_20191201">
+              <h:p>(c) has not acted or is not acting as interim resolution professional, resolution professional or liquidator in respect of the corporate debtor.</h:p>
+            </old>
+            <new href="#rule_3__subrule_1__hcontainer_1__cl_c" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_4" bnl:basis="stated">
+            <source href="#ibbi_pg_bankruptcy_a24" />
+            <destination href="#rule_5__subrule_1__proviso_1__cl_c" />
+            <force period="#tg_9" />
+            <old href="#rule_5__subrule_1__proviso_1__cl_c__ver_20191201">
+              <h:p>(c) an insolvency professional who has acted or is acting as an interim resolution professional, a resolution professional or a liquidator in respect of the corporate debtor;</h:p>
+            </old>
+            <new href="#rule_5__subrule_1__proviso_1__cl_c" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
+            <source href="#ibbi_pg_bankruptcy_a26" />
+            <destination href="#rule_30__subrule_2" />
+            <force period="#tg_10" />
+            <old href="#rule_30__subrule_2__ver_20191201">
+              <h:p>The registered valuer appointed under sub-regulation (1) shall submit to the bankruptcy trustee the estimates of the realisable value of the asset computed in accordance with internationally accepted valuation standards, after physical verification of the assets of the bankrupt.</h:p>
+            </old>
+            <new href="#rule_30__subrule_2">
+              <h:p>The registered valuer appointed under sub-regulation (1) shall submit to the bankruptcy trustee the estimates of the realisable value of the asset computed in accordance with such valuation standards as notified by the Board through circular, after physical verification of the assets of the bankrupt.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_6" bnl:basis="stated">
+            <source href="#ibbi_pg_bankruptcy_a26" />
+            <destination href="#rule_30__subrule_5" />
+            <force period="#tg_10" />
+            <new>
+              <h:p>(5) For the purposes of this regulation, a registered valuer shall prepare the valuation report and maintain such documentation as per the format notified by the Board through circular.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_7" bnl:basis="stated">
+            <source href="#ibbi_pg_bankruptcy_a26b" />
+            <destination href="#rule_2__cl_g" />
+            <force period="#tg_11" />
+            <old href="#rule_2__cl_g__ver_20191201">
+              <h:p>(g) “form” means a form appended to these regulations;</h:p>
+            </old>
+            <new href="#rule_2__cl_g" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_8" bnl:basis="stated">
+            <source href="#ibbi_pg_bankruptcy_a26b" />
+            <destination href="#rule_3__subrule_3" />
+            <force period="#tg_12" />
+            <old href="#rule_3__subrule_3__ver_20191201">
+              <h:p>An insolvency professional, other than who has filed an application under section 122 or 123 on behalf of a guarantor or a creditor, as the case may be, shall provide a written consent in Form A to the Adjudicating Authority before his appointment as bankruptcy trustee in a bankruptcy process.</h:p>
+            </old>
+            <new href="#rule_3__subrule_3">
+              <h:p>An insolvency professional, other than who has filed an application under section 122 or 123 on behalf of a guarantor or a creditor, as the case may be, shall provide a written consent in such form as notified by the Board through circular to the Adjudicating Authority before his appointment as bankruptcy trustee in a bankruptcy process.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_9" bnl:basis="inferred">
+            <source href="#ibbi_pg_bankruptcy_a26b" />
+            <destination href="#rule_10__subrule_3__cl_h" />
+            <force period="#tg_12" />
+            <old href="#rule_10__subrule_3__cl_h__ver_20191201">
+              <h:p>filing of and developments in relation to disclaimer of onerous properties or leasehold interests under sections 160 and 162, or transactions under sections 164, 165 and 167.</h:p>
+            </old>
+            <new href="#rule_10__subrule_3__cl_h">
+              <h:p>filing of and developments in relation to disclaimer of onerous properties or leasehold interests under sections 160 and 162, or transactions under sections 164, 164A, 165 and 167.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_10" bnl:basis="stated">
+            <source href="#ibbi_pg_bankruptcy_a26b" />
+            <destination href="#rule_20A" />
+            <force period="#tg_12" />
+            <new>
+              <h:p>20A. Facilitation of transfer of assets (1) Where the debtor is a personal guarantor who is undergoing a bankruptcy process, the bankruptcy trustee of such debtor who has given the personal guarantee shall coordinate with the resolution professional of the corporate debtor in respect of whom such guarantee has been given, regarding transfer of assets in the corporate insolvency resolution process of the corporate debtor in respect of whom such guarantee has been given for the purposes of section 28A. (2) For the purposes of section 28A, the bankruptcy trustee of such debtor shall obtain approval from the meeting of committee of creditors of the debtor who has given the personal guarantee for transfer of assets in the corporate insolvency resolution process of the corporate debtor in respect of whom such guarantee has been given. (3) Where approval is granted by the meeting of committee of creditors permitting the transfer, the bankruptcy trustee of such debtor shall ensure that the proposed transfer is appropriately disclosed under regulation 7 and section 155.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_11" bnl:basis="stated">
+            <source href="#ibbi_pg_bankruptcy_a26b" />
+            <destination href="#rule_26__subrule_2" />
+            <force period="#tg_12" />
+            <old href="#rule_26__subrule_2__ver_20191201">
+              <h:p>For the purpose of sub-regulation (1), a creditor shall deliver Form B, duly completed to the bankruptcy trustee at least twenty-four hours prior to the meeting of committee.</h:p>
+            </old>
+            <new href="#rule_26__subrule_2">
+              <h:p>For the purpose of sub-regulation (1), a creditor shall deliver such form as notified by the Board through circular, duly completed to the bankruptcy trustee at least twenty-four hours prior to the meeting of committee.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_12" bnl:basis="stated">
+            <source href="#ibbi_pg_bankruptcy_a26b" />
+            <destination href="#sched_3" />
+            <force period="#tg_11" />
+            <old href="#sched_3__ver_20191201">
+              <h:p>FORM A WRITTEN CONSENT TO ACT AS BANKRUPTCY TRUSTEE [Date] To The Adjudicating Authority [Name of Bench] From [Name of the Insolvency Professional] [Registration number of the Insolvency Professional] [Address of the Insolvency Professional registered with the Board] Subject: Written consent to act as bankruptcy trustee. 1. I, [name], an insolvency professional enrolled with [name of insolvency professional agency] and registered with the Board, note that I have been proposed to be appointed as bankruptcy trustee for the bankruptcy process of [name of the bankrupt]. 2. In accordance with regulation 3(3) of the Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019, I hereby give consent to the proposed appointment. 3. I declare and affirm as under: - (a) I am registered with the Board as an insolvency professional. (b) I am not subject to any disciplinary proceedings initiated by the Board or the Insolvency Professional Agency. (c) I do not suffer from any disability to act as a bankruptcy trustee. (d) I am eligible to be appointed as bankruptcy trustee of the bankrupt under regulation 3 of the Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019 and other applicable provisions of the Code and regulations. (e) I shall make the disclosures in accordance with the code of conduct for insolvency professionals as set out in the Insolvency and Bankruptcy Board of India (Insolvency Professionals) Regulations, 2016; (f) I have the following processes in hand: Sl. No. Role as No. of processes on the date of consent 1 Interim Resolution Professional 2 Resolution Professional of: a. Corporate debtors b.Personal guarantors or individuals or partnership firms 3 Liquidator of: a. Liquidation Process b. Voluntary Liquidation Process 4 Bankruptcy Trustee 5 Authorised Representative 6 Any other (please state) Date: Place: (Signature of Insolvency Professional) Registration No.…..</h:p>
+            </old>
+            <new href="#sched_3" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_13" bnl:basis="stated">
+            <source href="#ibbi_pg_bankruptcy_a26b" />
+            <destination href="#sched_4" />
+            <force period="#tg_11" />
+            <old href="#sched_4__ver_20191201">
+              <h:p>FORM B Form to appoint proxy Full name of the bankrupt: [Insert matter name / application number for the bankruptcy process] Full Name of Creditor Address Present Permanent Business Identification number Aadhaar PAN CIN GSTIN Number Email I, being [insert name of creditor] holding [insert voting share] of the debt of the bankrupt, hereby appoint: 1. Full name Address Present Permanent Business Identification Aadhaar PAN CIN GSTIN Number Number E-mail Signature or failing him; 2. Full name Address Present Permanent Business Identification Number Aadhaar PAN CIN GSTIN Number E-mail Signature as my proxy to attend and vote for me and on my behalf at the meeting of the committee to be held on [insert date and time of meeting] at [insert venue of the meeting], and at any adjournment thereof in respect of the matters indicated in the notice of the meeting [provide details of the notice], as listed below: [insert matters as listed in the agenda] Signed this [insert date] day of [insert month] [insert year] Signature of creditor: Signature of proxy:</h:p>
+            </old>
+            <new href="#sched_4" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_196__subsec_1__cl_t" />
+            <source href="/akn/in/act/2016/31/~sec_240__subsec_1__cl_zr" />
+            <source href="/akn/in/act/2016/31/~sec_240__subsec_1__cl_zs" />
+            <source href="/akn/in/act/2016/31/~sec_2__cl_e" />
+            <source href="/akn/in/act/2016/31/~sec_60" />
+            <destination href="/akn/in/act/regulation/ibbi/2019/REG051" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20191201_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20260602_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20240131_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20260225_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20191201_1" end="#e_amendment_20260602_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20191201_1" end="#e_amendment_20240131_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20191201_1" end="#e_amendment_20260225_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_amendment_20240131_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_omission_20240131_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_amendment_20260225_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_omission_20260602_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_amendment_20260602_5" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/ibbi/2019/REG051/eng@2019-12-01" showAs="Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019" />
+        <passiveRef eId="ibbi_pg_bankruptcy_a24" href="/akn/in/act/regulation/ibbi/2024/REG108" showAs="Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) (Amendment) Regulations, 2024 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 72) is dated Wednesday 31 January 2024 (the notification is dated 31 January 2024); publication = the date of the Gazette issue (corpus rule))" />
+        <passiveRef eId="ibbi_pg_bankruptcy_a26" href="/akn/in/act/regulation/ibbi/2026/REG139" showAs="Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) (Amendment) Regulations, 2026 (regulation 1(2): “They shall come into force on the date of publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 133) is dated Wednesday 25 February 2026 (the notification is dated 25 February 2026); publication = the date of the Gazette issue (corpus rule))" />
+        <passiveRef eId="ibbi_pg_bankruptcy_a26b" href="/akn/in/act/regulation/ibbi/2026/REG150" showAs="Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) (Second Amendment) Regulations, 2026 (regulation 1(2): “They shall come into force on the date of publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 369) is dated Tuesday 2 June 2026 (the notification is dated 1 June 2026); publication = the date of the Gazette issue (corpus rule))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="ibbi" href="/ontology/organization/in/ibbi" showAs="Insolvency and Bankruptcy Board of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docProponent">INSOLVENCY AND BANKRUPTCY BOARD OF INDIA</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2019-11-20">New Delhi, the 20th November, 2019</docDate>
+      </p>
+      <p>
+        <shortTitle>INSOLVENCY AND BANKRUPTCY BOARD OF INDIA (BANKRUPTCY PROCESS FOR PERSONAL GUARANTORS TO CORPORATE DEBTORS) REGULATIONS, 2019</shortTitle>
+      </p>
+    </preface>
+    <preamble>
+      <p>No. IBBI/2019-20/GN/REG051.—In exercise of the powers conferred by clause (t) of sub-section (1) of section 196, and clauses (zr) and (zs) of sub-section (1) of section 240 read with clause (e) of section 2 and section 60 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016), the Insolvency and Bankruptcy Board of India hereby makes the following regulations, namely -</p>
+    </preamble>
+    <body>
+      <chapter eId="chp_I">
+        <num>CHAPTER I</num>
+        <heading>PRELIMINARY</heading>
+        <rule eId="rule_1" period="#tg_1">
+          <num>1.</num>
+          <heading>Short title, commencement and application</heading>
+          <subrule eId="rule_1__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>These regulations may be called the Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_1__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>They shall come into force from the 1st day of December, 2019.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_1__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>These regulations shall apply to the bankruptcy process for personal guarantors to corporate debtors.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_2" period="#tg_1">
+          <num>2.</num>
+          <heading>Definitions</heading>
+          <intro>
+            <p>In these regulations, unless the context otherwise requires, -</p>
+          </intro>
+          <clause eId="rule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“associate” in relation to a creditor, a bankruptcy trustee or professionals appointed by the bankruptcy trustee shall have the same meaning as assigned to it in relation to a debtor in sub-section (2) of section 79, as may be applicable;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_b">
+            <num>(b)</num>
+            <intro>
+              <p>“bankruptcy process costs” shall mean -</p>
+            </intro>
+            <subclause eId="rule_2__cl_b__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>the fees payable to the bankruptcy trustee;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__cl_b__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>payments and expenses referred to in <ref href="#rule_5__subrule_1">sub-regulation (1) of regulation 5</ref>, <ref href="#rule_6__subrule_4">sub-regulation (4) of regulation 6</ref>, <ref href="#rule_10__subrule_3__cl_c__subcl_ii" bnl:basis="inferred">sub-clause (ii) of clause (c)</ref> and <ref href="#rule_10__subrule_3__cl_f">clause (f) of sub-regulation (3) of regulation 10</ref>, <ref href="#rule_28__subrule_3">sub-regulation (3) of regulation 28</ref>, and <ref href="#rule_31__subrule_3">sub-regulation (3) of regulation 31</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__cl_b__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>such other costs and expenses directly relatable to the bankruptcy process,</p>
+              </content>
+            </subclause>
+            <wrapUp>
+              <p>to the extent approved or ratified by the committee;</p>
+            </wrapUp>
+          </clause>
+          <clause eId="rule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Code” means the Insolvency and Bankruptcy Code, 2016 (31 of 2016);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“committee” means the committee of creditors as defined in sub-section (11) of section 79;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“corporate debtor” means a corporate person for whom the guarantor has given a personal guarantee;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“electronic means” means an authorised and secured computer programme which is capable of producing confirmation of sending communication to the participant entitled to receive such communication at the last electronic mail address provided by such participant and keeping record of such communication;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_g__ver_20191201" wId="rule_2__cl_g" period="#tg_5">
+            <num>(g)</num>
+            <content>
+              <p>“form” means a form appended to these regulations;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_g" wId="rule_2__cl_g" period="#tg_2" status="removed">
+            <num>(g)</num>
+            <content>
+              <p />
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_h">
+            <num>(h)</num>
+            <content>
+              <p>“participant” means a person entitled to attend a meeting of the committee and includes a creditor, , bankrupt, bankruptcy trustee, and any other person authorised by the committee to attend such meeting;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>“registered valuer” means a person registered as such in accordance with the Companies Act, 2013 (18 of 2013) and the rules made thereunder;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_j">
+            <num>(j)</num>
+            <content>
+              <p>“related party” in relation to a corporate debtor shall have the meaning assigned to it in sub-section (24) of section 5;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_k">
+            <num>(k)</num>
+            <content>
+              <p>“section” means a section of the Code;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_l">
+            <num>(l)</num>
+            <content>
+              <p>words and expressions used and not defined in these regulations, but defined in the Code and the Insolvency and Bankruptcy (Application to Adjudicating Authority for Bankruptcy Process for Personal Guarantors to Corporate Debtors) Rules, 2019, shall have the respective meanings assigned to them in the Code and in the said rules.</p>
+            </content>
+          </clause>
+        </rule>
+      </chapter>
+      <chapter eId="chp_II">
+        <num>CHAPTER II</num>
+        <heading>BANKRUPTCY TRUSTEE</heading>
+        <rule eId="rule_3" period="#tg_1">
+          <num>3.</num>
+          <heading>Eligibility of bankruptcy trustee</heading>
+          <subrule eId="rule_3__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>An insolvency professional shall be eligible to be appointed as a bankruptcy trustee for a bankruptcy process, if-</p>
+            </intro>
+            <clause eId="rule_3__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>he, the insolvency professional entity of which he is a partner or a director, and all the partners and directors of the said insolvency professional entity are independent of the guarantor;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>he is not subject to any ongoing disciplinary proceeding or a restraint order of the Board or of the insolvency professional agency of which he is a professional member; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>the insolvency professional entity of which he is a partner or a director, or any other partner or director of such insolvency professional entity does not represent any party in the bankruptcy process.</p>
+              </content>
+            </clause>
+            <hcontainer eId="rule_3__subrule_1__hcontainer_1" name="explanation">
+              <num>Explanation. -</num>
+              <intro>
+                <p>For the purposes of this sub-regulation, a person shall be considered independent of the guarantor, if he-</p>
+              </intro>
+              <clause eId="rule_3__subrule_1__hcontainer_1__cl_a__ver_20191201" wId="rule_3__subrule_1__hcontainer_1__cl_a" period="#tg_6">
+                <num>(a)</num>
+                <content>
+                  <p>is not an associate of the guarantor;</p>
+                </content>
+              </clause>
+              <clause eId="rule_3__subrule_1__hcontainer_1__cl_a" wId="rule_3__subrule_1__hcontainer_1__cl_a" period="#tg_3">
+                <num>(a)</num>
+                <content>
+                  <p>is not an associate of the guarantor; and</p>
+                </content>
+              </clause>
+              <clause eId="rule_3__subrule_1__hcontainer_1__cl_b__ver_20191201" wId="rule_3__subrule_1__hcontainer_1__cl_b" period="#tg_6">
+                <num>(b)</num>
+                <content>
+                  <p>is not a related party of the corporate debtor; and</p>
+                </content>
+              </clause>
+              <clause eId="rule_3__subrule_1__hcontainer_1__cl_b" wId="rule_3__subrule_1__hcontainer_1__cl_b" period="#tg_3">
+                <num>(b)</num>
+                <content>
+                  <p>is not a related party of the corporate debtor.</p>
+                </content>
+              </clause>
+              <clause eId="rule_3__subrule_1__hcontainer_1__cl_c__ver_20191201" wId="rule_3__subrule_1__hcontainer_1__cl_c" period="#tg_6">
+                <num>(c)</num>
+                <content>
+                  <p>has not acted or is not acting as interim resolution professional, resolution professional or liquidator in respect of the corporate debtor.</p>
+                </content>
+              </clause>
+              <clause eId="rule_3__subrule_1__hcontainer_1__cl_c" wId="rule_3__subrule_1__hcontainer_1__cl_c" period="#tg_3" status="removed">
+                <num>(c)</num>
+                <content>
+                  <p />
+                </content>
+              </clause>
+            </hcontainer>
+          </subrule>
+          <subrule eId="rule_3__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>A bankruptcy trustee, who has been an auditor of the guarantor at any time during the preceding three years, shall make a disclosure of remuneration received, year-wise for such audit, to the committee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_3__subrule_3__ver_20191201" wId="rule_3__subrule_3" period="#tg_5">
+            <num>(3)</num>
+            <content>
+              <p>An insolvency professional, other than who has filed an application under section 122 or 123 on behalf of a guarantor or a creditor, as the case may be, shall provide a written consent in Form A to the Adjudicating Authority before his appointment as bankruptcy trustee in a bankruptcy process.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_3__subrule_3" wId="rule_3__subrule_3" period="#tg_2">
+            <num>(3)</num>
+            <content>
+              <p>An insolvency professional, other than who has filed an application under section 122 or 123 on behalf of a guarantor or a creditor, as the case may be, shall provide a written consent in such form as notified by the Board through circular to the Adjudicating Authority before his appointment as bankruptcy trustee in a bankruptcy process.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_4" period="#tg_1">
+          <num>4.</num>
+          <heading>Fees of bankruptcy trustee</heading>
+          <subrule eId="rule_4__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The bankruptcy trustee shall be entitled to such fee and the fee shall be paid in such manner as decided by the committee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>In all cases other than those covered under <ref href="#rule_4__subrule_1">sub-regulation (1)</ref>, the bankruptcy trustee shall be entitled to a fee as a percentage of the amount realised from the estate of the bankrupt and of the amount distributed from such realisation, in accordance with <ref href="#sched_1">Schedule I</ref>.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_5" period="#tg_1">
+          <num>5.</num>
+          <heading>Appointment of professionals</heading>
+          <subrule eId="rule_5__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>A bankruptcy trustee may appoint accountants, registered valuers, advocates or other professionals, as may be necessary, to assist him in the discharge of his duties, obligations and functions for a reasonable remuneration and such remuneration shall form part of the bankruptcy process cost:</p>
+            </intro>
+            <proviso eId="rule_5__subrule_1__proviso_1">
+              <intro>
+                <p>Provided that the following persons shall not be appointed under this regulation, namely-</p>
+              </intro>
+              <clause eId="rule_5__subrule_1__proviso_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>a relative of the bankruptcy trustee;</p>
+                </content>
+              </clause>
+              <clause eId="rule_5__subrule_1__proviso_1__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>a partner or director of the insolvency professional entity of which the bankruptcy trustee is a partner or director;</p>
+                </content>
+              </clause>
+              <clause eId="rule_5__subrule_1__proviso_1__cl_c__ver_20191201" wId="rule_5__subrule_1__proviso_1__cl_c" period="#tg_6">
+                <num>(c)</num>
+                <content>
+                  <p>an insolvency professional who has acted or is acting as an interim resolution professional, a resolution professional or a liquidator in respect of the corporate debtor;</p>
+                </content>
+              </clause>
+              <clause eId="rule_5__subrule_1__proviso_1__cl_c" wId="rule_5__subrule_1__proviso_1__cl_c" period="#tg_3" status="removed">
+                <num>(c)</num>
+                <content>
+                  <p />
+                </content>
+              </clause>
+              <clause eId="rule_5__subrule_1__proviso_1__cl_d">
+                <num>(d)</num>
+                <content>
+                  <p>an associate of the bankrupt;</p>
+                </content>
+              </clause>
+              <clause eId="rule_5__subrule_1__proviso_1__cl_e">
+                <num>(e)</num>
+                <content>
+                  <p>a related party of the corporate debtor.</p>
+                </content>
+              </clause>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_5__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Before appointing a professional under <ref href="#rule_5__subrule_1">sub-regulation (1)</ref>, the bankruptcy trustee shall obtain a disclosure of details of the existence of any pecuniary or personal relationship with any of the creditors, the bankruptcy trustee, the corporate debtor or the bankrupt, from the professional.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_6" period="#tg_1">
+          <num>6.</num>
+          <heading>Registers and books</heading>
+          <subrule eId="rule_6__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Where the books of account of the bankrupt are incomplete on the bankruptcy commencement date, the bankruptcy trustee shall get them completed and brought up-to-date within sixty days of the bankruptcy commencement date.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The bankruptcy trustee shall maintain cash book, ledgers, registers and such other books, as may be required for the administration of the estate of the bankrupt.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>Where the bankruptcy trustee is authorised to carry on the business of the bankrupt, he shall keep separate books of account in respect of such business and such books shall, as far as possible, be in conformity with the books already kept by the bankrupt in the course of its business.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The bankruptcy trustee shall keep receipts for all payments made or expenses incurred by him in relation to the bankruptcy process.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_7" period="#tg_1">
+          <num>7.</num>
+          <heading>Reports by bankruptcy trustee</heading>
+          <intro>
+            <p>The bankruptcy trustee shall prepare and submit the following reports to the Adjudicating Authority and the committee -</p>
+          </intro>
+          <clause eId="rule_7__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>a preliminary report;</p>
+            </content>
+          </clause>
+          <clause eId="rule_7__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>progress reports; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_7__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>a final report.</p>
+            </content>
+          </clause>
+        </rule>
+        <rule eId="rule_8" period="#tg_1">
+          <num>8.</num>
+          <heading>Preliminary report</heading>
+          <subrule eId="rule_8__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The bankruptcy trustee shall submit a preliminary report to the Adjudicating Authority and the committee within ninety days of the bankruptcy commencement date.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The bankruptcy trustee shall send a copy of the preliminary report to the bankrupt at the time of submission of the report.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__subrule_3">
+            <num>(3)</num>
+            <intro>
+              <p>The preliminary report shall include the following details-</p>
+            </intro>
+            <clause eId="rule_8__subrule_3__cl_a">
+              <num>(a)</num>
+              <intro>
+                <p>a list of the assets and liabilities of the bankrupt as on the bankruptcy commencement date based on the books of the bankrupt:</p>
+              </intro>
+              <proviso eId="rule_8__subrule_3__cl_a__proviso_1">
+                <content>
+                  <p>Provided that if the bankruptcy trustee has reasons to believe, to be recorded in writing, that the books of the bankrupt are not reliable, he shall also provide such estimates based on reliable records and data otherwise available to him.</p>
+                </content>
+              </proviso>
+            </clause>
+            <clause eId="rule_8__subrule_3__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the proposed plan of action in relation to administration of the estate, including the timeline in which it is proposed to be carried out and the estimated costs;</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__subrule_3__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>any further inquiry to be made in respect of the assets, business or affairs of the bankrupt;</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__subrule_3__cl_d">
+              <num>(d)</num>
+              <intro>
+                <p>details of the assets which are intended to be realised, including the following-</p>
+              </intro>
+              <subclause eId="rule_8__subrule_3__cl_d__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>value of the assets, valued in accordance with <ref href="#rule_30" bnl:basis="inferred">regulation 33</ref>;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_8__subrule_3__cl_d__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>intended manner of realisation of the assets and reasons thereof;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_8__subrule_3__cl_d__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>expected amount of realisation;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_8__subrule_3__cl_d__subcl_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>any other information that may be relevant for the realisation of the assets.</p>
+                </content>
+              </subclause>
+            </clause>
+            <clause eId="rule_8__subrule_3__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>details of the excluded assets and other assets under sub-section (2) of section 155.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_8__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The preliminary report shall be confidential during the bankruptcy process, unless the Adjudicating Authority permits any person to access it subject to such terms and conditions, as it may consider appropriate.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_9" period="#tg_1">
+          <num>9.</num>
+          <heading>Early completion of administration</heading>
+          <intro>
+            <p>At the time of the preparation of the preliminary report or any time thereafter, if it appears to the bankruptcy trustee that –</p>
+          </intro>
+          <clause eId="rule_9__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the realisable assets of the bankrupt are insufficient to cover the costs of bankruptcy process; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_9__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the affairs of the bankrupt do not require further investigation,</p>
+            </content>
+          </clause>
+          <wrapUp>
+            <p>he may apply to the Adjudicating Authority for an early discharge order.</p>
+          </wrapUp>
+        </rule>
+        <rule eId="rule_10" period="#tg_1">
+          <num>10.</num>
+          <heading>Progress reports</heading>
+          <subrule eId="rule_10__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>The bankruptcy trustee shall submit progress reports to the Adjudicating Authority and to the committee within fifteen days after the end of every quarter:</p>
+            </intro>
+            <proviso eId="rule_10__subrule_1__proviso_1">
+              <content>
+                <p>Provided that if an insolvency professional ceases to act as a bankruptcy trustee during the bankruptcy process, he shall file a progress report for the quarter up to the date of his so ceasing to act, within fifteen days of such cessation.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_10__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The bankruptcy trustee shall send a copy of the progress report to the bankrupt at the time of submission of the report under <ref href="#rule_10__subrule_1">sub-regulation (1)</ref>.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_10__subrule_3">
+            <num>(3)</num>
+            <intro>
+              <p>The progress report shall include-</p>
+            </intro>
+            <clause eId="rule_10__subrule_3__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>appointment, tenure of appointment and cessation of appointment of professionals;</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_3__cl_b">
+              <num>(b)</num>
+              <intro>
+                <p>a statement indicating the progress in the bankruptcy process containing-</p>
+              </intro>
+              <subclause eId="rule_10__subrule_3__cl_b__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>distribution of dividend and interim dividend;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_10__subrule_3__cl_b__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>any material change in the expected realisation for any asset and basis for such change;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_10__subrule_3__cl_b__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>any material change in the value of assets or liabilities of the bankrupt and basis for such change;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_10__subrule_3__cl_b__subcl_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>any material change on estimated cost of bankruptcy process and basis for such change;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_10__subrule_3__cl_b__subcl_v">
+                <num>(v)</num>
+                <content>
+                  <p>distribution of unsold property made to the creditors;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_10__subrule_3__cl_b__subcl_vi">
+                <num>(vi)</num>
+                <content>
+                  <p>details of any property that remains to be realised;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_10__subrule_3__cl_b__subcl_vii">
+                <num>(vii)</num>
+                <content>
+                  <p>list of creditors; and</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_10__subrule_3__cl_b__subcl_viii">
+                <num>(viii)</num>
+                <content>
+                  <p>any other relevant information.</p>
+                </content>
+              </subclause>
+            </clause>
+            <clause eId="rule_10__subrule_3__cl_c">
+              <num>(c)</num>
+              <intro>
+                <p>an asset sale report with the following details of the assets realised–</p>
+              </intro>
+              <subclause eId="rule_10__subrule_3__cl_c__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>realised value;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_10__subrule_3__cl_c__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>cost of realisation;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_10__subrule_3__cl_c__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>manner and mode of realisation, including details as per <ref href="#sched_2">Schedule II</ref>;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_10__subrule_3__cl_c__subcl_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>reasons for any reduction in the realisable value compared to the value mentioned in the preliminary report; and</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_10__subrule_3__cl_c__subcl_v">
+                <num>(v)</num>
+                <content>
+                  <p>details of the persons in favour of whom the property has been realised.</p>
+                </content>
+              </subclause>
+            </clause>
+            <clause eId="rule_10__subrule_3__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>details of fee and remuneration due to and received by the bankruptcy trustee along with a description of the activities carried out by him;</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_3__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>details of the fee and remuneration paid to professionals appointed by the bankruptcy trustee along with a description of activities carried out by them;</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_3__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>other expenses incurred by the bankruptcy trustee in relation to the bankruptcy process;</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_3__cl_g">
+              <num>(g)</num>
+              <content>
+                <p>status of any material litigation by or against the bankrupt;</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_3__cl_h__ver_20191201" wId="rule_10__subrule_3__cl_h" period="#tg_5">
+              <num>(h)</num>
+              <content>
+                <p>filing of and developments in relation to disclaimer of onerous properties or leasehold interests under sections 160 and 162, or transactions under sections 164, 165 and 167.</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_3__cl_h" wId="rule_10__subrule_3__cl_h" period="#tg_2">
+              <num>(h)</num>
+              <content>
+                <p>filing of and developments in relation to disclaimer of onerous properties or leasehold interests under sections 160 and 162, or transactions under sections 164, 164A, 165 and 167.</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_3__cl_i">
+              <num>(i)</num>
+              <content>
+                <p>accounts maintained by the bankruptcy trustee showing the receipts and payments made during the period of the report, as well as cumulative receipts and payments made since the bankruptcy commencement date; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_3__cl_j">
+              <num>(j)</num>
+              <content>
+                <p>any other relevant aspect of the bankruptcy process.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_10__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The progress report for the fourth quarter of the financial year shall enclose audited accounts of the receipts and payments of the bankrupt for the financial year.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_10__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The progress reports shall be confidential during the bankruptcy process, unless the Adjudicating Authority permits any person to access it on specified terms and conditions.</p>
+            </content>
+          </subrule>
+          <hcontainer eId="rule_10__hcontainer_1" name="illustration">
+            <num>Illustration</num>
+            <intro>
+              <p>Where an insolvency professional becomes a bankruptcy trustee on 13th February, 2020 and ceases to act as such on 12th February, 2021, he shall submit progress reports as under:</p>
+            </intro>
+            <hcontainer name="table" eId="rule_10__hcontainer_1__table_1">
+              <content>
+                <table eId="rule_10__hcontainer_1__table_1__table_1">
+                  <tr>
+                    <th>
+                      <p>Report No.</p>
+                    </th>
+                    <th>
+                      <p>Period covered in the Quarter</p>
+                    </th>
+                    <th>
+                      <p>Last Date of Submission of Report</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>1</p>
+                    </td>
+                    <td>
+                      <p>13th February - 31st March, 2020</p>
+                    </td>
+                    <td>
+                      <p>15th April, 2020</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>2</p>
+                    </td>
+                    <td>
+                      <p>April - June, 2020</p>
+                    </td>
+                    <td>
+                      <p>15th July, 2020</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>3</p>
+                    </td>
+                    <td>
+                      <p>July - September, 2020</p>
+                    </td>
+                    <td>
+                      <p>15th October, 2020</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>4</p>
+                    </td>
+                    <td>
+                      <p>October - December, 2020</p>
+                    </td>
+                    <td>
+                      <p>15th January, 2021</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>5</p>
+                    </td>
+                    <td>
+                      <p>January - 12th February, 2021</p>
+                    </td>
+                    <td>
+                      <p>27th February, 2021</p>
+                    </td>
+                  </tr>
+                </table>
+              </content>
+            </hcontainer>
+            <paragraph eId="rule_10__hcontainer_1__para_1">
+              <content>
+                <p>He shall submit the audited accounts of receipts and payments as under:</p>
+              </content>
+            </paragraph>
+            <hcontainer name="table" eId="rule_10__hcontainer_1__table_2">
+              <content>
+                <table eId="rule_10__hcontainer_1__table_2__table_1">
+                  <tr>
+                    <th>
+                      <p>Account No.</p>
+                    </th>
+                    <th>
+                      <p>Period covered in the Quarter</p>
+                    </th>
+                    <th>
+                      <p>Last Date of Submission of Report</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>1</p>
+                    </td>
+                    <td>
+                      <p>13th February - 31st March, 2020</p>
+                    </td>
+                    <td>
+                      <p>15th April, 2020</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>2</p>
+                    </td>
+                    <td>
+                      <p>1st April, 2019 - 12th February, 2021</p>
+                    </td>
+                    <td>
+                      <p>27th February, 2021</p>
+                    </td>
+                  </tr>
+                </table>
+              </content>
+            </hcontainer>
+          </hcontainer>
+        </rule>
+        <rule eId="rule_11" period="#tg_1">
+          <num>11.</num>
+          <heading>Final report</heading>
+          <subrule eId="rule_11__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>The final report shall contain an account of the completion of the administration and distribution of the estate of the bankrupt, including -</p>
+            </intro>
+            <clause eId="rule_11__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>manner of realisation of the assets of the bankrupt;</p>
+              </content>
+            </clause>
+            <clause eId="rule_11__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>manner of distribution of the dividends amongst the creditors;</p>
+              </content>
+            </clause>
+            <clause eId="rule_11__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>details regarding the discharge of the bankrupt;</p>
+              </content>
+            </clause>
+            <clause eId="rule_11__subrule_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>unclaimed dividend, if any;</p>
+              </content>
+            </clause>
+            <clause eId="rule_11__subrule_1__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>surplus dividend, if any; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_11__subrule_1__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>if the bankruptcy process cost exceeds the estimated cost provided in the preliminary report, along with reasons for the same.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_11__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The bankruptcy trustee shall file the final report with the Adjudicating Authority along with the application under sub-section (1) of section 138.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_12" period="#tg_1">
+          <num>12.</num>
+          <heading>Persons to extend cooperation</heading>
+          <subrule eId="rule_12__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>The following persons shall extend all assistance and cooperation to the bankruptcy trustee to complete the bankruptcy process-</p>
+            </intro>
+            <clause eId="rule_12__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the bankrupt;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>creditors of the bankrupt;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>employees and workmen of the bankrupt;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>partners of the bankrupt;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>auditors of the bankrupt;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>professionals appointed by the bankruptcy trustee under these regulations;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_g">
+              <num>(g)</num>
+              <content>
+                <p>the resolution professional or the previous bankruptcy trustee of the bankrupt;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_h">
+              <num>(h)</num>
+              <content>
+                <p>the interim resolution professional, the resolution professional and the liquidator in respect of the corporate debtor;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_i">
+              <num>(i)</num>
+              <content>
+                <p>any person who has possession of any of the properties of the bankrupt; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_j">
+              <num>(j)</num>
+              <content>
+                <p>any other person connected or relevant to the bankruptcy process.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_12__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The bankruptcy trustee shall record and maintain the particulars of any consultation he had with the persons mentioned in <ref href="#rule_12__subrule_1">sub-regulation (1)</ref>.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_12__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>Where the bankruptcy trustee after making reasonable efforts fails to obtain the information or cooperation from persons under <ref href="#rule_12__subrule_1">sub-regulation (1)</ref>, he may make an application to the Adjudicating Authority for appropriate directions as may be necessary for the conduct of the bankruptcy process.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_13" period="#tg_1">
+          <num>13.</num>
+          <heading>Preservation of records</heading>
+          <content>
+            <p>The bankruptcy trustee shall preserve a physical or electronic copy of the registers, books, reports, minutes of meetings and other records relating to bankruptcy process, including administration of estate of the bankrupt as per the record retention schedule as may be communicated by the Board in consultation with insolvency professional agencies.</p>
+          </content>
+        </rule>
+      </chapter>
+      <chapter eId="chp_III">
+        <num>CHAPTER III</num>
+        <heading>CLAIMS</heading>
+        <rule eId="rule_14" period="#tg_1">
+          <num>14.</num>
+          <heading>Future claims</heading>
+          <subrule eId="rule_14__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>A person, who is entitled to distribution in the same manner as any other creditor, may submit a claim, which is not due and payable on the bankruptcy commencement date, to the bankruptcy trustee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_14__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Subject to any contract to the contrary, the person under <ref href="#rule_14__subrule_1">sub-regulation (1)</ref> shall be entitled to the principal amount and the interest that has accrued till the bankruptcy commencement date.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_15" period="#tg_1">
+          <num>15.</num>
+          <heading>Negotiable instruments</heading>
+          <content>
+            <p>Where a person seeks to prove a claim in respect of a bill of exchange, promissory note or other negotiable instrument or security of a like nature for which the bankrupt is liable, a certified true copy of the same shall accompany the claim.</p>
+          </content>
+        </rule>
+        <rule eId="rule_16" period="#tg_1">
+          <num>16.</num>
+          <heading>Periodical payments</heading>
+          <content>
+            <p>In the case of rent, interest and such other payments of a periodical nature, a person may claim only for any amounts due and unpaid up to the bankruptcy commencement date.</p>
+          </content>
+        </rule>
+        <rule eId="rule_17" period="#tg_1">
+          <num>17.</num>
+          <heading>Determination of quantum of claim</heading>
+          <content>
+            <p>Where the amount claimed by a claimant is not precise due to any reason, the bankruptcy trustee shall make the best estimate of the amount of the claim based on the information available with him.</p>
+          </content>
+        </rule>
+        <rule eId="rule_18" period="#tg_1">
+          <num>18.</num>
+          <heading>Debt in foreign currency</heading>
+          <intro>
+            <p>The claims denominated in foreign currency shall be valued in Indian currency at the official exchange rate as on the bankruptcy commencement date.</p>
+          </intro>
+          <hcontainer eId="rule_18__hcontainer_1" name="explanation">
+            <num>Explanation. –</num>
+            <content>
+              <p>For the purposes of this regulation, “official exchange rate” means the reference rate published by the Reserve Bank of India or derived from such reference rate.</p>
+            </content>
+          </hcontainer>
+        </rule>
+        <rule eId="rule_19" period="#tg_1">
+          <num>19.</num>
+          <heading>Transfer of debt due to creditors</heading>
+          <subrule eId="rule_19__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Where a creditor assigns or transfers the debt to any person during the bankruptcy process period, both parties shall provide the bankruptcy trustee the terms of such assignment or transfer, and the identity and details of the assignee or transferee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_19__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The bankruptcy trustee shall notify each creditor and the Adjudicating Authority of any resultant change in the committee within two days of such change.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_20" period="#tg_1">
+          <num>20.</num>
+          <heading>Committee of creditors</heading>
+          <subrule eId="rule_20__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>The bankruptcy trustee shall prepare a list of creditors, within the timeline mentioned in section 132, containing the following details in respect of each creditor, –</p>
+            </intro>
+            <clause eId="rule_20__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the name;</p>
+              </content>
+            </clause>
+            <clause eId="rule_20__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the amount of claim made;</p>
+              </content>
+            </clause>
+            <clause eId="rule_20__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>the amount of claim admitted;</p>
+              </content>
+            </clause>
+            <clause eId="rule_20__subrule_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>security interest in respect of the claims, if any; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_20__subrule_1__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>reasons for rejection or admission of claim.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_20__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The bankruptcy trustee shall report the establishment of the committee to the Adjudicating Authority within three days from the meeting of the creditors under sub-section (1) of section 134.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_20__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The bankruptcy trustee shall modify the list of creditors and the composition of the committee, if required, on the basis of the proof received under section 171.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_20__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The list of creditors, and any modification to the committee, mentioned in <ref href="#rule_20__subrule_3">sub-regulation (3)</ref> shall be filed with the Adjudicating Authority within fifteen days from the last date for receipt of proofs of debt, under intimation to other creditors.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_20__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>Any modification in the list of creditors under <ref href="#rule_20__subrule_3">sub-regulation (3)</ref> shall not affect the validity of any decision taken in any meeting of the committee prior to such modification.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_20__subrule_6">
+            <num>(6)</num>
+            <intro>
+              <p>The list of creditors, as modified from time to time and filed with the Adjudicating Authority, shall be –</p>
+            </intro>
+            <clause eId="rule_20__subrule_6__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>available for inspection by the persons who submitted claims with proof;</p>
+              </content>
+            </clause>
+            <clause eId="rule_20__subrule_6__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>available for inspection by partners and guarantors of the bankrupt;</p>
+              </content>
+            </clause>
+            <clause eId="rule_20__subrule_6__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>displayed on the website, if any, of the bankrupt.</p>
+              </content>
+            </clause>
+          </subrule>
+        </rule>
+        <rule eId="rule_20A" period="#tg_2">
+          <num>20A.</num>
+          <heading>Facilitation of transfer of assets</heading>
+          <subrule eId="rule_20A__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Where the debtor is a personal guarantor who is undergoing a bankruptcy process, the bankruptcy trustee of such debtor who has given the personal guarantee shall coordinate with the resolution professional of the corporate debtor in respect of whom such guarantee has been given, regarding transfer of assets in the corporate insolvency resolution process of the corporate debtor in respect of whom such guarantee has been given for the purposes of section 28A.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_20A__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>For the purposes of section 28A, the bankruptcy trustee of such debtor shall obtain approval from the meeting of committee of creditors of the debtor who has given the personal guarantee for transfer of assets in the corporate insolvency resolution process of the corporate debtor in respect of whom such guarantee has been given.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_20A__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>Where approval is granted by the meeting of committee of creditors permitting the transfer, the bankruptcy trustee of such debtor shall ensure that the proposed transfer is appropriately disclosed under <ref href="#rule_7">regulation 7</ref> and section 155.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_IV">
+        <num>CHAPTER IV</num>
+        <heading>MEETINGS OF COMMITTEE AND VOTING</heading>
+        <rule eId="rule_21" period="#tg_1">
+          <num>21.</num>
+          <heading>Notice for meeting</heading>
+          <subrule eId="rule_21__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>A bankruptcy trustee may convene a meeting of the committee as and when he considers necessary and shall convene a meeting on a request by creditors having not less than thirty three percent of voting share.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_21__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The notice under this regulation and for the meeting under section 133 shall be served on every participant at the address provided to the bankruptcy trustee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_21__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>A meeting of the committee shall be convened by giving a notice of seven days or such other notice as decided by the committee, provided that such notice shall not be less than forty-eight hours.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_21__subrule_4">
+            <num>(4)</num>
+            <intro>
+              <p>The notice convening the meeting of creditors shall inform the participants of the venue, the time, the date of the meeting and of the options available to -</p>
+            </intro>
+            <subclause eId="rule_21__subrule_4__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>participants to attend the meeting either in person, through video conferencing, or through a proxy; and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_21__subrule_4__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>creditors to cast vote in person, through a proxy, by electronic means or by electronic proxy, as the case may be.</p>
+              </content>
+            </subclause>
+          </subrule>
+          <subrule eId="rule_21__subrule_5">
+            <num>(5)</num>
+            <intro>
+              <p>The notice of the meeting shall carry the agenda, which shall include the following-</p>
+            </intro>
+            <clause eId="rule_21__subrule_5__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>list of matters to be discussed;</p>
+              </content>
+            </clause>
+            <clause eId="rule_21__subrule_5__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>list of issues to be voted upon;</p>
+              </content>
+            </clause>
+            <clause eId="rule_21__subrule_5__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>relevant documents in relation to the matters to be discussed and issues to be voted upon.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_21__subrule_6">
+            <num>(6)</num>
+            <intro>
+              <p>If an option to attend the meeting through video conferencing is made available to the participants, the notice of the meeting shall -</p>
+            </intro>
+            <clause eId="rule_21__subrule_6__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>state the process and the manner for attending the meeting;</p>
+              </content>
+            </clause>
+            <clause eId="rule_21__subrule_6__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>provide the login ID and the details of a facility for generating password for access to the meeting in a secure manner; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_21__subrule_6__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>provide contact details of the person who shall address the queries connected with the video conferencing.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_21__subrule_7">
+            <num>(7)</num>
+            <intro>
+              <p>If an option to cast vote by electronic means is made available to the creditors, the notice of the meeting shall -</p>
+            </intro>
+            <clause eId="rule_21__subrule_7__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>state the process and the manner of casting vote by such means;</p>
+              </content>
+            </clause>
+            <clause eId="rule_21__subrule_7__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>provide the login ID and the details of a facility for generating password for access to the electronic means for casting vote in a secure manner; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_21__subrule_7__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>provide contact details of the person who shall address the queries connected with the electronic means.</p>
+              </content>
+            </clause>
+          </subrule>
+        </rule>
+        <rule eId="rule_22" period="#tg_1">
+          <num>22.</num>
+          <heading>Quorum</heading>
+          <subrule eId="rule_22__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Where a meeting of committee could not be held for want of quorum, unless the committee has previously decided otherwise, the meeting shall automatically stand adjourned to the same time and place on the next day and on that day, no quorum shall be required.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_22__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The bankrupt shall attend a meeting which the bankruptcy trustee may, by notice, require him to attend and any adjournment thereof.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_23" period="#tg_1">
+          <num>23.</num>
+          <heading>Conduct of meeting</heading>
+          <subrule eId="rule_23__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The bankruptcy trustee shall preside over the meetings of the committee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_23__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>At the commencement of a meeting, the bankruptcy trustee shall take a roll call, when every participant, including those attending by proxy or through video conferencing, shall state, for the record, the following -</p>
+            </intro>
+            <clause eId="rule_23__subrule_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>his name;</p>
+              </content>
+            </clause>
+            <clause eId="rule_23__subrule_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the capacity in which he is attending;</p>
+              </content>
+            </clause>
+            <clause eId="rule_23__subrule_2__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>the creditor he is representing, if applicable; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_23__subrule_2__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>that he has received the agenda and all the relevant material for the meeting.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_23__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>After the roll call, the bankruptcy trustee shall inform the participants of the names of all persons who are present for the meeting and confirm if the required quorum is complete.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_23__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The bankruptcy trustee shall ensure that the required quorum is present throughout the meeting.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_23__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>From the commencement of the meeting till its conclusion, no person, other than the participants and any other person whose presence is required by the bankruptcy trustee, shall be allowed access to the meeting, without the permission of the bankruptcy trustee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_23__subrule_6">
+            <num>(6)</num>
+            <content>
+              <p>The bankruptcy trustee shall ensure that minutes are made in relation to each meeting of the creditors and are circulated to all participants by electronic means within forty-eight hours of the said meeting.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_24" period="#tg_1">
+          <num>24.</num>
+          <heading>Voting share</heading>
+          <subrule eId="rule_24__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Subject to section 135, the voting share of each creditor shall be in proportion to the debt owed to such creditor.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_24__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The voting share of a secured creditor shall be in proportion to unsecured part of the debt, if any, if it has opted to enforce its security interest.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_24__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The voting share of a secured creditor who has opted to relinquish its security interest shall be in proportion to the amount of debt relinquished.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_25" period="#tg_1">
+          <num>25.</num>
+          <heading>Voting by the committee</heading>
+          <subrule eId="rule_25__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The bankruptcy trustee shall take a vote of the creditors present in the meeting on any item listed for voting, after discussion on the same.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_25__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>At the conclusion of the meeting, the bankruptcy trustee shall prepare minutes of the meeting, including the names of creditors, who voted for, against or abstained from voting on the items put to vote in the meeting.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_25__subrule_3">
+            <num>(3)</num>
+            <intro>
+              <p>The bankruptcy trustee shall-</p>
+            </intro>
+            <clause eId="rule_25__subrule_3__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>circulate the minutes of the meeting by electronic means to all participants of the meeting within forty-eight hours of the conclusion of the meeting, and</p>
+              </content>
+            </clause>
+            <clause eId="rule_25__subrule_3__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>seek a vote on the items listed for voting in the meeting from the creditors who were not present in the meeting or did not vote at the meeting, by electronic means, where the voting shall be kept open for at least twenty-four hours from the circulation of the minutes as per <ref href="#rule_25__subrule_3__cl_a">clause (a)</ref>.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_25__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>Unless otherwise provided in the Code, any decision of the committee shall require approval of more than fifty percent of voting share of the creditors who voted.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_25__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>At the end of the voting period, the bankruptcy trustee shall record the decision arrived at on the items along with the names of creditors who voted for, against or abstained from voting on the items, after considering the voting at the meeting and through the electronic means.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_25__subrule_6">
+            <num>(6)</num>
+            <content>
+              <p>The bankruptcy trustee shall circulate a copy of the record made under <ref href="#rule_25__subrule_5">sub-regulation (5)</ref> to all participants within twenty-four hours of the conclusion of the voting.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_26" period="#tg_1">
+          <num>26.</num>
+          <heading>Voting by proxy</heading>
+          <subrule eId="rule_26__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>A creditor, who is entitled to vote, shall be entitled to appoint an individual as a proxy, who shall not be an associate of the bankrupt, to attend and vote on behalf.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_26__subrule_2__ver_20191201" wId="rule_26__subrule_2" period="#tg_5">
+            <num>(2)</num>
+            <content>
+              <p>For the purpose of <ref href="#rule_26__subrule_1">sub-regulation (1)</ref>, a creditor shall deliver Form B, duly completed to the bankruptcy trustee at least twenty-four hours prior to the meeting of committee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_26__subrule_2" wId="rule_26__subrule_2" period="#tg_2">
+            <num>(2)</num>
+            <content>
+              <p>For the purpose of <ref href="#rule_26__subrule_1">sub-regulation (1)</ref>, a creditor shall deliver such form as notified by the Board through circular, duly completed to the bankruptcy trustee at least twenty-four hours prior to the meeting of committee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_26__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>A proxy may vote by electronic means on behalf of the creditor.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_V">
+        <num>CHAPTER V</num>
+        <heading>REALISATION OF ASSETS</heading>
+        <rule eId="rule_27" period="#tg_1">
+          <num>27.</num>
+          <heading>Mode of sale</heading>
+          <subrule eId="rule_27__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The bankruptcy trustee shall ordinarily sell the assets of the bankrupt through an auction as specified in Part A of <ref href="#sched_2">Schedule II</ref>.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_27__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>The bankruptcy trustee may sell the assets by private sale, in the manner specified in Part B of <ref href="#sched_2">Schedule II</ref> if-</p>
+            </intro>
+            <clause eId="rule_27__subrule_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the asset is perishable in nature;</p>
+              </content>
+            </clause>
+            <clause eId="rule_27__subrule_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the value of the asset is likely to deteriorate significantly if the sale is delayed; or</p>
+              </content>
+            </clause>
+            <clause eId="rule_27__subrule_2__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>the selling price of the asset is higher than the reserve price of a failed auction.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_27__subrule_3">
+            <num>(3)</num>
+            <intro>
+              <p>The following persons shall not purchase or acquire any interest in the property of bankrupt, directly or indirectly, without permission of the Adjudicating Authority–</p>
+            </intro>
+            <clause eId="rule_27__subrule_3__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the bankruptcy trustee or any partner or director of the insolvency professional entity of which the bankruptcy trustee is a partner or director;</p>
+              </content>
+            </clause>
+            <clause eId="rule_27__subrule_3__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>any professional appointed by the bankruptcy trustee for the bankruptcy process;</p>
+              </content>
+            </clause>
+            <clause eId="rule_27__subrule_3__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>any creditor or associate of the bankrupt; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_27__subrule_3__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>any company where the bankrupt or a creditor is a promoter or director.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_27__subrule_4">
+            <num>(4)</num>
+            <intro>
+              <p>The bankruptcy trustee shall not proceed with a sale, if he has reason to believe that there is any collusion amongst any one or more of the following persons: -</p>
+            </intro>
+            <clause eId="rule_27__subrule_4__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the buyers;</p>
+              </content>
+            </clause>
+            <clause eId="rule_27__subrule_4__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the bankrupt;</p>
+              </content>
+            </clause>
+            <clause eId="rule_27__subrule_4__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>the creditors;</p>
+              </content>
+            </clause>
+            <clause eId="rule_27__subrule_4__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>associates of the bankrupt or creditors;</p>
+              </content>
+            </clause>
+            <clause eId="rule_27__subrule_4__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>the corporate debtor; or</p>
+              </content>
+            </clause>
+            <clause eId="rule_27__subrule_4__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>related party of the corporate debtor,</p>
+              </content>
+            </clause>
+            <wrapUp>
+              <p>and shall submit a report to the Adjudicating Authority for appropriate orders.</p>
+            </wrapUp>
+          </subrule>
+        </rule>
+        <rule eId="rule_28" period="#tg_1">
+          <num>28.</num>
+          <heading>Acquisition, etc., of after acquired property by bankrupt</heading>
+          <subrule eId="rule_28__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>After a notice is given by the bankrupt under sub-section (2) of section 150, he shall not part with any increase in his income or dispose of any property acquired, without the prior permission of the Adjudicating Authority.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_28__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>If the bankrupt disposes of property before giving the notice under sub-section (2) of section 150, he shall within seven days from such disposal, disclose to the bankruptcy trustee the relevant details of the person to whom the property has been transferred, and shall also provide any other information which may be necessary to enable the bankruptcy trustee to trace the property and recover it for the purpose of bankruptcy estate.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_28__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>Any expense incurred by the bankruptcy trustee in bringing back any amount or acquiring title to the property referred to in <ref href="#rule_28__subrule_2">sub-regulation (2)</ref> shall form part of the bankruptcy process costs.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_29" period="#tg_1">
+          <num>29.</num>
+          <heading>Disclaimer of onerous property</heading>
+          <subrule eId="rule_29__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The bankruptcy trustee shall notify the bankrupt and the persons interested in the onerous property in respect of the proposed disclaimer, at least seven days prior to serving the notice of disclaimer under sub-section (1) of section 160.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_29__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The notification under <ref href="#rule_29__subrule_1">sub-regulation (1)</ref> shall contain the intention of the bankruptcy trustee to disclaim the property, particulars of the property intended to be disclaimed, and details of the interested persons in such property.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_29__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The notice under sub-section (1) of section 160 shall be filed with the Adjudicating Authority within three days of giving such notice to the persons mentioned therein.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_29__subrule_4">
+            <num>(4)</num>
+            <intro>
+              <p>An application under sub-section (1) of section 163 shall be made within thirty days of the applicant becoming aware of the disclaimer or from the date of the notice of disclaimer under sub-section (1) of section 160, whichever is earlier.</p>
+            </intro>
+            <hcontainer eId="rule_29__subrule_4__hcontainer_1" name="explanation">
+              <num>Explanation. –</num>
+              <intro>
+                <p>For the purpose of this regulation, a person interested in onerous property means –</p>
+              </intro>
+              <clause eId="rule_29__subrule_4__hcontainer_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>any person who claims an interest in the disclaimed property;</p>
+                </content>
+              </clause>
+              <clause eId="rule_29__subrule_4__hcontainer_1__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>any person who is under any liability in respect of the onerous property; or</p>
+                </content>
+              </clause>
+              <clause eId="rule_29__subrule_4__hcontainer_1__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>where the disclaimed property is a dwelling house, any person who is in occupation of or entitled to occupy the dwelling house, on the date of filing of application.</p>
+                </content>
+              </clause>
+            </hcontainer>
+          </subrule>
+        </rule>
+        <rule eId="rule_30" period="#tg_1">
+          <num>30.</num>
+          <heading>Valuation of assets</heading>
+          <subrule eId="rule_30__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The bankruptcy trustee shall appoint a registered valuer to value the assets, which may or may not form part of the bankrupt’s estate, when he is of the opinion that it is necessary or when a resolution to that effect has been passed by the committee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_30__subrule_2__ver_20191201" wId="rule_30__subrule_2" period="#tg_7">
+            <num>(2)</num>
+            <content>
+              <p>The registered valuer appointed under <ref href="#rule_30__subrule_1">sub-regulation (1)</ref> shall submit to the bankruptcy trustee the estimates of the realisable value of the asset computed in accordance with internationally accepted valuation standards, after physical verification of the assets of the bankrupt.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_30__subrule_2" wId="rule_30__subrule_2" period="#tg_4">
+            <num>(2)</num>
+            <content>
+              <p>The registered valuer appointed under <ref href="#rule_30__subrule_1">sub-regulation (1)</ref> shall submit to the bankruptcy trustee the estimates of the realisable value of the asset computed in accordance with such valuation standards as notified by the Board through circular, after physical verification of the assets of the bankrupt.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_30__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The bankruptcy trustee may appoint an additional registered valuer, for valuing the assets of the bankrupt if required in the circumstances of the case, who shall independently submit his estimate as per <ref href="#rule_30__subrule_2">sub-regulation (2)</ref>.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_30__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>In the event an additional registered valuer is appointed under <ref href="#rule_30__subrule_3">sub-regulation (3)</ref>, the average of the estimates received from both valuers will be considered to be the value of the assets.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_30__subrule_5" period="#tg_4">
+            <num>(5)</num>
+            <content>
+              <p>For the purposes of this regulation, a registered valuer shall prepare the valuation report and maintain such documentation as per the format notified by the Board through circular.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_31" period="#tg_1">
+          <num>31.</num>
+          <heading>Realisation of security interest</heading>
+          <subrule eId="rule_31__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>A secured creditor, who seeks to realise his security, shall intimate the bankruptcy trustee of the price at which he proposes to realise the secured asset.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_31__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The bankruptcy trustee shall attempt to identify a buyer willing to purchase the security at a price higher than the price intimated under <ref href="#rule_31__subrule_1">sub-regulation (1)</ref>, and the asset shall then be sold to such buyer, if any, at the higher price by the secured creditor.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_31__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>Where the secured asset is realised under <ref href="#rule_31__subrule_2">sub-regulation (2)</ref>, the cost of identification of the buyer shall form part of bankruptcy process cost.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_31__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>If the bankruptcy trustee does not identify a buyer under <ref href="#rule_31__subrule_2">sub-regulation (2)</ref>, or the person so identified does not buy the secured asset, the secured creditor may realise the secured asset in the manner it deems fit, but at least at the price intimated under <ref href="#rule_31__subrule_1">sub-regulation (1)</ref> and shall bear the cost of identification of the buyer.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_31__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>Where a secured creditor realises his security and the amount realised is in excess of the debts due to the secured creditor, such creditor shall tender such excess to the bankruptcy trustee.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_VI">
+        <num>CHAPTER VI</num>
+        <heading>PROCEEDS OF BANKRUPTCY PROCESS AND DISTRIBUTION OF PROCEEDS</heading>
+        <rule eId="rule_32" period="#tg_1">
+          <num>32.</num>
+          <heading>Bank account for bankruptcy process</heading>
+          <subrule eId="rule_32__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The bankruptcy trustee shall open a bank account in the name of the bankrupt followed by the words ‘in bankruptcy process’, in a scheduled bank, for the receipt of all moneys due to the bankrupt.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_32__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The bankruptcy trustee shall deposit in the bank account opened under <ref href="#rule_32__subrule_1">sub-regulation (1)</ref> all moneys, including cheques and demand drafts received by him as the bankruptcy trustee of the bankrupt, and the realisations of each day shall be deposited into the bank account, without any deduction, not later than the next working day.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_32__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The bankruptcy trustee may maintain cash of ten thousand rupees or such higher amount, as may be permitted by the Adjudicating Authority to meet bankruptcy process costs.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_32__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>All payments out of the account by the bankruptcy trustee above five thousand rupees shall be made by cheques drawn or online banking transactions against the bank account.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_33" period="#tg_1">
+          <num>33.</num>
+          <heading>Distribution of dividend to claimant of deceased creditor</heading>
+          <subrule eId="rule_33__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>In the event an application is made by a claimant or heir of a deceased creditor for receiving dividend payable to such deceased creditor, the bankruptcy trustee shall satisfy himself as to the claimant's right and title to receive the dividend, and may call for evidence regarding such right or title.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_33__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>On being satisfied of the veracity of the claim as per <ref href="#rule_33__subrule_1">sub-regulation (1)</ref>, the bankruptcy trustee may apply to the Adjudicating Authority for sanctioning the payment of such dividend or return to the claimant.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_34" period="#tg_1">
+          <num>34.</num>
+          <heading>Distribution of dividend</heading>
+          <subrule eId="rule_34__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Subject to the provisions of sections 174 and 178, the bankruptcy trustee shall not commence distribution of dividend unless a preliminary report is filed with the Adjudicating Authority.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_34__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The bankruptcy process cost shall be deducted before any dividend is distributed under this regulation.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_35" period="#tg_1">
+          <num>35.</num>
+          <heading>Return of amount</heading>
+          <content>
+            <p>A creditor shall forthwith return any amount received by him in distribution, which he was not entitled to at the time of distribution, or subsequently.</p>
+          </content>
+        </rule>
+        <rule eId="rule_36" period="#tg_1">
+          <num>36.</num>
+          <heading>Unclaimed proceeds of bankruptcy or undistributed assets</heading>
+          <subrule eId="rule_36__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>After filing the final report under <ref href="#rule_11">regulation 11</ref>, the bankruptcy trustee shall, within three days from the date of such filing, apply to the Adjudicating Authority for an order to credit to the Insolvency and Bankruptcy Fund formed under the Code, any unclaimed dividends of bankruptcy process or undistributed asset or any other balance amount payable to the creditors, left with him.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_36__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>Without prejudice to any penalty that may be imposed by the Board, the bankruptcy trustee shall be liable to pay interest at the rate of twelve percent per annum on the amount retained by him under <ref href="#rule_36__subrule_1">sub-regulation (1)</ref>, if he fails to-</p>
+            </intro>
+            <clause eId="rule_36__subrule_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>apply to the Adjudicating Authority within three days from the date of filing;</p>
+              </content>
+            </clause>
+            <clause eId="rule_36__subrule_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>credit to the Fund within three days from the date of order of the Adjudicating Authority.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_36__subrule_3">
+            <num>(3)</num>
+            <intro>
+              <p>The bankruptcy trustee shall, when crediting the amount referred to in <ref href="#rule_36__subrule_1">sub-regulation (1)</ref>, furnish to the Board, a statement setting forth the following –</p>
+            </intro>
+            <clause eId="rule_36__subrule_3__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the names and last known address of the creditors entitled to the unclaimed dividend or undistributed asset or any other balance;</p>
+              </content>
+            </clause>
+            <clause eId="rule_36__subrule_3__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the amount of the unclaimed dividend or any other balance for each creditor under (a);</p>
+              </content>
+            </clause>
+            <clause eId="rule_36__subrule_3__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>the value of the undistributed assets.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_36__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The bankruptcy trustee shall be entitled to a receipt from the Board for any amount deposited by him under <ref href="#rule_36__subrule_2">sub-regulation (2)</ref>, and such receipt shall be proof of credit by him.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_36__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>A person claiming to be entitled to any amount paid into the Insolvency and Bankruptcy Fund may apply to the Board for an order for payment of the amount claimed.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_36__subrule_6">
+            <num>(6)</num>
+            <content>
+              <p>The Board may, if satisfied that the person referred to in <ref href="#rule_36__subrule_5">sub-regulation (5)</ref> is entitled to the whole or any part of the amount claimed, make an order for the payment to that person of the sum due to him, after taking such security from him as it may think fit.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_36__subrule_7">
+            <num>(7)</num>
+            <content>
+              <p>Any amount paid into the Insolvency and Bankruptcy Fund under <ref href="#rule_36__subrule_1">sub-regulation (1)</ref>, which remains unclaimed for a period of fifteen years, shall be liable to be utilised for the purposes of the Insolvency and Bankruptcy Fund.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_37" period="#tg_1">
+          <num>37.</num>
+          <heading>Debt counselling</heading>
+          <content>
+            <p>Debt counselling in relation to bankruptcy process may be provided to a bankrupt by such person as may be recognised by the Board or the Central Government, as the case may be.</p>
+          </content>
+        </rule>
+      </chapter>
+    </body>
+    <conclusions>
+      <p>Dr. M. S. SAHOO, Chairperson</p>
+      <p>[ADVT.-III/4/Exty./299/19]</p>
+    </conclusions>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051" />
+                <FRBRalias value="Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019: SCHEDULE I" name="title" />
+                <FRBRdate date="2019-11-20" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG051" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02" />
+                <FRBRdate date="2026-06-02" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE I</p>
+            <p class="reference">[Under regulation 4(2)]</p>
+            <p class="heading">FEES OF BANKRUPTCY TRUSTEE</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="table" eId="sched_1__table_1">
+              <content>
+                <table eId="sched_1__table_1__table_1">
+                  <tr>
+                    <th>
+                      <p>Amount of realisation in rupees (less bankruptcy process cost)</p>
+                    </th>
+                    <th>
+                      <p>Percentage of fee on the amount realised in the first six months</p>
+                    </th>
+                    <th>
+                      <p>in the next three months</p>
+                    </th>
+                    <th>
+                      <p>in the next three months</p>
+                    </th>
+                    <th>
+                      <p>thereafter</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>On the first 25 lakh</p>
+                    </td>
+                    <td>
+                      <p>10.00</p>
+                    </td>
+                    <td>
+                      <p>7.50</p>
+                    </td>
+                    <td>
+                      <p>5.00</p>
+                    </td>
+                    <td>
+                      <p>3.75</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>On the next 50 lakh</p>
+                    </td>
+                    <td>
+                      <p>7.50</p>
+                    </td>
+                    <td>
+                      <p>5.00</p>
+                    </td>
+                    <td>
+                      <p>3.75</p>
+                    </td>
+                    <td>
+                      <p>2.80</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>On the next 1 crore</p>
+                    </td>
+                    <td>
+                      <p>5.00</p>
+                    </td>
+                    <td>
+                      <p>3.75</p>
+                    </td>
+                    <td>
+                      <p>2.50</p>
+                    </td>
+                    <td>
+                      <p>1.88</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>On the next 9 crore</p>
+                    </td>
+                    <td>
+                      <p>3.75</p>
+                    </td>
+                    <td>
+                      <p>2.80</p>
+                    </td>
+                    <td>
+                      <p>1.88</p>
+                    </td>
+                    <td>
+                      <p>1.41</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>On the next 40 crore</p>
+                    </td>
+                    <td>
+                      <p>2.50</p>
+                    </td>
+                    <td>
+                      <p>1.88</p>
+                    </td>
+                    <td>
+                      <p>1.25</p>
+                    </td>
+                    <td>
+                      <p>0.94</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>On the next 50 crore</p>
+                    </td>
+                    <td>
+                      <p>1.25</p>
+                    </td>
+                    <td>
+                      <p>0.94</p>
+                    </td>
+                    <td>
+                      <p>0.68</p>
+                    </td>
+                    <td>
+                      <p>0.51</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>On further sums realised</p>
+                    </td>
+                    <td>
+                      <p>0.25</p>
+                    </td>
+                    <td>
+                      <p>0.19</p>
+                    </td>
+                    <td>
+                      <p>0.13</p>
+                    </td>
+                    <td>
+                      <p>0.10</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>Amount of distribution in rupees</p>
+                    </td>
+                    <td>
+                      <p>Percentage of fee on the amount distributed</p>
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>On the first 50 lakh</p>
+                    </td>
+                    <td>
+                      <p>5.00</p>
+                    </td>
+                    <td>
+                      <p>3.75</p>
+                    </td>
+                    <td>
+                      <p>3.00</p>
+                    </td>
+                    <td>
+                      <p>1.88</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>On the next 75 lakh</p>
+                    </td>
+                    <td>
+                      <p>3.75</p>
+                    </td>
+                    <td>
+                      <p>3.00</p>
+                    </td>
+                    <td>
+                      <p>1.88</p>
+                    </td>
+                    <td>
+                      <p>1.41</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>On the next 1 crore</p>
+                    </td>
+                    <td>
+                      <p>2.50</p>
+                    </td>
+                    <td>
+                      <p>1.88</p>
+                    </td>
+                    <td>
+                      <p>1.25</p>
+                    </td>
+                    <td>
+                      <p>0.94</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>On the next 9 crore</p>
+                    </td>
+                    <td>
+                      <p>1.88</p>
+                    </td>
+                    <td>
+                      <p>1.40</p>
+                    </td>
+                    <td>
+                      <p>0.94</p>
+                    </td>
+                    <td>
+                      <p>0.71</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>On the next 40 crore</p>
+                    </td>
+                    <td>
+                      <p>1.25</p>
+                    </td>
+                    <td>
+                      <p>0.94</p>
+                    </td>
+                    <td>
+                      <p>0.63</p>
+                    </td>
+                    <td>
+                      <p>0.47</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>On the next 50 crore</p>
+                    </td>
+                    <td>
+                      <p>0.63</p>
+                    </td>
+                    <td>
+                      <p>0.48</p>
+                    </td>
+                    <td>
+                      <p>0.34</p>
+                    </td>
+                    <td>
+                      <p>0.25</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>On further sums distributed</p>
+                    </td>
+                    <td>
+                      <p>0.13</p>
+                    </td>
+                    <td>
+                      <p>0.10</p>
+                    </td>
+                    <td>
+                      <p>0.06</p>
+                    </td>
+                    <td>
+                      <p>0.05</p>
+                    </td>
+                  </tr>
+                </table>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/!schedule_2" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051" />
+                <FRBRalias value="Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019: SCHEDULE II" name="title" />
+                <FRBRdate date="2019-11-20" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG051" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02/!schedule_2" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02" />
+                <FRBRdate date="2026-06-02" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE II</p>
+            <p class="reference">[Under regulation 27]</p>
+            <p class="heading">Mode of sale</p>
+          </preface>
+          <mainBody>
+            <part eId="sched_2__part_A">
+              <num>PART A.</num>
+              <heading>AUCTION</heading>
+              <paragraph eId="sched_2__part_A__para_1">
+                <num>(1)</num>
+                <content>
+                  <p>Where an asset is to be sold through auction, the bankruptcy trustee shall do so in the manner specified herein.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_2__part_A__para_2">
+                <num>(2)</num>
+                <content>
+                  <p>The bankruptcy trustee shall prepare a sale strategy in writing for the sale of the asset and may take help of marketing professionals if it is required, which shall be submitted to the Adjudicating Authority along with the progress report under <ref href="#rule_10">regulation 10</ref>.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_2__part_A__para_3">
+                <num>(3)</num>
+                <intro>
+                  <p>The marketing strategy may include-</p>
+                </intro>
+                <clause eId="sched_2__part_A__para_3__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>releasing advertisements for auction of the asset;</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__part_A__para_3__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>preparing information sheets for the asset;</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__part_A__para_3__cl_c">
+                  <num>(c)</num>
+                  <content>
+                    <p>preparing a notice of sale; and</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__part_A__para_3__cl_d">
+                  <num>(d)</num>
+                  <content>
+                    <p>liaising with agents.</p>
+                  </content>
+                </clause>
+              </paragraph>
+              <paragraph eId="sched_2__part_A__para_4">
+                <num>(4)</num>
+                <content>
+                  <p>The bankruptcy trustee shall prepare terms and conditions of sale, including reserve price, earnest money deposit, pre-bid qualification, and time period for full payment.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_2__part_A__para_5">
+                <num>(5)</num>
+                <intro>
+                  <p>The reserve price shall be the value of the asset arrived at in accordance with <ref href="#rule_30">regulation 30</ref> and such valuation shall not be more than six months old:</p>
+                </intro>
+                <proviso eId="sched_2__part_A__para_5__proviso_1">
+                  <content>
+                    <p>Provided that in the event an auction fails at such price, the bankruptcy trustee may, in consultation with the committee, reduce such reserve price up to seventy-five percent of such value to conduct subsequent auctions:</p>
+                  </content>
+                </proviso>
+                <proviso eId="sched_2__part_A__para_5__proviso_2">
+                  <content>
+                    <p>Provided further that in the event of an auction failing in spite of reducing the price up to seventy-five percent, the price may further be reduced with the approval of the committee.</p>
+                  </content>
+                </proviso>
+              </paragraph>
+              <paragraph eId="sched_2__part_A__para_6">
+                <num>(6)</num>
+                <content>
+                  <p>The bankruptcy trustee shall provide any assistance, if necessary, for the conduct of due diligence by interested buyers.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_2__part_A__para_7">
+                <num>(7)</num>
+                <content>
+                  <p>The bankruptcy trustee shall sell the assets through an electronic auction on an online portal, or on a portal designated by the Board (if any), where the interested buyers can register, bid and receive confirmation of the acceptance of their bid online.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_2__part_A__para_8">
+                <num>(8)</num>
+                <content>
+                  <p>The bankruptcy trustee may sell assets through a physical auction, with prior permission of the Adjudicating Authority, if he is of the opinion that it will maximise the realisation from the sale of the assets and is in the best interest of the creditors.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_2__part_A__para_9">
+                <num>(9)</num>
+                <content>
+                  <p>The bankruptcy trustee may engage the services of qualified professional auctioneers specialising in auctioning the assets, provided that such auctioneer fulfils the requirements in <ref href="#rule_5">regulation 5</ref>.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_2__part_A__para_10">
+                <num>(10)</num>
+                <content>
+                  <p>The auction shall be transparent, and the highest bid at any given point shall be visible to the other bidders unless the bankruptcy trustee has received permission from the Adjudicating Authority allowing otherwise regarding the visibility of the bid price.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_2__part_A__para_11">
+                <num>(11)</num>
+                <content>
+                  <p>If required, the bankruptcy trustee may conduct multiple rounds of auctions with a view to maximise the realisation from the sale of assets, and to promote the best interests of the creditors.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_2__part_A__para_12">
+                <num>(12)</num>
+                <content>
+                  <p>On the close of the auction, the payment schedule shall be communicated to the highest bidder. On payment of the full amount, the bankruptcy trustee shall execute the sale and the asset will be transferred in the manner specified in the terms of the sale.</p>
+                </content>
+              </paragraph>
+            </part>
+            <part eId="sched_2__part_B">
+              <num>PART B.</num>
+              <heading>PRIVATE SALE</heading>
+              <paragraph eId="sched_2__part_B__para_1">
+                <num>(1)</num>
+                <content>
+                  <p>Where an asset is to be sold through private sale, the bankruptcy trustee shall conduct the sale in the manner specified herein.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_2__part_B__para_2">
+                <num>(2)</num>
+                <content>
+                  <p>The bankruptcy trustee shall prepare a sale strategy in writing to approach interested buyers for assets to be sold by private sale, which shall be submitted to the Adjudicating Authority along with the progress report under <ref href="#rule_10">regulation 10</ref>.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_2__part_B__para_3">
+                <num>(3)</num>
+                <content>
+                  <p>Private sale may be conducted through directly liaising with potential buyers or their agents, through retail shops, or through any other means that is likely to maximise the realisations from the sale of assets.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_2__part_B__para_4">
+                <num>(4)</num>
+                <content>
+                  <p>The completion of sale, and the delivery of the assets shall be as per the terms of sale.</p>
+                </content>
+              </paragraph>
+            </part>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3__ver_20191201" wId="sched_3" period="#tg_5">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/!schedule_3_20191201" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051" />
+                <FRBRalias value="Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019: FORM A" name="title" />
+                <FRBRdate date="2019-11-20" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG051" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02/!schedule_3_20191201" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02" />
+                <FRBRdate date="2026-06-02" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02/!schedule_3_20191201.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM A</p>
+            <p class="reference">(Under regulation 3(3) of the Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019)</p>
+            <p class="heading">WRITTEN CONSENT TO ACT AS BANKRUPTCY TRUSTEE</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__ver_20191201__intro">
+              <content>
+                <p>[Date]</p>
+                <p>To</p>
+                <p>The Adjudicating Authority</p>
+                <p>[Name of Bench]</p>
+                <p>From</p>
+                <p>[Name of the Insolvency Professional]</p>
+                <p>[Registration number of the Insolvency Professional]</p>
+                <p>[Address of the Insolvency Professional registered with the Board]</p>
+                <p>Subject: Written consent to act as bankruptcy trustee.</p>
+                <p>1. I, [name], an insolvency professional enrolled with [name of insolvency professional agency] and registered with the Board, note that I have been proposed to be appointed as bankruptcy trustee for the bankruptcy process of [name of the bankrupt].</p>
+                <p>2. In accordance with <ref href="#rule_3__subrule_3">regulation 3(3) of the Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019</ref>, I hereby give consent to the proposed appointment.</p>
+                <p>3. I declare and affirm as under: -</p>
+                <p>(a) I am registered with the Board as an insolvency professional.</p>
+                <p>(b) I am not subject to any disciplinary proceedings initiated by the Board or the Insolvency Professional Agency.</p>
+                <p>(c) I do not suffer from any disability to act as a bankruptcy trustee.</p>
+                <p>(d) I am eligible to be appointed as bankruptcy trustee of the bankrupt under <ref href="#rule_3">regulation 3 of the Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019</ref> and other applicable provisions of the Code and regulations.</p>
+                <p>(e) I shall make the disclosures in accordance with the code of conduct for insolvency professionals as set out in the Insolvency and Bankruptcy Board of India (Insolvency Professionals) Regulations, 2016;</p>
+                <p>(f) I have the following processes in hand:</p>
+                <p>Sl. No. Role as No. of processes on the date of consent</p>
+                <p>1 Interim Resolution Professional</p>
+                <p>2 Resolution Professional of:</p>
+                <p>a. Corporate debtors</p>
+                <p>b.Personal guarantors or individuals or partnership firms</p>
+                <p>3 Liquidator of:</p>
+                <p>a. Liquidation Process</p>
+                <p>b. Voluntary Liquidation Process</p>
+                <p>4 Bankruptcy Trustee</p>
+                <p>5 Authorised Representative</p>
+                <p>6 Any other (please state)</p>
+                <p>Date:</p>
+                <p>Place:</p>
+                <p>(Signature of Insolvency Professional)</p>
+                <p>Registration No.…..</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" wId="sched_3" period="#tg_2" status="removed">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/!schedule_3" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051" />
+                <FRBRalias value="Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019: FORM A" name="title" />
+                <FRBRdate date="2019-11-20" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG051" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02/!schedule_3" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02" />
+                <FRBRdate date="2026-06-02" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM A</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__intro">
+              <content>
+                <p />
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4__ver_20191201" wId="sched_4" period="#tg_5">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/!schedule_4_20191201" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051" />
+                <FRBRalias value="Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019: FORM B" name="title" />
+                <FRBRdate date="2019-11-20" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG051" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02/!schedule_4_20191201" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02" />
+                <FRBRdate date="2026-06-02" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02/!schedule_4_20191201.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM B</p>
+            <p class="reference">(Under regulation 26(2) of the Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019)</p>
+            <p class="heading">Form to appoint proxy</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_4__ver_20191201__intro">
+              <content>
+                <p>Full name of the bankrupt: [Insert matter name / application number for the bankruptcy process]</p>
+                <p>Full Name of Creditor</p>
+                <p>Address Present Permanent Business</p>
+                <p>Identification number Aadhaar PAN CIN GSTIN</p>
+                <p>Number</p>
+                <p>Email</p>
+                <p>I, being [insert name of creditor] holding [insert voting share] of the debt of the bankrupt, hereby appoint:</p>
+                <p>1. Full name</p>
+                <p>Address Present Permanent Business</p>
+                <p>Identification Aadhaar PAN CIN GSTIN</p>
+                <p>Number Number</p>
+                <p>E-mail</p>
+                <p>Signature</p>
+                <p>or failing him;</p>
+                <p>2. Full name</p>
+                <p>Address Present Permanent Business</p>
+                <p>Identification Number Aadhaar PAN CIN GSTIN</p>
+                <p>Number</p>
+                <p>E-mail</p>
+                <p>Signature</p>
+                <p>as my proxy to attend and vote for me and on my behalf at the meeting of the committee to be held on [insert date and time of meeting] at [insert venue of the meeting], and at any adjournment thereof in respect of the matters indicated in the notice of the meeting [provide details of the notice], as listed below:</p>
+                <p>[insert matters as listed in the agenda]</p>
+                <p>Signed this [insert date] day of [insert month] [insert year]</p>
+                <p>Signature of creditor:</p>
+                <p>Signature of proxy:</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4" wId="sched_4" period="#tg_2" status="removed">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/!schedule_4" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051" />
+                <FRBRalias value="Insolvency and Bankruptcy Board of India (Bankruptcy Process for Personal Guarantors to Corporate Debtors) Regulations, 2019: FORM B" name="title" />
+                <FRBRdate date="2019-11-20" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG051" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02/!schedule_4" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02" />
+                <FRBRdate date="2026-06-02" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02/!schedule_4.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG051/eng@2026-06-02.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM B</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_4__intro">
+              <content>
+                <p />
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

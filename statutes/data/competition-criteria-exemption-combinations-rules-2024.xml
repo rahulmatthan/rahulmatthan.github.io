@@ -1,0 +1,368 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2024/549E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2024/549E" />
+          <FRBRalias value="The Competition (Criteria for Exemption of Combinations) Rules, 2024" name="title" />
+          <FRBRdate date="2024-09-09" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="549E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2024/549E/eng@2024-09-10/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2024/549E/eng@2024-09-10" />
+          <FRBRdate date="2024-09-10" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2024/549E/eng@2024-09-10/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2024/549E/eng@2024-09-10.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2024-09-09" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="507" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2024-09-09" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20240910_1" date="2024-09-10" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_ad" />
+            <destination href="/akn/in/act/gsr/2024/549E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20240910_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2024/549E/eng@2024-09-10" showAs="The Competition (Criteria for Exemption of Combinations) Rules, 2024" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2024-09-09">New Delhi, the 9th September, 2024</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 549(E).– In exercise of the powers conferred by clause (ad) of sub-section (2) of section 63 of the Competition Act, 2002 (12 of 2003), the Central Government hereby makes the following rules, namely:––</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Competition (Criteria for Exemption of Combinations) Rules, 2024.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force with effect from the 10th day September, 2024.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,</p>
+          </intro>
+          <subclause eId="rule_2__subrule_1__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>"Act" means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_2__subrule_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>“Schedule” means the schedule appended to these rules.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The words and expressions used in these rules but not defined, shall have the same meanings, respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Criteria for exemption of categories of Combinations</heading>
+        <content>
+          <p>the categories of combinations which fulfil the criteria mentioned in <ref href="#sched_1">the Schedule</ref> shall be exempted from the requirement to comply with sub-sections (2), (2A) and (4) of section 6 of the Act.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2024/549E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2024/549E" />
+                <FRBRalias value="The Competition (Criteria for Exemption of Combinations) Rules, 2024: SCHEDULE" name="title" />
+                <FRBRdate date="2024-09-09" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="549E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2024/549E/eng@2024-09-10/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2024/549E/eng@2024-09-10" />
+                <FRBRdate date="2024-09-10" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2024/549E/eng@2024-09-10/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2024/549E/eng@2024-09-10.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE</p>
+            <p class="reference">[see rule 3]</p>
+            <p class="heading">Criteria for exemption</p>
+          </preface>
+          <mainBody>
+            <paragraph eId="sched_1__para_1">
+              <num>1.</num>
+              <intro>
+                <p>An acquisition of shares of an enterprise in ordinary course of business where the said transaction is –</p>
+              </intro>
+              <clause eId="sched_1__para_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>an acquisition of unsubscribed shares upon devolvement as per covenant of an underwriting agreement by any person registered with the Securities and Exchange Board of India established under the Securities and Exchange Board of India Act, 1992 (15 of 1992) or other similar authority established under any law for the time being in force outside India, as an underwriter, in so far as the total shares or voting rights held by the acquirer, directly or indirectly, does not entitle the acquirer to hold more than twenty-five per cent. of the total shares or voting rights of the company, of which shares are being acquired; or</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__para_1__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>an acquisition of shares as a stockbroker registered with the Securities and Exchange Board of India, or other similar authority established under any law for the time being in force outside India, in so far as the total shares or voting rights held by the acquirer, directly or indirectly, does not entitle the acquirer to hold more than twenty-five per cent. of the total shares or voting rights of the company, of which shares are being acquired; or</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__para_1__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>an acquisition of shares as a mutual fund registered with the Securities and Exchange Board of India, or other similar authority established under any law for the time being in force outside India, in so far as the total shares or voting rights held by the acquirer, directly or indirectly, does not entitle the acquirer to hold more than ten per cent. of the total shares or voting rights of the company, of which shares are being acquired.</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__para_2">
+              <num>2.</num>
+              <intro>
+                <p>An acquisition of shares or voting rights solely as an investment in so far as the total shares or voting rights held by the acquirer, directly or indirectly, does not entitle the acquirer to hold more than twenty-five per cent. of the total shares or voting rights of the company, of which shares or voting rights are being acquired, not leading to acquisition of control of the enterprise whose shares or voting rights are being acquired.</p>
+              </intro>
+              <hcontainer eId="sched_1__para_2__hcontainer_1" name="explanation">
+                <num>Explanation: -</num>
+                <intro>
+                  <p>In <ref href="#sched_1__para_2" bnl:basis="inferred">Rule 2</ref>, the acquisition of shares or voting rights of an enterprise shall be treated as solely as an investment where ––</p>
+                </intro>
+                <clause eId="sched_1__para_2__hcontainer_1__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>pursuant to the said acquisition, the acquirer does not gain a right or ability to have a representation on the board of directors of any enterprise either as a director or as an observer;</p>
+                  </content>
+                </clause>
+                <clause eId="sched_1__para_2__hcontainer_1__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>pursuant to the said acquisition, the acquirer does not gain a right or ability to access commercially sensitive information of any enterprise;</p>
+                  </content>
+                </clause>
+                <clause eId="sched_1__para_2__hcontainer_1__cl_c">
+                  <num>(c)</num>
+                  <intro>
+                    <p>the acquirer or its group entities and their affiliates are not engaged in––</p>
+                  </intro>
+                  <subclause eId="sched_1__para_2__hcontainer_1__cl_c__subcl_i">
+                    <num>(i)</num>
+                    <content>
+                      <p>any activity relating to production of similar or identical or substitutable product or service as offered by the target or its downstream group entities and their affiliates;</p>
+                    </content>
+                  </subclause>
+                  <subclause eId="sched_1__para_2__hcontainer_1__cl_c__subcl_ii">
+                    <num>(ii)</num>
+                    <content>
+                      <p>any activity relating to production, supply, distribution, storage, sale and service or trade in product or provision of service which are at different stages or level of production chain to the activities of the target or of its downstream group entities and their affiliates; or</p>
+                    </content>
+                  </subclause>
+                  <subclause eId="sched_1__para_2__hcontainer_1__cl_c__subcl_iii">
+                    <num>(iii)</num>
+                    <content>
+                      <p>any activity relating to production, supply, distribution, storage, sale and service or trade in product or provision of service which are complementary to the activities of the target or any of its downstream group entities or their affiliates:</p>
+                    </content>
+                  </subclause>
+                  <proviso eId="sched_1__para_2__hcontainer_1__cl_c__proviso_1">
+                    <content>
+                      <p>Provided, where the acquirer or its group entities or their affiliates are engaged in any of the aforesaid activities mentioned in this clause, the acquisition shall be considered to be solely as an investment if such acquisition does not result in the acquirer holding ten per cent. or more shares or voting rights after the acquisition.</p>
+                    </content>
+                  </proviso>
+                </clause>
+              </hcontainer>
+            </paragraph>
+            <paragraph eId="sched_1__para_3">
+              <num>3.</num>
+              <intro>
+                <p>An acquisition of additional shares or voting rights of an enterprise by the acquirer or its group entities, where the acquirer or its group entities, prior to acquisition, holds shares or voting rights of the enterprise, but does not hold more than twenty-five per cent. of the shares or voting rights of the enterprise, either prior to or after such acquisition:</p>
+              </intro>
+              <proviso eId="sched_1__para_3__proviso_1">
+                <intro>
+                  <p>Provided that ––</p>
+                </intro>
+                <subclause eId="sched_1__para_3__proviso_1__subcl_i">
+                  <num>(i)</num>
+                  <content>
+                    <p>such acquisition does not result in acquisition of control of such enterprise by the acquirer or its group;</p>
+                  </content>
+                </subclause>
+                <subclause eId="sched_1__para_3__proviso_1__subcl_ii">
+                  <num>(ii)</num>
+                  <content>
+                    <p>pursuant to the acquisition, the acquirer or its group entities do not gain a right or ability to have a representation on the board of directors of any enterprise either as a director or as an observer for the first time;</p>
+                  </content>
+                </subclause>
+                <subclause eId="sched_1__para_3__proviso_1__subcl_iii">
+                  <num>(iii)</num>
+                  <content>
+                    <p>pursuant to the acquisition, the acquirer or its group entities do not gain a right or ability to access commercially sensitive information of any enterprise for the first time except where the acquirer or its group entities already have right or ability to have a representation on the board of directors of any enterprise as a director;</p>
+                  </content>
+                </subclause>
+                <subclause eId="sched_1__para_3__proviso_1__subcl_iv">
+                  <num>(iv)</num>
+                  <content>
+                    <p>in case the activities of the acquirer or its group entities and their affiliates exhibit horizontal or vertical or complementary linkages with the activities of target or its downstream group entities and their affiliates, the incremental shareholding or voting rights acquired by a single acquisition or a series of smaller inter-connected acquisitions does not exceed five per cent. and such acquisition does not result in the shareholding or voting rights of the acquirer or its group entities increasing from less than ten per cent. to ten per cent. or more.</p>
+                  </content>
+                </subclause>
+              </proviso>
+            </paragraph>
+            <paragraph eId="sched_1__para_4">
+              <num>4.</num>
+              <intro>
+                <p>An acquisition of additional shares or voting rights of an enterprise by the acquirer or its group entities, where the acquirer or its group entities, prior to acquisition, holds more than twenty-five per cent. shares or voting rights of the enterprise, but does not hold more than fifty per cent. of the shares or voting rights of the enterprise, either prior to or after such acquisition:</p>
+              </intro>
+              <proviso eId="sched_1__para_4__proviso_1">
+                <content>
+                  <p>Provided that such acquisition does not result in change in control of such enterprise.</p>
+                </content>
+              </proviso>
+            </paragraph>
+            <paragraph eId="sched_1__para_5">
+              <num>5.</num>
+              <content>
+                <p>An acquisition of shares or voting rights, where the acquirer or its group entities, prior to acquisition, has more than fifty per cent. shares or voting rights in the enterprise whose shares or voting rights are being acquired, except in the cases where the transaction results in change in control of such enterprise.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_6">
+              <num>6.</num>
+              <heading>An acquisition of assets of an enterprise in ordinary course of business</heading>
+              <content>
+                <p>The acquisition of assets of an enterprise shall be treated as in ordinary course of business provided that said acquisition involves acquisition of stock-in-trade, raw materials, stores and spares, trade receivables or other similar current assets that do not constitute business.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_7">
+              <num>7.</num>
+              <content>
+                <p>An acquisition of assets, not directly related to the business activity of the party acquiring the asset or made solely as an investment, not leading to control of the enterprise whose assets are being acquired except where the assets being acquired represent substantial business operations in a particular location or for a particular product or service of the enterprise, of which assets are being acquired, irrespective of whether such assets are organised as a separate legal entity or not.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_8">
+              <num>8.</num>
+              <content>
+                <p>An acquisition of shares pursuant to a bonus issue or stock splits or consolidation of face value of shares or buy back of shares or subscription to rights issue of shares, not leading to a change in control.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_9">
+              <num>9.</num>
+              <content>
+                <p>An acquisition of assets by one person or enterprise, of another person or enterprise within the same group, except in cases where there is change in control over assets being acquired.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_10">
+              <num>10.</num>
+              <content>
+                <p>A merger or amalgamation of enterprises within the same group provided that the transaction does not result in change in control.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_11">
+              <num>11.</num>
+              <content>
+                <p>Acquisition of shares, control, voting rights or assets by a purchaser approved by the Competition Commission of India pursuant to and in accordance with its order under section 31 of the Act.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_12">
+              <num>12.</num>
+              <content>
+                <p>Demerger of a company and issue of shares by resulting company, in consideration of demerger, either to the demerged company or to the shareholders of the demerged company in the proportion of their shareholding in the demerged company prior to the demerger, except for discharge of consideration for fractional shares.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_13">
+              <num>13.</num>
+              <intro>
+                <p>For the purpose of this schedule,––</p>
+              </intro>
+              <subparagraph eId="sched_1__para_13__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>The acquirer and its group entities mean the ultimate controlling person of the acquirer and other entities forming part of the same group.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_13__subpara_2">
+                <num>(2)</num>
+                <intro>
+                  <p>An entity is considered to be an affiliate of another enterprise if that another enterprise has––</p>
+                </intro>
+                <subclause eId="sched_1__para_13__subpara_2__subcl_i">
+                  <num>(i)</num>
+                  <content>
+                    <p>ten per cent. or more of the shareholding or voting rights of the enterprise; or</p>
+                  </content>
+                </subclause>
+                <subclause eId="sched_1__para_13__subpara_2__subcl_ii">
+                  <num>(ii)</num>
+                  <content>
+                    <p>right or ability to have a representation on the board of directors of the enterprise either as a director or as an observer; or</p>
+                  </content>
+                </subclause>
+                <subclause eId="sched_1__para_13__subpara_2__subcl_iii">
+                  <num>(iii)</num>
+                  <content>
+                    <p>right or ability to access commercially sensitive information of the enterprise.</p>
+                  </content>
+                </subclause>
+              </subparagraph>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

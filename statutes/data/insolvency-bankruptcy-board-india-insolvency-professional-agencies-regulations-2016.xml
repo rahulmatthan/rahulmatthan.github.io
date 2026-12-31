@@ -1,0 +1,1138 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="regulation" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2016/REG002/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2016/REG002" />
+          <FRBRalias value="Insolvency and Bankruptcy Board of India (Insolvency Professional Agencies) Regulations, 2016" name="title" />
+          <FRBRalias value="IBBI/2016-17/GN/REG002" name="notificationNumber" />
+          <FRBRdate date="2016-11-22" name="publication" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="REG002" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2016/REG002/eng@2022-07-04/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2016/REG002/eng@2022-07-04" />
+          <FRBRdate date="2022-07-04" name="version" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2016/REG002/eng@2022-07-04/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2016/REG002/eng@2022-07-04.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2016-11-22" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="420" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2016-11-22" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20161122_1" date="2016-11-22" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20181011_2" date="2018-10-11" source="#ibbi_ipa_2018_reg033" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20181011_5" date="2018-10-11" source="#ibbi_ipa_2018_reg033" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20190723_4" date="2019-07-23" source="#ibbi_ipa_2019_reg044" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20190723_6" date="2019-07-23" source="#ibbi_ipa_2019_reg044" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20220704_3" date="2022-07-04" source="#ibbi_ipa_2022_reg089" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20220704_7" date="2022-07-04" source="#ibbi_ipa_2022_reg089" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#ibbi_ipa_2018_reg033" />
+            <destination href="#rule_3" />
+            <force period="#tg_8" />
+            <old href="#rule_3__ver_20161122">
+              <h:p>Eligibility for registration No person shall be eligible to be registered as an insolvency professional agency unless it is a company registered under section 8 of the Companies Act, 2013, and - (a) its sole object is to carry on the functions of an insolvency professional agency under the Code; (b) it has bye-laws and governance structure in accordance with the Insolvency and Bankruptcy Board of India (Model Bye-Laws and Governing Board of Insolvency Professional Agencies), 2016; (c) it has a minimum net worth of ten crore rupees; (d) it has a paid-up share capital of five crore rupees, (e) it is not under the control of person(s) resident outside India, (f) not more than 49% of its share capital is held, directly or indirectly, by persons resident outside India; and (g) it is not a subsidiary of a body corporate through more than one layer: Explanation: “layer” in relation to a body corporate means its subsidiary; (h) itself, its promoters, its directors and persons holding more than 10% of its share capital are fit and proper persons. Explanation: For determining whether a person is fit and proper under these Regulations, the Board may take account of any consideration as it deems fit, including but not limited to the following criteria- (i) integrity, reputation and character, (ii) absence of convictions and restraint orders, and (iii) competence including financial solvency and net worth.</h:p>
+            </old>
+            <new href="#rule_3">
+              <h:p>Eligibility for registration (1) No person shall be eligible for registration as an insolvency professional agency unless it is a company registered under section 8 of the Companies Act, 2013, and - (a) its sole object is to carry on the functions of an insolvency professional agency under the Code; (b) it has bye-laws and governance structure in accordance with the Insolvency and Bankruptcy Board of India (Model Bye-Laws and Governing Board of Insolvency Professional Agencies) Regulations, 2016; (c) it has a minimum net worth of ten crore rupees; (d) it has a paid-up share capital of five crore rupees; (e) it is not under the control of any person resident outside India; (f) not more than forty-nine per cent. of its share capital is held, directly or indirectly, by persons resident outside India; (g) it is not a subsidiary of a body corporate through more than one layer; and (h) the applicant, its promoters, its directors and its shareholders are fit and proper persons. Explanation 1.- For the purposes of clause (g), “layer” in relation to a body corporate means its subsidiary. Explanation 2.- For determining whether a person is fit and proper under clause (h), the Board may take into account any consideration as it deems fit, including but not limited to the following criteria, namely: - (i) integrity, reputation and character, (ii) absence of conviction and restraint orders, (iii) competence including financial solvency and net worth. (2) No person shall at any time, directly or indirectly, either individually or together with persons acting in concert, acquire or hold more than five per cent. of the paid-up equity share capital in an insolvency professional agency: Provided that- (i) a stock exchange; (ii) a depository; (iii) a banking company; (iv) an insurance company; (v) a public financial institution; and (vi) a multilateral financial institution, may, acquire or hold, directly or indirectly, either individually or together with persons acting in concert, up to fifteen per cent. of the paid-up equity share capital of an insolvency professional agency: Provided further that- (i) the Central Government; (ii) a State Government; and (iii) a statutory regulator, may, acquire or hold, directly or indirectly, up to hundred per cent. of the paid-up equity share capital of an insolvency professional agency.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#ibbi_ipa_2019_reg044" />
+            <destination href="#rule_5__subrule_2__cl_c" />
+            <force period="#tg_9" />
+            <old href="#rule_5__subrule_2__cl_c__ver_20161122">
+              <h:p>pay a fee of five lakh rupees to the Board, payable every year after the year in which the certificate is granted or renewed;</h:p>
+            </old>
+            <new href="#rule_5__subrule_2__cl_c">
+              <h:p>pay an annual fee of five lakh rupees to the Board, within fifteen days from the date of commencement of the financial year: Provided that no annual fee shall be payable in the financial year in which an insolvency professional agency is granted registration or renewal, as the case may be: Provided further that without prejudice to any other action which the Board may take as permissible under the Code, any delay in payment of fee by an insolvency professional agency shall attract simple interest at the rate of twelve percent per annum until paid. Illustration (a) Where an insolvency professional agency is registered on 1st December, 2016 upon receipt of an application fee of ten lakh rupees along with the application for registration, no further fee is required to be paid for the financial year 2016-17. The annual fee of five lakh rupees becomes due on 1st April, 2017 and shall be paid by 15th April, 2017 for the financial year 2017-18. It becomes similarly due on 1st April, 2018 to be paid by 15th April, 2018, on 1st April, 2019 to be paid by 15th April, 2019, on 1st April, 2020 to be paid by 15th April, 2020 and on 1st April, 2021 to be paid by 15th April, 2021. Thereafter, the insolvency professional agency may apply for renewal of registration along with an application fee of five lakh rupees. If renewal is granted, there will be no annual fee for 2021-22. (b) Where the annual fee is paid on 20th April, 2017, interest at the rate of twelve percent per annum shall be paid for the delay of five days.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#ibbi_ipa_2022_reg089" />
+            <destination href="#rule_8" />
+            <force period="#tg_10" />
+            <old href="#rule_8__ver_20161122">
+              <h:p>Disciplinary proceedings (1) Based on the findings of an inspection or investigation, or on material otherwise available on record, if the Board is of the prima facie opinion that sufficient cause exists to take actions permissible under section 220, it shall issue a show-cause notice to the insolvency professional agency. (2) The show-cause notice shall be in writing, and shall state- (a) the provisions of the Code under which it has been issued; (b) the details of the alleged facts; (c) the details of the evidence in support of the alleged facts; (d) the provisions of the Code, rules, regulations or guidelines thereunder allegedly violated, or the manner in which the public interest is allegedly affected; (e) the actions or directions that the Board proposes to take or issue if the allegations are established; (f) the manner in which the insolvency professional agency is required to respond to the show-cause notice; (g) consequences of failure to respond to the show-cause notice; and (h) procedure to be followed for disposal of the show-cause notice. (3) The show- cause notice shall enclose copies of relevant documents and extracts of relevant portions from the report of investigation or inspection, or other records. (4) A show-cause notice issued shall be served on the insolvency professional agency in the following manner- (a) by sending it to the insolvency professional agency at its the registered office, by registered post with acknowledgement due; or (b) by an appropriate electronic means to the email address provided by the insolvency professional agency to the Board. (5) The Board shall constitute a Disciplinary Committee for disposal of the show- cause notice. (6) The Disciplinary Committee shall dispose of the show-cause notice assigned under (5) by a reasoned order in adherence to principles of natural justice. (7) The Disciplinary Committee shall endeavour to dispose of the show-cause notice within a period of six months of the assignment. (8) The Disciplinary Committee shall consider the submissions, if any, made by the insolvency professional agency. (9) After considering the relevant material facts and circumstances and material on record, the Disciplinary Committee shall dispose of the show-cause notice by a reasoned order. (10) The order in disposal of a show-cause notice may provide for- (a) no action; (b) warning; (c) any of the actions under section 220(2) to (4); or (d) a reference to the Board to take any action under section 220(5). (11) The order passed under sub-regulation (10) shall not become effective until thirty days have elapsed from the date of issue of the order unless the Disciplinary Committee states otherwise in the order along with the reason for the same. (12) The order passed under sub-regulation (10) shall be issued to the insolvency professional agency immediately, and published on the website of the Board. (13) If the order passed under sub-regulation (10) suspends or cancels the registration of the insolvency professional agency, the Disciplinary Committee shall require the insolvency professional agency to- (a) discharge pending obligations; (b) continue its functions till such time as may be specified, to enable the enrolment of its members with another insolvency professional agency; and (c) comply with any other directions as considered appropriate.</h:p>
+            </old>
+            <new href="#rule_8">
+              <h:p>Disciplinary proceedings The disciplinary proceedings shall be conducted in accordance with the provisions of the Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017.</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_196" />
+            <source href="/akn/in/act/2016/31/~sec_201" />
+            <source href="/akn/in/act/2016/31/~sec_202" />
+            <source href="/akn/in/act/2016/31/~sec_219" />
+            <source href="/akn/in/act/2016/31/~sec_220" />
+            <source href="/akn/in/act/2016/31/~sec_240" />
+            <destination href="/akn/in/act/regulation/ibbi/2016/REG002" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20161122_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20181011_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20220704_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20190723_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20161122_1" end="#e_amendment_20181011_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20161122_1" end="#e_amendment_20190723_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20161122_1" end="#e_amendment_20220704_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_amendment_20181011_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_amendment_20190723_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_amendment_20220704_7" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/ibbi/2016/REG002/eng@2016-11-22" showAs="Insolvency and Bankruptcy Board of India (Insolvency Professional Agencies) Regulations, 2016" />
+        <passiveRef eId="ibbi_ipa_2018_reg033" href="/akn/in/act/regulation/ibbi/2018/REG033" showAs="Insolvency and Bankruptcy Board of India (Insolvency Professional Agencies) (Amendment) Regulations, 2018 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 381) is dated Thursday 11 October 2018; publication = the date of the Gazette issue (corpus rule))" />
+        <passiveRef eId="ibbi_ipa_2019_reg044" href="/akn/in/act/regulation/ibbi/2019/REG044" showAs="Insolvency and Bankruptcy Board of India (Insolvency Professional Agencies) (Amendment) Regulations, 2019 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 259) is dated Tuesday 23 July 2019; publication = the date of the Gazette issue (corpus rule))" />
+        <passiveRef eId="ibbi_ipa_2022_reg089" href="/akn/in/act/regulation/ibbi/2022/REG089" showAs="Insolvency and Bankruptcy Board of India (Insolvency Professional Agencies) (Amendment) Regulations, 2022 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 339) is dated Monday 4 July 2022; publication = the date of the Gazette issue (corpus rule))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="ibbi" href="/ontology/organization/in/ibbi" showAs="Insolvency and Bankruptcy Board of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docProponent">INSOLVENCY AND BANKRUPTCY BOARD OF INDIA</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2016-11-21">New Delhi, the 21st November, 2016</docDate>
+      </p>
+      <p>
+        <shortTitle>Insolvency and Bankruptcy Board of India (Insolvency Professional Agencies) Regulations, 2016</shortTitle>
+      </p>
+    </preface>
+    <preamble>
+      <p>IBBI/2016-17/GN/REG002..— In exercise of the powers conferred by sections 196, 201, 202, 219, and 220 read with section 240 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016), the Board hereby makes the following Regulations to provide a framework for regulation of insolvency professional agencies in terms hereof, namely-</p>
+    </preamble>
+    <body>
+      <chapter eId="chp_I">
+        <num>CHAPTER I</num>
+        <heading>PRELIMINARY</heading>
+        <rule eId="rule_1" period="#tg_1">
+          <num>1.</num>
+          <heading>Short title and commencement</heading>
+          <subrule eId="rule_1__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>These Regulations may be called the Insolvency and Bankruptcy Board of India (Insolvency Professional Agencies) Regulations, 2016.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_1__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>These Regulations shall come into force on the date of their publication in the Official Gazette.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_2" period="#tg_1">
+          <num>2.</num>
+          <heading>Definitions</heading>
+          <subrule eId="rule_2__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>In these Regulations, unless the context otherwise requires -</p>
+            </intro>
+            <clause eId="rule_2__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>“Code” means the Insolvency and Bankruptcy Code, 2016;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>“control” shall have the same meaning as assigned to it in <ref href="/akn/in/act/2013/18/~sec_2__cl_27">section 2(27) of the Companies Act, 2013</ref>;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>“certificate of registration” means a certificate of registration granted or renewed by the Board under these Regulations;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>“net worth” shall have the same meaning as assigned to it under <ref href="/akn/in/act/2013/18/~sec_2__cl_57">section 2(57) of the Companies Act, 2013</ref>.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_2__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Unless the context otherwise requires, words and expressions used and not defined in these Regulations, shall have the meanings assigned to them in the Code.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_II">
+        <num>CHAPTER II</num>
+        <heading>REGISTRATION</heading>
+        <rule eId="rule_3__ver_20161122" wId="rule_3" period="#tg_5">
+          <num>3.</num>
+          <heading>Eligibility for registration</heading>
+          <intro>
+            <p>No person shall be eligible to be registered as an insolvency professional agency unless it is a company registered under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Companies Act, 2013</ref>, and -</p>
+          </intro>
+          <clause eId="rule_3__ver_20161122__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>its sole object is to carry on the functions of an insolvency professional agency under the Code;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__ver_20161122__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>it has bye-laws and governance structure in accordance with the Insolvency and Bankruptcy Board of India (Model Bye-Laws and Governing Board of Insolvency Professional Agencies), 2016;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__ver_20161122__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>it has a minimum net worth of ten crore rupees;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__ver_20161122__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>it has a paid-up share capital of five crore rupees,</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__ver_20161122__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>it is not under the control of person(s) resident outside India,</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__ver_20161122__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>not more than 49% of its share capital is held, directly or indirectly, by persons resident outside India; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__ver_20161122__cl_g">
+            <num>(g)</num>
+            <intro>
+              <p>it is not a subsidiary of a body corporate through more than one layer:</p>
+            </intro>
+            <hcontainer eId="rule_3__ver_20161122__cl_g__hcontainer_1" name="explanation">
+              <num>Explanation:</num>
+              <content>
+                <p>“layer” in relation to a body corporate means its subsidiary;</p>
+              </content>
+            </hcontainer>
+          </clause>
+          <clause eId="rule_3__ver_20161122__cl_h">
+            <num>(h)</num>
+            <intro>
+              <p>itself, its promoters, its directors and persons holding more than 10% of its share capital are fit and proper persons.</p>
+            </intro>
+            <hcontainer eId="rule_3__ver_20161122__cl_h__hcontainer_1" name="explanation">
+              <num>Explanation:</num>
+              <intro>
+                <p>For determining whether a person is fit and proper under these Regulations, the Board may take account of any consideration as it deems fit, including but not limited to the following criteria-</p>
+              </intro>
+              <subclause eId="rule_3__ver_20161122__cl_h__hcontainer_1__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>integrity, reputation and character,</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__ver_20161122__cl_h__hcontainer_1__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>absence of convictions and restraint orders, and</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__ver_20161122__cl_h__hcontainer_1__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>competence including financial solvency and net worth.</p>
+                </content>
+              </subclause>
+            </hcontainer>
+          </clause>
+        </rule>
+        <rule eId="rule_3" wId="rule_3" period="#tg_2">
+          <num>3.</num>
+          <heading>Eligibility for registration</heading>
+          <subrule eId="rule_3__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>No person shall be eligible for registration as an insolvency professional agency unless it is a company registered under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Companies Act, 2013</ref>, and -</p>
+            </intro>
+            <clause eId="rule_3__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>its sole object is to carry on the functions of an insolvency professional agency under the Code;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>it has bye-laws and governance structure in accordance with the Insolvency and Bankruptcy Board of India (Model Bye-Laws and Governing Board of Insolvency Professional Agencies) Regulations, 2016;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>it has a minimum net worth of ten crore rupees;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>it has a paid-up share capital of five crore rupees;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>it is not under the control of any person resident outside India;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>not more than forty-nine per cent. of its share capital is held, directly or indirectly, by persons resident outside India;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__cl_g">
+              <num>(g)</num>
+              <content>
+                <p>it is not a subsidiary of a body corporate through more than one layer; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__cl_h">
+              <num>(h)</num>
+              <content>
+                <p>the applicant, its promoters, its directors and its shareholders are fit and proper persons.</p>
+              </content>
+            </clause>
+            <hcontainer eId="rule_3__subrule_1__hcontainer_1" name="explanation">
+              <num>Explanation 1.-</num>
+              <content>
+                <p>For the purposes of <ref href="#rule_3__subrule_1__cl_g">clause (g)</ref>, “layer” in relation to a body corporate means its subsidiary.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="rule_3__subrule_1__hcontainer_2" name="explanation">
+              <num>Explanation 2.-</num>
+              <intro>
+                <p>For determining whether a person is fit and proper under <ref href="#rule_3__subrule_1__cl_h">clause (h)</ref>, the Board may take into account any consideration as it deems fit, including but not limited to the following criteria, namely: -</p>
+              </intro>
+              <subclause eId="rule_3__subrule_1__hcontainer_2__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>integrity, reputation and character,</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__subrule_1__hcontainer_2__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>absence of conviction and restraint orders,</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__subrule_1__hcontainer_2__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>competence including financial solvency and net worth.</p>
+                </content>
+              </subclause>
+            </hcontainer>
+          </subrule>
+          <subrule eId="rule_3__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>No person shall at any time, directly or indirectly, either individually or together with persons acting in concert, acquire or hold more than five per cent. of the paid-up equity share capital in an insolvency professional agency:</p>
+            </intro>
+            <proviso eId="rule_3__subrule_2__proviso_1">
+              <intro>
+                <p>Provided that-</p>
+              </intro>
+              <subclause eId="rule_3__subrule_2__proviso_1__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>a stock exchange;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__subrule_2__proviso_1__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>a depository;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__subrule_2__proviso_1__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>a banking company;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__subrule_2__proviso_1__subcl_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>an insurance company;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__subrule_2__proviso_1__subcl_v">
+                <num>(v)</num>
+                <content>
+                  <p>a public financial institution; and</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__subrule_2__proviso_1__subcl_vi">
+                <num>(vi)</num>
+                <content>
+                  <p>a multilateral financial institution,</p>
+                </content>
+              </subclause>
+              <wrapUp>
+                <p>may, acquire or hold, directly or indirectly, either individually or together with persons acting in concert, up to fifteen per cent. of the paid-up equity share capital of an insolvency professional agency:</p>
+              </wrapUp>
+            </proviso>
+            <proviso eId="rule_3__subrule_2__proviso_2">
+              <intro>
+                <p>Provided further that-</p>
+              </intro>
+              <subclause eId="rule_3__subrule_2__proviso_2__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>the Central Government;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__subrule_2__proviso_2__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>a State Government; and</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__subrule_2__proviso_2__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>a statutory regulator,</p>
+                </content>
+              </subclause>
+              <wrapUp>
+                <p>may, acquire or hold, directly or indirectly, up to hundred per cent. of the paid-up equity share capital of an insolvency professional agency.</p>
+              </wrapUp>
+            </proviso>
+          </subrule>
+        </rule>
+        <rule eId="rule_4" period="#tg_1">
+          <num>4.</num>
+          <heading>Application for registration or renewal thereof</heading>
+          <subrule eId="rule_4__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>A company eligible for registration as an insolvency professional agency, may make an application to the Board in Form A of <ref href="#sched_1">the Schedule</ref> to these Regulations, along with a non-refundable application fee of ten lakh rupees.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>An insolvency professional agency who has been granted registration under <ref href="#rule_5">Regulation 5</ref>, may six months before the expiry of such registration, make an application for renewal in Form A of <ref href="#sched_1">the Schedule</ref> to these Regulations, along with a non-refundable application fee of five lakh rupees.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The Board shall acknowledge an application made under this Regulation within seven days of its receipt.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The Board shall examine the application, and give an opportunity to the applicant to remove the deficiencies, if any, in the application.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The Board may require the applicant to submit, within reasonable time, additional documents, information or clarification that it deems fit.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_6">
+            <num>(6)</num>
+            <content>
+              <p>The Board may require the applicant to appear, within reasonable time, before the Board in person, or through its authorised representative for clarifications required for processing the application.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_5" period="#tg_1">
+          <num>5.</num>
+          <heading>Grant of certificate of registration</heading>
+          <subrule eId="rule_5__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>If the Board is satisfied, after such inspection or inquiry as it deems necessary and having regard to the principles specified in section 200 of the Code, that the applicant:—</p>
+            </intro>
+            <clause eId="rule_5__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>is eligible under <ref href="#rule_3">Regulation 3</ref>;</p>
+              </content>
+            </clause>
+            <clause eId="rule_5__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>has adequate infrastructure to perform its functions under the Code;</p>
+              </content>
+            </clause>
+            <clause eId="rule_5__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>has in its employment, persons having adequate professional and other relevant experience, to enable it to perform its functions under the Code; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_5__subrule_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>has complied with the conditions of the certificate of registration, if he has submitted an application for renewal under <ref href="#rule_4__subrule_2">Regulation 4(2)</ref>
+                </p>
+              </content>
+            </clause>
+            <wrapUp>
+              <p>it may grant or renew a certificate of registration to the applicant to carry on the activities of an insolvency professional agency in Form B of <ref href="#sched_1">the Schedule</ref> to these Regulations, within sixty days of receipt of the application, excluding the time given by the Board for removing the deficiencies, or presenting additional documents, information or clarification, or appearing in person, as the case may be.</p>
+            </wrapUp>
+          </subrule>
+          <subrule eId="rule_5__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>The registration shall be subject to the conditions that the insolvency professional agency shall -</p>
+            </intro>
+            <clause eId="rule_5__subrule_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>abide by the Code, rules, regulations, and guidelines thereunder and its bye-laws;</p>
+              </content>
+            </clause>
+            <clause eId="rule_5__subrule_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>at all times after the grant of the certificate continue to satisfy the requirements under <ref href="#rule_5__subrule_1">sub-regulation (1)</ref>;</p>
+              </content>
+            </clause>
+            <clause eId="rule_5__subrule_2__cl_c__ver_20161122" wId="rule_5__subrule_2__cl_c" period="#tg_6">
+              <num>(c)</num>
+              <content>
+                <p>pay a fee of five lakh rupees to the Board, payable every year after the year in which the certificate is granted or renewed;</p>
+              </content>
+            </clause>
+            <clause eId="rule_5__subrule_2__cl_c" wId="rule_5__subrule_2__cl_c" period="#tg_4">
+              <num>(c)</num>
+              <intro>
+                <p>pay an annual fee of five lakh rupees to the Board, within fifteen days from the date of commencement of the financial year:</p>
+              </intro>
+              <proviso eId="rule_5__subrule_2__cl_c__proviso_1">
+                <content>
+                  <p>Provided that no annual fee shall be payable in the financial year in which an insolvency professional agency is granted registration or renewal, as the case may be:</p>
+                </content>
+              </proviso>
+              <proviso eId="rule_5__subrule_2__cl_c__proviso_2">
+                <content>
+                  <p>Provided further that without prejudice to any other action which the Board may take as permissible under the Code, any delay in payment of fee by an insolvency professional agency shall attract simple interest at the rate of twelve percent per annum until paid.</p>
+                </content>
+              </proviso>
+              <hcontainer eId="rule_5__subrule_2__cl_c__hcontainer_1" name="illustration">
+                <heading>Illustration</heading>
+                <content>
+                  <p>(a) Where an insolvency professional agency is registered on 1st December, 2016 upon receipt of an application fee of ten lakh rupees along with the application for registration, no further fee is required to be paid for the financial year 2016-17. The annual fee of five lakh rupees becomes due on 1st April, 2017 and shall be paid by 15th April, 2017 for the financial year 2017-18. It becomes similarly due on 1st April, 2018 to be paid by 15th April, 2018, on 1st April, 2019 to be paid by 15th April, 2019, on 1st April, 2020 to be paid by 15th April, 2020 and on 1st April, 2021 to be paid by 15th April, 2021. Thereafter, the insolvency professional agency may apply for renewal of registration along with an application fee of five lakh rupees. If renewal is granted, there will be no annual fee for 2021-22.</p>
+                  <p>(b) Where the annual fee is paid on 20th April, 2017, interest at the rate of twelve percent per annum shall be paid for the delay of five days.</p>
+                </content>
+              </hcontainer>
+            </clause>
+            <clause eId="rule_5__subrule_2__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>seek approval of the Board when a person, other than a statutory body, seeks to hold more than ten per cent, directly or indirectly, of the share capital of the insolvency professional agency;</p>
+              </content>
+            </clause>
+            <clause eId="rule_5__subrule_2__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>take adequate steps for redressal of grievances; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_5__subrule_2__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>abide by such other conditions as may be specified.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_5__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The certificate of registration shall be valid for a period of five years from the date of issue.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_6" period="#tg_1">
+          <num>6.</num>
+          <heading>Procedure for rejecting application</heading>
+          <subrule eId="rule_6__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>If, after considering an application made under <ref href="#rule_4">Regulation 4</ref>, the Board is of the prima facie opinion the registration ought not be granted or renewed, or be granted or renewed with additional conditions, it shall communicate the reasons for forming such an opinion and give the applicant an opportunity to explain why its application should be accepted, within fifteen days of the receipt of the communication from the Board, to enable it to form a final opinion.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The communication under <ref href="#rule_6__subrule_1">sub-regulation (1)</ref> shall be made to the applicant within forty five days of receipt of the application, excluding the time given by the Board for removing the deficiencies, presenting additional documents, information or clarifications, or appearing in person, as the case may be.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_3">
+            <num>(3)</num>
+            <intro>
+              <p>After considering the explanation, if any, given by the applicant under <ref href="#rule_6__subrule_1">sub-regulation (1)</ref>, the Board shall communicate its decision to-</p>
+            </intro>
+            <clause eId="rule_6__subrule_3__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>accept the application, along with the certificate of registration, or</p>
+              </content>
+            </clause>
+            <clause eId="rule_6__subrule_3__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>reject the application by an order, giving reasons thereof</p>
+              </content>
+            </clause>
+            <wrapUp>
+              <p>within thirty days of receipt of explanation.</p>
+            </wrapUp>
+          </subrule>
+          <subrule eId="rule_6__subrule_4">
+            <num>(4)</num>
+            <intro>
+              <p>The order rejecting an application for renewal of registration shall require the insolvency professional agency to-</p>
+            </intro>
+            <clause eId="rule_6__subrule_4__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>discharge pending obligations;</p>
+              </content>
+            </clause>
+            <clause eId="rule_6__subrule_4__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>continue its functions till such time as may be specified, to enable the enrolment of its members with another insolvency professional agency; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_6__subrule_4__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>comply with any other directions as considered appropriate.</p>
+              </content>
+            </clause>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_III">
+        <num>CHAPTER III</num>
+        <heading>SURRENDER OR CANCELLATION OF REGISTRATION</heading>
+        <rule eId="rule_7" period="#tg_1">
+          <num>7.</num>
+          <heading>Surrender of registration</heading>
+          <subrule eId="rule_7__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>An insolvency professional agency may submit an application for surrender of a certificate of registration to the Board, providing -</p>
+            </intro>
+            <clause eId="rule_7__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the reasons for such surrender;</p>
+              </content>
+            </clause>
+            <clause eId="rule_7__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the details of all the pending or on-going engagements under the Code of the insolvency professionals enrolled with it;</p>
+              </content>
+            </clause>
+            <clause eId="rule_7__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>details of its pending or on-going activities; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_7__subrule_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>the manner in which it seeks to wind-up its affairs as an insolvency professional agency.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_7__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Board shall within seven days of receipt of the application, publish a notice of receipt of such application on its website and invite objections to the surrender of registration, to be submitted within fourteen days of the publication of the notice.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>After considering the application and the objections submitted under <ref href="#rule_7__subrule_2">sub-regulation (2)</ref>, if any, the Board may within thirty days from the last date of submission of objections, approve the application for surrender of registration subject to such conditions as it deems fit.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_4">
+            <num>(4)</num>
+            <intro>
+              <p>The approval under <ref href="#rule_7__subrule_3">sub-regulation (3)</ref> may require the insolvency professional agency to-</p>
+            </intro>
+            <clause eId="rule_7__subrule_4__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>discharge any pending obligations; or</p>
+              </content>
+            </clause>
+            <clause eId="rule_7__subrule_4__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>continue its functions till such time as may be specified, to enable the enrolment of its members with another insolvency professional agency.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_7__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The Board, after being satisfied that the requirements of <ref href="#rule_7__subrule_4">sub-regulation (4)</ref> have been complied with, shall publish a notice on its website stating that the surrender of registration by the insolvency professional agency has taken effect.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_8__ver_20161122" wId="rule_8" period="#tg_7">
+          <num>8.</num>
+          <heading>Disciplinary proceedings</heading>
+          <subrule eId="rule_8__ver_20161122__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Based on the findings of an inspection or investigation, or on material otherwise available on record, if the Board is of the prima facie opinion that sufficient cause exists to take actions permissible under section 220, it shall issue a show-cause notice to the insolvency professional agency.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__ver_20161122__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>The show-cause notice shall be in writing, and shall state-</p>
+            </intro>
+            <clause eId="rule_8__ver_20161122__subrule_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the provisions of the Code under which it has been issued;</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__ver_20161122__subrule_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the details of the alleged facts;</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__ver_20161122__subrule_2__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>the details of the evidence in support of the alleged facts;</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__ver_20161122__subrule_2__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>the provisions of the Code, rules, regulations or guidelines thereunder allegedly violated, or the manner in which the public interest is allegedly affected;</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__ver_20161122__subrule_2__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>the actions or directions that the Board proposes to take or issue if the allegations are established;</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__ver_20161122__subrule_2__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>the manner in which the insolvency professional agency is required to respond to the show-cause notice;</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__ver_20161122__subrule_2__cl_g">
+              <num>(g)</num>
+              <content>
+                <p>consequences of failure to respond to the show-cause notice; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__ver_20161122__subrule_2__cl_h">
+              <num>(h)</num>
+              <content>
+                <p>procedure to be followed for disposal of the show-cause notice.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_8__ver_20161122__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The show- cause notice shall enclose copies of relevant documents and extracts of relevant portions from the report of investigation or inspection, or other records.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__ver_20161122__subrule_4">
+            <num>(4)</num>
+            <intro>
+              <p>A show-cause notice issued shall be served on the insolvency professional agency in the following manner-</p>
+            </intro>
+            <clause eId="rule_8__ver_20161122__subrule_4__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>by sending it to the insolvency professional agency at its the registered office, by registered post with acknowledgement due; or</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__ver_20161122__subrule_4__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>by an appropriate electronic means to the email address provided by the insolvency professional agency to the Board.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_8__ver_20161122__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The Board shall constitute a Disciplinary Committee for disposal of the show- cause notice.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__ver_20161122__subrule_6">
+            <num>(6)</num>
+            <content>
+              <p>The Disciplinary Committee shall dispose of the show-cause notice assigned under (5) by a reasoned order in adherence to principles of natural justice.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__ver_20161122__subrule_7">
+            <num>(7)</num>
+            <content>
+              <p>The Disciplinary Committee shall endeavour to dispose of the show-cause notice within a period of six months of the assignment.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__ver_20161122__subrule_8">
+            <num>(8)</num>
+            <content>
+              <p>The Disciplinary Committee shall consider the submissions, if any, made by the insolvency professional agency.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__ver_20161122__subrule_9">
+            <num>(9)</num>
+            <content>
+              <p>After considering the relevant material facts and circumstances and material on record, the Disciplinary Committee shall dispose of the show-cause notice by a reasoned order.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__ver_20161122__subrule_10">
+            <num>(10)</num>
+            <intro>
+              <p>The order in disposal of a show-cause notice may provide for-</p>
+            </intro>
+            <clause eId="rule_8__ver_20161122__subrule_10__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>no action;</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__ver_20161122__subrule_10__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>warning;</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__ver_20161122__subrule_10__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>any of the actions under section 220(2) to (4); or</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__ver_20161122__subrule_10__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>a reference to the Board to take any action under section 220(5).</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_8__ver_20161122__subrule_11">
+            <num>(11)</num>
+            <content>
+              <p>The order passed under <ref href="#rule_8__ver_20161122__subrule_10">sub-regulation (10)</ref> shall not become effective until thirty days have elapsed from the date of issue of the order unless the Disciplinary Committee states otherwise in the order along with the reason for the same.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__ver_20161122__subrule_12">
+            <num>(12)</num>
+            <content>
+              <p>The order passed under <ref href="#rule_8__ver_20161122__subrule_10">sub-regulation (10)</ref> shall be issued to the insolvency professional agency immediately, and published on the website of the Board.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__ver_20161122__subrule_13">
+            <num>(13)</num>
+            <intro>
+              <p>If the order passed under <ref href="#rule_8__ver_20161122__subrule_10">sub-regulation (10)</ref> suspends or cancels the registration of the insolvency professional agency, the Disciplinary Committee shall require the insolvency professional agency to-</p>
+            </intro>
+            <clause eId="rule_8__ver_20161122__subrule_13__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>discharge pending obligations;</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__ver_20161122__subrule_13__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>continue its functions till such time as may be specified, to enable the enrolment of its members with another insolvency professional agency; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__ver_20161122__subrule_13__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>comply with any other directions as considered appropriate.</p>
+              </content>
+            </clause>
+          </subrule>
+        </rule>
+        <rule eId="rule_8" wId="rule_8" period="#tg_3">
+          <num>8.</num>
+          <heading>Disciplinary proceedings</heading>
+          <content>
+            <p>The disciplinary proceedings shall be conducted in accordance with the provisions of the <ref href="/akn/in/act/regulation/ibbi/2017/REG011">Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017</ref>.</p>
+          </content>
+        </rule>
+        <rule eId="rule_9" period="#tg_1">
+          <num>9.</num>
+          <heading>Appeal</heading>
+          <content>
+            <p>An appeal may be preferred under section 202 of the Code, within a period of thirty days of receipt the impugned order in the manner prescribed in Part III of the <ref href="/akn/in/act/gsr/2016/716E">National Company Law Tribunal Rules, 2016</ref>.</p>
+          </content>
+        </rule>
+      </chapter>
+      <chapter eId="chp_IV">
+        <num>CHAPTER IV</num>
+        <heading>IN-PRINCIPLE APPROVAL</heading>
+        <rule eId="rule_10" period="#tg_1">
+          <num>10.</num>
+          <heading>Grant of in-principle approval</heading>
+          <subrule eId="rule_10__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Any person who seeks to establish an insolvency professional agency may make an application for an in-principle approval, demonstrating that the conditions in <ref href="#rule_10__subrule_2">sub-regulation (2)</ref> are satisfied, along with a non-refundable application fee of ten lakh rupees.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_10__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>If the Board is satisfied, after such inspection or inquiry as it deems necessary, that:–</p>
+            </intro>
+            <clause eId="rule_10__subrule_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the applicant is a fit and proper person; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the proposed or existing company which may receive registration would be able to meet the requirements for grant of registration under <ref href="#rule_5__subrule_1">Regulation 5(1)</ref>,</p>
+              </content>
+            </clause>
+            <wrapUp>
+              <p>it may grant in-principle approval which shall be valid for a period not exceeding one year and be subject to such conditions as it deems fit.</p>
+            </wrapUp>
+          </subrule>
+          <subrule eId="rule_10__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>During the validity of in-principle approval, the company referred to <ref href="#rule_10__subrule_2__cl_b">sub-regulation 2(b)</ref> may make an application for a certificate of registration as an insolvency professional agency to the Board in accordance with <ref href="#rule_4__subrule_1">Regulation 4(1)</ref>, but shall not be required to pay the application fees for registration.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+    </body>
+    <conclusions>
+      <p>Dr. M. S. SAHOO, Chairperson</p>
+      <p>[ADVT.-III/4/Exty./309]</p>
+    </conclusions>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2016/REG002/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2016/REG002" />
+                <FRBRalias value="Insolvency and Bankruptcy Board of India (Insolvency Professional Agencies) Regulations, 2016: SCHEDULE" name="title" />
+                <FRBRdate date="2016-11-22" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG002" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2016/REG002/eng@2022-07-04/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2016/REG002/eng@2022-07-04" />
+                <FRBRdate date="2022-07-04" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2016/REG002/eng@2022-07-04/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2016/REG002/eng@2022-07-04.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1__hcontainer_1" name="form">
+              <num>FORM A</num>
+              <heading>Application for Certificate of Registration</heading>
+              <content>
+                <p>(Under <ref href="#rule_4">Regulation 4 of the Insolvency and Bankruptcy Board of India (Insolvency Professional Agencies) Regulations, 2016</ref>)</p>
+                <p>To</p>
+                <p>The Chairperson</p>
+                <p>The Insolvency and Bankruptcy Board of India</p>
+                <p>[Insert address]</p>
+                <p>From</p>
+                <p>[Name and address]</p>
+                <p>Subject: Application for grant or renewal of certificate of registration as insolvency professional agency</p>
+                <p>Madam/Sir,</p>
+                <p>1. I, being duly authorized for the purpose, hereby apply on behalf of [name and address of the applicant] for</p>
+                <p>(a) grant of certificate of registration as insolvency professional agency, or</p>
+                <p>(b) renewal of certificate of registration as insolvency professional agency,</p>
+                <p>and enclose a copy of the board resolution authorizing me to make this application and correspond with the Board in this respect.</p>
+                <p>2. Copies of the memorandum of association, articles of association and the bye-laws, as applicable, of the applicant are enclosed.</p>
+                <p>3. I, on behalf of [insert name], affirm that the applicant is eligible to be registered as an insolvency professional agency.</p>
+                <p>4. I, on behalf of [insert name], hereby affirm that –</p>
+                <p>(a) all information contained in this application is true and correct in all material respects,</p>
+                <p>(b) no material information relevant for the purpose of this application has been suppressed, and</p>
+                <p>(c) registration granted or renewed in pursuance of this application may be cancelled summarily if any information submitted is found to be false or misleading in material respects at any stage.</p>
+                <p>5. If granted registration, I, on behalf of [insert name], undertake to comply with the requirements of the Code, the rules, regulations or guidelines issued thereunder, and such other conditions and terms as may be contained in the certificate of registration or be specified or imposed by the Board subsequently.</p>
+                <p>Yours faithfully,</p>
+                <p>Sd/-</p>
+                <p>Authorized Signatory</p>
+                <p>(Name)</p>
+                <p>(Designation)</p>
+                <p>Date :</p>
+                <p>Place :</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__hcontainer_2" name="annexure">
+              <num>ANNEXURE TO FORM A</num>
+              <content>
+                <p>PART I</p>
+                <p>GENERAL</p>
+                <p>1. Name of the applicant.</p>
+                <p>2. Address of registered office and principal place of business of the applicant.</p>
+                <p>3. Corporate Identification Number (CIN).</p>
+                <p>4. PAN.</p>
+                <p>5. Name, designation and contact details of the person authorized to make this application and correspond with the Board in this respect.</p>
+                <p>PART II</p>
+                <p>MEMORANDUM OF ASSOCIATION, ARTICLES OF ASSOCIATION AND BYE-LAWS</p>
+                <p>6. Please state if the memorandum of association, articles of association and bye-laws provide for all matters as required in, and are consistent with the Insolvency and Bankruptcy Board of India (Model Bye-Laws and Governing Board of Insolvency Professional Agencies) Regulations, 2016, and the Insolvency and Bankruptcy Board of India (Insolvency Professional Agencies) Regulations, 2016.</p>
+                <p>(Yes/ No)</p>
+                <p>7. Please specify the clause number of the provisions of the bye-laws which are in addition to the provisions of the model bye-laws specified in the Insolvency and Bankruptcy Board of India (Model Bye-Laws and Governing Board of Insolvency Professional Agencies) Regulations, 2016 (if any).</p>
+                <p>PART III</p>
+                <p>SHAREHOLDING AND FINANCIAL STRENGTH</p>
+                <p>8. Please provide details of the persons holding more than 10%, directly or indirectly, of the share capital of the applicant.</p>
+                <p>Sl. No.</p>
+                <p>Name and address of the shareholder</p>
+                <p>PAN / Passport No and country of issue/ company registration number</p>
+                <p>Percentage of shareholding in the applicant company and/ or holding company</p>
+                <p>9. Do persons resident outside India in aggregate hold more than 49% of the share capital of the applicant? Please provide details.</p>
+                <p>10. Who exercises control over the applicant? Please provide details.</p>
+                <p>11. Do persons resident outside India exercise control over the management or policy decisions of the applicant? If so, please provide details.</p>
+                <p>12. Please provide audited financial statements of:</p>
+                <p>(a) a company holding more than 10% of the share capital of the applicant (if any),</p>
+                <p>(b) a company who is in control of the applicant (if any),</p>
+                <p>(c) promoter company (if any),</p>
+                <p>(d) the applicant,</p>
+                <p>of the last three years or from the date of incorporation of the company, whichever is less.</p>
+                <p>13. Please provide any other information to demonstrate that the persons holding more than 10% of the share capital of the company, and the promoters of the company are fit and proper persons.</p>
+                <p>PART IV</p>
+                <p>DIRECTORS AND EMPLOYEES</p>
+                <p>14. Please state the details of the applicant’s Board of Directors:</p>
+                <p>Sl. No.</p>
+                <p>Name and address of the director</p>
+                <p>DIN and PAN</p>
+                <p>Details of any pending or concluded criminal proceedings against the directors</p>
+                <p>15. Please provide any other information to demonstrate that the directors are fit and proper persons.</p>
+                <p>16. Please provide number of employees, category-wise.</p>
+                <p>PART V</p>
+                <p>INFRASTRUCTURE</p>
+                <p>17. Please state the infrastructure the applicant currently has and proposes to have to enable it to discharge its functions as an insolvency professional agency, including:</p>
+                <p>(a) the number and locations of offices,</p>
+                <p>(b) infrastructure in respect of enrolment, monitoring, grievance redressal and disciplinary proceedings,</p>
+                <p>(c) IT and other computer facilities, and</p>
+                <p>(d) library and training facilities.</p>
+                <p>PART VI</p>
+                <p>COMPLIANCE</p>
+                <p>[For applications for renewal of registration]</p>
+                <p>18. Please provide details of the insolvency professional agency’s compliance with the conditions of its certificate of registration.</p>
+                <p>19. Please provide details of the insolvency professional agency’s compliance with the Board’s requirements in respect of reporting.</p>
+                <p>20. Please provide details of any grievance redressal proceedings instituted against the insolvency professional agency or by it under its bye-laws, any regulations of the Board or the Code.</p>
+                <p>Please provide any other details you consider relevant in support of the application.</p>
+                <p>Sd/-</p>
+                <p>Authorized Signatory</p>
+                <p>(Name)</p>
+                <p>(Designation)</p>
+                <p>Date :</p>
+                <p>Place :</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__hcontainer_3" name="form">
+              <num>FORM B</num>
+              <heading>THE INSOLVENCY AND BANKRUPTCY BOARD OF INDIA</heading>
+              <content>
+                <p>Certificate of Registration No. _</p>
+                <p>The Insolvency and Bankruptcy Board of India hereby grants/ renews this certificate of registration to/of _____[insert name and address] to act as an insolvency professional agency in accordance with the Insolvency and Bankruptcy Code, 2016.</p>
+                <p>The certificate of registration shall be valid from [insert start date] to [insert end date] and may be renewed.</p>
+                <p>Sd/-</p>
+                <p>(Name and Designation)</p>
+                <p>(For and on behalf of Insolvency and Bankruptcy Board of India)</p>
+                <p>Place :</p>
+                <p>Date:</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

@@ -1,0 +1,265 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2018/1024E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2018/1024E" />
+          <FRBRalias value="The Investor Education and Protection Fund Authority (Form and Time of Preparation of Annual Report) Rules, 2018" name="title" />
+          <FRBRdate date="2018-10-11" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="1024E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2018/1024E/eng@2018-10-11/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2018/1024E/eng@2018-10-11" />
+          <FRBRdate date="2018-10-11" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2018/1024E/eng@2018-10-11/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2018/1024E/eng@2018-10-11.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2018-10-11" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="733" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2018-10-11" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20181011_1" date="2018-10-11" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_125__subsec_11" />
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <destination href="/akn/in/act/gsr/2018/1024E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20181011_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2018/1024E/eng@2018-10-11" showAs="The Investor Education and Protection Fund Authority (Form and Time of Preparation of Annual Report) Rules, 2018" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2018-10-11">New Delhi, the 11th october, 2018</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 1024 (E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_125__subsec_11">sub-section (11) of section 125</ref> read with <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following rules, namely :-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Investor Education and Protection Fund Authority (Form and Time of Preparation of Annual Report) Rules, 2018.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless context otherwise requires, –</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Annual Report” means the annual report prepared by the Authority under <ref href="/akn/in/act/2013/18/~sec_125__subsec_11">sub-section (11) of section 125 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Authority” means the Investor Education and Protection Fund Authority constituted under <ref href="/akn/in/act/2013/18/~sec_125__subsec_5">sub-section (5) of section 125 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Form” means the Form annexed to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“Fund” means the Investor Education and Protection Fund (IEPF) established under <ref href="/akn/in/act/2013/18/~sec_125">section 125 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“Investor” means any person, who has invested money in shares, or debentures, bond or deposits under a scheme or plan of a company registered under the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>“Year” means the financial year beginning on 1st April and ending on 31st March of the year immediately following.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used herein and not defined but defined in the Act shall have the same meanings assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Preparation and furnishing of the Annual Report</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Authority shall prepare once in every year an Annual Report in the form specified in <ref href="#sched_1">the Schedule</ref>, giving a true and full account of its activities performed in the year.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Authority may also include in the Annual Report any other item, not included in the form specified in <ref href="#sched_1">the Schedule</ref>, with the prior permission of the Central Government.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Authority, shall forward the annual report to the Central Government within a period of one hundred and eighty days immediately following the close of the year for which it has been prepared.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The matters relating to form and time of preparation of Annual Report, with respect to which no express provision has been made in these rules, shall be referred in each case to the Central Government for its decision and the decision of the Central Government shall be final.</p>
+          </content>
+        </subrule>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/1024E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2018/1024E" />
+                <FRBRalias value="The Investor Education and Protection Fund Authority (Form and Time of Preparation of Annual Report) Rules, 2018: Schedule" name="title" />
+                <FRBRdate date="2018-10-11" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1024E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/1024E/eng@2018-10-11/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2018/1024E/eng@2018-10-11" />
+                <FRBRdate date="2018-10-11" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/1024E/eng@2018-10-11/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/1024E/eng@2018-10-11.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Schedule</p>
+            <p class="reference">[see rule 3(1)]</p>
+            <p class="heading">Form of the Annual Report</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>A. Introduction. - (i) Chairperson’s statement;</p>
+                <p>(ii) Objectives;</p>
+                <p>(iii) Important achievements.</p>
+                <p>B. Refund application received by the Authority. – A brief narrative alongwith a tabular statement on Refund application received by the Authority as follows: -</p>
+                <p>(i) Number of applications pending at the beginning of the year;</p>
+                <p>(ii) Number of applications received during the year;</p>
+                <p>(iii) Number of applications in which sanction for refunds were made;</p>
+                <p>(iv) Number of applications in which rejections were made;</p>
+                <p>(v) Number of applications closed pursuant to rule 7 of IEPF (Accounting, Audit, Transfer and Refund) Second Amendment Rules, 2016;</p>
+                <p>(vi) Number of applications pending at the end of the year.</p>
+                <p>C. Investor Awareness advocacy. - A brief narrative of activities undertaken under <ref href="/akn/in/act/2013/18/~sec_125__subsec_3__cl_b">clause (b) of sub-section (3) of Section 125</ref>: -</p>
+                <p>(i) Workshops, seminars and other interactions with public/experts/policy makers/regulatory bodies for creating awareness among investors;</p>
+                <p>(ii) Details of each and every investor awareness advocacy;</p>
+                <p>(iii) Papers and studies published for investor advocacy and for creating awareness of investors issues;</p>
+                <p>(iv) Others.</p>
+                <p>D. Administration and establishment matters. - (1) Report of the CEO;</p>
+                <p>(2) Composition of the Authority;</p>
+                <p>(3) Meetings of the Authority;</p>
+                <p>(4) Details of Chairperson or Members appointed in the year and Members who demitted office, along with reasons for demitting office, in the year;</p>
+                <p>(5) Organizational structure;</p>
+                <p>(6) A tabular statement containing information on Personnel in Authority, category-wise: Sanctioned posts, posts filled up, vacancies, appointments made in the year along with a sub-table giving similar details for the posts reserved for various categories under the reservation policy of the Government;</p>
+                <p>(7) Employee welfare measure, if any, beyond the regular terms and conditions of employment, undertaken by the Authority.</p>
+                <p>E. Transfer of amounts to IEPF (maintained in CFI). - (1) Amount transferred by Companies to IEPF from the year 2001 to the beginning of the year;</p>
+                <p>(2) Transfer of amount to IEPF by the companies during the year;</p>
+                <p>(3) Balance available in the IEPF at the end of the year;</p>
+                <p>(4) Any other information.</p>
+                <p>F. Transfer of amounts lying in IEPF to Senior Citizen Welfare Fund (SCWF). - (1) Amount transferred from IEPF to SCWF at the beginning of the year;</p>
+                <p>(2) Transfer of amount from IEPF to SCWF during the year;</p>
+                <p>(3) Total amount transferred to SCWF at the end of the year;</p>
+                <p>(4) Any other information.</p>
+                <p>G. Transfer of shares by Companies to the IEPF Authority. - A brief narrative alongwith a tabular statement on Refund application received by the Authority as follows: -</p>
+                <p>(1) No. of shares transferred by Companies to IEPF at the beginning of the year;</p>
+                <p>(2) No. of shares transferred by Companies to IEPF during the year;</p>
+                <p>(3) No. of shares refunded by the IEPF during the year;</p>
+                <p>(3) No. of shares available in the IEPF at the end of the year;</p>
+                <p>(4) Any other information.</p>
+                <p>H. Budget and accounts. - (1) Budget estimates and revised estimates, under broad categories;</p>
+                <p>(2) Balance available in the Reserve Fund at the beginning of the year;</p>
+                <p>(3) Allocation of funds from Consolidated Fund of India (CFI) during the year for carrying out activities under <ref href="/akn/in/act/2013/18/~sec_125__subsec_3">sub-section (3) of section 125 of the Act</ref>;</p>
+                <p>(4) Actual expenditures under broad categories;</p>
+                <p>(5) Balance available in the Reserve Fund at the end of the year;</p>
+                <p>(6) Any other information.</p>
+                <p>I. RTI Act. – (a) Number of applications received by CPIO/ACPIO seeking information under RTI Act;</p>
+                <p>(b) Number of applications for which information has been provided by CPIO;</p>
+                <p>(c) Number of applications pending with CPIO;</p>
+                <p>(d)Number of appeals filed before First Appellate Authority against the order of CPIO;</p>
+                <p>(e) Number of appeals which have been disposed of by First Appellate Authority;</p>
+                <p>(f) Number of appeals pending with First Appellate Authority;</p>
+                <p>(g) Number of applications /appeals not disposed of in the stipulated time frame.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

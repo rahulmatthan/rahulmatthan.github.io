@@ -22,7 +22,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/1899/2/eng@2020-07-01/!main.xml" />
           <FRBRuri value="/akn/in/act/1899/2/eng@2020-07-01.akn" />
-          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRdate date="2026-12-31" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -30,8 +30,8 @@
       <lifecycle source="#lex-kernel">
         <eventRef eId="e_original" date="1899-01-27" source="#original" type="generation" />
         <eventRef eId="e_commencement_18990701_1" date="1899-07-01" source="#s1_3" type="generation" refersTo="#commencement" />
-        <eventRef eId="e_commencement_20200701_2" date="2020-07-01" source="#indiacode" type="generation" refersTo="#commencement" />
         <eventRef eId="e_commencement_20101025_3" date="2010-10-25" source="#indiacode" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20200701_2" date="2020-07-01" source="#indiacode" type="generation" refersTo="#commencement" />
       </lifecycle>
       <analysis source="#lex-kernel">
         <passiveModifications>
@@ -677,7 +677,7 @@
         </temporalGroup>
       </temporalData>
       <references source="#lex-kernel">
-        <original eId="original" href="/akn/in/act/1899/2/eng@1899-01-27" showAs="The Indian Stamp Act, 1899" />
+        <original eId="original" href="/akn/in/act/1899/2/eng@2020-07-01" showAs="The Indian Stamp Act, 1899" />
         <TLCOrganization eId="indiacode" href="/ontology/organization/in/indiacode" showAs="India Code (date from its footnote)" />
         <TLCReference eId="s1_3" href="/ontology/reference/in/self" showAs="section 1(3): in force on 1 July 1899" name="self" />
         <passiveRef eId="act_inas_1968_10" href="/akn/in-as/act/1968/10" showAs="Assam Act 10 of 1968, s. 2" />
@@ -4405,7 +4405,7 @@
             <p>2. Subs. by the A.O. 1937, for “the L.G.”.</p>
             <p>3. Subs. by the A.O. 1950, for “collecting Government”. times permit any person authorized in writing by the Collector to inspect for such purpose the registers, books, papers, documents and proceedings, and to take such notes and extracts as he may deem necessary, without fee or charge.</p>
             <p>and to take such notes, copies and extracts as the Collector or such officer deems necessary."</p>
-            <p>(b) in sub <ref href="#sec_2">section (2)</ref> after the word ''papers" the Word "maps" and after the word "notes" the word "copies” shall be inserted. [Vide Uttar Pradesh Act 22 of 1998, s. 8] <noteRef href="#note_68_1" marker="1" placement="bottom" />[73-A. Power of Central Government to make rules.—(1) The Central Government may, by notification in the Official Gazette, make rules for carrying out the provisions of Part AA of Chapter II.</p>
+            <p>(b) in <ref href="#sec_73__subsec_2">sub section (2)</ref> after the word ''papers" the Word "maps" and after the word "notes" the word "copies” shall be inserted. [Vide Uttar Pradesh Act 22 of 1998, s. 8] <noteRef href="#note_68_1" marker="1" placement="bottom" />[73-A. Power of Central Government to make rules.—(1) The Central Government may, by notification in the Official Gazette, make rules for carrying out the provisions of Part AA of Chapter II.</p>
           </intro>
           <subsection eId="sec_73__subsec_2">
             <num>(2)</num>
@@ -4414,16 +4414,40 @@
             </intro>
             <clause eId="sec_73__subsec_2__cl_a">
               <num>(a)</num>
+              <content>
+                <p>the manner of collection of stamp-duty on behalf of the State Government by the stock exchange or the clearing corporation authorised by it, from its buyer under <ref href="#sec_9A_dup__subsec_1__cl_a">clause (a) of sub-section (1) of section 9A</ref>;</p>
+              </content>
+            </clause>
+            <clause eId="sec_73__subsec_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the manner of collection of stamp-duty on behalf of the State Government by the depository from the transferor under <ref href="#sec_9A_dup__subsec_1__cl_b">clause (b) of sub-section (1) of section 9A</ref>;</p>
+              </content>
+            </clause>
+            <clause eId="sec_73__subsec_2__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>the manner of collection of stamp-duty on behalf of the State Government by the depository from the issuer under <ref href="#sec_9A_dup__subsec_1__cl_c">clause (c) of sub-section (1) of section 9A</ref>;</p>
+              </content>
+            </clause>
+            <clause eId="sec_73__subsec_2__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>the manner of transfer of stamp-duty to the State Government under <ref href="#sec_9A_dup__subsec_4">sub-section (4) of section 9A</ref>;</p>
+              </content>
+            </clause>
+            <clause eId="sec_73__subsec_2__cl_e">
+              <num>(e)</num>
               <intro>
-                <p>the manner of collection of stamp-duty on behalf of the State Government by the stock exchange or the clearing corporation authorised by it, from its buyer under <ref href="#sec_9A_dup__subsec_1__cl_a">clause (a) of sub-section (1) of section 9A</ref>; (b) the manner of collection of stamp-duty on behalf of the State Government by the depository from the transferor under <ref href="#sec_9A_dup__subsec_1__cl_b">clause (b) of sub-section (1) of section 9A</ref>; (c) the manner of collection of stamp-duty on behalf of the State Government by the depository from the issuer under <ref href="#sec_9A_dup__subsec_1__cl_c">clause (c) of sub-section (1) of section 9A</ref>; (d) the manner of transfer of stamp-duty to the State Government under <ref href="#sec_9A_dup__subsec_4">sub-section (4) of section 9A</ref>; (e) any other matter which has to be, or may be, provided by rules.] <noteRef href="#note_68_2" marker="2" placement="bottom" />[73B. Power to issue directions and to authorise certain authorities to issue instructions, etc.––The Central Government may,––</p>
+                <p>any other matter which has to be, or may be, provided by rules.] <noteRef href="#note_68_2" marker="2" placement="bottom" />[73B. Power to issue directions and to authorise certain authorities to issue instructions, etc.––The Central Government may,––</p>
               </intro>
-              <clause eId="sec_73__subsec_2__cl_a__cl_a">
+              <clause eId="sec_73__subsec_2__cl_e__cl_a">
                 <num>(a)</num>
                 <content>
                   <p>issue directions relating to such matters and subject to such conditions, as it deems necessary;</p>
                 </content>
               </clause>
-              <clause eId="sec_73__subsec_2__cl_a__cl_b">
+              <clause eId="sec_73__subsec_2__cl_e__cl_b">
                 <num>(b)</num>
                 <content>
                   <p>in writing, authorise the Securities and Exchange Board of India established under section 3 of the Securities and Exchange Board of India Act, 1992 (15 of 1992) or the Reserve Bank of India constituted under section 3 of the Reserve Bank of India Act, 1934 (2 of 1934) to issue instructions, circulars or guidelines,</p>
@@ -4513,7 +4537,7 @@
           <clause eId="sec_76A__cl_a">
             <num>(a)</num>
             <content>
-              <p>all or any of the powers conferred on it by <ref href="#sec_2">sections 2</ref>(9), 33(3), (b), 70(1), 74 and 78 to the Chief Controlling Revenue-authority; and</p>
+              <p>all or any of the powers conferred on it by <ref href="#sec_2__subsec_9">sections 2(9)</ref>, 33(3), (b), 70(1), 74 and 78 to the Chief Controlling Revenue-authority; and</p>
             </content>
           </clause>
           <clause eId="sec_76A__cl_b">

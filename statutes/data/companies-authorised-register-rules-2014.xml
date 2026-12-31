@@ -1,0 +1,2991 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2014/257E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/257E" />
+          <FRBRalias value="The Companies (Authorised to Register) Rules, 2014" name="title" />
+          <FRBRdate date="2014-03-31" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="257E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23" />
+          <FRBRdate date="2023-01-23" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2014-03-31" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="187" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2014-03-31" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20140401_1" date="2014-04-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20160531_4" date="2016-05-31" source="#gsr_2016_563E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20160531_9" date="2016-05-31" source="#gsr_2016_563E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20180219_6" date="2018-02-19" source="#gsr_2018_173E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20180219_7" date="2018-02-19" source="#gsr_2018_173E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20180815_2" date="2018-08-15" source="#gsr_2018_613E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20180815_5" date="2018-08-15" source="#gsr_2018_613E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20230123_3" date="2023-01-23" source="#gsr_2023_39E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20230123_8" date="2023-01-23" source="#gsr_2023_39E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20230123_10" date="2023-01-23" source="#gsr_2023_39E" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_1__subrule_1" />
+            <force period="#tg_11" />
+            <old href="#rule_1__subrule_1__ver_20140401">
+              <h:p>(1) These rules may be called the Companies (Authorised to Registered) Rules, 2014.</h:p>
+            </old>
+            <new href="#rule_1__subrule_1">
+              <h:p>(1) Companies (Authorised to Register) Rules, 2014.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_2__subrule_1__cl_g" />
+            <force period="#tg_11" />
+            <new>
+              <h:p>(g) “firm” means a firm as defined in section 4 of the Indian Partnership Act, 1932 ( 9 of 1932);</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_3__ver_20160531__subrule_2__cl_a__subcl_i" />
+            <force period="#tg_11" />
+            <old>
+              <h:p>were partners of the Limited Liability Partnership</h:p>
+            </old>
+            <new>
+              <h:p>were partners of the Limited Liability Partnership or firm as the case may be</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_3__ver_20160531__subrule_2__cl_a__subcl_iv" />
+            <force period="#tg_11" />
+            <old>
+              <h:p>addresses of the partners of the Limited Liability Partnership</h:p>
+            </old>
+            <new>
+              <h:p>addresses of the partners of the Limited Liability Partnership or firm as the case may be</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_3__ver_20160531__subrule_2__cl_a__subcl_v" />
+            <force period="#tg_11" />
+            <old>
+              <h:p>(v) a copy of the Act of Parliament or other Indian law, deed of partnership, bye laws or other instrument constituting or regulating the company and duly verified in the manner provided in sub-rule (4)</h:p>
+            </old>
+            <new>
+              <h:p>(v) in case of a firm, deeds of partnership, bye laws or other instrument constituting or regulating the company and duly verified in the manner provided in sub-rule (4) and in case the deed of partnership was revised at any time in the past, copies of the principal and all subsequent deeds including the latest deed, along with the certificate of the registration issued by Registrar of firms, in case the firm is registered</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_3__ver_20160531__subrule_2__cl_a__subcl_ix" />
+            <destination href="#rule_3__ver_20160531__subrule_2__cl_a__subcl_x" />
+            <destination href="#rule_3__ver_20160531__subrule_2__cl_a__subcl_xi" />
+            <force period="#tg_11" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_7" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_3__ver_20160531__subrule_2__cl_b__subcl_iv" />
+            <force period="#tg_11" />
+            <old>
+              <h:p>addresses of the partners of the Limited Liability Partnership</h:p>
+            </old>
+            <new>
+              <h:p>addresses of the partners of the Limited Liability Partnership or firm as the case may be</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_8" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_3__ver_20160531__subrule_2__cl_b__subcl_v" />
+            <force period="#tg_11" />
+            <old>
+              <h:p>(v) a copy of the Act of Parliament or other Indian law, bye-laws or other instrument constituting or regulating the company duly verified in the manner provided in rule (4);</h:p>
+            </old>
+            <new>
+              <h:p>(v) a copy of instrument constituting or regulating the company and duly verified in the manner provided in sub-rule (4) and in case the deed of partnership was revised at any time in the past, copies of principal and all the subsequent deeds including the latest deed, along with the certificate of the registration issued by Registrar of firms if any</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_9" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_3__ver_20160531__subrule_2__cl_b__subcl_ix" />
+            <destination href="#rule_3__ver_20160531__subrule_2__cl_b__subcl_x" />
+            <destination href="#rule_3__ver_20160531__subrule_2__cl_b__subcl_xi" />
+            <force period="#tg_11" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_10" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_3__ver_20160531__subrule_3" />
+            <force period="#tg_11" />
+            <old>
+              <h:p>(3) An affidavit, duly notarised, from all the members or partners providing that in the event of registration as a company under Part I of Chapter XXI of the Act, necessary documents or papers shall be submitted to the registering or other authority with which the company was earlier registered, for its dissolution as Limited Liability Partnership.</h:p>
+            </old>
+            <new>
+              <h:p>(3) An undertaking, from all the members or partners providing that in the event of registration as a company under Part I of Chapter XXI of the Act, necessary documents or papers shall be submitted to the registering or other authority with which the company was earlier registered, for its dissolution as a firm</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_11" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_3__ver_20160531__subrule_4" />
+            <force period="#tg_11" />
+            <old>
+              <h:p>designated partners of the Limited Liability Partnership</h:p>
+            </old>
+            <new>
+              <h:p>designated partners of the Limited Liability Partnership or authorised partners of the firm as the case may be</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_12" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_4__subrule_1__ver_20160531" />
+            <force period="#tg_11" />
+            <old href="#rule_4__subrule_1__ver_20140401">
+              <h:p>in a newspaper and in English and in the principal vernacular language of the district in which Limited Liability Partnership is in existence and circulated in that district</h:p>
+            </old>
+            <new href="#rule_4__subrule_1__ver_20160531">
+              <h:p>in a newspaper in English and in ay vernacular language, circulating in the district in which Limited Liability Partnership or the firm as the case may be is situate</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_13" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_5__subcl_i__ver_20160531" />
+            <force period="#tg_11" />
+            <old href="#rule_5__subcl_i__ver_20140401">
+              <h:p>(i) where a Limited Liability Partnership has obtained a certificate of registration under section 367, an intimation to this effect shall be given, within fifteen days of such registration to the concerned Registrar (LLP) under which it was originally registered, along with necessary documents or papers for its dissolution as Limited Liability Partnership;</h:p>
+            </old>
+            <new href="#rule_5__subcl_i__ver_20160531">
+              <h:p>(i) where a firm has obtained a certificate of registration under section 367, an intimation to this effect shall be given, within fifteen days of such registration to the concerned Registrar of firms under which it was originally registered, along with papers for its dissolution as a firm</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_14" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_5__subcl_v__ver_20160531" />
+            <force period="#tg_11" />
+            <old href="#rule_5__subcl_v__ver_20140401">
+              <h:p>a statement of proceedings, if any, by or against the Limited Liability Partnership</h:p>
+            </old>
+            <new href="#rule_5__subcl_v__ver_20160531">
+              <h:p>a statement of proceedings, if any, by or against the Limited Liability Partnership or the firm as the case may be</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_15" bnl:basis="stated">
+            <source href="#gsr_2018_613E" />
+            <destination href="#rule_2__subrule_1__cl_h" />
+            <destination href="#rule_2__subrule_1__cl_i" />
+            <destination href="#rule_2__subrule_1__cl_j" />
+            <destination href="#rule_2__subrule_1__cl_k" />
+            <force period="#tg_12" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_16" bnl:basis="stated">
+            <source href="#gsr_2018_613E" />
+            <destination href="#rule_3" />
+            <force period="#tg_12" />
+            <old href="#rule_3__ver_20160531">
+              <h:p>3. (1) For the purposes of sub-section (2) of section 366 of the Act, the provision of Chapter II relating to incorporation of company and matters incidental thereto shall be applicable mutatis mutandis for such registration: Provided that there shall be seven or more members for the purposes of registration of a company under this sub-rule. (2) A company after obtaining availability of name in terms of the provisions of section 4 of the Act, shall attach the required documents and information to the Registrar along with Form No.URC. 1 in the following manner, namely:— (a) For registration as a company limited by shares : (i) A list showing the names, addresses, and occupations of all persons named therein as members with details of shares held by them respectively, showing separately shares allotted for consideration in cash and for consideration other than cash alongwith the source of consideration) and distinguishing, in cases where the shares are numbered, each share by its number, who on a day, not being more than six clear days before the day of seeking registration, were partners of the Limited Liability Partnership or firm as the case may be; (ii) a list showing the particulars of persons proposed as the first directors of the company, their names, including surnames or family names, the DIN, passport number (if any) with expiry date, residential addresses and their interests in other firms or bodies corporate along with their consent to act as directors of the company; (iii) an affidavit from each of the persons proposed as the first directors, that he is not disqualified to be a director under sub-section (1) of section 164 and that all the documents filed with the Registrar for registration of the company contain information that is correct and complete and true to the best of his knowledge and belief; (iv) a list containing the names and addresses of the partners of the Limited Liability Partnership or firm as the case may be; (v) in case of a firm, deeds of partnership, bye laws or other instrument constituting or regulating the company and duly verified in the manner provided in sub-rule (4) and in case the deed of partnership was revised at any time in the past, copies of the principal and all subsequent deeds including the latest deed, along with the certificate of the registration issued by Registrar of firms, in case the firm is registered (vi) a statement specifying the following particulars:— (i) the nominal share capital of the company and the number of shares into which it is divided; (ii) the number of shares taken and the amount paid on each share; (iii) the name of the company, with the addition of the word "Limited" or "Private Limited" as the case may require, as the last word or words thereof; (vii) written consent or No Objection Certificate from all the secured creditors of the applicant; (viii) written consent from the majority of members whether present in person or by proxy at a general meeting agreeing for registration under this part. (ix) an undertaking that the proposed directors shall comply with the requirements of Indian Stamp Act, 1899 (2 of 1899) as applicable; (x) a statement of assets and liabilities of the Limited Liability Partnership or the firm, as the case may be, duly certified by a chartered accountant in practice made as on a date not earlier than thirty days of the filing of form No.URC-1; (xi) a copy of latest income tax return of the Limited Liability Partnership or firm as the case may be. (b) For registration as a company limited by guarantee or as an unlimited company: (i) a list showing the names, addresses and occupations of all persons, who on a day, not being more than six clear days before the day of seeking registration, were members of the company with proof of membership; (ii) a list showing the particulars of persons proposed as the first directors of the company, their names, including surnames or family names, the DIN, passport number (if any) with expiry date, residential addresses and their interests in other firms or bodies corporate along with their consent to act as directors of the company; (iii) an affidavit from each of the first directors, that he is not disqualified to be a director under sub-section (1) of section 164 and that all the documents filed with the Registrar for registration of the company contain information that is correct and complete and true to the best of his knowledge and belief; (iv) a list containing the names and addresses of the partners of the Limited Liability Partnership or firm as the case may be; (v) a copy of instrument constituting or regulating the company and duly verified in the manner provided in sub-rule (4) and in case the deed of partnership was revised at any time in the past, copies of principal and all the subsequent deeds including the latest deed, along with the certificate of the registration issued by Registrar of firms if any (vi) in the case of a company intended to be registered as a company limited by guarantee, a copy of the resolution declaring the amount guarantee. (vii) Written consent or No Objection Certificate from all the secured creditors of the applicant. (viii) Written consent from the majority of members whether present in person or by proxy at a general meeting agreeing for registration under this part. (ix) an undertaking that the proposed directors shall comply with the requirements of Indian Stamp Act, 1899 (2 of 1899); (x) a statement of assets and liabilities of the Limited Liability Partnership or the firm, as the case may be, duly certified by a chartered accountant in practice which is made as on a date not earlier than thirty days of the filing of form No.URC-1; (xi) a copy of latest income tax return of the Limited Liability Partnership or firm as the case may be. (3) An undertaking, from all the members or partners providing that in the event of registration as a company under Part I of Chapter XXI of the Act, necessary documents or papers shall be submitted to the registering or other authority with which the company was earlier registered, for its dissolution as a firm (4) The list of members and directors and any other particulars relating to the company which are required to be delivered to the Registrar shall be duly verified by the declaration of any two or more proposed directors, or two or more designated partners of the Limited Liability Partnership or authorised partners of the firm as the case may be</h:p>
+            </old>
+            <new href="#rule_3">
+              <h:p>3. (1) For the purposes of sub-section (2) of section 366 of the Act, the provision of Chapter II of the Act relating to incorporation of company and matters incidental thereto shall be applicable mutatis mutandis for such registration: Provided that there shall be two or more members for the purposes of registration of a company under this sub-rule: Provided further that a company with less than seven members shall register as a private company. (2) A company shall attach and provide the required documents and information to the Registrar along with Form No. URC. 1 in the following manner, namely:- (a) In case of an application by a Limited Liability Partnership or firm for registration as a company limited by shares - (i) a list showing the names, addresses, and occupations of all persons named therein as partners with details of shares held by them respectively, showing separately shares allotted for consideration in cash and for consideration other than cash along-with the source of consideration and distinguishing, in cases where the shares are numbered, each share by its number, who on a day, not being more than six clear days before the day of seeking registration, were partners of the Limited Liability Partnership or firm as the case may be; (ii) a list showing the particulars of persons proposed as the first directors of the company, alongwith Director Identification Number (DIN), passport number, if any, with expiry date, residential addresses and their interests in other firm or body corporate along with their consent to act as directors of the company; (iii) in case of a firm, deed of partnership, bye-laws or other instrument constituting or regulating the firm and in case the deed of partnership was revised at any time in the past, copies of the principal and all subsequent deeds including the latest deed, along with the certificate of the registration issued by the Registrar of Firms, in case the firm is registered; (iv) written consent or No Objection Certificate from all the secured creditors of the applicant; (v) written consent, from the majority of members whether present in person or by proxy at a general meeting, agreeing for such registration; (vi) an undertaking that the proposed directors shall comply with the requirements of the Indian Stamp Act, 1899 (2 of 1899) as applicable; (vii) a copy of the latest income tax return of the Limited Liability Partnership or firm, as the case may be. (b) In case of an application by a Limited Liability Partnership or firm for registration as a company limited by guarantee or as an unlimited company- (i) a list showing the names, addresses and occupations of all persons, who on a day, not being more than six clear days before the day of seeking registration, were partners of the Limited Liability Partnership or firm, as the case may be with proof of membership; (ii) a list showing the particulars of persons proposed as the first directors of the company, alongwith DIN, passport number, if any, with expiry date, residential addresses and their interests in other firm or body corporate along with their consent to act as directors of the company; (iii) in case of a firm, deed of partnership, bye laws or other instrument constituting or regulating the company and in case the deed of partnership was revised at any time in the past, copies of the principal and all subsequent deeds including the latest deed, along with the certificate of the registration issued by the Registrar of Firms, in case the firm is registered; (iv) in the case of a company intended to be registered as a company limited by guarantee, a copy of the resolution declaring the amount of guarantee; (v) written consent or No Objection Certificate from all the secured creditors of the applicant; (vi) written consent from the majority of members whether present in person or by proxy at a general meeting agreeing for such registration; (vii) an undertaking that the proposed directors shall comply with the requirements of the Indian Stamp Act, 1899 (2 of 1899), as applicable; (viii) a copy of the latest income tax return of the Limited Liability Partnership or firm, as the case may be. (c) In case of an application by a society for registration as a company limited by guarantee under section 8- (i) a list showing the names, addresses and occupations of all persons, who on a day, not being more than six clear days before the day of seeking registration, were members of the society with proof of membership; (ii) a list showing the particulars of persons proposed as the first directors of the company, alongwith DIN, passport number, if any, with expiry date, residential addresses and their interests in other firms or bodies corporate along with their consent to act as directors of the company; (iii) a list containing the names and addresses of the members of the governing body of the society; (iv) a certified copy of the certificate of registration of the society; (v) written consent or No Objection Certificate from all the secured creditors of the applicant; (vi) written consent .from the majority of members whether present in person or by proxy at a general meeting agreeing for such registration, and the resolution shall also provide for declaration of the amount of guarantee; (vii) an undertaking that the proposed directors shall comply with the requirements of the Indian Stamp Act, 1899 (2 of 1899) as applicable; (viii) a copy of the latest income tax return of the society; (ix) details of the objects of the company alongwith a declaration from all the members that the restrictions and prohibitions as mentioned in clause (b) and clause (c) of sub-section (1) of section 8 of the Act shall be complied. (d) In case of an application by a trust for registration as a company limited by guarantee under section 8- (i) a list showing the names, addresses and occupations of all persons, who on a day, not being more than six clear days before the day of seeking registration, were trustees of the trust with proof thereof; (ii) a list showing the particulars of persons proposed as the first directors of the company, alongwith DIN, passport number, if any, with expiry date, residential addresses and their interests in other firm or body corporate along with their consent to act as directors of the company; (iii) a certified copy of the certificate of registration of the trust and the trust deed; (iv) written consent or No Objection Certificate from all the secured creditors of the applicant; (v) written consent from the majority of members whether present in person or by proxy at a general meeting agreeing for such registration, and the resolution shall also provide for declaration of the amount of guarantee; (vi) an undertaking that the proposed directors shall comply with the requirements of the Indian Stamp Act, 1899 (2 of 1899) as applicable; (vii) a copy of the latest income tax return of the trust; (viii) details of the objects of the company alongwith a declaration from all the members that the restrictions and prohibitions as mentioned in clause (b) and clause (c) of sub-section (1) of section 8 of the Act shall be complied. (3) Where an application is made by a society or trust for registration as a company limited by guarantee and it has been proved to the satisfaction of the Registrar that the proposed company has its objects in accordance with clause (a) of sub-section (1) of section 8 of the Act and it intends to comply with the restrictions and prohibitions as mentioned respectively in clause (b) and clause (c) of that sub-section, the Registrar shall issue a license in Form No. INC. 16 to allow such society or trust to be registered as a limited company without the addition to its name of the word "Limited", or as the case may be, the words "Private Limited” and thereupon issue a certificate of incorporation in terms of sub-rule (4) of rule 4 on an application submitted under Chapter II of the Act for incorporation of a company: Provided further that a society which has not filed the annual or other returns, statutorily required to be filed with the Registrar of Societies, shall not be eligible to apply for registration under section 366 of the Act. (4) An undertaking from all the members or partners or trustees providing that in the event of registration as a company under Part I of Chapter XXI of the Act, necessary documents or papers shall be submitted to the registering or other authority with which the company was earlier registered, for its dissolution: Provided that no such undertaking shall be required to be submitted in case the application for registration under Part I of Chapter XXI of the Act has been made by a Limited Liability Partnership registered under the Limited Liability Partnership Act, 2008 (6 of 2009). (5) The list of members and directors and any other particulars relating to the company which are required to be delivered to the Registrar shall be duly verified by the declaration of any two or more proposed directors.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_17" bnl:basis="stated">
+            <source href="#gsr_2018_613E" />
+            <destination href="#rule_4__subrule_1" />
+            <force period="#tg_12" />
+            <old href="#rule_4__subrule_1__ver_20160531">
+              <h:p>Limited Liability Partnership or the firm as the case may be is situate</h:p>
+            </old>
+            <new href="#rule_4__subrule_1">
+              <h:p>Limited Liability Partnership, firm, society or trust, as the case may be, is situated</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_18" bnl:basis="stated">
+            <source href="#gsr_2018_613E" />
+            <destination href="#rule_4__subrule_2" />
+            <force period="#tg_12" />
+            <old href="#rule_4__subrule_2__ver_20140401">
+              <h:p>Registrar (LLP)</h:p>
+            </old>
+            <new href="#rule_4__subrule_2">
+              <h:p>Registrar (LLP) Registrar of Firms, Registrar of Societies or Registrar of Trust, as the case may be</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_19" bnl:basis="stated">
+            <source href="#gsr_2018_613E" />
+            <destination href="#rule_5__subcl_i" />
+            <force period="#tg_12" />
+            <old href="#rule_5__subcl_i__ver_20160531">
+              <h:p>(i) where a firm has obtained a certificate of registration under section 367, an intimation to this effect shall be given, within fifteen days of such registration to the concerned Registrar of firms under which it was originally registered, along with papers for its dissolution as a firm;</h:p>
+            </old>
+            <new href="#rule_5__subcl_i">
+              <h:p>(i) where a firm, society or trust has obtained a certificate of registration under section 367 of the Act, an intimation to this effect shall be given within fifteen days of such registration to the concerned Registrar of Firms, Registrar of Societies or Registrar of Trusts, as the case may be, under which it was originally registered, along with documents for its dissolution as a firm, society or trust as the case may be</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_20" bnl:basis="stated">
+            <source href="#gsr_2018_613E" />
+            <destination href="#rule_5__subcl_iii" />
+            <force period="#tg_12" />
+            <old href="#rule_5__subcl_iii__ver_20160531">
+              <h:p>Registrar of Firms</h:p>
+            </old>
+            <new href="#rule_5__subcl_iii">
+              <h:p>Registrar of Firms Registrar of Societies or Registrar of Trusts, as the case may be</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_21" bnl:basis="stated">
+            <source href="#gsr_2018_613E" />
+            <destination href="#rule_5__subcl_v" />
+            <force period="#tg_12" />
+            <old href="#rule_5__subcl_v__ver_20160531">
+              <h:p>Limited Liability Partnership or the firm</h:p>
+            </old>
+            <new href="#rule_5__subcl_v">
+              <h:p>Limited Liability Partnership, firm, society or trust</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_22" bnl:basis="stated">
+            <source href="#gsr_2018_613E" />
+            <destination href="#rule_5__subcl_vi" />
+            <destination href="#rule_5__subcl_vii" />
+            <destination href="#rule_5__subcl_viii" />
+            <force period="#tg_12" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_23" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#rule_3__subrule_2__cl_a__subcl_iv" />
+            <force period="#tg_13" />
+            <old href="#rule_3__subrule_2__cl_a__subcl_iv__ver_20180815">
+              <h:p>(iv) written consent or No Objection Certificate from all the secured creditors of the applicant;</h:p>
+            </old>
+            <new href="#rule_3__subrule_2__cl_a__subcl_iv">
+              <h:p>(iv) No Objection Certificate from secured creditor along-with charge holder, if applicable;</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_24" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#rule_3__subrule_2__cl_a__subcl_v" />
+            <force period="#tg_14" />
+            <old href="#rule_3__subrule_2__cl_a__subcl_v__ver_20180815">
+              <h:p>(v) written consent, from the majority of members whether present in person or by proxy at a general meeting, agreeing for such registration;</h:p>
+            </old>
+            <new href="#rule_3__subrule_2__cl_a__subcl_v" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_25" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#rule_3__subrule_2__cl_a__subcl_vi" />
+            <force period="#tg_14" />
+            <old href="#rule_3__subrule_2__cl_a__subcl_vi__ver_20180815">
+              <h:p>(vi) an undertaking that the proposed directors shall comply with the requirements of the Indian Stamp Act, 1899 (2 of 1899) as applicable;</h:p>
+            </old>
+            <new href="#rule_3__subrule_2__cl_a__subcl_vi" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_26" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#rule_3__subrule_2__cl_b__subcl_v" />
+            <force period="#tg_13" />
+            <old href="#rule_3__subrule_2__cl_b__subcl_v__ver_20180815">
+              <h:p>(v) written consent or No Objection Certificate from all the secured creditors of the applicant;</h:p>
+            </old>
+            <new href="#rule_3__subrule_2__cl_b__subcl_v">
+              <h:p>(v) No Objection Certificate from secured creditor along -with charge holder, if applicable;</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_27" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#rule_3__subrule_2__cl_b__subcl_vi" />
+            <force period="#tg_14" />
+            <old href="#rule_3__subrule_2__cl_b__subcl_vi__ver_20180815">
+              <h:p>(vi) written consent from the majority of members whether present in person or by proxy at a general meeting agreeing for such registration;</h:p>
+            </old>
+            <new href="#rule_3__subrule_2__cl_b__subcl_vi" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_28" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#rule_3__subrule_2__cl_b__subcl_vii" />
+            <force period="#tg_14" />
+            <old href="#rule_3__subrule_2__cl_b__subcl_vii__ver_20180815">
+              <h:p>(vii) an undertaking that the proposed directors shall comply with the requirements of the Indian Stamp Act, 1899 (2 of 1899), as applicable;</h:p>
+            </old>
+            <new href="#rule_3__subrule_2__cl_b__subcl_vii" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_29" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#rule_3__subrule_2__cl_c__subcl_v" />
+            <force period="#tg_13" />
+            <old href="#rule_3__subrule_2__cl_c__subcl_v__ver_20180815">
+              <h:p>(v) written consent or No Objection Certificate from all the secured creditors of the applicant;</h:p>
+            </old>
+            <new href="#rule_3__subrule_2__cl_c__subcl_v">
+              <h:p>(v) No Objection Certificate from secured creditor along-with charge holder, if applicable;</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_30" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#rule_3__subrule_2__cl_c__subcl_vi" />
+            <force period="#tg_14" />
+            <old href="#rule_3__subrule_2__cl_c__subcl_vi__ver_20180815">
+              <h:p>(vi) written consent .from the majority of members whether present in person or by proxy at a general meeting agreeing for such registration, and the resolution shall also provide for declaration of the amount of guarantee;</h:p>
+            </old>
+            <new href="#rule_3__subrule_2__cl_c__subcl_vi" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_31" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#rule_3__subrule_2__cl_c__subcl_vii" />
+            <force period="#tg_14" />
+            <old href="#rule_3__subrule_2__cl_c__subcl_vii__ver_20180815">
+              <h:p>(vii) an undertaking that the proposed directors shall comply with the requirements of the Indian Stamp Act, 1899 (2 of 1899) as applicable;</h:p>
+            </old>
+            <new href="#rule_3__subrule_2__cl_c__subcl_vii" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_32" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#rule_3__subrule_2__cl_c__subcl_ix" />
+            <force period="#tg_14" />
+            <old href="#rule_3__subrule_2__cl_c__subcl_ix__ver_20180815">
+              <h:p>(ix) details of the objects of the company alongwith a declaration from all the members that the restrictions and prohibitions as mentioned in clause (b) and clause (c) of sub-section (1) of section 8 of the Act shall be complied.</h:p>
+            </old>
+            <new href="#rule_3__subrule_2__cl_c__subcl_ix" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_33" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#rule_3__subrule_2__cl_d__subcl_iv" />
+            <force period="#tg_13" />
+            <old href="#rule_3__subrule_2__cl_d__subcl_iv__ver_20180815">
+              <h:p>(iv) written consent or No Objection Certificate from all the secured creditors of the applicant;</h:p>
+            </old>
+            <new href="#rule_3__subrule_2__cl_d__subcl_iv">
+              <h:p>(iv) No Objection Certificate from secured creditor along-with charge holder, if applicable;</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_34" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#rule_3__subrule_2__cl_d__subcl_v" />
+            <force period="#tg_14" />
+            <old href="#rule_3__subrule_2__cl_d__subcl_v__ver_20180815">
+              <h:p>(v) written consent from the majority of members whether present in person or by proxy at a general meeting agreeing for such registration, and the resolution shall also provide for declaration of the amount of guarantee;</h:p>
+            </old>
+            <new href="#rule_3__subrule_2__cl_d__subcl_v" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_35" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#rule_3__subrule_2__cl_d__subcl_vi" />
+            <force period="#tg_14" />
+            <old href="#rule_3__subrule_2__cl_d__subcl_vi__ver_20180815">
+              <h:p>(vi) an undertaking that the proposed directors shall comply with the requirements of the Indian Stamp Act, 1899 (2 of 1899) as applicable;</h:p>
+            </old>
+            <new href="#rule_3__subrule_2__cl_d__subcl_vi" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_36" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#rule_3__subrule_2__cl_d__subcl_vii" />
+            <force period="#tg_14" />
+            <old href="#rule_3__subrule_2__cl_d__subcl_vii__ver_20180815">
+              <h:p>(vii) a copy of the latest income tax return of the trust;</h:p>
+            </old>
+            <new href="#rule_3__subrule_2__cl_d__subcl_vii" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_37" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_5__subcl_iii__ver_20160531" />
+            <force period="#tg_11" />
+            <old href="#rule_5__subcl_iii__ver_20140401">
+              <h:p>concerned Registrar (LLP)</h:p>
+            </old>
+            <new href="#rule_5__subcl_iii__ver_20160531">
+              <h:p>Registrar of firms</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_38" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#rule_5__subcl_iii__ver_20160531" />
+            <force period="#tg_11" />
+            <old href="#rule_5__subcl_iii__ver_20140401">
+              <h:p>Registrar of Companies (LLP)</h:p>
+            </old>
+            <new href="#rule_5__subcl_iii__ver_20160531">
+              <h:p>Registrar of Firms</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_39" bnl:basis="stated">
+            <source href="#gsr_2016_563E" />
+            <destination href="#sched_1__ver_20160531" />
+            <force period="#tg_11" />
+            <old href="#sched_1__ver_20140401" />
+            <new href="#sched_1__ver_20160531" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_40" bnl:basis="stated">
+            <source href="#gsr_2018_173E" />
+            <destination href="#sched_1__ver_20180219" />
+            <force period="#tg_15" />
+            <old href="#sched_1__ver_20160531" />
+            <new href="#sched_1__ver_20180219" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_41" bnl:basis="stated">
+            <source href="#gsr_2018_613E" />
+            <destination href="#sched_1__ver_20180815" />
+            <force period="#tg_12" />
+            <old href="#sched_1__ver_20180219" />
+            <new href="#sched_1__ver_20180815" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_42" bnl:basis="stated">
+            <source href="#gsr_2018_613E" />
+            <destination href="#sched_2" />
+            <force period="#tg_12" />
+            <old href="#sched_2__ver_20140401" />
+            <new href="#sched_2" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_43" bnl:basis="stated">
+            <source href="#gsr_2023_39E" />
+            <destination href="#sched_1" />
+            <force period="#tg_13" />
+            <old href="#sched_1__ver_20180815" />
+            <new href="#sched_1" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_164__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_367" />
+            <source href="/akn/in/act/2013/18/~sec_374" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_2" />
+            <destination href="/akn/in/act/gsr/2014/257E" />
+          </legalSystemMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_inferred" bnl:basis="inferred">
+            <source href="/akn/in/act/2013/18/~sec_366__subsec_1" />
+            <destination href="/akn/in/act/gsr/2014/257E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20140401_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20180815_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20230123_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20160531_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20160531_4" end="#e_amendment_20180815_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20160531_4" end="#e_amendment_20180219_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20180219_7" end="#e_amendment_20180815_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_commencement_20180815_2" end="#e_amendment_20230123_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20160531_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20180815_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_amendment_20160531_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_amendment_20180815_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_amendment_20230123_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_omission_20230123_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_15">
+          <timeInterval start="#e_amendment_20180219_6" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2014/257E/eng@2014-04-01" showAs="The Companies (Authorised to Register) Rules, 2014" />
+        <passiveRef eId="gsr_2016_563E" href="/akn/in/act/gsr/2016/563E" showAs="The Companies (Authorised to Register) Amendment Rules, 2016 (rule 1(2): “from the date of their publication in the Official Gazette”; the notification and the Gazette issue (No. 381) are both dated 31 May 2016; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2018_173E" href="/akn/in/act/gsr/2018/173E" showAs="The Companies (Authorised to Register) Amendment Rules, 2018 (rule 1(2): “on the date of their publication in the Official Gazette”; the notification is dated 16 February 2018 and the Gazette issue (No. 89) that prints it is dated 19 February 2018; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2018_613E" href="/akn/in/act/gsr/2018/613E" showAs="The Companies (Authorised to Register) Second Amendment Rules, 2018 (rule 1(2): “with effect from 15th August 2018”)" />
+        <passiveRef eId="gsr_2023_39E" href="/akn/in/act/gsr/2023/39E" showAs="The Companies (Authorised to Register) Amendment Rules, 2023 (rule 1(2): “with effect from 23rd January 2023”)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2014-03-31">New Delhi, the 31st March, 2014</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 257(E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_164__subsec_1">sub-section (1) of section 164</ref>, <ref href="/akn/in/act/2013/18/~sec_366__subsec_1" bnl:basis="inferred">sub-section (1) of section 466</ref>, <ref href="/akn/in/act/2013/18/~sec_367">section 367</ref>, and <ref href="/akn/in/act/2013/18/~sec_374">section 374</ref> read with <ref href="/akn/in/act/2013/18/~sec_469__subsec_1">sub-section (1)</ref> and <ref href="/akn/in/act/2013/18/~sec_469__subsec_2">sub-section (2) of section 469 of the Companies Act, 2013</ref> (18 of 2013) and in supersession of Companies (Central Government’s) General Rules and Forms, 1956 prescribed under the Companies Act, 1956 (1 of 1956) in so far as they relate to the matters covered under these rules, except as respects things done or omitted to be done before such supersession, the Central Government hereby makes the following rules, namely: —</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1__ver_20140401" wId="rule_1__subrule_1" period="#tg_9">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Authorised to Registered) Rules, 2014.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_1" wId="rule_1__subrule_1" period="#tg_4">
+          <num>(1)</num>
+          <content>
+            <p>Companies (Authorised to Register) Rules, 2014.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on 1st day of April, 2014.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>‘‘Act’’ means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Schedule” means the schedule annexed to these Rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>‘fees’ means the fees as specified in the Companies (Registration Offices and Fees) Rules, 2014;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>‘‘Form’’ or “e-form” means the form in the schedule to these rules which shall be used for the matter to which it relates;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>‘Regional Director’ means the person appointed by the Central Government in the Ministry of Corporate Affairs as a Regional Director;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“Registrar (LLP)” means the Registrar dealing with the matters relations to Limited Liability Partnership.</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_g" period="#tg_4">
+            <num>(g)</num>
+            <content>
+              <p>“firm” means a firm as defined in section 4 of the Indian Partnership Act, 1932 ( 9 of 1932);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_h" period="#tg_2">
+            <num>(h)</num>
+            <content>
+              <p>“society” means a society registered under the Societies Registration Act, 1860 (21 of 1860) and includes a society registered under or deemed to be registered under any other law for the time being in force;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_i" period="#tg_2">
+            <num>(i)</num>
+            <content>
+              <p>“trust” means an irrevocable public charitable or religious trust registered under any law for the time being in force and represented by its trustees, in whom the trust property is vested, as members;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_j" period="#tg_2">
+            <num>(j)</num>
+            <content>
+              <p>“Registrar of Firms” means the Registrar appointed under section 57 of the Indian Partnership Act, 1932 (9 of 1932);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_k" period="#tg_2">
+            <num>(k)</num>
+            <content>
+              <p>“Registrar of Trusts” includes a Charity Commissioner, an Inspector-General of Registration or such other authority having the duty of registering trusts in a State.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used in these rules but not defined and defined in the Act or in Companies (Specification of definitions details) Rules, 2014 shall have the meanings respectively assigned to them in the Act and said rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3__ver_20140401" wId="rule_3" period="#tg_9">
+        <num>3.</num>
+        <subrule eId="rule_3__ver_20140401__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_366__subsec_2">sub-section (2) of section 366 of the Act</ref>, the provision of Chapter II relating to incorporation of company and matters incidental thereto shall be applicable mutatis mutandis for such registration:</p>
+          </intro>
+          <proviso eId="rule_3__ver_20140401__subrule_1__proviso_1">
+            <content>
+              <p>Provided that there shall be seven or more members for the purposes of registration of a company under this sub-rule.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__ver_20140401__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>A company after obtaining availability of name in terms of the provisions of <ref href="/akn/in/act/2013/18/~sec_4">section 4 of the Act</ref>, shall attach the required documents and information to the Registrar along with Form No.URC. 1 in the following manner, namely:—</p>
+          </intro>
+          <clause eId="rule_3__ver_20140401__subrule_2__cl_a">
+            <num>(a)</num>
+            <intro>
+              <p>For registration as a company limited by shares :</p>
+            </intro>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_a__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>A list showing the names, addresses, and occupations of all persons named therein as members with details of shares held by them respectively, showing separately shares allotted for consideration in cash and for consideration other than cash alongwith the source of consideration) and distinguishing, in cases where the shares are numbered, each share by its number, who on a day, not being more than six clear days before the day of seeking registration, were partners of the Limited Liability Partnership;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_a__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>a list showing the particulars of persons proposed as the first directors of the company, their names, including surnames or family names, the DIN, passport number (if any) with expiry date, residential addresses and their interests in other firms or bodies corporate along with their consent to act as directors of the company;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_a__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>an affidavit from each of the persons proposed as the first directors, that he is not disqualified to be a director under <ref href="/akn/in/act/2013/18/~sec_164__subsec_1">sub-section (1) of section 164</ref> and that all the documents filed with the Registrar for registration of the company contain information that is correct and complete and true to the best of his knowledge and belief;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_a__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>a list containing the names and addresses of the Partners of the Limited Liability Partnership;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_a__subcl_v">
+              <num>(v)</num>
+              <content>
+                <p>a copy of the Act of Parliament or other Indian law, deed of partnership, bye laws or other instrument constituting or regulating the company and duly verified in the manner provided in <ref href="#rule_3__ver_20140401__subrule_4">sub-rule (4)</ref>
+                </p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_a__subcl_vi">
+              <num>(vi)</num>
+              <intro>
+                <p>a statement specifying the following particulars:—</p>
+              </intro>
+              <subclause eId="rule_3__ver_20140401__subrule_2__cl_a__subcl_vi__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>the nominal share capital of the company and the number of shares into which it is divided;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__ver_20140401__subrule_2__cl_a__subcl_vi__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>the number of shares taken and the amount paid on each share;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__ver_20140401__subrule_2__cl_a__subcl_vi__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>the name of the company, with the addition of the word "Limited" or "Private Limited" as the case may require, as the last word or words thereof;</p>
+                </content>
+              </subclause>
+            </subclause>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_a__subcl_vii">
+              <num>(vii)</num>
+              <content>
+                <p>written consent or No Objection Certificate from all the secured creditors of the applicant;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_a__subcl_viii">
+              <num>(viii)</num>
+              <content>
+                <p>written consent from the majority of members whether present in person or by proxy at a general meeting agreeing for registration under this part.</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_3__ver_20140401__subrule_2__cl_b">
+            <num>(b)</num>
+            <intro>
+              <p>For registration as a company limited by guarantee or as an unlimited company:</p>
+            </intro>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_b__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>a list showing the names, addresses and occupations of all persons, who on a day, not being more than six clear days before the day of seeking registration, were members of the company with proof of membership;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_b__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>a list showing the particulars of persons proposed as the first directors of the company, their names, including surnames or family names, the DIN, passport number (if any) with expiry date, residential addresses and their interests in other firms or bodies corporate along with their consent to act as directors of the company;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_b__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>an affidavit from each of the first directors, that he is not disqualified to be a director under <ref href="/akn/in/act/2013/18/~sec_164__subsec_1">sub-section (1) of section 164</ref> and that all the documents filed with the Registrar for registration of the company contain information that is correct and complete and true to the best of his knowledge and belief;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_b__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>a list containing the names and addresses of the Partners of the Limited Liability Partnership;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_b__subcl_v">
+              <num>(v)</num>
+              <content>
+                <p>a copy of the Act of Parliament or other Indian law, bye-laws or other instrument constituting or regulating the company duly verified in the manner provided in <ref href="#rule_4">rule (4)</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_b__subcl_vi">
+              <num>(vi)</num>
+              <content>
+                <p>in the case of a company intended to be registered as a company limited by guarantee, a copy of the resolution declaring the amount guarantee.</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_b__subcl_vii">
+              <num>(vii)</num>
+              <content>
+                <p>Written consent or No Objection Certificate from all the secured creditors of the applicant.</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20140401__subrule_2__cl_b__subcl_viii">
+              <num>(viii)</num>
+              <content>
+                <p>Written consent from the majority of members whether present in person or by proxy at a general meeting agreeing for registration under this part.</p>
+              </content>
+            </subclause>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__ver_20140401__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>An affidavit, duly notarised, from all the members or partners providing that in the event of registration as a company under Part I of Chapter XXI of the Act, necessary documents or papers shall be submitted to the registering or other authority with which the company was earlier registered, for its dissolution as Limited Liability Partnership.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__ver_20140401__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The list of members and directors and any other particulars relating to the company which are required to be delivered to the Registrar shall be duly verified by the declaration of any two or more proposed directors, or two or more designated partners of the Limited Liability Partnership</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3__ver_20160531" wId="rule_3" period="#tg_5">
+        <num>3.</num>
+        <subrule eId="rule_3__ver_20160531__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_366__subsec_2">sub-section (2) of section 366 of the Act</ref>, the provision of Chapter II relating to incorporation of company and matters incidental thereto shall be applicable mutatis mutandis for such registration:</p>
+          </intro>
+          <proviso eId="rule_3__ver_20160531__subrule_1__proviso_1">
+            <content>
+              <p>Provided that there shall be seven or more members for the purposes of registration of a company under this sub-rule.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__ver_20160531__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>A company after obtaining availability of name in terms of the provisions of <ref href="/akn/in/act/2013/18/~sec_4">section 4 of the Act</ref>, shall attach the required documents and information to the Registrar along with Form No.URC. 1 in the following manner, namely:—</p>
+          </intro>
+          <clause eId="rule_3__ver_20160531__subrule_2__cl_a">
+            <num>(a)</num>
+            <intro>
+              <p>For registration as a company limited by shares :</p>
+            </intro>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_a__subcl_i" period="#tg_4">
+              <num>(i)</num>
+              <content>
+                <p>A list showing the names, addresses, and occupations of all persons named therein as members with details of shares held by them respectively, showing separately shares allotted for consideration in cash and for consideration other than cash alongwith the source of consideration) and distinguishing, in cases where the shares are numbered, each share by its number, who on a day, not being more than six clear days before the day of seeking registration, were partners of the Limited Liability Partnership or firm as the case may be;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_a__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>a list showing the particulars of persons proposed as the first directors of the company, their names, including surnames or family names, the DIN, passport number (if any) with expiry date, residential addresses and their interests in other firms or bodies corporate along with their consent to act as directors of the company;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_a__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>an affidavit from each of the persons proposed as the first directors, that he is not disqualified to be a director under <ref href="/akn/in/act/2013/18/~sec_164__subsec_1">sub-section (1) of section 164</ref> and that all the documents filed with the Registrar for registration of the company contain information that is correct and complete and true to the best of his knowledge and belief;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_a__subcl_iv" period="#tg_4">
+              <num>(iv)</num>
+              <content>
+                <p>a list containing the names and addresses of the partners of the Limited Liability Partnership or firm as the case may be;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_a__subcl_v" period="#tg_4">
+              <num>(v)</num>
+              <content>
+                <p>in case of a firm, deeds of partnership, bye laws or other instrument constituting or regulating the company and duly verified in the manner provided in <ref href="#rule_3__ver_20160531__subrule_4">sub-rule (4)</ref> and in case the deed of partnership was revised at any time in the past, copies of the principal and all subsequent deeds including the latest deed, along with the certificate of the registration issued by Registrar of firms, in case the firm is registered</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_a__subcl_vi">
+              <num>(vi)</num>
+              <intro>
+                <p>a statement specifying the following particulars:—</p>
+              </intro>
+              <subclause eId="rule_3__ver_20160531__subrule_2__cl_a__subcl_vi__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>the nominal share capital of the company and the number of shares into which it is divided;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__ver_20160531__subrule_2__cl_a__subcl_vi__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>the number of shares taken and the amount paid on each share;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__ver_20160531__subrule_2__cl_a__subcl_vi__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>the name of the company, with the addition of the word "Limited" or "Private Limited" as the case may require, as the last word or words thereof;</p>
+                </content>
+              </subclause>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_a__subcl_vii">
+              <num>(vii)</num>
+              <content>
+                <p>written consent or No Objection Certificate from all the secured creditors of the applicant;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_a__subcl_viii">
+              <num>(viii)</num>
+              <content>
+                <p>written consent from the majority of members whether present in person or by proxy at a general meeting agreeing for registration under this part.</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_a__subcl_ix" period="#tg_4">
+              <num>(ix)</num>
+              <content>
+                <p>an undertaking that the proposed directors shall comply with the requirements of Indian Stamp Act, 1899 (2 of 1899) as applicable;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_a__subcl_x" period="#tg_4">
+              <num>(x)</num>
+              <content>
+                <p>a statement of assets and liabilities of the Limited Liability Partnership or the firm, as the case may be, duly certified by a chartered accountant in practice made as on a date not earlier than thirty days of the filing of form No.URC-1;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_a__subcl_xi" period="#tg_4">
+              <num>(xi)</num>
+              <content>
+                <p>a copy of latest income tax return of the Limited Liability Partnership or firm as the case may be.</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_3__ver_20160531__subrule_2__cl_b">
+            <num>(b)</num>
+            <intro>
+              <p>For registration as a company limited by guarantee or as an unlimited company:</p>
+            </intro>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_b__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>a list showing the names, addresses and occupations of all persons, who on a day, not being more than six clear days before the day of seeking registration, were members of the company with proof of membership;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_b__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>a list showing the particulars of persons proposed as the first directors of the company, their names, including surnames or family names, the DIN, passport number (if any) with expiry date, residential addresses and their interests in other firms or bodies corporate along with their consent to act as directors of the company;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_b__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>an affidavit from each of the first directors, that he is not disqualified to be a director under <ref href="/akn/in/act/2013/18/~sec_164__subsec_1">sub-section (1) of section 164</ref> and that all the documents filed with the Registrar for registration of the company contain information that is correct and complete and true to the best of his knowledge and belief;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_b__subcl_iv" period="#tg_4">
+              <num>(iv)</num>
+              <content>
+                <p>a list containing the names and addresses of the partners of the Limited Liability Partnership or firm as the case may be;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_b__subcl_v" period="#tg_4">
+              <num>(v)</num>
+              <content>
+                <p>a copy of instrument constituting or regulating the company and duly verified in the manner provided in <ref href="#rule_3__ver_20160531__subrule_4">sub-rule (4)</ref> and in case the deed of partnership was revised at any time in the past, copies of principal and all the subsequent deeds including the latest deed, along with the certificate of the registration issued by Registrar of firms if any</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_b__subcl_vi">
+              <num>(vi)</num>
+              <content>
+                <p>in the case of a company intended to be registered as a company limited by guarantee, a copy of the resolution declaring the amount guarantee.</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_b__subcl_vii">
+              <num>(vii)</num>
+              <content>
+                <p>Written consent or No Objection Certificate from all the secured creditors of the applicant.</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_b__subcl_viii">
+              <num>(viii)</num>
+              <content>
+                <p>Written consent from the majority of members whether present in person or by proxy at a general meeting agreeing for registration under this part.</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_b__subcl_ix" period="#tg_4">
+              <num>(ix)</num>
+              <content>
+                <p>an undertaking that the proposed directors shall comply with the requirements of Indian Stamp Act, 1899 (2 of 1899);</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_b__subcl_x" period="#tg_4">
+              <num>(x)</num>
+              <content>
+                <p>a statement of assets and liabilities of the Limited Liability Partnership or the firm, as the case may be, duly certified by a chartered accountant in practice which is made as on a date not earlier than thirty days of the filing of form No.URC-1;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__ver_20160531__subrule_2__cl_b__subcl_xi" period="#tg_4">
+              <num>(xi)</num>
+              <content>
+                <p>a copy of latest income tax return of the Limited Liability Partnership or firm as the case may be.</p>
+              </content>
+            </subclause>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__ver_20160531__subrule_3" period="#tg_4">
+          <num>(3)</num>
+          <content>
+            <p>An undertaking, from all the members or partners providing that in the event of registration as a company under Part I of Chapter XXI of the Act, necessary documents or papers shall be submitted to the registering or other authority with which the company was earlier registered, for its dissolution as a firm</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__ver_20160531__subrule_4" period="#tg_4">
+          <num>(4)</num>
+          <content>
+            <p>The list of members and directors and any other particulars relating to the company which are required to be delivered to the Registrar shall be duly verified by the declaration of any two or more proposed directors, or two or more designated partners of the Limited Liability Partnership or authorised partners of the firm as the case may be</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" wId="rule_3" period="#tg_2">
+        <num>3.</num>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_366__subsec_2">sub-section (2) of section 366 of the Act</ref>, the provision of Chapter II of the Act relating to incorporation of company and matters incidental thereto shall be applicable mutatis mutandis for such registration:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_1__proviso_1">
+            <content>
+              <p>Provided that there shall be two or more members for the purposes of registration of a company under this sub-rule:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_3__subrule_1__proviso_2">
+            <content>
+              <p>Provided further that a company with less than seven members shall register as a private company.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>A company shall attach and provide the required documents and information to the Registrar along with Form No. URC. 1 in the following manner, namely:-</p>
+          </intro>
+          <clause eId="rule_3__subrule_2__cl_a">
+            <num>(a)</num>
+            <intro>
+              <p>In case of an application by a Limited Liability Partnership or firm for registration as a company limited by shares -</p>
+            </intro>
+            <subclause eId="rule_3__subrule_2__cl_a__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>a list showing the names, addresses, and occupations of all persons named therein as partners with details of shares held by them respectively, showing separately shares allotted for consideration in cash and for consideration other than cash along-with the source of consideration and distinguishing, in cases where the shares are numbered, each share by its number, who on a day, not being more than six clear days before the day of seeking registration, were partners of the Limited Liability Partnership or firm as the case may be;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_a__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>a list showing the particulars of persons proposed as the first directors of the company, alongwith Director Identification Number (DIN), passport number, if any, with expiry date, residential addresses and their interests in other firm or body corporate along with their consent to act as directors of the company;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_a__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>in case of a firm, deed of partnership, bye-laws or other instrument constituting or regulating the firm and in case the deed of partnership was revised at any time in the past, copies of the principal and all subsequent deeds including the latest deed, along with the certificate of the registration issued by the Registrar of Firms, in case the firm is registered;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_a__subcl_iv__ver_20180815" wId="rule_3__subrule_2__cl_a__subcl_iv" period="#tg_8">
+              <num>(iv)</num>
+              <content>
+                <p>written consent or No Objection Certificate from all the secured creditors of the applicant;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_a__subcl_iv" wId="rule_3__subrule_2__cl_a__subcl_iv" period="#tg_3">
+              <num>(iv)</num>
+              <content>
+                <p>No Objection Certificate from secured creditor along-with charge holder, if applicable;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_a__subcl_v__ver_20180815" wId="rule_3__subrule_2__cl_a__subcl_v" period="#tg_8">
+              <num>(v)</num>
+              <content>
+                <p>written consent, from the majority of members whether present in person or by proxy at a general meeting, agreeing for such registration;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_a__subcl_v" wId="rule_3__subrule_2__cl_a__subcl_v" period="#tg_3" status="removed">
+              <num>(v)</num>
+              <content>
+                <p />
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_a__subcl_vi__ver_20180815" wId="rule_3__subrule_2__cl_a__subcl_vi" period="#tg_8">
+              <num>(vi)</num>
+              <content>
+                <p>an undertaking that the proposed directors shall comply with the requirements of the Indian Stamp Act, 1899 (2 of 1899) as applicable;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_a__subcl_vi" wId="rule_3__subrule_2__cl_a__subcl_vi" period="#tg_3" status="removed">
+              <num>(vi)</num>
+              <content>
+                <p />
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_a__subcl_vii">
+              <num>(vii)</num>
+              <content>
+                <p>a copy of the latest income tax return of the Limited Liability Partnership or firm, as the case may be.</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_b">
+            <num>(b)</num>
+            <intro>
+              <p>In case of an application by a Limited Liability Partnership or firm for registration as a company limited by guarantee or as an unlimited company-</p>
+            </intro>
+            <subclause eId="rule_3__subrule_2__cl_b__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>a list showing the names, addresses and occupations of all persons, who on a day, not being more than six clear days before the day of seeking registration, were partners of the Limited Liability Partnership or firm, as the case may be with proof of membership;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_b__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>a list showing the particulars of persons proposed as the first directors of the company, alongwith DIN, passport number, if any, with expiry date, residential addresses and their interests in other firm or body corporate along with their consent to act as directors of the company;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_b__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>in case of a firm, deed of partnership, bye laws or other instrument constituting or regulating the company and in case the deed of partnership was revised at any time in the past, copies of the principal and all subsequent deeds including the latest deed, along with the certificate of the registration issued by the Registrar of Firms, in case the firm is registered;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_b__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>in the case of a company intended to be registered as a company limited by guarantee, a copy of the resolution declaring the amount of guarantee;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_b__subcl_v__ver_20180815" wId="rule_3__subrule_2__cl_b__subcl_v" period="#tg_8">
+              <num>(v)</num>
+              <content>
+                <p>written consent or No Objection Certificate from all the secured creditors of the applicant;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_b__subcl_v" wId="rule_3__subrule_2__cl_b__subcl_v" period="#tg_3">
+              <num>(v)</num>
+              <content>
+                <p>No Objection Certificate from secured creditor along -with charge holder, if applicable;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_b__subcl_vi__ver_20180815" wId="rule_3__subrule_2__cl_b__subcl_vi" period="#tg_8">
+              <num>(vi)</num>
+              <content>
+                <p>written consent from the majority of members whether present in person or by proxy at a general meeting agreeing for such registration;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_b__subcl_vi" wId="rule_3__subrule_2__cl_b__subcl_vi" period="#tg_3" status="removed">
+              <num>(vi)</num>
+              <content>
+                <p />
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_b__subcl_vii__ver_20180815" wId="rule_3__subrule_2__cl_b__subcl_vii" period="#tg_8">
+              <num>(vii)</num>
+              <content>
+                <p>an undertaking that the proposed directors shall comply with the requirements of the Indian Stamp Act, 1899 (2 of 1899), as applicable;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_b__subcl_vii" wId="rule_3__subrule_2__cl_b__subcl_vii" period="#tg_3" status="removed">
+              <num>(vii)</num>
+              <content>
+                <p />
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_b__subcl_viii">
+              <num>(viii)</num>
+              <content>
+                <p>a copy of the latest income tax return of the Limited Liability Partnership or firm, as the case may be.</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_c">
+            <num>(c)</num>
+            <intro>
+              <p>In case of an application by a society for registration as a company limited by guarantee under <ref href="/akn/in/act/2013/18/~sec_8">section 8</ref>-</p>
+            </intro>
+            <subclause eId="rule_3__subrule_2__cl_c__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>a list showing the names, addresses and occupations of all persons, who on a day, not being more than six clear days before the day of seeking registration, were members of the society with proof of membership;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_c__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>a list showing the particulars of persons proposed as the first directors of the company, alongwith DIN, passport number, if any, with expiry date, residential addresses and their interests in other firms or bodies corporate along with their consent to act as directors of the company;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_c__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>a list containing the names and addresses of the members of the governing body of the society;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_c__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>a certified copy of the certificate of registration of the society;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_c__subcl_v__ver_20180815" wId="rule_3__subrule_2__cl_c__subcl_v" period="#tg_8">
+              <num>(v)</num>
+              <content>
+                <p>written consent or No Objection Certificate from all the secured creditors of the applicant;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_c__subcl_v" wId="rule_3__subrule_2__cl_c__subcl_v" period="#tg_3">
+              <num>(v)</num>
+              <content>
+                <p>No Objection Certificate from secured creditor along-with charge holder, if applicable;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_c__subcl_vi__ver_20180815" wId="rule_3__subrule_2__cl_c__subcl_vi" period="#tg_8">
+              <num>(vi)</num>
+              <content>
+                <p>written consent .from the majority of members whether present in person or by proxy at a general meeting agreeing for such registration, and the resolution shall also provide for declaration of the amount of guarantee;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_c__subcl_vi" wId="rule_3__subrule_2__cl_c__subcl_vi" period="#tg_3" status="removed">
+              <num>(vi)</num>
+              <content>
+                <p />
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_c__subcl_vii__ver_20180815" wId="rule_3__subrule_2__cl_c__subcl_vii" period="#tg_8">
+              <num>(vii)</num>
+              <content>
+                <p>an undertaking that the proposed directors shall comply with the requirements of the Indian Stamp Act, 1899 (2 of 1899) as applicable;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_c__subcl_vii" wId="rule_3__subrule_2__cl_c__subcl_vii" period="#tg_3" status="removed">
+              <num>(vii)</num>
+              <content>
+                <p />
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_c__subcl_viii">
+              <num>(viii)</num>
+              <content>
+                <p>a copy of the latest income tax return of the society;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_c__subcl_ix__ver_20180815" wId="rule_3__subrule_2__cl_c__subcl_ix" period="#tg_8">
+              <num>(ix)</num>
+              <content>
+                <p>details of the objects of the company alongwith a declaration from all the members that the restrictions and prohibitions as mentioned in <ref href="/akn/in/act/2013/18/~sec_8__subsec_1__cl_b">clause (b)</ref> and <ref href="/akn/in/act/2013/18/~sec_8__subsec_1__cl_c">clause (c) of sub-section (1) of section 8 of the Act</ref> shall be complied.</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_c__subcl_ix" wId="rule_3__subrule_2__cl_c__subcl_ix" period="#tg_3" status="removed">
+              <num>(ix)</num>
+              <content>
+                <p />
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_d">
+            <num>(d)</num>
+            <intro>
+              <p>In case of an application by a trust for registration as a company limited by guarantee under <ref href="/akn/in/act/2013/18/~sec_8">section 8</ref>-</p>
+            </intro>
+            <subclause eId="rule_3__subrule_2__cl_d__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>a list showing the names, addresses and occupations of all persons, who on a day, not being more than six clear days before the day of seeking registration, were trustees of the trust with proof thereof;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_d__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>a list showing the particulars of persons proposed as the first directors of the company, alongwith DIN, passport number, if any, with expiry date, residential addresses and their interests in other firm or body corporate along with their consent to act as directors of the company;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_d__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>a certified copy of the certificate of registration of the trust and the trust deed;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_d__subcl_iv__ver_20180815" wId="rule_3__subrule_2__cl_d__subcl_iv" period="#tg_8">
+              <num>(iv)</num>
+              <content>
+                <p>written consent or No Objection Certificate from all the secured creditors of the applicant;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_d__subcl_iv" wId="rule_3__subrule_2__cl_d__subcl_iv" period="#tg_3">
+              <num>(iv)</num>
+              <content>
+                <p>No Objection Certificate from secured creditor along-with charge holder, if applicable;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_d__subcl_v__ver_20180815" wId="rule_3__subrule_2__cl_d__subcl_v" period="#tg_8">
+              <num>(v)</num>
+              <content>
+                <p>written consent from the majority of members whether present in person or by proxy at a general meeting agreeing for such registration, and the resolution shall also provide for declaration of the amount of guarantee;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_d__subcl_v" wId="rule_3__subrule_2__cl_d__subcl_v" period="#tg_3" status="removed">
+              <num>(v)</num>
+              <content>
+                <p />
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_d__subcl_vi__ver_20180815" wId="rule_3__subrule_2__cl_d__subcl_vi" period="#tg_8">
+              <num>(vi)</num>
+              <content>
+                <p>an undertaking that the proposed directors shall comply with the requirements of the Indian Stamp Act, 1899 (2 of 1899) as applicable;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_d__subcl_vi" wId="rule_3__subrule_2__cl_d__subcl_vi" period="#tg_3" status="removed">
+              <num>(vi)</num>
+              <content>
+                <p />
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_d__subcl_vii__ver_20180815" wId="rule_3__subrule_2__cl_d__subcl_vii" period="#tg_8">
+              <num>(vii)</num>
+              <content>
+                <p>a copy of the latest income tax return of the trust;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_d__subcl_vii" wId="rule_3__subrule_2__cl_d__subcl_vii" period="#tg_3" status="removed">
+              <num>(vii)</num>
+              <content>
+                <p />
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_d__subcl_viii">
+              <num>(viii)</num>
+              <content>
+                <p>details of the objects of the company alongwith a declaration from all the members that the restrictions and prohibitions as mentioned in <ref href="/akn/in/act/2013/18/~sec_8__subsec_1__cl_b">clause (b)</ref> and <ref href="/akn/in/act/2013/18/~sec_8__subsec_1__cl_c">clause (c) of sub-section (1) of section 8 of the Act</ref> shall be complied.</p>
+              </content>
+            </subclause>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>Where an application is made by a society or trust for registration as a company limited by guarantee and it has been proved to the satisfaction of the Registrar that the proposed company has its objects in accordance with <ref href="/akn/in/act/2013/18/~sec_8__subsec_1__cl_a">clause (a) of sub-section (1) of section 8 of the Act</ref> and it intends to comply with the restrictions and prohibitions as mentioned respectively in clause (b) and clause (c) of that sub-section, the Registrar shall issue a license in Form No. INC. 16 to allow such society or trust to be registered as a limited company without the addition to its name of the word "Limited", or as the case may be, the words "Private Limited” and thereupon issue a certificate of incorporation in terms of <ref href="#rule_4__subrule_4">sub-rule (4) of rule 4</ref> on an application submitted under Chapter II of the Act for incorporation of a company:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_3__proviso_1">
+            <content>
+              <p>Provided further that a society which has not filed the annual or other returns, statutorily required to be filed with the</p>
+              <p>Registrar of Societies, shall not be eligible to apply for registration under <ref href="/akn/in/act/2013/18/~sec_366">section 366 of the Act</ref>.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>An undertaking from all the members or partners or trustees providing that in the event of registration as a company under Part I of Chapter XXI of the Act, necessary documents or papers shall be submitted to the registering or other authority with which the company was earlier registered, for its dissolution:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_4__proviso_1">
+            <content>
+              <p>Provided that no such undertaking shall be required to be submitted in case the application for registration under Part I of</p>
+              <p>Chapter XXI of the Act has been made by a Limited Liability Partnership registered under the Limited Liability</p>
+              <p>Partnership Act, 2008 (6 of 2009).</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The list of members and directors and any other particulars relating to the company which are required to be delivered to the Registrar shall be duly verified by the declaration of any two or more proposed directors.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Obligation of companies seeking registration to make publication</heading>
+        <subrule eId="rule_4__subrule_1__ver_20140401" wId="rule_4__subrule_1" period="#tg_9">
+          <num>(1)</num>
+          <content>
+            <p>For the purpose of <ref href="/akn/in/act/2013/18/~sec_374__cl_b">clause (b) of section 374 of the Act</ref>, every ‘company’ seeking registration under the provision of Part I of Chapter XXI shall publish an advertisement about registration under the said Part, seeking objections, if any within twenty one clear days from the date of publication of notice and the said advertisement shall be in Form No.URC. 2, which shall be published in a newspaper and in English and in the principal vernacular language of the district in which Limited Liability Partnership is in existence and circulated in that district.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_1__ver_20160531" wId="rule_4__subrule_1" period="#tg_5">
+          <num>(1)</num>
+          <content>
+            <p>For the purpose of <ref href="/akn/in/act/2013/18/~sec_374__cl_b">clause (b) of section 374 of the Act</ref>, every ‘company’ seeking registration under the provision of Part I of Chapter XXI shall publish an advertisement about registration under the said Part, seeking objections, if any within twenty one clear days from the date of publication of notice and the said advertisement shall be in Form No.URC. 2, which shall be published in a newspaper in English and in ay vernacular language, circulating in the district in which Limited Liability Partnership or the firm as the case may be is situate.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_1" wId="rule_4__subrule_1" period="#tg_2">
+          <num>(1)</num>
+          <content>
+            <p>For the purpose of <ref href="/akn/in/act/2013/18/~sec_374__cl_b">clause (b) of section 374 of the Act</ref>, every ‘company’ seeking registration under the provision of Part I of Chapter XXI shall publish an advertisement about registration under the said Part, seeking objections, if any within twenty one clear days from the date of publication of notice and the said advertisement shall be in Form No.URC. 2, which shall be published in a newspaper in English and in ay vernacular language, circulating in the district in which Limited Liability Partnership, firm, society or trust, as the case may be, is situated.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2__ver_20140401" wId="rule_4__subrule_2" period="#tg_10">
+          <num>(2)</num>
+          <content>
+            <p>A copy of the notice, as published and the copy of the notice served on Registrar (LLP) along with proof of service, shall be attached with Form No.URC. 1.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2" wId="rule_4__subrule_2" period="#tg_2">
+          <num>(2)</num>
+          <content>
+            <p>A copy of the notice, as published and the copy of the notice served on Registrar (LLP) Registrar of Firms, Registrar of Societies or Registrar of Trust, as the case may be along with proof of service, shall be attached with Form No.URC. 1.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Registrar shall, after considering the application and the objections, if any, received by him within thirty days from the date of publication of advertisement, and after ensuring that the company has addressed the objections, suitably decide whether the registration should or should not be granted.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>If the Registrar is satisfied on the basis of documents and information filed by the applicants, decides that the applicant should be registered, he shall issue a certificate of incorporation in Form No.INC.11.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Other obligations of companies seeking registration</heading>
+        <intro>
+          <p>For the purpose of <ref href="/akn/in/act/2013/18/~sec_374__cl_d">clause (d) of section 374 of the Act</ref>,—</p>
+        </intro>
+        <subclause eId="rule_5__subcl_i__ver_20140401" wId="rule_5__subcl_i" period="#tg_9">
+          <num>(i)</num>
+          <content>
+            <p>where a Limited Liability Partnership has obtained a certificate of registration under <ref href="/akn/in/act/2013/18/~sec_367">section 367</ref>, an intimation to this effect shall be given, within fifteen days of such registration to the concerned Registrar (LLP) under which it was originally registered, along with necessary documents or papers for its dissolution as Limited Liability Partnership;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_5__subcl_i__ver_20160531" wId="rule_5__subcl_i" period="#tg_5">
+          <num>(i)</num>
+          <content>
+            <p>where a firm has obtained a certificate of registration under <ref href="/akn/in/act/2013/18/~sec_367">section 367</ref>, an intimation to this effect shall be given, within fifteen days of such registration to the concerned Registrar of firms under which it was originally registered, along with papers for its dissolution as a firm;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_5__subcl_i" wId="rule_5__subcl_i" period="#tg_2">
+          <num>(i)</num>
+          <content>
+            <p>where a firm, society or trust has obtained a certificate of registration under <ref href="/akn/in/act/2013/18/~sec_367">section 367 of the Act</ref>, an intimation to this effect shall be given within fifteen days of such registration to the concerned Registrar of Firms, Registrar of</p>
+            <p>Societies or Registrar of Trusts, as the case may be, under which it was originally registered, along with documents for its dissolution as a firm, society or trust as the case may be;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_5__subcl_ii">
+          <num>(ii)</num>
+          <intro>
+            <p>statement of accounts, prepared not later than fifteen days preceding the date of seeking registration and certified by the Auditor together with the Audited Financial Statements of the previous year, wherever applicable shall be attached with Form No.URC. 1:</p>
+          </intro>
+          <proviso eId="rule_5__subcl_ii__proviso_1">
+            <content>
+              <p>Provided that if the assets of the existing company during the immediately preceding three years are revalued for the purpose of vesting of its assets with the company to be incorporated under this Act, the surplus arising out of such revaluation shall not be deemed to have been credited to the capital account or current account of partners.</p>
+            </content>
+          </proviso>
+        </subclause>
+        <subclause eId="rule_5__subcl_iii__ver_20140401" wId="rule_5__subcl_iii" period="#tg_9">
+          <num>(iii)</num>
+          <content>
+            <p>notice shall be given to the concerned Registrar (LLP) under which it was originally registered and shall require that objections, if any to be made by such concerned Registrar of Companies (LLP) to the Registrar, shall be made within a period of twenty-one days from the date of such notice, failing which it shall be presumed that they have no objection and the notice shall disclose the purpose and substance of matters in relation to objections;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_5__subcl_iii__ver_20160531" wId="rule_5__subcl_iii" period="#tg_5">
+          <num>(iii)</num>
+          <content>
+            <p>notice shall be given to the Registrar of firms under which it was originally registered and shall require that objections, if any to be made by such concerned Registrar of Firms to the Registrar, shall be made within a period of twenty-one days from the date of such notice, failing which it shall be presumed that they have no objection and the notice shall disclose the purpose and substance of matters in relation to objections;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_5__subcl_iii" wId="rule_5__subcl_iii" period="#tg_2">
+          <num>(iii)</num>
+          <content>
+            <p>notice shall be given to the Registrar of firms Registrar of Societies or Registrar of Trusts, as the case may be under which it was originally registered and shall require that objections, if any to be made by such concerned Registrar of Firms Registrar of Societies or Registrar of Trusts, as the case may be to the Registrar, shall be made within a period of twenty-one days from the date of such notice, failing which it shall be presumed that they have no objection and the notice shall disclose the purpose and substance of matters in relation to objections;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_5__subcl_iv">
+          <num>(iv)</num>
+          <content>
+            <p>in case of the registration of Limited Liability Partnership into a company under these rules, a declaration by the said Limited Liability Partnership that it has filed all documents which are required to be filed under the Liability Partnership Act with the Registrar (LLP) and the declaration shall be attached with Form No. URC. 1;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_5__subcl_v__ver_20140401" wId="rule_5__subcl_v" period="#tg_9">
+          <num>(v)</num>
+          <content>
+            <p>a statement of proceedings, if any, by or against the Limited Liability Partnership which are pending in any court or any other Authority shall be attached with Form No. URC. 1.</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_5__subcl_v__ver_20160531" wId="rule_5__subcl_v" period="#tg_5">
+          <num>(v)</num>
+          <content>
+            <p>a statement of proceedings, if any, by or against the Limited Liability Partnership or the firm as the case may be which are pending in any court or any other Authority shall be attached with Form No. URC. 1.</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_5__subcl_v" wId="rule_5__subcl_v" period="#tg_2">
+          <num>(v)</num>
+          <content>
+            <p>a statement of proceedings, if any, by or against the Limited Liability Partnership, firm, society or trust as the case may be which are pending in any court or any other Authority shall be attached with Form No. URC. 1.</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_5__subcl_vi" period="#tg_2">
+          <num>(vi)</num>
+          <content>
+            <p>in case a society or trust intending to register as a company under <ref href="/akn/in/act/2013/18/~sec_366">section 366 of the Act</ref> is registered under section 12A of the Income Tax Act, 1961 (43 of 1961) for claiming exemption on its income, an intimation in this regard shall be sent to the Income- tax authorities and proof of its service shall be attached with Form No. URC. 1;.</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_5__subcl_vii" period="#tg_2">
+          <num>(vii)</num>
+          <content>
+            <p>upon registration of a society or trust as a company under the Act, no application for conversion into a company of any other kind, except conversion from a private company to a public company or vice-versa, shall be made till the expiry of a period of ten years from the date of incorporation under the Act.</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_5__subcl_viii" period="#tg_2">
+          <num>(viii)</num>
+          <content>
+            <p>no application for registration as a company under the Act shall be made by a trust during the pendency of any proceedings under section 92 of the Code of Civil Procedure (5 of 1908).</p>
+          </content>
+        </subclause>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1__ver_20140401" wId="sched_1" period="#tg_9">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/!schedule_1_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E" />
+                <FRBRalias value="The Companies (Authorised to Register) Rules, 2014: FORM NO. URC-1" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="257E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!schedule_1_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!schedule_1_20140401.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. URC-1</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__ver_20140401__intro">
+              <content>
+                <p>Application by a company for registration under [Pursuant to rule 21.1 of The Companies Rules, 2013 read with section 366 of section 366 The Companies Act, 2013]</p>
+                <p>Form language o English o Hindi Refer the instruction kit for filing the form.</p>
+                <p>Pre-fill</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__ver_20140401__para_1">
+              <num>1.</num>
+              <clause eId="sched_1__ver_20140401__para_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*SRN of Form 2.1 (b) Registration number(if any) 2. (a) *Type of entity Specify ‘others’ (b) *Name of the entity (c) *Number of members in the entity as on the date of application (d) Name of the proposed company</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_3">
+              <num>3.</num>
+              <clause eId="sched_1__ver_20140401__para_3__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Category of the proposed company (b) *Whether liability of the members of the company is limited by any Act of Parliament other than Companies Act o Yes o No</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_4">
+              <num>4.</num>
+              <clause eId="sched_1__ver_20140401__para_4__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Date of instrument constituting the entity (DD/MM/YYYY) (b)*Description of the instrument</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_5">
+              <num>5.</num>
+              <clause eId="sched_1__ver_20140401__para_5__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Number of shares taken upto date Equity</p>
+                  <p>Preference</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20140401__para_5__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Amount paid on each share Equity</p>
+                  <p>Preference</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_6">
+              <num>6.</num>
+              <clause eId="sched_1__ver_20140401__para_6__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Date of passing resolution for declaring the amount of guarantee (b) Particulars of guarantee taken up by each member</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_7">
+              <num>7.</num>
+              <content>
+                <p>*Date of general meeting passing the resolution assenting to registration with limited liability (DD/MM/YYYY)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_8">
+              <num>8.</num>
+              <content>
+                <p>*Particulars of passing special resolution and the place of general meeting 9. *Total amount of the property (whether movable or immovable including actionable claims)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_10">
+              <num>10.</num>
+              <content>
+                <p>*Whether any suit or legal proceedings taken by, or pending against the entity, or any</p>
+                <p>public officer or member thereof o Yes o No</p>
+                <p>If Yes, give brief details</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_11">
+              <num>11.</num>
+              <subclause eId="sched_1__ver_20140401__para_11__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>*Whether entity has any secured debt outstanding as on the date of application</p>
+                  <p>o Yes o No</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_1__ver_20140401__para_11__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>*Mention the total outstanding amount</p>
+                  <p>Attachments List of attachments</p>
+                  <p>1. *Particulars of members/partners along with the</p>
+                  <p>Attach</p>
+                  <p>details of shares held by them;</p>
+                  <p>2. *Declaration of two or more directors verifying the</p>
+                  <p>Attach</p>
+                  <p>particulars of all members/partners;</p>
+                  <p>3. *Affidavit from all the members/partners for</p>
+                  <p>Attach</p>
+                  <p>dissolution of the entity;</p>
+                  <p>4. *Copy of the instrument constituting or regulating</p>
+                  <p>Attach</p>
+                  <p>the entity;</p>
+                  <p>5. *Copy of certificate of registration of the entity; Attach</p>
+                  <p>6. *Copy of Newspaper advertisement; Attach</p>
+                  <p>7. *Certificate from a CA/CS/CWA certifying the</p>
+                  <p>Attach</p>
+                  <p>compliance with all the provisions of Stamp Act, to</p>
+                  <p>the extent applicable;</p>
+                  <p>8. Consent of majority of members; Attach</p>
+                  <p>9. Consent of at least three-fourth of members Attach</p>
+                  <p>agreeing for registration under this part;</p>
+                  <p>10. No objection certificate from the concerned</p>
+                  <p>Attach</p>
+                  <p>Registrar of Firms or Registrar of</p>
+                  <p>Companies(LLP);</p>
+                  <p>Attach</p>
+                </content>
+              </subclause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_11_dup">
+              <num>11.</num>
+              <content>
+                <p>No objection certificate/Consent given by secured</p>
+                <p>creditors;</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_12">
+              <num>12.</num>
+              <content>
+                <p>Statement of accounts of the company, prepared not</p>
+                <p>Attach</p>
+                <p>later than 6 days preceding the date of application</p>
+                <p>duly certified by auditor; if applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_13">
+              <num>13.</num>
+              <content>
+                <p>Copy of the resolution declaring the amount of</p>
+                <p>Attach</p>
+                <p>guarantee;</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_14">
+              <num>14.</num>
+              <content>
+                <p>Optional attachment(s) (if any) Attach Remove Attachment</p>
+                <p>Declaration</p>
+                <p>I*</p>
+                <p>a person named in the articles as a (Drop down – values: director/company secretary/manager) declares that</p>
+                <p>all the requirements of The Companies Act, 2013 and the rules made thereunder in respect of the</p>
+                <p>subject matter of this form and matters incidental thereto have been complied with. I am authorized by</p>
+                <p>other promoters subscribing to the Memorandum of Association and Articles of Association and the</p>
+                <p>first directors to give this declaration and to sign and submit this Form. It is further declared and</p>
+                <p>verified that</p>
+                <p>1. Whatever is stated in this form and in the attachments thereto is true, correct and complete and no</p>
+                <p>information material to the subject matter of this form has been suppressed or concealed and is as</p>
+                <p>per the original records maintained by the promoters subscribing to the Memorandum of</p>
+                <p>Association and Articles of Association.</p>
+                <p>2. All the required attachments have been completely and legibly attached to this form. *To be digitally signed by *Designation DSC Box</p>
+                <p>*DIN of the director; DIN or PAN of the manager; or Membership number of company secretary Note: Attention is drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> which provide for punishment for false statement/certificate and punishment for false evidence respectively.</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1__ver_20160531" wId="sched_1" period="#tg_6">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/!schedule_1_20160531" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E" />
+                <FRBRalias value="The Companies (Authorised to Register) Rules, 2014: FORM NO. URC-1 under section 366 (conversion from firm" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="257E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!schedule_1_20160531" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!schedule_1_20160531.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. URC-1 under section 366 (conversion from firm</p>
+            <p class="heading">Application by a company for registration [Pursuant to rule 3(2) of the Companies into company, and LLP into company)</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__ver_20160531__intro">
+              <content>
+                <p>(Authorised to Register ) Rules, 2014 read with <ref href="/akn/in/act/2013/18/~sec_366">section 366 of The Companies Act, 2013</ref>]</p>
+                <p>Form language English Hindi Refer the instruction kit for filing the form.</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__ver_20160531__para_1">
+              <num>1.</num>
+              <clause eId="sched_1__ver_20160531__para_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*SRN of Form INC-1</p>
+                  <p>Pre-fill</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20160531__para_1__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Registration number (if any)</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160531__para_2">
+              <num>2.</num>
+              <clause eId="sched_1__ver_20160531__para_2__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Type of entity</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20160531__para_2__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>* Name of the entity</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20160531__para_2__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>* Number of members in the entity as on the date of application</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20160531__para_2__cl_d">
+                <num>(d)</num>
+                <content>
+                  <p>Name of the proposed company</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160531__para_3">
+              <num>3.</num>
+              <clause eId="sched_1__ver_20160531__para_3__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Category of the proposed company</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20160531__para_3__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>*Whether liability of the members of the company is limited by any Act of Parliament</p>
+                  <p>other than Companies Act Yes No 4. (a) *Date of instrument constituting the entity (DD/MM/YYYY) (b)* Description of the instrument</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160531__para_5">
+              <num>5.</num>
+              <clause eId="sched_1__ver_20160531__para_5__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Number of shares taken up to date Equity Preference</p>
+                  <p>(c) Amount paid on each share Equity Preference</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160531__para_6">
+              <num>6.</num>
+              <clause eId="sched_1__ver_20160531__para_6__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Date of passing resolution for declaring the amount of guarantee (b) Particlulars of guarantee taken up by each member 7. *Date of general meeting passing the resolution assenting to registration (DD/MM/YYYY)</p>
+                  <p>with limited liability</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160531__para_8">
+              <num>8.</num>
+              <content>
+                <p>*Particulars of passing special resolution and the place of general meeting</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160531__para_9">
+              <num>9.</num>
+              <content>
+                <p>*Total amount of the property (whether movable or immovable including actionable claims)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160531__para_10">
+              <num>10.</num>
+              <content>
+                <p>*Whether any suit or legal proceedings taken by, or pending against the entity, or any</p>
+                <p>public officer or member thereof Yes No</p>
+                <p>If Yes, give brief details</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160531__para_11">
+              <num>11.</num>
+              <subclause eId="sched_1__ver_20160531__para_11__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>*Whether entity has any secured debt outstanding as on the date of application Yes No</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_1__ver_20160531__para_11__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>*Mention the total outstanding amount</p>
+                  <p>Attachments List of attachments</p>
+                </content>
+              </subclause>
+              <wrapUp>
+                <p>1. *Particulars of members/partners along with the details of</p>
+                <p>Attach</p>
+                <p>shares held by them;</p>
+                <p>2. *Declaration of two or more directors verifying the particulars Attach of all members/partners;</p>
+                <p>3. *Affidavit from all the members/partners for Attach dissolution of the entity;</p>
+                <p>4. *Copy of the instrument constituting or regulating the entity;</p>
+                <p>Attach</p>
+                <p>5. *Copy of certificate of registration of the entity; if any;</p>
+                <p>Attach</p>
+                <p>6. *Copy of Newspaper advertisement;</p>
+                <p>Attach</p>
+                <p>7. *Certificate from a CA/CS/CWA certifying the compliance</p>
+                <p>Attach</p>
+                <p>with all the provisions of Stamp Act, to the extent applicable;</p>
+                <p>8. Consent of majority of members; Attach Remove Attachment 9. Consent of at least three-fourth of members Attach agreeing for registration under this part;</p>
+                <p>10. No objection certificate from the concerned Registrar Attach of Firms or Registrar of Companies(LLP);</p>
+              </wrapUp>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160531__para_11_dup">
+              <num>11.</num>
+              <content>
+                <p>No objection certificate/Consent given Attach by secured creditors;</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160531__para_12">
+              <num>12.</num>
+              <content>
+                <p>Statement of accounts of the company, prepared Attach not later than 30 days preceding the date of application duly certified by auditor; if applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160531__para_13">
+              <num>13.</num>
+              <content>
+                <p>Copy of the resolution declaring the amount of guarantee; Attach</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160531__para_14">
+              <num>14.</num>
+              <content>
+                <p>*Undertaking for compliance with requirements of Indian</p>
+                <p>Attach</p>
+                <p>Stamp Act, 1899 15. *a copy of latest Income Tax Return of the firm Attach</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20160531__para_16">
+              <num>16.</num>
+              <content>
+                <p>Optional attachment(s) (if any)</p>
+                <p>Declaration</p>
+                <p>I * , a person</p>
+              </content>
+            </paragraph>
+            <hcontainer eId="sched_1__ver_20160531__wrap_1" name="wrap">
+              <content>
+                <p>named in the articles as a declares that all the requirements of The Companies</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_2" name="wrap">
+              <content>
+                <p>Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_3" name="wrap">
+              <content>
+                <p>been complied with. I am authorized by other promoters subscribing to the Memorandum of Association and Articles of</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_4" name="wrap">
+              <content>
+                <p>Association and the first directors to give this declaration and to sign and submit this Form.It is further declared and</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_5" name="wrap">
+              <content>
+                <p>verified that 1. Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information material to the subject matter of this form has been suppressed or concealed and is as per the original records maintained by the promoters subscribing to the Memorandum of Association and Articles of Association.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_6" name="wrap">
+              <content>
+                <p>2. All the required attachments have been completely and legibly attached to this form.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_7" name="wrap">
+              <content>
+                <p>* To be digitally signed by</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_8" name="wrap">
+              <content>
+                <p>* Designation DSC BOX</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_9" name="wrap">
+              <content>
+                <p>* DIN of the director; DIN or PAN of the manager;or Membership number of company secretary</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_10" name="wrap">
+              <content>
+                <p>Certificate by practicing professional</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_11" name="wrap">
+              <content>
+                <p>I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_12" name="wrap">
+              <content>
+                <p>have gone through the provisions of the Companies Act, 2013 and Rules thereunder relevant to this form and I have</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_13" name="wrap">
+              <content>
+                <p>verified the above particulars (including attachment(s)) from the original records maintained by the Company/applicant</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_14" name="wrap">
+              <content>
+                <p>which is subject matter of this form and found them to be true, correct and complete and no information material to this</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_15" name="wrap">
+              <content>
+                <p>form has been suppressed.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_16" name="wrap">
+              <content>
+                <p>I further certify that:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_17" name="wrap">
+              <content>
+                <p>i. The said records have been properly prepared, signed by the required officers of the Company and maintained</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_18" name="wrap">
+              <content>
+                <p>as per the relevant provisions of the Companies Act, 2013 and were found to be in order;</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_19" name="wrap">
+              <content>
+                <p>ii. All the required attachments have been completely and legibly attached to this form.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_20" name="wrap">
+              <content>
+                <p>* To be digitally signed by DSC BOX</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_21" name="wrap">
+              <content>
+                <p>* Chartered accountant (in whole-time practice) or Cost accountant (in whole-time practice) or</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_22" name="wrap">
+              <content>
+                <p>Company secretary (in whole-time practice)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_23" name="wrap">
+              <content>
+                <p>* Whether associate or fellow Associate Fellow</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_24" name="wrap">
+              <content>
+                <p>* Membership number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_25" name="wrap">
+              <content>
+                <p>* Certificate of practice number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_26" name="wrap">
+              <content>
+                <p>Note: Attention is drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> of the Companies Act, 2013 which provide for</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_27" name="wrap">
+              <content>
+                <p>punishment for false statement / certificate and punishment for false evidence respectively.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_28" name="wrap">
+              <content>
+                <p>Modify Check Form Prescrutiny Submit</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_29" name="wrap">
+              <content>
+                <p>For office use only: Affix filing details</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_30" name="wrap">
+              <content>
+                <p>eForm Service request number (SRN) eForm filing date (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_31" name="wrap">
+              <content>
+                <p>Digital signature of the authorising officer</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_32" name="wrap">
+              <content>
+                <p>Confirm submission This e-Form is hereby registered</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20160531__wrap_33" name="wrap">
+              <content>
+                <p>Date of signing (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1__ver_20180219" wId="sched_1" period="#tg_7">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/!schedule_1_20180219" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E" />
+                <FRBRalias value="The Companies (Authorised to Register) Rules, 2014: FORM NO. URC-1 under section 366(conversion from firm into" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="257E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!schedule_1_20180219" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!schedule_1_20180219.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. URC-1 under section 366(conversion from firm into</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__ver_20180219__intro">
+              <content>
+                <p>Application by a company for registration</p>
+                <p>[Pursuant to rule 3(2) of the Companies Rules, company and LLP into company) 2014 read with <ref href="/akn/in/act/2013/18/~sec_366">section 366 of the Companies Act, 2013</ref>]</p>
+                <p>Form language English Hindi Refer the instruction kit for filing the form.</p>
+                <p>Pre-fill</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__ver_20180219__para_1">
+              <num>1.</num>
+              <clause eId="sched_1__ver_20180219__para_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>SRN of RUN</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180219__para_1__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Registration number (if any)</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_2">
+              <num>2.</num>
+              <clause eId="sched_1__ver_20180219__para_2__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Type of entity</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180219__para_2__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>* Name of the entity</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180219__para_2__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>* Number of members in the entity as on the date of application</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180219__para_2__cl_d">
+                <num>(d)</num>
+                <content>
+                  <p>Name of the proposed company</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_3">
+              <num>3.</num>
+              <clause eId="sched_1__ver_20180219__para_3__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Category of the proposed company</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180219__para_3__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>*Whether liability of the members of the company is limited by any Act of Parliament</p>
+                  <p>other than Companies Yes No Act</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_4">
+              <num>4.</num>
+              <clause eId="sched_1__ver_20180219__para_4__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Date of instrument constituting the entity (DD/MM/YYYY)</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180219__para_4__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>* Description of the instrument</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_5">
+              <num>5.</num>
+              <clause eId="sched_1__ver_20180219__para_5__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Number of shares taken up to date</p>
+                  <p>Equity</p>
+                  <p>Preference (b) Amount paid on each share</p>
+                  <p>Equity</p>
+                  <p>Preference</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_6">
+              <num>6.</num>
+              <clause eId="sched_1__ver_20180219__para_6__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Date of passing resolution for declaring the amount of guarantee</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180219__para_6__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Particulars of guarantee taken up by each member</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_7">
+              <num>7.</num>
+              <content>
+                <p>*Date of general meeting passing the resolution assenting to (DD/MM/YYYY) registration</p>
+                <p>with limited liability</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_8">
+              <num>8.</num>
+              <content>
+                <p>*Particulars of passing special resolution and the place of general meeting</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_9">
+              <num>9.</num>
+              <content>
+                <p>*Total amount of the property (whether movable or immovable including actionable claims)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_10">
+              <num>10.</num>
+              <content>
+                <p>*Whether any suit or legal proceedings taken by, or pending against the entity, or any</p>
+                <p>public officer or member Yes No thereof</p>
+                <p>If Yes, give brief details</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_11">
+              <num>11.</num>
+              <subclause eId="sched_1__ver_20180219__para_11__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>*Whether entity has any secured debt outstanding as on the date of application Yes No (ii) *Mention the total outstanding amount Attachments</p>
+                  <p>1.*Particulars of members/partners along with the details of 2. List of attachments Attach</p>
+                </content>
+              </subclause>
+              <wrapUp>
+                <p>shares held by them;</p>
+                <p>3. *Declaration of two or more directors verifying the particulars of all members/partners;</p>
+                <p>4. *Affidavit from all the members/partners for Attach dissolution of the entity; Attach</p>
+                <p>Attach</p>
+                <p>5. *Copy of the instrument constituting or regulating the entity;</p>
+                <p>Attach</p>
+                <p>6. Copy of certificate of registration of the entity, if any;</p>
+                <p>Attach</p>
+                <p>7. *Copy of Newspaper advertisement;</p>
+                <p>Attach</p>
+                <p>8. *Certificate from a CA/CS/CWA certifying the compliance with all the provisions Remove Attachment of Stamp Act, to the extent applicable;</p>
+                <p>Attach</p>
+                <p>9. Consent of majority of members;</p>
+                <p>Attach</p>
+                <p>10. Consent of at least three-fourth of members agreeing for registration under this part;</p>
+              </wrapUp>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_11_dup">
+              <num>11.</num>
+              <content>
+                <p>No objection certificate from the concerned Registrar of Firms or Registrar of Companies(LLP);</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_12">
+              <num>12.</num>
+              <content>
+                <p>No objection certificate/Consent given by secured creditors; Attach</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_13">
+              <num>13.</num>
+              <content>
+                <p>Statement of accounts of the company, prepared not later than 30 days preceding the date of application duly certified by auditor; if applicable</p>
+                <p>Attach</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_14">
+              <num>14.</num>
+              <content>
+                <p>Copy of the resolution declaring the amount of guarantee;</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_15">
+              <num>15.</num>
+              <content>
+                <p>*Undertaking for compliance with requirements of Indian Stamp Act, 1899</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180219__para_16">
+              <num>16.</num>
+              <content>
+                <p>* a copy of latest Income Tax return of the firm Attach 17. Optional attachment(s) (if any)</p>
+                <p>Attach</p>
+                <p>Attach</p>
+                <p>Attach</p>
+                <p>Declaration</p>
+                <p>I * , a person</p>
+                <p>named in the articles as a declares that all the requirements</p>
+                <p>of The</p>
+                <p>Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters</p>
+                <p>incidental thereto have been complied with. I am authorized by other promoters subscribing to the</p>
+                <p>Memorandum of Association and Articles of Association and the first directors to give this declaration and to sign and submit this Form. It is further declared and verified that 1. Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information material to the subject matter of this form has been suppressed or concealed and is as per the original records maintained by the promoters subscribing to the Memorandum of Association and Articles of Association.</p>
+                <p>2. All the required attachments have been completely and legibly attached to this form.</p>
+                <p>*To be digitally signed by</p>
+                <p>* Designation DSC BOX * DIN or PAN of the director or manager; or Membership number of company secretary</p>
+                <p>Certificate by practicing professional</p>
+                <p>I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I</p>
+                <p>have gone through the provisions of the Companies Act, 2013 and Rules thereunder relevant to this form and I</p>
+                <p>have verified the above particulars (including attachment(s)) from the original records maintained by the</p>
+                <p>Company/applicant which is subject matterof this form and found them to be true, correct and complete and no</p>
+                <p>information material to this form has been suppressed.</p>
+                <p>I further certify that:</p>
+                <p>i. The said records have been properly prepared, signed by the required officers of the Company and maintained as per the relevant provisions of the Companies Act, 2013 and were found to be in order;</p>
+                <p>ii. All the required attachments have been completely and legibly attached to this form.</p>
+                <p>* To be digitally signed by DSC BOX * Chartered accountant (in whole-time practice) or Cost accountant (in whole-time practice) or Company secretary (in whole-time practice)</p>
+                <p>* Whether associate or fellow</p>
+                <p>Associate Fellow</p>
+                <p>* Membership number</p>
+                <p>* Certificate of practice number</p>
+                <p>Note: Attention is drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> of the Companies Act, 2013 which provide for</p>
+                <p>punishment for false statement / certificate and punishment for false evidence respectively.</p>
+                <p>Modify Check Form Prescrutiny Submit</p>
+                <p>For office use only:</p>
+                <p>Affix filing</p>
+                <p>details</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date Digital signature of the authorising officer</p>
+                <p>This e-Form is hereby registered Confirm submission</p>
+                <p>Date of signing (DD/MM/YYYY)</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1__ver_20180815" wId="sched_1" period="#tg_8">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/!schedule_1_20180815" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E" />
+                <FRBRalias value="The Companies (Authorised to Register) Rules, 2014: FORM NO. URC-1" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="257E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!schedule_1_20180815" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!schedule_1_20180815.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. URC-1</p>
+            <p class="heading">Application by a company for registration under section 366</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__ver_20180815__intro">
+              <content>
+                <p>[Pursuant to rule 3(2) of the Companies Rules, 2014 read with <ref href="/akn/in/act/2013/18/~sec_366">section 366 of the Companies Act, 2013</ref>]</p>
+                <p>Form language English Hindi Refer the instruction kit for filing the form.</p>
+                <p>Pre-fill</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__ver_20180815__para_1">
+              <num>1.</num>
+              <clause eId="sched_1__ver_20180815__para_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>SRN of RUN</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180815__para_1__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>* Type of company</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_2">
+              <num>2.</num>
+              <clause eId="sched_1__ver_20180815__para_2__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Type of existing entity</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180815__para_2__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>LLPIN// Registration Number Pre-fill</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180815__para_2__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>* Name of the existing entity</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180815__para_2__cl_d">
+                <num>(d)</num>
+                <content>
+                  <p>* Address of the existing entity</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180815__para_2__cl_e">
+                <num>(e)</num>
+                <content>
+                  <p>*Email Id of the existing entity</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180815__para_2__cl_f">
+                <num>(f)</num>
+                <content>
+                  <p>* Number of members in the existing entity as on the date of application</p>
+                  <p>(e) Name of the proposed company</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_3">
+              <num>3.</num>
+              <clause eId="sched_1__ver_20180815__para_3__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Category of the proposed company</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180815__para_3__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>*Whether liability of the members of the company is limited by any Act of Parliament</p>
+                  <p>other than Companies Act Yes No</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_4">
+              <num>4.</num>
+              <clause eId="sched_1__ver_20180815__para_4__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Date of instrument constituting the existing entity (DD/MM/YYYY)</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180815__para_4__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>*Description of the instrument 5. (a) Number of shares taken up to date</p>
+                  <p>Equity</p>
+                  <p>Preference</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180815__para_4__cl_b_dup">
+                <num>(b)</num>
+                <content>
+                  <p>Amount paid on each share</p>
+                  <p>Equity</p>
+                  <p>Preference</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_6">
+              <num>6.</num>
+              <clause eId="sched_1__ver_20180815__para_6__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Date of passing resolution for declaring the amount of guarantee</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20180815__para_6__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Particulars of guarantee taken up by each member</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_7">
+              <num>7.</num>
+              <content>
+                <p>*Date of general meeting passing the resolution assenting to registration (DD/MM/YYYY) with limited liability</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_8">
+              <num>8.</num>
+              <content>
+                <p>*Particulars of passing special resolution and the place of general meeting</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_9">
+              <num>9.</num>
+              <content>
+                <p>*Total amount of the property (whether movable or immovable including actionable claims)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_10">
+              <num>10.</num>
+              <content>
+                <p>*Whether any suit or legal proceedings taken by, or pending against the entity, or any</p>
+                <p>public officer or member thereof Yes No</p>
+                <p>If Yes, give brief details</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_11">
+              <num>11.</num>
+              <subclause eId="sched_1__ver_20180815__para_11__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>*Whether entity has any secured debt outstanding as on the date of application Yes No (ii) *Mention the total outstanding amount Attachments</p>
+                  <p>1. *Particulars of members/partners along with the details of List of attachments</p>
+                  <p>Attach</p>
+                  <p>shares held by them;</p>
+                  <p>2. *Declaration of two or more directors verifying the particulars</p>
+                  <p>of all members/partners; Attach</p>
+                  <p>3. *Affidavit from all the members/partners for</p>
+                  <p>dissolution of the entity; Attach</p>
+                  <p>4. *Copy of the instrument constituting or regulating the entity;</p>
+                  <p>Attach</p>
+                  <p>5. Copy of certificate of registration of the entity, if any;</p>
+                  <p>Attach</p>
+                  <p>6. *Copy of Newspaper advertisement;</p>
+                  <p>Attach</p>
+                  <p>7. *Certificate from a CA/CS/CWA certifying the compliance with</p>
+                  <p>all the provisions of Stamp Act, to the extent applicable; Attach</p>
+                  <p>8. Consent of majority of members;</p>
+                  <p>Attach</p>
+                  <p>9. Consent of at least three-fourth of members agreeing for</p>
+                  <p>registration under this part;</p>
+                  <p>10. No objection certificate from the concerned Registrar of Firms</p>
+                  <p>Attach</p>
+                  <p>or Registrar of Companies(LLP); Remove Attachment</p>
+                </content>
+              </subclause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_11_dup">
+              <num>11.</num>
+              <content>
+                <p>No objection certificate/Consent given by secured creditors;</p>
+                <p>Attach</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_12">
+              <num>12.</num>
+              <content>
+                <p>Statement of accounts of the existing entity, prepared not later</p>
+                <p>than15 days preceding the date of application duly certified by</p>
+                <p>Attach</p>
+                <p>auditor; if applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_13">
+              <num>13.</num>
+              <content>
+                <p>Copy of the resolution declaring the amount of guarantee;</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_14">
+              <num>14.</num>
+              <content>
+                <p>*Undertaking by the proposed directors for compliance</p>
+                <p>Attach</p>
+                <p>with requirements of Indian Stamp Act, 1899.</p>
+                <p>Attach</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_15">
+              <num>15.</num>
+              <content>
+                <p>*A copy of latest Income Tax Return of the firm</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_16">
+              <num>16.</num>
+              <content>
+                <p>Declaration from all the members regarding compliance as per</p>
+                <p>
+                  <ref href="/akn/in/act/2013/18/~sec_8__subsec_1__cl_b">section 8(1)(b)</ref> and <ref href="/akn/in/act/2013/18/~sec_8__subsec_1__cl_c">section 8(1)(c) of the Act</ref> and detailed objects of the Attach</p>
+                <p>company.</p>
+                <p>Attach</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20180815__para_17">
+              <num>17.</num>
+              <content>
+                <p>Optional attachment(s) (if any)</p>
+                <p>Declaration</p>
+                <p>I * , a person</p>
+                <p>named in the articles as a declares that all the requirements of The Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I am authorized by other promoters subscribing to the Memorandum of Association and Articles of Association and the first directors to give this declaration and to sign and submit this Form..It is further declared and verified that 1. Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information material to the subject matter of this form has been suppressed or concealed and is as per the original records maintained by the promoters subscribing to the Memorandum of Association and Articles of Association.</p>
+                <p>2. All the required attachments have been completely and legibly attached to this form.</p>
+              </content>
+            </paragraph>
+            <hcontainer eId="sched_1__ver_20180815__wrap_1" name="wrap">
+              <content>
+                <p>*To be digitally signed by</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_2" name="wrap">
+              <content>
+                <p>* Designation DSC BOX</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_3" name="wrap">
+              <content>
+                <p>* DIN/ DPIN or PAN of the director</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_4" name="wrap">
+              <content>
+                <p>Certificate by practicing professional</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_5" name="wrap">
+              <content>
+                <p>I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder relevant to this form and I have verified the above particulars (including attachment(s)) from the original records maintained by the Company/applicant which is subject matterof this form and found them to be true, correct and complete and no information material to this form has been suppressed.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_6" name="wrap">
+              <content>
+                <p>I further certfify that:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_7" name="wrap">
+              <content>
+                <p>i. The said records have been properly prepared, signed by the required officers of the Company and maintained as per the relevant provisions of the Companies Act, 2013 and were found to be in order;</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_8" name="wrap">
+              <content>
+                <p>ii. All the required attachments have been completely and legibly attached to this form.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_9" name="wrap">
+              <content>
+                <p>* To be digitally signed by DSC BOX</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_10" name="wrap">
+              <content>
+                <p>* Chartered accountant (in whole-time practice) or Cost accountant (in whole-time practice) or</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_11" name="wrap">
+              <content>
+                <p>Company secretary (in whole-time practice)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_12" name="wrap">
+              <content>
+                <p>*</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_13" name="wrap">
+              <content>
+                <p>* Whether associate or fellow</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_14" name="wrap">
+              <content>
+                <p>Associate Fellow</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_15" name="wrap">
+              <content>
+                <p>* Membership number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__wrap_16" name="wrap">
+              <content>
+                <p>* Certificate of practice number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180815__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> of the Companies Act, 2013 which provide for punishment for false statement / certificate and punishment for false evidence respectively.</p>
+                <p>Modify Check Form Prescrutiny Submit</p>
+                <p>For office use only:</p>
+                <p>Affix filing details</p>
+                <p>eForm Service request number (SRN) eForm filing date (DD/MM/YYYY)</p>
+                <p>Digital signature of the authorising officer</p>
+                <p>This e-Form is hereby registered Confirm submission</p>
+                <p>Date of signing (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E" />
+                <FRBRalias value="The Companies (Authorised to Register) Rules, 2014: Form No. URC-1" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="257E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. URC-1</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>Form language</p>
+                <p>English Hindi Application by a company for registration under <ref href="/akn/in/act/2013/18/~sec_366">section 366</ref>
+                </p>
+                <p>[Pursuant to <ref href="#rule_3__subrule_2">rule 3(2)</ref> of the Companies (Authorised to</p>
+                <p>Register) Rules, 2014 read with <ref href="/akn/in/act/2013/18/~sec_366">section 366</ref> of the</p>
+                <p>Companies Act, 2013]</p>
+                <p>Refer instruction kit for filing the form.</p>
+                <p>All fields marked in * are mandatory</p>
+                <p>Company Information</p>
+                <p>1 *Type of company</p>
+                <p>2(a) *Type of existing entity (b) *LLPIN/ Registration Number (c) * Name of the existing entity (d) *Address of the existing entity (e) *Email Id of the existing entity (f) *Number of members in the existing entity as on the date of application</p>
+                <p>3(a) *Name of the proposed company (b) *Category of the proposed company (c) Whether liability of the members of the company is limited by any Act of Parliament Yes No</p>
+                <p>other than Companies Act</p>
+                <p>4(a) *Date of instrument constituting the existing entity (DD/MM/YYYY) (b) * Description of the instrument 5(a) Date of passing resolution for declaring the amount of guarantee (b) Particulars of guarantee taken up by each member</p>
+                <p>6 *Date of general meeting passing the resolution assenting to registration with</p>
+                <p>limited liability</p>
+                <p>7 *Particulars of passing special resolution and the place of general meeting</p>
+                <p>8 *Total amount of the property (whether movable or immovable including actionable</p>
+                <p>claims)</p>
+                <p>9 *Whether any suit or legal proceeding taken by, or</p>
+                <p>pending against the entity, or any public officer Yes No</p>
+                <p>or member thereof</p>
+                <p>If Yes, give brief details</p>
+                <p>10(a) *Whether entity has any secured debt outstanding as on the date of application Yes No (b) Mention the total outstanding amount</p>
+                <p>11(a) *Date of publication of advertisement in English</p>
+                <p>language as per <ref href="#rule_4">Rule 4</ref> of Companies</p>
+                <p>(Authorised to register) Rules, 2014</p>
+                <p>(b) *Date of publication of advertisement in vernacular language as per <ref href="#rule_4">Rule 4</ref> of</p>
+                <p>Companies (Authorised to register) Rules, 2014</p>
+                <p>(c) *Any objection(s) has been received till date Yes No</p>
+                <p>Attachments</p>
+                <p>Max 2 MB Choose Remove Download (1) *Particulars of members/partners along with the details of File</p>
+                <p>shares held by them;</p>
+                <p>(2) *Affidavit from all the members/partners for Max 2 MB Choose Remove Download dissolution of the entity; File</p>
+                <p>(3) *Copy of the instrument constituting or regulating the Max 2 MB Choose Remove Download File entity; Max 2 MB Choose Remove Download</p>
+                <p>(4) Copy of certificate of registration of the entity, if any; File</p>
+                <p>Max 2 MB Choose Remove Download</p>
+                <p>(5) *Copy of Newspaper advertisement File</p>
+                <p>(6) *Resolution of unregistered companies in case of Max 2 MB Choose Remove Download</p>
+                <p>File Chapter XXI (Part I) companies</p>
+                <p>(7) Intimation from the concerned Registrar of Firms or Max 2 MB Choose Remove Download File</p>
+                <p>Registrar of Companies (LLP)</p>
+                <p>(8) NOC from secured creditors along with charge holder, Max 2 MB Choose Remove Download File</p>
+                <p>if applicable;</p>
+                <p>(9) Statement of accounts of the existing entity, Max 2 MB Choose Remove Download prepared not later than 15 days preceding the date of application File duly certified by auditor; if applicable</p>
+                <p>Max 2 MB Choose Remove Download</p>
+                <p>(10) Copy of the resolution declaring the amount of guarantee File</p>
+                <p>(11) *A copy of latest Income Tax Return of the firm Max 2 MB Choose Remove Download File</p>
+                <p>(12) Copy of objection(s) received from companies along with Max 2 MB Choose Remove Download</p>
+                <p>File details of resolution(s) provided, if applicable</p>
+                <p>Max 2 MB Choose Remove Download</p>
+                <p>(13) Optional attachment(s) - if any File</p>
+                <p>Declaration</p>
+                <p>I * , a person named in the articles as a *</p>
+                <p>declares that all the requirements of The Companies Act, 2013 and the rules made thereunder in respect of the subject</p>
+                <p>matter of this form and matters incidental thereto have been complied with. I am authorised by other promoters</p>
+                <p>subscribing to the Memorandum of Association and Articles of Association and the first directors to give this</p>
+                <p>declaration and to sign and submit this Form. It is further declared and verified that:</p>
+                <p>1 Whatever is stated in this form and in the attachments thereto is true, correct and complete and</p>
+                <p>no information material to the subject matter of this form has been suppressed or concealed</p>
+                <p>and is as per the original records maintained by the promoters subscribing to the Memorandum of</p>
+                <p>Association and Articles of Association.</p>
+                <p>2 All the required attachments have been completely and legibly attached to this form.</p>
+                <p>3 I * , on behalf of majority of directors hereby declare that th e list</p>
+                <p>of members and directors and any other particulars relating to the company is correct and nothing</p>
+                <p>relevant to this form has been suppressed.</p>
+                <p>4 I, on behalf of all the first director(s) named in the Articles of Association of the proposed company</p>
+                <p>hereby confirm that compliance with the requirements of the Indian Stamp Act, 1899 (2 of 1899) as</p>
+                <p>applicable would be done.</p>
+                <p>5 I hereby declare that the list of members and directors and any other particulars relating to the</p>
+                <p>conversion of the company under this Part of the Act which are required to be delivered to the Registrar</p>
+                <p>(either in the form or attachments) have been duly verified by me in the capacity of a proposed director</p>
+                <p>as per <ref href="#rule_3__subrule_5">Rule 3(5)</ref> of Companies (Authorised to Register) Rules.</p>
+                <p>DSC BOX *To be digitally signed by</p>
+                <p>*Designation</p>
+                <p>*DIN/ DPIN or PAN of the director</p>
+                <p>Certificate by Practicing Professional</p>
+                <p>*I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder relevant to this form and I have verified the above particulars (including attachment(s)) from the original records maintained by the Company/applicant which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed.</p>
+                <p>I further certify that:</p>
+                <p>i The said records have been properly prepared, signed by the required officers of the Company and maintained as per the relevant provisions of the Companies Act, 2013 and were found to be in order;</p>
+                <p>ii All the required attachments have been completely and legibly attached to this form.</p>
+                <p>iii I further certify that the Company / applicant is fully compliant of the provisions of the Indian Stamp Act, 1899 and no non-compliance has been observed.</p>
+                <p>*To be digitally signed by: DSC BOX</p>
+                <p>Chartered accountant (in whole-time practice) or</p>
+                <p>Cost accountant (in whole-time practice) or</p>
+                <p>Company secretary (in whole-time practice)</p>
+                <p>*Whether associate or fellow:</p>
+                <p>Associate Fellow</p>
+                <p>Membership number</p>
+                <p>Certificate of practice number Save Submit</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> of the Companies Act, 2013 which provide for punishment for false statement / certificate and punishment for false evidence respectively.</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date (DD/MM/YYYY)</p>
+                <p>Digital signature of the authorising officer</p>
+                <p>DSC BOX This eForm is hereby registered</p>
+                <p>Date of signing (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2__ver_20140401" wId="sched_2" period="#tg_10">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/!schedule_2_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E" />
+                <FRBRalias value="The Companies (Authorised to Register) Rules, 2014: Form No. URC-2" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="257E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!schedule_2_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!schedule_2_20140401.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. URC-2</p>
+            <p class="heading">Advertisement giving notice about registration under Part I</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__ver_20140401__intro">
+              <content>
+                <p>of Chapter XXI</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_374__cl_b">section 374(b)</ref> of the companies Act, 2013 and <ref href="#rule_4__subrule_1">rule 4(1)</ref> of the companies (Authorised to Register) Rules,</p>
+                <p>2014]</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_2__ver_20140401__para_1">
+              <num>1.</num>
+              <content>
+                <p>Notice is hereby given that in pursuance of <ref href="/akn/in/act/2013/18/~sec_366__subsec_2">sub-section (2) of section 366 of the Companies Act, 2013</ref>, an application has been made to the Registrar at …………. that ------ a partnership firm/LLP/Co-operative Society/Society/a business entity( delete what is not applicable) may be registered under Part I of Chapter XXI of the Companies Act 2013, as a company limited by shares, or as a company limited by guarantee or as an unlimited company (delete whichever is not applicable)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_2">
+              <num>2.</num>
+              <content>
+                <p>The principal objects of the company are as follows: ……………………………………………………………………………………………. …………………………………………………………………………………………….. ……………………………………………………………………………………………..</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_3">
+              <num>3.</num>
+              <content>
+                <p>A copy of the draft memorandum and articles of association of the proposed company may be inspected at the office at .................] [give the address here].</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_4">
+              <num>4.</num>
+              <content>
+                <p>Notice is hereby given that any person objecting to this application may communicate their objection in writing to the Registrar at (address) , within twenty one days from the date of publication of this notice, with a copy to the company at its registered office.</p>
+                <p>Dated this.....................day of...................20...........</p>
+                <p>Name(s) of Applicant</p>
+                <p>1. ___________ 2. ___________</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" wId="sched_2" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E" />
+                <FRBRalias value="The Companies (Authorised to Register) Rules, 2014: FORM NO. URC-2" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="257E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/257E/eng@2023-01-23/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/257E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. URC-2</p>
+            <p class="heading">Advertisement giving notice about registration under Part I of Chapter XXI of the Act [Pursuant to section 374(b) of the Companies Act, 2013 and rule 4(1) of the Companies (Authorised to Register) Rules, 2014]</p>
+          </preface>
+          <mainBody>
+            <paragraph eId="sched_2__para_1">
+              <num>1.</num>
+              <content>
+                <p>Notice is hereby given that in pursuance of <ref href="/akn/in/act/2013/18/~sec_366__subsec_2">sub-section (2) of section 366 of the Companies Act, 2013</ref>, an application is proposed to be made after fifteen days hereof but before the expiry of thirty days hereinafter to the Registrar at ………… that ………………. a partnership firm /LLP/Co-operative Society/Society/Trust/a business entity( delete whichever is not applicable) may be registered under Part I of Chapter XXI of the Companies Act 2013, as a company limited by shares, or as a company limited by guarantee or as an unlimited company (delete whichever is not applicable).</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__para_2">
+              <num>2.</num>
+              <content>
+                <p>The Principal objects of the company are as follows:-………………………………………………………………………………………………………… ………………………………………………………………………………………………………… ………………………………………………………………………… 3. A copy of the draft memorandum and articles of association of the proposed company may be inspected at the office at ……………………..] [give the address here].</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__para_4">
+              <num>4.</num>
+              <content>
+                <p>Notice is hereby given that any person objecting to this application may communicate their objection in writing to the Registrar at Central Registration Centre (CRC), Indian Institute of Corporate Affairs (IICA), Plot No. 6,7, 8, Sector 5, IMT Manesar, District Gurgaon (Haryana), Pin Code-122050, within twenty one days from the date of publication of this notice, with a copy to the company at its registered office.</p>
+                <p>Dated this …………… day of ………… 20……….</p>
+                <p>Name(s) of Applicant 1…………………………..</p>
+                <p>2…………………………..</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

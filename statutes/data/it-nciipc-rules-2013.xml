@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2014/19E/eng@2014-01-16/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2014/19E/eng@2014-01-16.akn" />
-          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRdate date="2026-12-31" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -62,7 +62,7 @@
       </p>
     </preface>
     <preamble>
-      <p>G.S.R. 19(E).- In exercise of the powers conferred by clause (zc) of sub-section (2) of Section 87, read with sub-section (3) of section 70A of the Information Technology Act, 2000 (21 of 2000), the Central Government hereby makes the following rules, namely:-</p>
+      <p>G.S.R. 19(E).- In exercise of the powers conferred by <ref href="/akn/in/act/2000/21/~sec_87__subsec_2__cl_zc">clause (zc) of sub-section (2) of Section 87</ref>, read with <ref href="/akn/in/act/2000/21/~sec_70A__subsec_3">sub-section (3) of section 70A of the Information Technology Act, 2000</ref> (21 of 2000), the Central Government hereby makes the following rules, namely:-</p>
     </preamble>
     <body>
       <rule eId="rule_1" period="#tg_1">
@@ -202,11 +202,6 @@
             <p>Identification of all critical information infrastructure elements for approval by the appropriate Government for notifying the same.</p>
           </content>
         </subrule>
-        <hcontainer name="continuation" eId="rule_4__wrap_1">
-          <content>
-            <p>186 63/19-2 6 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)]</p>
-          </content>
-        </hcontainer>
         <subrule eId="rule_4__subrule_4">
           <num>(4)</num>
           <content>
@@ -475,7 +470,7 @@
         <num>7.</num>
         <heading>Research and development</heading>
         <intro>
-          <p>The National Critical Information Infrastructure Protection Centre may seek collaboration and support research and development (direct or indirect) in accordance with rules and procedures of Government in this regard from-8 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)]</p>
+          <p>The National Critical Information Infrastructure Protection Centre may seek collaboration and support research and development (direct or indirect) in accordance with rules and procedures of Government in this regard from-</p>
         </intro>
         <subclause eId="rule_7__subcl_i">
           <num>(i)</num>

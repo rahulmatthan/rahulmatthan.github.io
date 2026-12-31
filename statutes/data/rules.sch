@@ -16,7 +16,7 @@
 
   <pattern name="Time">
     <rule context="a:section | a:rule">
-      <assert test="ancestor-or-self::*[@period] or .//*[@period]">BNL-1 Every section and rule has a commencement date (a period on it, above it, or on each of its parts).</assert>
+      <assert test="ancestor-or-self::*[@period] or .//*[@period] or ancestor-or-self::*[@bnl:commenced='no']">BNL-1 Every section and rule has a commencement date (a period on it, above it, or on each of its parts), or is marked as never brought into force (bnl:commenced="no").</assert>
     </rule>
   </pattern>
 
@@ -69,7 +69,7 @@
 
   <pattern name="Versions">
     <rule context="*">
-      <assert test="not(@wId) or @period or not(ancestor::a:act[@contains='multipleVersions'])">BNL-13 In a document that holds every version, each version of a provision carries the period it was in force.</assert>
+      <assert test="not(@wId) or @period or @bnl:commenced='no' or not(ancestor::a:act[@contains='multipleVersions'])">BNL-13 In a document that holds every version, each version of a provision carries the period it was in force, or is marked as never in force (bnl:commenced="no": replaced or omitted before it commenced).</assert>
     </rule>
     <rule context="a:old">
       <assert test="not(@href) or //@eId = substring-after(@href, '#')">BNL-14 A change points at the version it replaced, and that version is kept in the document.</assert>

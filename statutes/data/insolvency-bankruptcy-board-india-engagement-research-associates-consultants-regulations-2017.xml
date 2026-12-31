@@ -1,0 +1,789 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="regulation" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006" />
+          <FRBRalias value="Insolvency and Bankruptcy Board of India (Engagement of Research Associates and Consultants) Regulations, 2017" name="title" />
+          <FRBRalias value="IBBI/2016-17/GN/REG006" name="notificationNumber" />
+          <FRBRdate date="2017-01-31" name="publication" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="REG006" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01" />
+          <FRBRdate date="2022-06-01" name="version" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2017-01-31" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="34" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2017-01-31" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20170131_1" date="2017-01-31" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20190723_2" date="2019-07-23" source="#ibbi_2019_reg041" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20190723_5" date="2019-07-23" source="#ibbi_2019_reg041" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20220601_3" date="2022-06-01" source="#ibbi_2022_reg083" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20220601_4" date="2022-06-01" source="#ibbi_2022_reg083" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#ibbi_2019_reg041" />
+            <destination href="#sched_1" />
+            <force period="#tg_6" />
+            <old href="#sched_1__ver_20170131">
+              <h:p>Discipline of Research Associate or Consultant Qualifications Essential Desirable Economics / Public Policy Post Graduate degree in Economics or Public Policy from a recognized University or Institution. (a) Consistent high academic performance; (b) Doctoral degree from a reputed University / Institution in Economics or a closely related area; (c) Degree / Diploma / Certification in Regulatory Economics. Law (i) LL. B or equivalent from a recognized University and/or Institute, and (ii) Qualified to be registered as an Advocate in any State Bar Council of India in terms of Advocate’s Act, 1961. (a) Consistent high academic performance; (b) LL. M. / Doctoral degree from a reputed University / Institution in Law or a closely related area; (c) Degree / Diploma / Certification in Regulatory Law. Business Management Post graduate degree / Post graduate diploma / Master of Business Management from a recognized University or Institute / A Member of the Institute of Chartered Accountants of India / A Member of Institute of Cost accountants of India / A Member of Institute of Company Secretaries of India. (a) More than one of the qualifications mentioned in the essential column; (b) Consistent high academic performance; (c) Doctoral degree from a reputed University / Institution in law / management / accounts/ finance / a closely related area; (c) Degree / Diploma / Certification in Regulatory Law / Economics.</h:p>
+            </old>
+            <new href="#sched_1">
+              <h:p>Discipline of Research Associate / Consultant Qualifications Essential Desirable (1) (2) (3) a. Economics / Public Policy Post Graduate degree in Economics or Public Policy from a recognised University or Institution. (a) Consistent high academic performance; (b) Doctoral degree from a reputed University or Institution in Economics or a closely related area; (c) Degree / Diploma / Certification in Regulatory / Business Law / Economics. b. Law (i) LL. B or equivalent from a recognised University or Institution, and (ii) Qualified to be enrolled as an Advocate in a Bar Council constituted under the Advocate’s Act, 1961 (25 of 1961). (a) Consistent high academic performance; (b) LL. M. / Doctoral degree from a reputed University or Institution in Law or a closely related area; (c) Degree / Diploma / Certification in Regulatory / Business Law / Economics. c. Business Management Post graduate degree / Post graduate diploma / Master of Business Management from a recognised University or Institute / A Member of the Institute of Chartered Accountants of India / A Member of Institute of Cost Accountants of India / A Member of Institute of Company Secretaries of India. (a) More than one of the qualifications mentioned in the essential column; (b) Consistent high academic performance; (c) Doctoral degree from a reputed University / Institution in law / management / accounts/ finance / a closely related area; (d) Degree / Diploma / Certification in Regulatory / Business Law / Economics. d. Insolvency (i) Qualifications and experience as required under regulation 5(c) of the Insolvency and Bankruptcy Board of India (Insolvency Professionals) Regulations, 2016; and (ii) Pass in the Limited Insolvency Examination. (a) Consistent high academic performance; (b) Degree / Diploma / Certification in Regulatory / Business Law / Economics; (c) Experience as an insolvency professional. e. Valuation (i) Qualification and experience as required under rule 4 of the Companies (Registered Valuers and Valuation) Rules, 2017; and (ii) Pass in the Valuation Examination of the relevant asset class (Land and Building / Plant and Machinery / Securities or Financial Assets) (a) Consistent high academic performance; (b) Degree / Diploma / Certification in Regulatory / Business Law / Economics; (c) Experience as a registered valuer of the relevant asset class.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_2" bnl:basis="stated">
+            <source href="#ibbi_2022_reg083" />
+            <destination href="#rule_5__subrule_3__proviso_1" />
+            <force period="#tg_7" />
+            <new>
+              <h:p>Provided that the Chairperson may amend the consolidated remuneration given in Schedule II for reasons to be recorded in writing.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#ibbi_2022_reg083" />
+            <destination href="#rule_8__subrule_1" />
+            <force period="#tg_7" />
+            <old href="#rule_8__subrule_1__ver_20170131">
+              <h:p>A selected candidate shall be engaged as Research Associates or Consultants on contractual basis for not less than six months and not more two years.</h:p>
+            </old>
+            <new href="#rule_8__subrule_1">
+              <h:p>A selected candidate shall ordinarily be engaged as a Research Associate or Consultant, as the case may be, on contractual basis for a period not less than one year and up to three years: Provided that the Chairperson may extend the term of such engagement, one year at a time, up to a maximum of total five years.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#ibbi_2022_reg083" />
+            <destination href="#sched_2" />
+            <force period="#tg_7" />
+            <old href="#sched_2__ver_20170131">
+              <h:p>Level Experience (Employment / Practice/ Research) in the relevant discipline (Years) Consolidated Monthly Remuneration + 10 percent annual increase Level I (Research Associate) &lt; 3 Rs.40,000 Level II (Research Associate) ≥ 3 - &lt; 5 Rs.60,000 Level III (Research Associate) ≥ 5 - &lt; 10 Rs.85,000 Level IV (Consultant) ≥ 10 - &lt; 15 Rs.110,000 Level V (Consultant) ≥ 15 Rs.135,000</h:p>
+            </old>
+            <new href="#sched_2">
+              <h:p>Level Experience (Employment/ Practice/Research) in the relevant discipline (Years) Consolidated Monthly Remuneration + 10 percent annual increase Level I (Research Associate) Up to three years Rs. 60,000 Level II (Research Associate) Minimum three years Rs. 80,000 Level III (Research Associate) Minimum five years Rs. 1,05,000 Level IV (Consultant) Minimum ten years Rs. 1,30,000 Level V (Consultant) Minimum fifteen years Rs. 1,55,000</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_240" />
+            <source href="/akn/in/act/2016/31/~sec_194" />
+            <destination href="/akn/in/act/regulation/ibbi/2017/REG006" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20170131_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20190723_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20220601_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20170131_1" end="#e_amendment_20220601_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20170131_1" end="#e_amendment_20190723_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_amendment_20190723_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_amendment_20220601_4" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/ibbi/2017/REG006/eng@2017-01-31" showAs="Insolvency and Bankruptcy Board of India (Engagement of Research Associates and Consultants) Regulations, 2017" />
+        <passiveRef eId="ibbi_2019_reg041" href="/akn/in/act/regulation/ibbi/2019/REG041" showAs="Insolvency and Bankruptcy Board of India (Engagement of Research Associates and Consultants) (Amendment) Regulations, 2019 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.”; the Gazette issue (Extraordinary No. 260) is dated Tuesday 23 July 2019; publication = the date of the Gazette issue (corpus rule))" />
+        <passiveRef eId="ibbi_2022_reg083" href="/akn/in/act/regulation/ibbi/2022/REG083" showAs="Insolvency and Bankruptcy Board of India (Engagement of Research Associates and Consultants) (Amendment) Regulations, 2022 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.”; the Gazette issue (Extraordinary No. 280) is dated Wednesday 1 June 2022; publication = the date of the Gazette issue (corpus rule))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="ibbi" href="/ontology/organization/in/ibbi" showAs="Insolvency and Bankruptcy Board of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docProponent">INSOLVENCY AND BANKRUPTCY BOARD OF INDIA</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2017-01-30">New Delhi, the 30th January, 2017</docDate>
+      </p>
+      <p>
+        <shortTitle>Insolvency and Bankruptcy Board of India (Engagement of Research Associates and Consultants) Regulations, 2017</shortTitle>
+      </p>
+    </preface>
+    <preamble>
+      <p>IBBI/2016-17/GN/REG006.—In exercise of the powers conferred by section 240 read with section 194 of the Insolvency and Bankruptcy Board of India Code, 2016 (No. 31 of 2016), the Insolvency and Bankruptcy Board of India hereby makes the following regulations, namely: –</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These regulations may be called the Insolvency and Bankruptcy Board of India (Engagement of Research Associates and Consultants) Regulations, 2017.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these regulations, unless the context otherwise requires, –</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Code” means the Insolvency and Bankruptcy Code, 2016 (31 of 2016);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Chairperson” means the Chairperson of the Board;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Board” means the Insolvency and Bankruptcy Board of India established under section 188(1) of the Code;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Executive Director” means an officer of the Board appointed as such and having the responsibility to manage human resources of the Board and includes an officer of the Board authorized by the Chairperson to function as Executive Director (Human Resources);</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used but not defined in these regulations shall have the same meanings respectively assigned to them in the Code.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Research Associates and Consultants</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Board may decide, from time to time, the number of the Research Associates and Consultants to be engaged.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Board may engage such number of Research Associates and Consultants, as it may deem fit.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Functions of Research Associates and Consultants</heading>
+        <content>
+          <p>The Research Associates and Consultants engaged by the Board shall discharge such functions, as may be assigned to them by the Board.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Qualifications, experience and remuneration</heading>
+        <subrule eId="rule_5__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The eligibility for Research Associates and Consultants for different disciplines shall be as given in <ref href="#sched_1">Schedule I</ref>:</p>
+          </intro>
+          <proviso eId="rule_5__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the Board may also engage Research Associates and Consultants from any other discipline as deemed necessary to assist the Board in the discharge of its functions under the Code.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_5__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Depending upon the experience in respective discipline, a person shall be engaged as Research Associate or Consultant in one of five levels given in <ref href="#sched_2">Schedule II</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>The Research Associates and Consultants of different levels shall be paid a consolidated remuneration in accordance with <ref href="#sched_2">Schedule II</ref>.</p>
+          </intro>
+          <proviso eId="rule_5__subrule_3__proviso_1" period="#tg_3">
+            <content>
+              <p>Provided that the Chairperson may amend the consolidated remuneration given in <ref href="#sched_2">Schedule II</ref> for reasons to be recorded in writing.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_5__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>A Research Associate or Consultant shall not be entitled to any other compensation or facility in any form except an annual leave of 12 days.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Evaluation of performance</heading>
+        <subrule eId="rule_6__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The performance of each Research Associate and Consultant shall be reviewed every six months with reference to tasks assigned and output delivered.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>If performance is unsatisfactory, the engagement of the Research Associate or Consultant, as the case may be, shall be discontinued forthwith.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Selection of Research Associates and Consultants</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The Executive Director shall publish discipline-wise and level-wise number of the Research Associates and Consultants to be engaged with details of qualifications and experience required and the remuneration payable on the website of the Board and invite applications for each discipline and level by a stipulated date:</p>
+          </intro>
+          <proviso eId="rule_7__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the Executive Director may also invite the applications by suitable public notice, for each discipline and level of Research Associates and Consultants.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>On expiry of the last date for receipt of applications under <ref href="#rule_7__subrule_1">sub-regulation (1)</ref>, the Executive Director shall scrutinise the applications in accordance with these regulations and prepare lists of eligible candidates for each discipline and level to be called for interview.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>In case the number of candidates in a list of eligible candidates prepared under <ref href="#rule_7__subrule_2">sub-regulation (2)</ref> is more than four times the number of Research Associates or Consultants to be engaged in that discipline and or level, a committee of officers will prepare a short list of candidates based on higher standards of eligibility, as may be approved by the Board, for interview.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>For selecting Research Associates and Consultants for each discipline and level, the Board shall constitute a selection committee comprising:</p>
+          </intro>
+          <clause eId="rule_7__subrule_4__cl_a">
+            <num>a)</num>
+            <content>
+              <p>Chairperson or Whole Time Member,</p>
+            </content>
+          </clause>
+          <clause eId="rule_7__subrule_4__cl_b">
+            <num>b)</num>
+            <content>
+              <p>Executive Director or a Senior Officer of the Board, if the position of Executive Director is vacant, and</p>
+            </content>
+          </clause>
+          <clause eId="rule_7__subrule_4__cl_c">
+            <num>c)</num>
+            <content>
+              <p>An External expert.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_7__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The selection committee mentioned in <ref href="#rule_7__subrule_4">sub-regulation (4)</ref> shall interview the candidates in the list of eligible candidates prepared under <ref href="#rule_7__subrule_2">sub-regulation (2)</ref> or in the short list of candidates prepared under <ref href="#rule_7__subrule_3">sub-regulation (3)</ref>, as the case may be, and based on the interview, submit to the Board a panel of candidates for engagement as Research Associates and Consultants.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>On approval of the panel of candidates by the Board, the Executive Director shall inform each candidate in writing by an offer letter of engagement giving not less than ten days’ time to accept the offer of engagement.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_7">
+          <num>(7)</num>
+          <intro>
+            <p>After receipt of acceptance from the selected candidates as per <ref href="#rule_7__subrule_6" bnl:basis="inferred">sub-regulation (7)</ref>, the Executive Director shall issue a letter of engagement to each candidate giving not less than thirty days’ time to join:</p>
+          </intro>
+          <proviso eId="rule_7__subrule_7__proviso_1">
+            <content>
+              <p>Provided that the joining time may be extended by the Executive Director on being satisfied that extension is sought on circumstances beyond the control of the candidate.</p>
+            </content>
+          </proviso>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Terms and condition of engagement</heading>
+        <subrule eId="rule_8__subrule_1__ver_20170131" wId="rule_8__subrule_1" period="#tg_4">
+          <num>(1)</num>
+          <content>
+            <p>A selected candidate shall be engaged as Research Associates or Consultants on contractual basis for not less than six months and not more two years.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_1" wId="rule_8__subrule_1" period="#tg_3">
+          <num>(1)</num>
+          <intro>
+            <p>A selected candidate shall ordinarily be engaged as a Research Associate or Consultant, as the case may be, on contractual basis for a period not less than one year and up to three years:</p>
+          </intro>
+          <proviso eId="rule_8__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the Chairperson may extend the term of such engagement, one year at a time, up to a maximum of total five years.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_8__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The engagement of a Research Associate or a Consultant may be discontinued by giving one months’ notice or one month’s salary in lieu of the notice, to the other party.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>A selected candidate at the time of joining the Board shall enter into a contract which details the terms and conditions of engagement, including the confidentiality, with the Executive Director acting on behalf of the Board.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The terms and conditions of engagement may be modified, in a specific case, where the Board deems it necessary.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>Without prejudice and in addition to the legal remedies available to the Board, the breach of agreement executed under <ref href="#rule_8__subrule_3" bnl:basis="inferred">sub-regulation (2)</ref> by or on behalf of any Research Associate or Consultant shall be considered a sufficient ground for termination of the engagement made under the contract and may further debar such person from future engagement by the Board.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Power to relax</heading>
+        <content>
+          <p>The Board may relax any of these regulations as may be deemed necessary, after recording the reasons for the same, in the discharge of its functions under the Code.</p>
+        </content>
+      </rule>
+    </body>
+    <conclusions>
+      <p>Dr. M. S. SAHOO, Chairperson</p>
+      <p>[ADVT.-III/4/Exty./404/16]</p>
+    </conclusions>
+    <attachments>
+      <attachment eId="sched_1__ver_20170131" wId="sched_1" period="#tg_5">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/!schedule_1_20170131" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006" />
+                <FRBRalias value="Insolvency and Bankruptcy Board of India (Engagement of Research Associates and Consultants) Regulations, 2017: SCHEDULE I" name="title" />
+                <FRBRdate date="2017-01-31" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG006" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01/!schedule_1_20170131" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01" />
+                <FRBRdate date="2022-06-01" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01/!schedule_1_20170131.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE I</p>
+            <p class="reference">(See regulation 5)</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1__ver_20170131__hcontainer_1" name="columnHeadings">
+              <content>
+                <p>Discipline of Research Associate or Consultant</p>
+                <p>Qualifications</p>
+                <p>Essential</p>
+                <p>Desirable</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__ver_20170131__para_1">
+              <heading>Economics / Public Policy</heading>
+              <subparagraph eId="sched_1__ver_20170131__para_1__subpara_1">
+                <content>
+                  <p>Post Graduate degree in Economics or Public Policy from a recognized University or Institution.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__ver_20170131__para_1__subpara_2">
+                <content>
+                  <p>(a) Consistent high academic performance;</p>
+                  <p>(b) Doctoral degree from a reputed University / Institution in Economics or a closely related area;</p>
+                  <p>(c) Degree / Diploma / Certification in Regulatory Economics.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20170131__para_2">
+              <heading>Law</heading>
+              <subparagraph eId="sched_1__ver_20170131__para_2__subpara_1">
+                <content>
+                  <p>(i) LL. B or equivalent from a recognized University and/or Institute, and</p>
+                  <p>(ii) Qualified to be registered as an Advocate in any State Bar Council of India in terms of Advocate’s Act, 1961.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__ver_20170131__para_2__subpara_2">
+                <content>
+                  <p>(a) Consistent high academic performance;</p>
+                  <p>(b) LL. M. / Doctoral degree from a reputed University / Institution in Law or a closely related area;</p>
+                  <p>(c) Degree / Diploma / Certification in Regulatory Law.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20170131__para_3">
+              <heading>Business Management</heading>
+              <subparagraph eId="sched_1__ver_20170131__para_3__subpara_1">
+                <content>
+                  <p>Post graduate degree / Post graduate diploma / Master of Business Management from a recognized University or Institute / A Member of the Institute of Chartered Accountants of India / A Member of Institute of Cost accountants of India / A Member of Institute of Company Secretaries of India.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__ver_20170131__para_3__subpara_2">
+                <content>
+                  <p>(a) More than one of the qualifications mentioned in the essential column;</p>
+                  <p>(b) Consistent high academic performance;</p>
+                  <p>(c) Doctoral degree from a reputed University / Institution in law / management / accounts/ finance / a closely related area;</p>
+                  <p>(c) Degree / Diploma / Certification in Regulatory Law / Economics.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006" />
+                <FRBRalias value="Insolvency and Bankruptcy Board of India (Engagement of Research Associates and Consultants) Regulations, 2017: Schedule I" name="title" />
+                <FRBRdate date="2017-01-31" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG006" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01" />
+                <FRBRdate date="2022-06-01" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Schedule I</p>
+            <p class="reference">(See regulation 5)</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1__hcontainer_1" name="columnHeadings">
+              <content>
+                <p>Discipline of Research Associate / Consultant</p>
+                <p>Qualifications</p>
+                <p>Essential</p>
+                <p>Desirable</p>
+                <p>(1)</p>
+                <p>(2)</p>
+                <p>(3)</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__para_a">
+              <num>a.</num>
+              <heading>Economics / Public Policy</heading>
+              <subparagraph eId="sched_1__para_a__subpara_1">
+                <content>
+                  <p>Post Graduate degree in Economics or Public Policy from a recognised University or Institution.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_a__subpara_2">
+                <content>
+                  <p>(a) Consistent high academic performance;</p>
+                  <p>(b) Doctoral degree from a reputed University or Institution in Economics or a closely related area;</p>
+                  <p>(c) Degree / Diploma / Certification in Regulatory / Business Law / Economics.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_b">
+              <num>b.</num>
+              <heading>Law</heading>
+              <subparagraph eId="sched_1__para_b__subpara_1">
+                <content>
+                  <p>(i) LL. B or equivalent from a recognised University or Institution, and</p>
+                  <p>(ii) Qualified to be enrolled as an Advocate in a Bar Council constituted under the Advocate’s Act, 1961 (25 of 1961).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_b__subpara_2">
+                <content>
+                  <p>(a) Consistent high academic performance;</p>
+                  <p>(b) LL. M. / Doctoral degree from a reputed University or Institution in Law or a closely related area;</p>
+                  <p>(c) Degree / Diploma / Certification in Regulatory / Business Law / Economics.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_c">
+              <num>c.</num>
+              <heading>Business Management</heading>
+              <subparagraph eId="sched_1__para_c__subpara_1">
+                <content>
+                  <p>Post graduate degree / Post graduate diploma / Master of Business Management from a recognised University or Institute / A Member of the Institute of Chartered Accountants of India / A Member of Institute of Cost Accountants of India / A Member of Institute of Company Secretaries of India.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_c__subpara_2">
+                <content>
+                  <p>(a) More than one of the qualifications mentioned in the essential column;</p>
+                  <p>(b) Consistent high academic performance;</p>
+                  <p>(c) Doctoral degree from a reputed University / Institution in law / management / accounts/ finance / a closely related area;</p>
+                  <p>(d) Degree / Diploma / Certification in Regulatory / Business Law / Economics.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_d">
+              <num>d.</num>
+              <heading>Insolvency</heading>
+              <subparagraph eId="sched_1__para_d__subpara_1">
+                <content>
+                  <p>(i) Qualifications and experience as required under regulation 5(c) of the Insolvency and Bankruptcy Board of India (Insolvency Professionals) Regulations, 2016; and</p>
+                  <p>(ii) Pass in the Limited Insolvency Examination.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_d__subpara_2">
+                <content>
+                  <p>(a) Consistent high academic performance;</p>
+                  <p>(b) Degree / Diploma / Certification in Regulatory / Business Law / Economics;</p>
+                  <p>(c) Experience as an insolvency professional.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_e">
+              <num>e.</num>
+              <heading>Valuation</heading>
+              <subparagraph eId="sched_1__para_e__subpara_1">
+                <content>
+                  <p>(i) Qualification and experience as required under rule 4 of the Companies (Registered Valuers and Valuation) Rules, 2017; and</p>
+                  <p>(ii) Pass in the Valuation Examination of the relevant asset class (Land and Building / Plant and Machinery / Securities or Financial Assets)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_e__subpara_2">
+                <content>
+                  <p>(a) Consistent high academic performance;</p>
+                  <p>(b) Degree / Diploma / Certification in Regulatory / Business Law / Economics;</p>
+                  <p>(c) Experience as a registered valuer of the relevant asset class.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2__ver_20170131" wId="sched_2" period="#tg_4">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/!schedule_2_20170131" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006" />
+                <FRBRalias value="Insolvency and Bankruptcy Board of India (Engagement of Research Associates and Consultants) Regulations, 2017: SCHEDULE II" name="title" />
+                <FRBRdate date="2017-01-31" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG006" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01/!schedule_2_20170131" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01" />
+                <FRBRdate date="2022-06-01" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01/!schedule_2_20170131.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE II</p>
+            <p class="reference">(See regulation 5)</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_2__ver_20170131__hcontainer_1" name="columnHeadings">
+              <content>
+                <p>Level</p>
+                <p>Experience (Employment / Practice/ Research) in the relevant discipline (Years)</p>
+                <p>Consolidated Monthly Remuneration + 10 percent annual increase</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_2__ver_20170131__para_1">
+              <num>Level I (Research Associate)</num>
+              <content>
+                <p>&lt; 3</p>
+                <p>Rs.40,000</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20170131__para_2">
+              <num>Level II (Research Associate)</num>
+              <content>
+                <p>≥ 3 - &lt; 5</p>
+                <p>Rs.60,000</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20170131__para_3">
+              <num>Level III (Research Associate)</num>
+              <content>
+                <p>≥ 5 - &lt; 10</p>
+                <p>Rs.85,000</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20170131__para_4">
+              <num>Level IV (Consultant)</num>
+              <content>
+                <p>≥ 10 - &lt; 15</p>
+                <p>Rs.110,000</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20170131__para_5">
+              <num>Level V (Consultant)</num>
+              <content>
+                <p>≥ 15</p>
+                <p>Rs.135,000</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" wId="sched_2" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/!schedule_2" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006" />
+                <FRBRalias value="Insolvency and Bankruptcy Board of India (Engagement of Research Associates and Consultants) Regulations, 2017: SCHEDULE II" name="title" />
+                <FRBRdate date="2017-01-31" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG006" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01/!schedule_2" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01" />
+                <FRBRdate date="2022-06-01" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG006/eng@2022-06-01.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE II</p>
+            <p class="reference">(See regulation 5)</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_2__hcontainer_1" name="columnHeadings">
+              <content>
+                <p>Level</p>
+                <p>Experience (Employment/ Practice/Research) in the relevant discipline (Years)</p>
+                <p>Consolidated Monthly Remuneration + 10 percent annual increase</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_2__para_1">
+              <num>Level I (Research Associate)</num>
+              <content>
+                <p>Up to three years</p>
+                <p>Rs. 60,000</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__para_2">
+              <num>Level II (Research Associate)</num>
+              <content>
+                <p>Minimum three years</p>
+                <p>Rs. 80,000</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__para_3">
+              <num>Level III (Research Associate)</num>
+              <content>
+                <p>Minimum five years</p>
+                <p>Rs. 1,05,000</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__para_4">
+              <num>Level IV (Consultant)</num>
+              <content>
+                <p>Minimum ten years</p>
+                <p>Rs. 1,30,000</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__para_5">
+              <num>Level V (Consultant)</num>
+              <content>
+                <p>Minimum fifteen years</p>
+                <p>Rs. 1,55,000</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

@@ -1,0 +1,869 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2018/423E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2018/423E" />
+          <FRBRalias value="The Insolvency and Bankruptcy Board of India (Form of Annual Statement of Accounts) Rules, 2018" name="title" />
+          <FRBRdate date="2018-05-03" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="423E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2018/423E/eng@2018-05-03/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2018/423E/eng@2018-05-03" />
+          <FRBRdate date="2018-05-03" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2018/423E/eng@2018-05-03/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2018/423E/eng@2018-05-03.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2018-05-03" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="286" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2018-05-03" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20180503_1" date="2018-05-03" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_2__cl_zh" />
+            <source href="/akn/in/act/2016/31/~sec_223__subsec_1" />
+            <destination href="/akn/in/act/gsr/2018/423E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20180503_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2018/423E/eng@2018-05-03" showAs="The Insolvency and Bankruptcy Board of India (Form of Annual Statement of Accounts) Rules, 2018" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2018-05-01">New Delhi, the 1st May, 2018</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 423(E).—In exercise of the powers conferred by clause (zh) of sub- section (2) of section 239 read with sub-section (1) of section 223 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016), the Central Government hereby makes the following rules, namely:-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Insolvency and Bankruptcy Board of India (Form of Annual Statement of Accounts) Rules, 2018.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires;-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>'Code' means the Insolvency and Bankruptcy Code, 2016 (31 of 2016);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>'Fund' means the Fund of the Board constituted under sub-section (1) of section 222 of the Code;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>'Form' means form annexed to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>'Schedule' means <ref href="#sched_1">the Schedule</ref> annexed to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num bnl:basis="inferred" bnl:printed="(e">(e)<authorialNote eId="rule_2__subrule_1__cl_e__note_num" marker="*" placement="side">
+                <p>Printed “(e”, without the closing bracket: read as clause (e), following clause (d).</p>
+              </authorialNote>
+            </num>
+            <content>
+              <p>'year' means a financial year beginning on 1st April and ending on 31st March of the immediately following year.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used and not defined in these rules, but defined in the Code shall have the meanings respectively assigned to them in the Code.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Maintenance of accounts and records</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num bnl:basis="inferred" bnl:printed="">(1)<authorialNote eId="rule_3__subrule_1__note_num" marker="*" placement="side">
+              <p>The Gazette prints no number here: read as sub-rule (1), as sub-rule (2) follows and the Form's head cites “sub rule (1) of rule 3” (as does the Hindi).</p>
+            </authorialNote>
+          </num>
+          <content>
+            <p>The Board shall maintain its accounts and records in the Form of financial statements annexed to these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Board Shall follow the general directions of the Central Government given in consultation with the Comptroller and Auditor General of India in maintaining the financial statements.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Preparation and submission of annual statement of accounts of the Board</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Board shall prepare its annual statement of accounts and balance sheet showing the financial results and significant accounting policies in Form `A’, Form `B’ and Form `C’ and the Schedules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The annual statement of accounts and balance sheet of the Board, duly authenticated by the whole-time members in-charge of Finance Accounts Department of the Board, Chairperson of the Audit Committee of the Board and Chairperson and approved by the Board shall be forwarded to the Comptroller and Auditor General of India, for the purposes of audit, within three months of the end of the financial year.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The duly audited annual statement of accounts and balance sheet of the Board as certified by the Comptroller and Auditor General of India together with the audit report thereon shall be forwarded by the Chairperson for every financial year to the Central Government of laying before each House of Parliament.</p>
+          </content>
+        </subrule>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/423E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2018/423E" />
+                <FRBRalias value="The Insolvency and Bankruptcy Board of India (Form of Annual Statement of Accounts) Rules, 2018: FORM OF FINANCIAL STATEMENTS" name="title" />
+                <FRBRdate date="2018-05-03" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="423E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/423E/eng@2018-05-03/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2018/423E/eng@2018-05-03" />
+                <FRBRdate date="2018-05-03" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/423E/eng@2018-05-03/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/423E/eng@2018-05-03.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM OF FINANCIAL STATEMENTS</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>[see <ref href="#rule_3__subrule_1" bnl:basis="inferred">sub rule (1) of rule 3</ref>]</p>
+                <p>Form –‘A’(see <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>
+                </p>
+                <p>Insolvency and Bankruptcy Board of India</p>
+                <p>Balance Sheet as at___________________________</p>
+                <p>(Amount in Rs.)</p>
+                <p>FUND AND LIABILITIES Schedule Current Year Previous Year</p>
+                <p>Fund I</p>
+                <p>Reserves and Surplus II</p>
+                <p>Earmarked/Endowment Funds III</p>
+                <p>Secured Loans and Borrowings IV</p>
+                <p>Unsecured Loans and Borrowings V</p>
+                <p>Deferred Credit Liabilities VI</p>
+                <p>Current Liabilities and Provisions VII</p>
+                <p>TOTAL</p>
+                <p>ASSETS</p>
+                <p>Fixed Assets VIII</p>
+                <p>Investments - From Earmarked/Endowment IX</p>
+                <p>Funds</p>
+                <p>Investments - Others X</p>
+                <p>Current Assets, Loans and Advances XI</p>
+                <p>Miscellaneous Expenditure (to the extent not</p>
+                <p>written of or adjusted)</p>
+                <p>TOTAL</p>
+                <p>Significant Accounting Policies XXII</p>
+                <p>Contingent Liabilities and Notes on Accounts XXIII</p>
+                <p>INSOLVENCY AND BANKRUPTCY BOARD OF INDIA</p>
+                <p>Whole Time Member Chairperson Chairperson</p>
+                <p>(In charge of Finance Audit Committee, IBBI IBBI</p>
+                <p>And Accounts) IBBI</p>
+                <p>Place: Delhi</p>
+                <p>Date:</p>
+                <p>Form ‘C’</p>
+                <p>RECEIPT AND PAYMENT ACCOUNTS FOR THE PERIOD/YEAR ENDED</p>
+                <p>_________________________________</p>
+                <p>[see <ref href="#rule_4__subrule_1">sub rule (1) of rule 4</ref>]</p>
+                <p>(Amount in Rs.)</p>
+                <p>RECEIPTS Current Previous PAYMENTS Current Previous</p>
+                <p>Year Year Year Year</p>
+                <p>I. Opening Balances I. Expenses</p>
+                <p>(a) Cash in Hand a) Establishment</p>
+                <p>expenses</p>
+                <p>(corresponding to</p>
+                <p>Sch. 18)</p>
+                <p>(b) Bank Balance b) Administrative</p>
+                <p>Expenses</p>
+                <p>(Corresponding to</p>
+                <p>Schedule 19)</p>
+                <p>(i) In current Accounts</p>
+                <p>(ii) In Deposit Accounts</p>
+                <p>(iii) Saving Accounts</p>
+                <p>II. Grants Received II. Payment made</p>
+                <p>against funds for</p>
+                <p>various projects</p>
+                <p>(a) From Government</p>
+                <p>(Name of the fund or</p>
+                <p>of India</p>
+                <p>project should be</p>
+                <p>shown along with the</p>
+                <p>particulars of</p>
+                <p>payment made for</p>
+                <p>each project)</p>
+                <p>(b)From Other Sources</p>
+                <p>(Details) (Grants for</p>
+                <p>Capital and Revenue</p>
+                <p>Expenditure to be</p>
+                <p>shown separately)</p>
+                <p>III. Income on III. Investments and</p>
+                <p>Investment from Deposits Made</p>
+                <p>(a) a) Out of</p>
+                <p>Earmarked/Endowment Earmarked/Endowme</p>
+                <p>funds nt funds</p>
+                <p>(b) Own funds b) Out of own funds</p>
+                <p>(Investment - others) (Investment - others)</p>
+                <p>IV. Interest Received IV. Expenditure on</p>
+                <p>Fixed Assets &amp;</p>
+                <p>Capital Work-in-</p>
+                <p>Progress</p>
+                <p>(i) On Bank Deposits a) Purchase of fixed</p>
+                <p>Assets</p>
+                <p>(ii) Loans, advances etc. b) Expenditure on</p>
+                <p>Capital Work-in-</p>
+                <p>progress</p>
+                <p>V. Other Income V. Refund of surplus</p>
+                <p>(Specify) money/loans</p>
+                <p>a) To the</p>
+                <p>Government of India</p>
+                <p>b) To other providers</p>
+                <p>of funds</p>
+                <p>VI. Amount Borrowed Vi. Finance Charges</p>
+                <p>(Interest)</p>
+                <p>VII. Any other receipts VII. Other Payments</p>
+                <p>(give details) (Specify)</p>
+                <p>VIII. Closing</p>
+                <p>Balances</p>
+                <p>a) Cash in Hand</p>
+                <p>b) Bank Balances</p>
+                <p>(i) In current</p>
+                <p>Accounts</p>
+                <p>(ii) In Deposit</p>
+                <p>Accounts</p>
+                <p>(iii) Savings</p>
+                <p>Accounts</p>
+                <p>TOTAL TOTAL</p>
+                <p>INSOLVENCY AND BANKRUPTCY BOARD OF INDIA</p>
+                <p>Whole Time Member Chairperson Chairperson</p>
+                <p>(In charge of Finance Audit Committee, IBBI IBBI</p>
+                <p>And Accounts) IBBI</p>
+                <p>Place: Delhi</p>
+                <p>Date:</p>
+                <p>Form ‘B’</p>
+                <p>INCOME AND EXPENDITURE ACCOUNT FOR THE PERIOD/YEAR ENDED __</p>
+                <p>[see <ref href="#rule_4__subrule_1">sub rule (1) of rule 4</ref>]</p>
+                <p>Current Previous</p>
+                <p>INCOME Schedule Year Year</p>
+                <p>Grants/Subsidies XII</p>
+                <p>Fees/Subscriptions XIII</p>
+                <p>Income from Investments (Income on investment, from</p>
+                <p>earmarked/endowment funds transferred to funds) XIV</p>
+                <p>Income from Royalty, Publications etc. XV</p>
+                <p>Interest Earned XVI</p>
+                <p>Other Income XVII</p>
+                <p>Total (A)</p>
+                <p>Current Previous</p>
+                <p>EXPENDITURE Schedule Year Year</p>
+                <p>Establishment Expenses XVIII</p>
+                <p>Other Administrative Expenses etc. XIX</p>
+                <p>Expenditure on Grants, subsidies etc. XX</p>
+                <p>Interest XXI</p>
+                <p>Depreciation (Net Total at the year end corresponding to Schedule</p>
+                <p>VIII) XXII</p>
+                <p>Total (B)</p>
+                <p>Balance being excess of Income over Expenditure (A-B)</p>
+                <p>Transfer to Special Reserve (Specify each) Transfer to/from</p>
+                <p>General Reserve</p>
+                <p>Balance Being Surplus (Deficit) Carried to Corpus/Capital Fund</p>
+                <p>Significant Accounting Policies XXII</p>
+                <p>Contingent Liabilities and Notes on Accounts XXIII</p>
+                <p>INSOLVENCY AND BANKRUPTCY BOARD OF INDIA</p>
+                <p>Whole Time Member Chairperson Chairperson</p>
+                <p>(In charge of Finance Audit Committee, IBBI IBBI</p>
+                <p>And Accounts) IBBI</p>
+                <p>Place: Delhi</p>
+                <p>Date:</p>
+                <p>SCHEDULE - I</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>FUND</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous</p>
+                <p>Year</p>
+                <p>Balance as at the beginning of the year</p>
+                <p>Add: Contributions towards fund</p>
+                <p>Add/(Deduct): Balance of net income/ (expenditure) transferred from the</p>
+                <p>Income and Expenditure Account</p>
+                <p>BALANCE AS AT THE YEAR –END</p>
+                <p>SCHEDULE – II</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>RESERVES AND SURPLUS</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>1.Capital Reserve</p>
+                <p>As per last Account</p>
+                <p>Addition during the year</p>
+                <p>Less: Deductions during the year</p>
+                <p>2.Revaluation Reserve</p>
+                <p>As per last Account</p>
+                <p>Addition during the year</p>
+                <p>Less: Deductions during the year</p>
+                <p>3.Special Reserves</p>
+                <p>As per last Account</p>
+                <p>Addition during the year</p>
+                <p>Less: Deductions during the year</p>
+                <p>4.General Reserve</p>
+                <p>As per last Account</p>
+                <p>Addition during the year</p>
+                <p>Less: Deductions during the year</p>
+                <p>TOTAL</p>
+                <p>SCHEDULE – III</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>EARMARKED/ENDOWMENT FUNDS</p>
+                <p>Fund Wise Break up Totals</p>
+                <p>Fund WW Fund Fund Fund Current Previous</p>
+                <p>XX YY ZZ Year Year</p>
+                <p>(a) Opening balance of the</p>
+                <p>funds</p>
+                <p>(b) Additions to the Funds:</p>
+                <p>(i) Donations/grants</p>
+                <p>(ii) Income from investments</p>
+                <p>made on account of funds</p>
+                <p>(iii) Other additions (specify</p>
+                <p>nature)</p>
+                <p>Total (a + b)</p>
+                <p>(c) Utilisation/Expenditure</p>
+                <p>towards objectives of funds</p>
+                <p>(i) Capital Expenditure</p>
+                <p>- Fixed Assets</p>
+                <p>- Others</p>
+                <p>Total</p>
+                <p>(ii) Revenue Expenditure</p>
+                <p>- Salaries, Wages and</p>
+                <p>allowances etc.</p>
+                <p>- Rent</p>
+                <p>- Other Administrative</p>
+                <p>Expenses</p>
+                <p>Total</p>
+                <p>Total (c )</p>
+                <p>NET BALANCE AS AT</p>
+                <p>THE YEAR END (a + b - c)</p>
+                <p>1. Disclosures shall be made under relevant heads based on conditions attaching to the grants.</p>
+                <p>2. Plan Funds received from the Central Government are to be shown as separate Funds and not to be</p>
+                <p>mixed up with any other funds.</p>
+                <p>SCHEDULE – IV</p>
+                <p>[see <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>SECURED LOANS AND BORROWINGS</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>1. Central Government</p>
+                <p>2. Financial Institutions</p>
+                <p>(a) Terms Loans</p>
+                <p>(b) Interest accrued and due</p>
+                <p>3. Banks</p>
+                <p>(a) Term Loans -</p>
+                <p>Interest accrued and due</p>
+                <p>(b) Other Loans (specify)</p>
+                <p>- Interest accrued and due</p>
+                <p>4. Other Institutions and Agencies</p>
+                <p>5. Debentures and bonds</p>
+                <p>6. Others (Specify)</p>
+                <p>TOTAL</p>
+                <p>Note: Amounts due within one year</p>
+                <p>SCHEDULE – V</p>
+                <p>[see <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>UNSECURED LOANS AND BORROWINGS</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>1. Central Government</p>
+                <p>2. Financial Institutions</p>
+                <p>3. Banks</p>
+                <p>(a) Term Loans</p>
+                <p>(b) Other Loans (specify)</p>
+                <p>4. Other Institutions and Agencies</p>
+                <p>5. Debentures and bonds</p>
+                <p>6. Fixed Deposits</p>
+                <p>7. Others (Specify)</p>
+                <p>TOTAL</p>
+                <p>Note: Amounts due within one year</p>
+                <p>SCHEDULE – VI</p>
+                <p>[see <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>DEFERRED CREDIT LIABILITIES</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>1. Acceptances secured by hypothecation of capital</p>
+                <p>equipment and other assets</p>
+                <p>2. Others</p>
+                <p>TOTAL</p>
+                <p>Note: Amounts due within one year</p>
+                <p>SCHEDULE – VII</p>
+                <p>[see <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>CURRENT LIABILITIES AND PROVISIONS</p>
+                <p>Current Year Previous Year</p>
+                <p>A. CURRENT LIABILITIES</p>
+                <p>1. Acceptances</p>
+                <p>2. Sundry creditors:-</p>
+                <p>(a). For Goods</p>
+                <p>(b). Others</p>
+                <p>3. Advances Received</p>
+                <p>4. Interest accrued but not due on:</p>
+                <p>(a) Secured Loans/borrowings</p>
+                <p>(b) Unsecured Loans/borrowings</p>
+                <p>5. Statutory Liabilities:</p>
+                <p>(a) Overdue</p>
+                <p>(b) Others</p>
+                <p>6. Other Current Liabilities</p>
+                <p>TOTAL (A)</p>
+                <p>B. PROVISIONS</p>
+                <p>1. For Taxation</p>
+                <p>2. Gratuity</p>
+                <p>3. Superannuation/Pension</p>
+                <p>4. Accumulated Leave Encashment</p>
+                <p>5. Trade Warranties/Claims</p>
+                <p>6. Others (Specify)</p>
+                <p>TOTAL (B)</p>
+                <p>TOTAL (A +B)</p>
+                <p>Cost of assets on hire purchase basis included above</p>
+                <p>SCHEDULE – VIII</p>
+                <p>[see <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>)</p>
+                <p>FIXED ASSETS</p>
+                <p>(Amount in Rs.)</p>
+                <p>GROSS BLOCK DEPRECIATION NET BLOCK</p>
+                <p>Deductions Cost Deductions Total As at</p>
+                <p>Cost as at As at the</p>
+                <p>Additions / at During / upto the As at the</p>
+                <p>beginning beginning</p>
+                <p>Description during Adjustments the the adjustments the current previous</p>
+                <p>of the of the</p>
+                <p>the year during the year year during the year year year end</p>
+                <p>year year</p>
+                <p>year end year end end</p>
+                <p>A. fixed assets</p>
+                <p>1. Land</p>
+                <p>(a) Freehold</p>
+                <p>(b) Leasehold</p>
+                <p>2. Buildings</p>
+                <p>(a) On</p>
+                <p>Freehold Land</p>
+                <p>(b) On</p>
+                <p>Leasehold</p>
+                <p>Land</p>
+                <p>(c) Ownership</p>
+                <p>Flat/ Premises</p>
+                <p>(d)</p>
+                <p>Superstructures</p>
+                <p>on Land not</p>
+                <p>belonging to</p>
+                <p>the entity</p>
+                <p>3. Plant</p>
+                <p>Machinery &amp;</p>
+                <p>Equipment</p>
+                <p>4. Vehicles</p>
+                <p>5. Furniture &amp;</p>
+                <p>Fixture</p>
+                <p>6. Office</p>
+                <p>Equipment</p>
+                <p>7. Computers/</p>
+                <p>Peripherals</p>
+                <p>8. Electrical</p>
+                <p>Installations</p>
+                <p>9. Library</p>
+                <p>Books</p>
+                <p>10. Tube wells</p>
+                <p>&amp; Water</p>
+                <p>Supply</p>
+                <p>11. Other</p>
+                <p>Fixed Assets</p>
+                <p>Total of</p>
+                <p>Current year</p>
+                <p>Total of</p>
+                <p>previous year</p>
+                <p>B. Capital</p>
+                <p>work in</p>
+                <p>progress</p>
+                <p>TOTAL</p>
+                <p>Note: To be given as to cost of assets on hire purchase basis included above</p>
+                <p>SCHEDULE – IX</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>INVESTMENTS FROM EARMARKED/ENDOWMENT FUNDS</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>1. In Government Securities</p>
+                <p>2. Other approved Securities</p>
+                <p>3. Shares</p>
+                <p>4. Debentures and Bonds</p>
+                <p>5. Subsidiaries and Joint Ventures</p>
+                <p>6. Others (to be specified)</p>
+                <p>TOTAL</p>
+                <p>SCHEDULE – X</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>INVESTMENTS – OTHERS</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>1. In Government Securities</p>
+                <p>2. Other approved Securities</p>
+                <p>3. Shares</p>
+                <p>4. Debentures and Bonds</p>
+                <p>5. Subsidiaries and Joint Ventures</p>
+                <p>6. Others (to be specified)</p>
+                <p>TOTAL</p>
+                <p>SCHEDULE – XI</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>CURRENT ASSETS, LOANS, ADVANCES ETC.</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>CURRENT ASSETS, LOANS, ADVANCES ETC.</p>
+                <p>A Current Assets:</p>
+                <p>1. Debts:</p>
+                <p>(a) Debts Outstanding for a period exceeding six</p>
+                <p>months</p>
+                <p>(b) Others</p>
+                <p>2. Cash balances in hand (including cheques/ drafts</p>
+                <p>and imprest)</p>
+                <p>3. Bank Balances:</p>
+                <p>(a) With Scheduled Banks:</p>
+                <p>(b) With Non-Scheduled Banks:</p>
+                <p>- In current accounts</p>
+                <p>- In deposit accounts</p>
+                <p>- In savings accounts</p>
+                <p>4. Post Office - Savings Accounts</p>
+                <p>TOTAL (A)</p>
+                <p>B LOANS, ADVANCES AND OTHER ASSETS</p>
+                <p>1. Loans to:</p>
+                <p>(a) Staff</p>
+                <p>(b) Other Entities engaged in activities/ objectives</p>
+                <p>similar to that of the entity</p>
+                <p>(c) Other (specify)</p>
+                <p>2. Advances and other amount recoverable in cash or</p>
+                <p>in kind or for value to be received:</p>
+                <p>(a) On capital account</p>
+                <p>(b) Prepayments</p>
+                <p>(c) Others</p>
+                <p>3. Income Accrued</p>
+                <p>(a) On investments from Earmarked/ Endowment fund</p>
+                <p>(b) On investment - others</p>
+                <p>(c) On loans and advances</p>
+                <p>d) Others (includes income due unrealized Rs. …..)</p>
+                <p>4. Claims Receivable</p>
+                <p>TOTAL (B)</p>
+                <p>TOTAL (A+ B)</p>
+                <p>SCHEDULE – XII</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>GRANTS/SUBSIDIES</p>
+                <p>(Irrevocable Grants &amp; Subsidies Received)</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>1. Central Government</p>
+                <p>2. Government Agencies</p>
+                <p>3. Institutions/ Welfare Bodies</p>
+                <p>4. International Organisations</p>
+                <p>5. Others (Specify)</p>
+                <p>TOTAL</p>
+                <p>SCHEDULE – XIII</p>
+                <p>(See sub-rule(1) of <ref href="#rule_4__subrule_1" bnl:basis="inferred">rule 4</ref>)</p>
+                <p>FEES / SUBSCRIPTIONS</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>1. Entrance Fees</p>
+                <p>2. Filing Fees</p>
+                <p>3. Seminar/ Program Fees</p>
+                <p>4. Consultancy Fees</p>
+                <p>5. Others (Specify)</p>
+                <p>TOTAL</p>
+                <p>Note - Accounting Policies towards each item are to be disclosed</p>
+                <p>SCHEDULE – XIV</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>INCOME FROM INVESTMENTS</p>
+                <p>(Income on Invest. From Earmarked/ Endowment Funds transferred to Funds)</p>
+                <p>(Amount in Rs.)</p>
+                <p>Investment from Earmarked Fund Investment - Others</p>
+                <p>Current Year Previous Year Current Year Previous Year</p>
+                <p>1. Interest</p>
+                <p>a) On Government Securities</p>
+                <p>b) Other Bonds/ Debentures</p>
+                <p>2. Dividends</p>
+                <p>a) On Shares</p>
+                <p>b) On Mutual Fund Securities</p>
+                <p>3. Rents</p>
+                <p>4. Others (Specify)</p>
+                <p>TOTAL</p>
+                <p>SCHEDULE XV</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>INCOME FROM ROYALTY, PUBLICATION ETC.</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>1. Income from Royalty</p>
+                <p>2. Income from Publications</p>
+                <p>3. Others (Specify)</p>
+                <p>TOTAL</p>
+                <p>SCHEDULE XVI</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>INTEREST EARNED</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>1. On Term Deposits</p>
+                <p>(a) With Scheduled Banks</p>
+                <p>(b) With Non - Scheduled Banks</p>
+                <p>(c) With Institutions</p>
+                <p>(d) Others</p>
+                <p>2. On Savings Accounts</p>
+                <p>(a) With Scheduled Banks</p>
+                <p>(b) With Non - Scheduled Banks</p>
+                <p>(c) Post Office Savings Accounts</p>
+                <p>(d) Others</p>
+                <p>3. On Loans</p>
+                <p>(a) Employees/Staff</p>
+                <p>(b) Others</p>
+                <p>4. Interest on Debtors and Other Receivables</p>
+                <p>TOTAL</p>
+                <p>Note - Tax deducted at source to be indicated</p>
+                <p>SCHEDULE – XVII</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>OTHER INCOME</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>1. Profit on Sale/disposal of Assets</p>
+                <p>(a) Owned Assets</p>
+                <p>(b) Assets acquired out of grants, or received free of cost</p>
+                <p>2. Fees for Miscellaneous Services</p>
+                <p>3. Miscellaneous Income</p>
+                <p>TOTAL</p>
+                <p>SCHEDULE XVIII</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>ESTABLISHMENT EXPENSES</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>(a) Salaries and Wages</p>
+                <p>(b) Allowances and Bonus</p>
+                <p>(c) Contribution to Provident Fund</p>
+                <p>(d) Contribution to Other Fund (specify)</p>
+                <p>(e) Staff Welfare Expenses</p>
+                <p>(f) Expenses on Employees' Retirement and Terminal Benefits</p>
+                <p>(g) Others (Specify)</p>
+                <p>TOTAL</p>
+                <p>SCHEDULE XIX</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>OTHER ADNIMISTRATIVE EXPENSES</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>(a) Purchases</p>
+                <p>(b) Labour and processing expenses</p>
+                <p>(c) Cartage and Carriage Inwards</p>
+                <p>(d) Electricity and power</p>
+                <p>(e) Water charges</p>
+                <p>(f) Insurance</p>
+                <p>(g) Repairs and Maintenance</p>
+                <p>(h) Rent, Rates and Taxes</p>
+                <p>(i) Vehicles Running, Maintenance or Hiring charges</p>
+                <p>(j) Postage, Telephone and Communication charges</p>
+                <p>(k) Printing and Stationery</p>
+                <p>(l) Travelling and Conveyance Expenses</p>
+                <p>(m) Expenses on Seminar/ Workshops</p>
+                <p>(n) Subscription Expenses</p>
+                <p>(o) Expenses of fee</p>
+                <p>(p) Auditors Remuneration/ Legal fee</p>
+                <p>(q) Hospitality Expenses</p>
+                <p>(r) Professional Charges</p>
+                <p>(s) Provision for Bad and Doubtful Debts/ Advances</p>
+                <p>(t) Irrecoverable Balances written -off</p>
+                <p>(u) Packing Charges</p>
+                <p>(v) Freight and Forwarding Expenses</p>
+                <p>(w) Distribution Expenses</p>
+                <p>(x) Advertisement and Publicity</p>
+                <p>(y) Others (to be specified)</p>
+                <p>TOTAL</p>
+                <p>SCHEDULE XX</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>EXPENDITURE ON GRANTS, SUBSIDIES ETC.</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>(a) Grants given to Institutions/ Organisations</p>
+                <p>(b) Subsidies given to Institutions/ Organisations</p>
+                <p>TOTAL</p>
+                <p>Note: Name of the Entities, their Activities along with the amount of Grants/ subsidies are to be disclosed.</p>
+                <p>SCHEDULE XXI</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>INTEREST</p>
+                <p>(Amount in Rs.)</p>
+                <p>Current Year Previous Year</p>
+                <p>(a) On Fixed Loans</p>
+                <p>(b) On Other Loans (including Bank Charges)</p>
+                <p>(c) Others (specify)</p>
+                <p>TOTAL</p>
+                <p>SCHEDULE – XXII</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>SIGNIFICANT ACCOUNTING POLICIES (Illustrative)</p>
+                <p>1. ACCOUNTING CONVENTION</p>
+                <p>The financial statements are prepared on the basis of historical cost convention, unless otherwise stated and on</p>
+                <p>the accrual method of accounting.</p>
+                <p>2. INVESTMENTS</p>
+                <p>2.1 Investments classified as "long term investments" are carried at cost. Provision for decline, other than</p>
+                <p>temporary, is made in carrying cost of such investments.</p>
+                <p>2.2 Investments classified as "Current" are carried at lower of cost and fair value. Provision for shortfall on</p>
+                <p>the value of such investments is made for each investment considered individually and not on a global basis.</p>
+                <p>2.3 Cost includes acquisition expenses like brokerage, transfer stamps.</p>
+                <p>3. FIXED ASSETS</p>
+                <p>3.1 Fixed Assets are stated at cost of acquisition inclusive of inward freight, duties and taxes and incidental</p>
+                <p>and direct expenses related to acquisition. In respect of projects involving construction, related pre-operational</p>
+                <p>expenses (including interest on loans for specific project prior to its completion), form part of the value of the</p>
+                <p>assets capitalized.</p>
+                <p>3.2 Fixed Assets received by way of non-monetary grants, (other than towards the Corpus Fund), are</p>
+                <p>capitalized at values stated, by corresponding credit to Capital Reserve.</p>
+                <p>4. DEPRECIATION</p>
+                <p>4.1 Depreciation is provided on straight-line method as per rates specified in the Income-tax Act, 1961 except</p>
+                <p>depreciation on cost adjustments arising on account of conversion of foreign currency liabilities for acquisition</p>
+                <p>of fixed assets, which is amortized over the residual life of the respective assets.</p>
+                <p>4.2 In respect of additions to/deductions from fixed assets during the year, depreciation is considered on pro-</p>
+                <p>rata basis.</p>
+                <p>4.3 Assets consisting Rs. 5,000 or less each are fully provided.</p>
+                <p>5. MISCELLANEOUS EXPENDITURE</p>
+                <p>Deferred revenue expenditure is written off over a period of 5 years from the year it is incurred.</p>
+                <p>6. ACCOUNTING FOR SALES</p>
+                <p>Sales include excise duty and are net of sales returns, rebate and trade discount.</p>
+                <p>7. GOVERNMENT GRANTS/SUBSIDIES</p>
+                <p>7.1 Government grants of the nature of contribution towards capital cost of setting up projects are treated as</p>
+                <p>Capital Reserve.</p>
+                <p>7.2 Grants in respect of specific fixed assets acquired are shown as a deduction from the cost of the related</p>
+                <p>assets.</p>
+                <p>7.3 Government grants/subsidy are accounted on realization basis.</p>
+                <p>8. FOREIGN CURRENCY TRANSACTIONS</p>
+                <p>8.1 Transactions denominated in foreign currency are accounted at the exchange rate prevailing at the date of</p>
+                <p>the transaction.</p>
+                <p>8.2 Current assets, foreign currency loans and current liabilities are converted at the exchange rate prevailing</p>
+                <p>as at the year end and the resultant gain/loss is adjusted to cost of fixed assets, if the foreign currency liability</p>
+                <p>related to fixed assets, and in other cases is considered to revenue.</p>
+                <p>9. LEASE</p>
+                <p>Lease rentals are expensed with reference to lease terms.</p>
+                <p>10. RETIREMENT BENEFITS</p>
+                <p>10.1 Liability towards gratuity payable on death/retirement of employees is accrued based on actuarial</p>
+                <p>valuation.</p>
+                <p>10.2 Provision for accumulated leave encashment benefit to the employees is accrued and computed on the</p>
+                <p>assumption that employees are entitled to receive the benefit as at each year end.</p>
+                <p>SCHEDULE – XXIII</p>
+                <p>[See <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>]</p>
+                <p>CONTINGENT LIABILITIES AND NOTES ON ACCOUNTS (Illustrative)</p>
+                <p>1. CONTINGENT LIABILITIES</p>
+                <p>1.1 Claims against the Entity not acknowledged as debts - Rs.______________</p>
+                <p>(Previous year Rs.___________)</p>
+                <p>1.2 In respect of:</p>
+                <p>- Bank guarantees given by/on behalf of the Entity -Rs.__________(Previous year Rs._____________).</p>
+                <p>- Letters of Credit opened by Bank on behalf of the Entity -Rs.________(Previous year Rs._________).</p>
+                <p>- Bills discounted with banks Rs.________(Previous year Rs.________).</p>
+                <p>1.3 Disputed demands in respect of:</p>
+                <p>Income-tax Rs. ______________(Previous Year Rs. _________)</p>
+                <p>G.S.T. Rs. _______________(Previous Year Rs.__________)</p>
+                <p>Municipal Taxes Rs. _____________(Previous Year Rs.___________)</p>
+                <p>1.4 In respect of claims from parties for non-execution of orders, but contested by the Entity -</p>
+                <p>Rs.________(Previous year Rs._________).</p>
+                <p>2. CAPITAL COMMITMENTS</p>
+                <p>Estimated value of contracts remaining to be executed on capital account and not provided for (net of</p>
+                <p>advances) Rs.</p>
+                <p>(Previous year Rs._________).</p>
+                <p>3. LEASE OBLIGATIONS</p>
+                <p>Future obligations for rentals under finance lease arrangements for plant and machinery amount to</p>
+                <p>Rs._________(Previous year Rs._________).</p>
+                <p>4. CURRENT ASSETS, LOANS AND ADVANCES</p>
+                <p>In the opinion of the Management, the current assets, loans and advances have a value on realization in the</p>
+                <p>ordinary course of business, equal at least to the aggregate amount shown in the Balance Sheet.</p>
+                <p>5. TAXATION</p>
+                <p>In view of there being no taxable income under Income-tax Act 1961, no provision for Income tax has</p>
+                <p>been considered necessary.</p>
+                <p>6. FOREIGN CURRENCY TRANSACTIONS</p>
+                <p>6.1 Value of Imports calculated on C.I.F Basis:</p>
+                <p>- Purchase of finished Goods</p>
+                <p>- Raw Materials &amp; Components (Including in transit)</p>
+                <p>- Capital Goods</p>
+                <p>- Stores, Spares and Consumables</p>
+                <p>6.2 Expenditure in foreign currency:</p>
+                <p>- Travel</p>
+                <p>- Remittances and Interest payment to Financial Institutions/ Banks in Foreign Currency</p>
+                <p>- Other Expenditure:</p>
+                <p>• Commission on Sales</p>
+                <p>• Legal and Professional Expenses</p>
+                <p>• Miscellaneous Expenses</p>
+                <p>6.2 Earnings:</p>
+                <p>6.4 Remuneration to auditors:</p>
+                <p>As auditors:</p>
+                <p>• Taxation matters</p>
+                <p>• For management services</p>
+                <p>• For certification</p>
+                <p>• Others</p>
+                <p>7. Corresponding figures for the previous year have to be regrouped/ rearranged, wherever necessary.</p>
+                <p>8. Schedules I to XXXIII are annexed to and form an integral part of the Balance Sheet as at ___________</p>
+                <p>and the Income and Expenditure Account for the year ended on that date.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

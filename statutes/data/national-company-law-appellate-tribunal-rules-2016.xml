@@ -1,0 +1,2487 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2016/717E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2016/717E" />
+          <FRBRalias value="The National Company Law Appellate Tribunal Rules, 2016" name="title" />
+          <FRBRdate date="2016-07-22" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="717E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24" />
+          <FRBRdate date="2017-08-24" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2016-07-22" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="508" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2016-07-22" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20160722_1" date="2016-07-22" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20170824_2" date="2017-08-24" source="#gsr_2017_1061E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20170824_3" date="2017-08-24" source="#gsr_2017_1061E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2017_1061E" />
+            <destination href="#rule_63" />
+            <force period="#tg_4" />
+            <old href="#rule_63__ver_20160722">
+              <h:p>63. [Appearance of authorised representative] Subject to provisions of Section 432 of the Act, a party to any proceedings or appeal before the Appellate Tribunal may either appear in person or authoise one or more chartered accountants or company secretaries of cost accountants or legal practitioners of any other person to present his case before the Appellate Tribunal.</h:p>
+            </old>
+            <new href="#rule_63">
+              <h:p>63. [Appearance of authorised representative] (1) Subject to provisions of section 432 of the Act, a party to any proceedings or appeal before the Appellate Tribunal may either appear in person or authorise one or more chartered accountants or company secretaries or cost accountants or legal practitioners or any other person to present his case before the Appellate Tribunal. (2) The Central Government, the Regional Director or the Registrar of Companies or Official Liquidator may authorise an officer or an Advocate to represent in the proceedings before the Appellate Tribunal. (3) The officer authorised by the Central Government or the Regional Director or the Registrar of Companies or the Official Liquidator shall be an officer not below the rank of Junior Time Scale or company prosecutor.</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <destination href="/akn/in/act/gsr/2016/717E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20160722_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20170824_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20160722_1" end="#e_amendment_20170824_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_amendment_20170824_3" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2016/717E/eng@2016-07-22" showAs="The National Company Law Appellate Tribunal Rules, 2016" />
+        <passiveRef eId="gsr_2017_1061E" href="/akn/in/act/gsr/2017/1061E" showAs="The National Company Law Appellate Tribunal (Amendment) Rules, 2017 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (No. 723) is dated 24 August 2017, the notification 23 August 2017; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2016-07-21">New Delhi, 21st July 2016</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 717(E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following rules, namely:-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the National Company Law Appellate Tribunal Rules, 2016.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <chapter eId="chp_I">
+        <num>Chapter – I</num>
+        <heading>Definitions, forms etc.</heading>
+        <rule eId="rule_2" period="#tg_1">
+          <num>2.</num>
+          <heading>Definitions</heading>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“advocate” means a person who is entitled to practise the profession of law under the Advocates Act, 1961 (25 of 1961);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Appeal” means an appeal preferred under <ref href="/akn/in/act/2013/18/~sec_421__subsec_1">sub-section (1) of section 421 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“authorised representative” means a person authorised in writing by a party to present his case before the Appellate Tribunal as provided under <ref href="/akn/in/act/2013/18/~sec_432">section 432 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“form” means a form set forth in Annexure ‘A’ to these rules.</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“interlocutory application” means an application in any appeal already instituted in the Appellate Tribunal, but not being a proceeding for execution of the order or direction of the Appellate Tribunal;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>“party” means a person who prefers an appeal before the Appellate Tribunal and includes respondent of any person interested in the appeal;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_h">
+            <num>(h)</num>
+            <content>
+              <p>“Registrar” means the Registrar of the Appellate Tribunal;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>“section” means a section of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__cl_j">
+            <num>(j)</num>
+            <content>
+              <p>All other words and expressions used in these rules but not defined herein and defined in the Act and National Company Law Tribunal Rules, 2016 shall have the meanings respectively assigned to them in the Act and in the said rules.</p>
+            </content>
+          </clause>
+        </rule>
+        <rule eId="rule_3" period="#tg_1">
+          <num>3.</num>
+          <heading>Computation of time period</heading>
+          <content>
+            <p>Where a period is prescribed by the Act and these rules or under any other law or is fixed by the Appellate Tribunal for doing any act, in computing the time, the day from which the said period is to be reckoned shall be excluded, and if the last day expires on a day when the office of the Appellate Tribunal is closed, that day and any succeeding day on which the Appellate Tribunal remains closed shall also be excluded</p>
+          </content>
+        </rule>
+        <rule eId="rule_4" period="#tg_1">
+          <num>4.</num>
+          <heading>Forms</heading>
+          <content>
+            <p>The forms prescribed by these rules with such modifications or variations as the circumstances of each case may require shall be used for the purpose mentioned therein.</p>
+          </content>
+        </rule>
+        <rule eId="rule_5" period="#tg_1">
+          <num>5.</num>
+          <heading>Format of order or direction or rule</heading>
+          <content>
+            <p>every rule, direction, order, summons, warrant or other mandatory process shall be issued in the name of the Chairperson and shall be signed by the Registrar or any other officer specifically authorised in that behalf by the Chairperson, with the day, month and year of signing and shall be sealed with the official seal of the Appellate Tribunal.</p>
+          </content>
+        </rule>
+        <rule eId="rule_6" period="#tg_1">
+          <num>6.</num>
+          <heading>Official seal of the Appellate Tribunal</heading>
+          <content>
+            <p>The official seal and emblem of the Appellate Tribunal shall be such, as the Central Government may from time to time specify and shall be in the custody of the Registrar.</p>
+          </content>
+        </rule>
+        <rule eId="rule_7" period="#tg_1">
+          <num>7.</num>
+          <heading>Custody of the records</heading>
+          <intro>
+            <p>The Registrar shall have the custody of the records of the Appellate Tribunal and no record or document filed in any cause or matter shall be allowed to be taken out of the custody of the Appellate Tribunal without the leave of the Appellate Tribunal.</p>
+          </intro>
+          <proviso eId="rule_7__proviso_1">
+            <content>
+              <p>Provided that the Registrar may allow any other officer of the Appellate Tribunal to remove any official paper or record for administrative purposes from the Appellate Tribunal.</p>
+            </content>
+          </proviso>
+        </rule>
+        <rule eId="rule_8" period="#tg_1">
+          <num>8.</num>
+          <heading>Sitting of Appellate Tribunal</heading>
+          <content>
+            <p>The Appellate Tribunal shall hold its sitting at its headquarters in New Delhi.</p>
+          </content>
+        </rule>
+        <rule eId="rule_9" period="#tg_1">
+          <num>9.</num>
+          <heading>Sitting hours of the Appellate Tribunal</heading>
+          <content>
+            <p>The sitting hours of the Appellate Tribunal shall ordinarily be from 09.30 AM. to 01.00 P.M. and from 2.15 P.M. to 5.00 P.M. subject to any order made by the Chairperson and this shall not prevent the Appellate Tribunal to extend its sitting as it deems fit.</p>
+          </content>
+        </rule>
+        <rule eId="rule_10" period="#tg_1">
+          <num>10.</num>
+          <heading>Working hours of office</heading>
+          <subrule eId="rule_10__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The office of the Appellate Tribunal shall remain open on all working days from 09:30 A.M. to 6.00 P.M.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_10__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The filing counter of the Registry shall be open on all working days from 10.30 AM to 5.00 P.M.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_11" period="#tg_1">
+          <num>11.</num>
+          <heading>Inherent powers</heading>
+          <content>
+            <p>Noting in these rules shall be deemed to limit or otherwise affect the inherent powers of the Appellate Tribunal to make such orders or give such directions as may be necessary for meeting the ends of justice or to prevent abuse of the process of the Appellate Tribunal.</p>
+          </content>
+        </rule>
+        <rule eId="rule_12" period="#tg_1">
+          <num>12.</num>
+          <heading>Calendar</heading>
+          <content>
+            <p>The Calendar of days of working of Appellate Tribunal in a year shall be as decided by the Chairperson and Members of the Appellate Tribunal.</p>
+          </content>
+        </rule>
+        <rule eId="rule_13" period="#tg_1">
+          <num>13.</num>
+          <heading>Listing of cases</heading>
+          <content>
+            <p>All urgent matters filed before 12 noon shall be listed before the Appellate Tribunal on the following working day, if it is complete in all respects as provided in these rules and in exceptional cases, it may be received after 12 noon but before 3.00 P.M. for listing on the following day, with the specific permission of the Appellate Tribunal or Chairperson.</p>
+          </content>
+        </rule>
+        <rule eId="rule_14" period="#tg_1">
+          <num>14.</num>
+          <heading>Power to exempt</heading>
+          <content>
+            <p>The Appellate Tribunal may on sufficient cause being shown, exempt the parties from compliance with any requirement of these rules and may give such directions in matters of practice and procedure, as it may consider just and expedient on the application moved in this behalf to render substantial justice.</p>
+          </content>
+        </rule>
+        <rule eId="rule_15" period="#tg_1">
+          <num>15.</num>
+          <heading>Power to extend time</heading>
+          <content>
+            <p>The Appellate Tribunal may extend the time appointed by these rules or fixed by any order, for doing any act or taking any proceeding, upon such terms, if any, as the justice of the case may require, and any enlargement may be ordered, although the application therefore is not made until after the expiration of the time appointed or allowed.</p>
+          </content>
+        </rule>
+      </chapter>
+      <part eId="part_II">
+        <num>Part - II</num>
+        <heading>Powers of the Registrar</heading>
+        <rule eId="rule_16" period="#tg_1">
+          <num>16.</num>
+          <heading>Powers and functions of the Registrar</heading>
+          <intro>
+            <p>The Registrar shall have the following powers and functions, namely:-</p>
+          </intro>
+          <clause eId="rule_16__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>registration of appeals, petitions and applications;</p>
+            </content>
+          </clause>
+          <clause eId="rule_16__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>receive applications for amendment of appeal or the petition or application or subsequent proceedings.</p>
+            </content>
+          </clause>
+          <clause eId="rule_16__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>receive applications for fresh summons or notices and regarding services thereof;</p>
+            </content>
+          </clause>
+          <clause eId="rule_16__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>receive applications for fresh summons or notice and for short date summons and notices;</p>
+            </content>
+          </clause>
+          <clause eId="rule_16__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>receive applications for substituted service of summons or notices;</p>
+            </content>
+          </clause>
+          <clause eId="rule_16__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>receive applications for seeking orders concerning the admission and inspection of documents;</p>
+            </content>
+          </clause>
+          <clause eId="rule_16__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>transmission of a direction or order to the civil court as directed by Appellate Tribunal with the prescribed certificate for execution etc; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_16__cl_h">
+            <num>(h)</num>
+            <content>
+              <p>such other incidental or matters as the Chairperson may direct from time to time.</p>
+            </content>
+          </clause>
+        </rule>
+        <rule eId="rule_17" period="#tg_1">
+          <num>17.</num>
+          <heading>Power of adjournment</heading>
+          <content>
+            <p>All adjournments shall normally be sought before the concerned Bench in court and in extraordinary circumstances, the Registrar may, if so directed by the Tribunal in chambers, at any time adjourn any matter and lay the same before the Tribunal in chambers.</p>
+          </content>
+        </rule>
+        <rule eId="rule_18" period="#tg_1">
+          <num>18.</num>
+          <heading>Delegation powers of the Chairperson</heading>
+          <content>
+            <p>The Chairperson may assign or delegate to a Deputy Registrar or to any other suitable officer all or some of the functions required by these rules to be exercised by the Registrar.</p>
+          </content>
+        </rule>
+      </part>
+      <part eId="part_III">
+        <num>Part - III</num>
+        <heading>Institution of appeals - Procedure.</heading>
+        <rule eId="rule_19" period="#tg_1">
+          <num>19.</num>
+          <heading>Procedure for proceedings</heading>
+          <subrule eId="rule_19__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Every appeal to the Appellate Tribunal shall be in English and in case it is in some other Indian language, it shall be accompanied by a copy translated in English and shall be fairly and legibly type-written or printed in double spacing on one side of standard paper with an inner margin of about four centimeters width on top and with a right margin of 2.5 cm, and left margin of 5 cm, duly paginated, indexed and stitched together in paper book form.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_19__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The cause title shall state “In the National Company Law Appellate Tribunal” and also set out the proceedings or order of the authority against which it is preferred.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_19__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>Appeal shall be divided into paragraphs and shall be numbered consecutively and each paragraph shall contain as nearly as may be, a separate fact or allegation or point.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_19__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>Where Saka or other dates are used, corresponding dates of Gregorian calendar shall also be given.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_19__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>Full name, parentage, description of each party and address and in case a party sue or being sued in a representative character, shall also be set out at the beginning of the appeal and need not be repeated in the subsequent proceedings in the same appeal.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_19__subrule_6">
+            <num>(6)</num>
+            <content>
+              <p>The names of parties shall be numbered consecutively and a separate line should be allotted to the name and description of each party and these numbers shall not be changed and in the event of the death of a party during the pendency of the appeal, his legal heirs or representative, as the case may be, if more than one shall be shown by sub-numbers.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_19__subrule_7">
+            <num>(7)</num>
+            <content>
+              <p>Where fresh parties are brought in, they may be numbered consecutively in the particular category, in which they are brought in.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_19__subrule_8">
+            <num>(8)</num>
+            <content>
+              <p>Every proceeding shall state immediately after the cause title and the provision of law under which it is preferred.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_20" period="#tg_1">
+          <num>20.</num>
+          <heading>Particulars to be set out in the address for service</heading>
+          <intro>
+            <p>The address for service of summons shall be filed with every appeal on behalf of a party and shall as far as possible contain the following items namely:-</p>
+          </intro>
+          <clause eId="rule_20__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the name of the road, street, lane and Municipal Division or Ward, Municipal Door and other number of the house;</p>
+            </content>
+          </clause>
+          <clause eId="rule_20__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the name of the town or village;</p>
+            </content>
+          </clause>
+          <clause eId="rule_20__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>the post office, postal district and PIN Code; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_20__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>any other particular necessary to identify the addressee such as fax number, mobile number and e-mail address, if any.</p>
+            </content>
+          </clause>
+        </rule>
+        <rule eId="rule_21" period="#tg_1">
+          <num>21.</num>
+          <heading>Initialling alteration</heading>
+          <content>
+            <p>Every interlineation, eraser or correction or deletion in any appeal shall be initialled by the party or his authorised representative.</p>
+          </content>
+        </rule>
+        <rule eId="rule_22" period="#tg_1">
+          <num>22.</num>
+          <heading>Presentation of appeal</heading>
+          <subrule eId="rule_22__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Every appeal shall be presented in Form NCLAT-1 in triplicate by the appellant or petitioner or applicant or respondent, as the case may be, in person or by his duly authorised representative duly appointed in this behalf in the prescribed form with stipulated fee at the filing counter and non-compliance of this may constitute a valid ground to refuse to entertain the same.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_22__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Every appeal shall be accompanied by a certified copy of the impugned order.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_22__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>All documents filed in the Appellate Tribunal shall be accompanied by an index in triplicate containing their details and the amount of fee paid thereon.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_22__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>Sufficient number of copies of the appeal or petition or application shall also be filed for service on the opposite party as prescribed.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_22__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>In the pending matters, all other applications shall be presented after serving copies thereof in advance on the opposite side or his advocate or authorised representative.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_22__subrule_6">
+            <num>(6)</num>
+            <content>
+              <p>The processing fee prescribed by the rules, with required number of envelopes of sufficient size and notice forms as prescribed shall be filled along with memorandum of appeal.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_23" period="#tg_1">
+          <num>23.</num>
+          <heading>Number of copies to be filed</heading>
+          <content>
+            <p>The appellant or petitioner or applicant or respondent shall file three authenticated copies of appeal or counter or objections, as the case may be, and shall deliver one copy to each of the opposite party.</p>
+          </content>
+        </rule>
+        <rule eId="rule_24" period="#tg_1">
+          <num>24.</num>
+          <heading>Endorsement and verification</heading>
+          <content>
+            <p>At the foot of every appeal or pleading there shall appear the name and signature of the authorised representative and every appeal or pleadings shall be signed and verified by the party concerned in the manner provided by these rules.</p>
+          </content>
+        </rule>
+        <rule eId="rule_25" period="#tg_1">
+          <num>25.</num>
+          <heading>Translation of document</heading>
+          <subrule eId="rule_25__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>A document other than English language intended to be used in any proceeding before the Appellate Tribunal shall be received by the Registry accompanied by a copy in English, which is agreed to by both the parties or certified to be a true translated copy by the authorised representative engaged on behalf of parties in the case.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_25__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Registrar may order translation, certification and authentication by a person approved by him for the purpose on payment of such fee to the person, as specified by the Chairperson.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_25__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>Appeal or other proceeding shall not be set down for hearing until and unless all parties confirm that all the documents filed on which they intend to rely are in English or have been translated into English and required number of copies are filed with the Appellate Tribunal.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_26" period="#tg_1">
+          <num>26.</num>
+          <heading>Endorsement and scrutiny of petition or appeal or document</heading>
+          <subrule eId="rule_26__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The person in charge of the filing-counter shall immediately on receipt of appeal or document affix the date and stamp of the Appellate Tribunal thereon and also on the additional copies of the index and return the acknowledgement to the party and he shall also affix his initials on the stamp affixed on the first page of the copies and enter the particulars of all such documents in the register after daily filing and assign a diary number which shall be entered below the date stamp and thereafter cause it to be sent for scrutiny.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_26__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>If, on scrutiny, the appeal or document is found to be defective, such document shall, after notice to the party, be returned for compliance and if there is a failure to comply within seven days from the date of return, the same shall be placed before the Registrar who may pass appropriate orders.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_26__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The Registrar may for sufficient cause return the said document for rectification or amendment to the party filing the same, and for this purpose may allow to the party concerned such reasonable time as he may consider necessary or extend the time for compliance.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_26__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>Where the party fails to take any step for the removal of the defect within the time fixed for the same, the Registrar may, for reasons to be recorded in writing, decline to register the appeal or pleading or document.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_27" period="#tg_1">
+          <num>27.</num>
+          <heading>Registration of proceedings admitted</heading>
+          <content>
+            <p>On admission of appeal, the same shall be numbered and registered in the appropriate register maintained in this behalf and its number shall be entered therein.</p>
+          </content>
+        </rule>
+        <rule eId="rule_28" period="#tg_1">
+          <num>28.</num>
+          <heading>Ex-parte amendments</heading>
+          <content>
+            <p>In every appeal or application, arithmetical, grammatical, clerical and such other errors may be rectified on the orders of the Registrar without notice to Parties.</p>
+          </content>
+        </rule>
+        <rule eId="rule_29" period="#tg_1">
+          <num>29.</num>
+          <heading>Calling for records</heading>
+          <content>
+            <p>On the admission of appeal, the Registrar shall, if so directed by the Appellate Tribunal, call for the records relating to the proceedings from the respective Bench of Tribunal or adjudicating authority and retransmit the same at the conclusion of the proceedings or at any time.</p>
+          </content>
+        </rule>
+        <rule eId="rule_30" period="#tg_1">
+          <num>30.</num>
+          <heading>Production of authorisation for and on behalf of an association</heading>
+          <intro>
+            <p>Where an appeal purported to be instituted by or on behalf of an association, the person who signs or verifies the same shall produce along with such appeal, for verification by the Registry, a true copy of the resolution of the association empowering such person to do so:</p>
+          </intro>
+          <proviso eId="rule_30__proviso_1">
+            <content>
+              <p>Provided that the Registrar may at any time call upon the party to produce such further materials as he deems fit for satisfying himself about due authorization:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_30__proviso_2">
+            <content>
+              <p>Provided further that it shall set out the list of members for whose benefit the proceedings are instituted.</p>
+            </content>
+          </proviso>
+        </rule>
+        <rule eId="rule_31" period="#tg_1">
+          <num>31.</num>
+          <heading>Interlocutory applications</heading>
+          <content>
+            <p>Every interlocutory application for stay, direction, condonation of delay, exemption from production of copy of order appealed against or extension of time prayed for in pending matters shall be in Form NCLAT-2 and the requirements prescribed in that behalf shall be complied with by the applicant, besides filing a affidavit supporting the application.</p>
+          </content>
+        </rule>
+        <rule eId="rule_32" period="#tg_1">
+          <num>32.</num>
+          <heading>Procedure on production of defaced, torn or damaged documents</heading>
+          <content>
+            <p>When a document produced along with any pleading appears to be defaced, torn, or in any way damaged or otherwise its condition or appearance requires special notice, a mention regarding its condition and appearance shall be made by the party producing the same in the Index of such a pleading and the same shall be verified and initialed by the officer authorized to receive the same.</p>
+          </content>
+        </rule>
+      </part>
+      <part eId="part_IV">
+        <num>Part IV</num>
+        <heading>Cause list</heading>
+        <rule eId="rule_33" period="#tg_1">
+          <num>33.</num>
+          <heading>Preparation and publication of daily cause list</heading>
+          <subrule eId="rule_33__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Registry shall prepare and publish on the notice board of the Registry before the closing of working hours on each working day the cause list for the next working day and subject to the directions of the Chairperson, listing of cases in the daily cause list shall be in the following order of priority, unless otherwise ordered by the concerned Bench; namely;-a) cases for pronouncement of orders;</p>
+              <p>b) cases for clarification;</p>
+              <p>c) cases for admission; d) cases for orders or directions;</p>
+              <p>e) part-heard cases, latest part-heard having precedence; and</p>
+              <p>f) cases posted as per numerical order or as directed by the Bench;</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_33__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The title of the daily cause list shall consist of the number of the appeal, the day, date and time of the sitting Bench hall number and the coram indicating the names of the Chairperson, Judicial member and Technical members constituting the Bench.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_33__subrule_3">
+            <num>(3)</num>
+            <intro>
+              <p>Against the number of each case listed in the daily cause list, the following shall be shown, namely;-</p>
+            </intro>
+            <clause eId="rule_33__subrule_3__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>names of the legal practitioners or authorised representative appearing for both sides and setting out in brackets the designation of the parties whom they represent;</p>
+              </content>
+            </clause>
+            <clause eId="rule_33__subrule_3__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>names of the parties, if unrepresented, with their ranks in brackets.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_33__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>the objections and special directions, if any, of the Registry shall be briefly indicated in the daily cause list in remarks’ column, whenever compliance is required.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_34" period="#tg_1">
+          <num>34.</num>
+          <heading>Carry forward of cause list and adjournment of cases on account of non-sitting of an Appellate Tribunal</heading>
+          <subrule eId="rule_34__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>If by reason of declaration of holiday or for any other unforeseen reason, the Appellate Tribunal does not function for the day, the daily cause list for that day shall, unless otherwise directed, be treated as the daily cause list for the next working day in addition to the cases already posted for that day.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_34__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>When the sitting of a particular Bench is cancelled for the reason of inability of any Member of the Bench, the Registrar shall, unless otherwise directed, adjourn the cases posted before that Bench to a convenient date.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_34__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The adjournment or posting or directions shall be notified on the notice board.</p>
+            </content>
+          </subrule>
+        </rule>
+      </part>
+      <part eId="part_V">
+        <num>Part-V</num>
+        <heading>RECORD OF PROCEEDINGS</heading>
+        <rule eId="rule_35" period="#tg_1">
+          <num>35.</num>
+          <heading>Diaries</heading>
+          <subrule eId="rule_35__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Diaries shall be kept by the clerk-in-charge in such form as may be specified by the Registrar in each appeal and they shall be written legibly.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_35__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The diary in the main file shall contain a concise history of the appeal, the substance of the order passed thereon and in execution proceedings it shall contain a complete record of all proceedings in execution of order or direction or rule and shall be checked by the Deputy Registrar and initialed once in a fortnight.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_36" period="#tg_1">
+          <num>36.</num>
+          <heading>Order sheet</heading>
+          <subrule eId="rule_36__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Order sheet shall be maintained in every proceedings by the Court Master and shall contain all orders passed by the Appellate Tribunal from time to time .</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_36__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>All orders passed by the Appellate Tribunal shall be in English and the same shall be signed by the Members of the Appellate Tribunal constituting the Bench:</p>
+            </intro>
+            <proviso eId="rule_36__subrule_2__proviso_1">
+              <content>
+                <p>Provided that the routine orders, such as call for of the records, put up with records, adjourned and any other order as may be directed by the Member of the Appellate Tribunal shall be signed by the Court Master.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_36__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The order sheet shall also contain the reference number of the appeal or petition or application, date of order and all incidental details including short cause title thereof.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_37" period="#tg_1">
+          <num>37.</num>
+          <heading>Maintenance of diary</heading>
+          <subrule eId="rule_37__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Court Master of the Bench concerned shall maintain legibly a Diary, wherein he shall record the proceedings of the Bench for each sitting with respect to the applications or petitions or appeals listed in the daily cause list.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_37__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The matters to be recorded in the Diary shall include details as to whether the case is adjourned, or part-heard or heard and disposed of or heard and orders reserved, as the case may be, along with dates of next sitting wherever applicable.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_38" period="#tg_1">
+          <num>38.</num>
+          <heading>Statutes or citations for reference</heading>
+          <content>
+            <p>The parties or authorised representatives shall, before the commencement of the proceedings for the day, furnish to the Court Master a list of law journals, reports, statutes and other citations, which may be needed for reference or photo copy of full text thereof.</p>
+          </content>
+        </rule>
+        <rule eId="rule_39" period="#tg_1">
+          <num>39.</num>
+          <heading>Calling of cases in Bench</heading>
+          <content>
+            <p>Subject to the orders of the Bench, the Court Master shall call the cases listed in the cause list in the serial order.</p>
+          </content>
+        </rule>
+        <rule eId="rule_40" period="#tg_1">
+          <num>40.</num>
+          <heading>Regulation of Bench work</heading>
+          <subrule eId="rule_40__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>When a Bench is holding a sitting, the Deputy Registrar shall ensure :-</p>
+            </intro>
+            <clause eId="rule_40__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>that no inconvenience or wastage of time is caused to the Bench in making available the services of Court Master or Stenographer or Peon or Attender;</p>
+              </content>
+            </clause>
+            <clause eId="rule_40__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the Court Master shall ensure that perfect silence is maintained in and around the Bench hall and no disturbance whatsoever is caused to the functioning of the Appellate Tribunal and that proper care is taken to maintain dignity and decorum of the Appellate Tribunal.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_40__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>When the Appellate Tribunal passes order or issues directions, the Court Master shall ensure that the records of the case along with proceedings or orders of the Court are transmitted immediately to the Registry and the Registry shall verify the case records received from the Court Master with reference to the cause list and take immediate steps to communicate the directions or orders of the Court.</p>
+            </content>
+          </subrule>
+        </rule>
+      </part>
+      <part eId="part_VI">
+        <num>Part VI</num>
+        <heading>Maintenance of Registers</heading>
+        <rule eId="rule_41" period="#tg_1">
+          <num>41.</num>
+          <heading>Registers to be maintained</heading>
+          <content>
+            <p>The following Registers shall be maintained and posted on a day to day basis by the Registry of the Appellate Tribunal by such ministerial officer or officers as the Registrar may, subject to any order of the Chairperson, direct:-a) register of appeals;</p>
+            <p>b) register of unnumbered appeals; and</p>
+            <p>c) register of Interlocutory applications;</p>
+          </content>
+        </rule>
+        <rule eId="rule_42" period="#tg_1">
+          <num>42.</num>
+          <heading>Arrangement of records in pending matters</heading>
+          <intro>
+            <p>The record of appeal shall be divided into the following four parts and shall be collated and maintained.</p>
+          </intro>
+          <clause eId="rule_42__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>Main file: (Appeal being kept separately);</p>
+            </content>
+          </clause>
+          <clause eId="rule_42__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>miscellaneous application file;</p>
+            </content>
+          </clause>
+          <clause eId="rule_42__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>process file; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_42__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>execution file</p>
+            </content>
+          </clause>
+        </rule>
+        <rule eId="rule_43" period="#tg_1">
+          <num>43.</num>
+          <heading>Contents of main file:</heading>
+          <intro>
+            <p>The main file shall be kept in the following order and it shall be maintained as permanent record till ordered to be destroyed under the rules:-</p>
+          </intro>
+          <clause eId="rule_43__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>Index;</p>
+            </content>
+          </clause>
+          <clause eId="rule_43__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>order Sheet;</p>
+            </content>
+          </clause>
+          <clause eId="rule_43__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>Final order or judgment;</p>
+            </content>
+          </clause>
+          <clause eId="rule_43__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>memo of appeal or petition as the case may be together with any schedule annexed thereto;</p>
+            </content>
+          </clause>
+          <clause eId="rule_43__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>counter or reply or objection, if any;</p>
+            </content>
+          </clause>
+          <clause eId="rule_43__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>(i) oral evidence or proof of affidavit (ii) evidence taken on commission; and</p>
+              <p>(iii) documentary evidence.</p>
+            </content>
+          </clause>
+          <clause eId="rule_43__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>written arguments.</p>
+            </content>
+          </clause>
+        </rule>
+        <rule eId="rule_44" period="#tg_1">
+          <num>44.</num>
+          <heading>Contents of process file</heading>
+          <intro>
+            <p>The process file shall contain the following items; namely,-</p>
+          </intro>
+          <clause eId="rule_44__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>index;</p>
+            </content>
+          </clause>
+          <clause eId="rule_44__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>powers of attorney or vakalatnama or memo of appearance;</p>
+            </content>
+          </clause>
+          <clause eId="rule_44__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>summons and other processes and affidavits relating thereof;</p>
+            </content>
+          </clause>
+          <clause eId="rule_44__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>applications for summoning witness;</p>
+            </content>
+          </clause>
+          <clause eId="rule_44__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>letters calling records; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_44__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>all other miscellaneous papers such as postal acknowledgements</p>
+            </content>
+          </clause>
+        </rule>
+        <rule eId="rule_45" period="#tg_1">
+          <num>45.</num>
+          <heading>Execution file</heading>
+          <intro>
+            <p>The execution file shall contain the following items, namely,-</p>
+          </intro>
+          <clause eId="rule_45__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>. index;</p>
+            </content>
+          </clause>
+          <clause eId="rule_45__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the order sheet;</p>
+            </content>
+          </clause>
+          <clause eId="rule_45__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>the execution application;</p>
+            </content>
+          </clause>
+          <clause eId="rule_45__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>all processes and other papers connected with such execution proceedings;</p>
+            </content>
+          </clause>
+          <clause eId="rule_45__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>transmission of order to civil court, if ordered; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_45__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>result of execution;</p>
+            </content>
+          </clause>
+        </rule>
+        <rule eId="rule_46" period="#tg_1">
+          <num>46.</num>
+          <heading>File for miscellaneous applications</heading>
+          <content>
+            <p>For all miscellaneous applications there may be only one file with a title page prefixed to it and immediately after the title page, the diary, the miscellaneous applications, supporting affidavit, the order sheet and all other documents shall be filed.</p>
+          </content>
+        </rule>
+        <rule eId="rule_47" period="#tg_1">
+          <num>47.</num>
+          <heading>Destruction of record</heading>
+          <content>
+            <p>Record of Appellate Tribunal, except permanent record, shall be ordered to be destroyed by the Registrar or Deputy Registrar after six years from the final conclusion of the proceedings after obtaining prior order of the Chairperson.</p>
+            <p>Explanation: For the purpose of this rule, permanent record shall include order; appeal register, petition register and such other record as may be ordered to be included by the Chairperson.</p>
+          </content>
+        </rule>
+      </part>
+      <part eId="part_VII">
+        <num>Part-VII</num>
+        <heading>SERVICE OF PROCESS / APPEARANCE OF RESPONDENTS AND OBJECTIONS</heading>
+        <rule eId="rule_48" period="#tg_1">
+          <num>48.</num>
+          <heading>Issue of notice</heading>
+          <subrule eId="rule_48__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Where notice of an appeal or petition or interlocutory application is issued by the Appellate Tribunal, copies of the same, the affidavit in support thereof and if so ordered by the Appellate Tribunal the copy of other documents filed therewith, if any, shall be served along with the notice on the other side.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_48__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The copies of the documents referred to <ref href="#rule_48__subrule_1">sub-rule (1)</ref> shall show the date of presentation of the appeal or interlocutory application and the name of the authorised representative, if any, of such party with his full address for service and the interim order, if any, made thereon.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_48__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The Appellate Tribunal may order for issuing notice in appropriate cases and also permit the party concerned for service of said notice on the other side by Dasti and in such case, deliver the notice to such party and it is for such party to file affidavit of service with proof.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_49" period="#tg_1">
+          <num>49.</num>
+          <heading>Summons</heading>
+          <content>
+            <p>Whenever summons or notice is ordered by private service, the appellant or applicant or petitioner as the case may be, unless already served on the other side in advance, shall arrange to serve the copy of all appeals or petitions or applications by registered post or courier service and file affidavit of service with its proof of acknowledgement before the date fixed for hearing.</p>
+          </content>
+        </rule>
+        <rule eId="rule_50" period="#tg_1">
+          <num>50.</num>
+          <heading>Steps for issue of fresh notice</heading>
+          <subrule eId="rule_50__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>If any notice issued under <ref href="#rule_48" bnl:basis="inferred">rule 46</ref> is returned unserved, that fact and the reason thereof shall be notified immediately on the notice board of the Registry.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_50__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The applicant or petitioner or his authorised representative shall within seven days from the date of the notification, take steps to serve the notice afresh.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_51" period="#tg_1">
+          <num>51.</num>
+          <heading>Consequence of failure to take steps for issue of fresh notice</heading>
+          <content>
+            <p>Where, after a summon has been issued to the other side, and returned unserved, and the applicant or petitioner or appellant, as the case may be, fails to take necessary steps within the period as ordered by the Appellate Tribunal from the date of return of the notice on the respondent(s), the Registrar shall post the case before the Appellate Tribunal for further directions or for dismissal for non-prosecution.</p>
+          </content>
+        </rule>
+        <rule eId="rule_52" period="#tg_1">
+          <num>52.</num>
+          <heading>Entries regarding service of notice or process</heading>
+          <content>
+            <p>The Judicial Section of the Registry shall record in the column in the order sheet ‘Notes of the Registry’, the details regarding completion of service of notice on the respondents, such as date of issue of notice, date of service, date of return of notice, if unserved, steps taken for issuing fresh notice and date of completion of services etc.</p>
+          </content>
+        </rule>
+        <rule eId="rule_53" period="#tg_1">
+          <num>53.</num>
+          <heading>Non-appearance of respondent and consequences</heading>
+          <intro>
+            <p>Where the respondent, despite effective service of summons or notice on him does not appear before the date fixed for hearing, the Appellate Tribunal may proceed to hear the appeal ex-parte and pass final order on merits.</p>
+          </intro>
+          <proviso eId="rule_53__proviso_1">
+            <content>
+              <p>Provided that it is open to the Appellate Tribunal to seek the assistance of any authorised representative as it deems fit in case the matter involves intricate and substantial questions of law having wide ramifications.</p>
+            </content>
+          </proviso>
+        </rule>
+        <rule eId="rule_54" period="#tg_1">
+          <num>54.</num>
+          <heading>Filing of objections by respondent, form and consequences</heading>
+          <subrule eId="rule_54__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The respondent, if so directed, shall file objections or counter within the time allowed by the Appellate Tribunal.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_54__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The objections or counter shall be verified as an appeal and wherever new facts are sought to be introduced with the leave of the Appellate Tribunal for the first time, the same shall be affirmed by a supporting affidavit.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_54__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The respondent, if permitted to file objections or counter in any proceeding shall also file three copies thereof after serving copies of the same on the appellant or petitioner or their authorised representatives, as the case may be.</p>
+            </content>
+          </subrule>
+        </rule>
+      </part>
+      <part eId="part_VIII">
+        <num>Part VIII</num>
+        <heading>FEE FOR APPEAL, PROCESS FEE AND AWARD OF COSTS</heading>
+        <rule eId="rule_55" period="#tg_1">
+          <num>55.</num>
+          <heading>Fee</heading>
+          <subrule eId="rule_55__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Fee for filing appeal or interlocutory application, and process fee shall be, as prescribed in <ref href="#sched_1">the Schedule</ref> of fee to these rules.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_55__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The fee and process fee shall be deposited by separate demand draft or Indian Postal Order favouring the Pay and Accounts Officer, Ministry of Corporate Affairs, payable at New Delhi.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_55__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The Appellate Tribunal may, to advance the cause of justice and in suitable cases, waive payment of such fee or portion thereof, taking into consideration the economic condition or indigent circumstances of the petitioner or appellant or applicant or such other reason, as the case may be.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_56" period="#tg_1">
+          <num>56.</num>
+          <heading>Award of costs in the proceedings</heading>
+          <subrule eId="rule_56__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Whenever the Appellate Tribunal deems fit, it may award cost for meeting the legal expenses of the respondent or defaulting party.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_56__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Appellate Tribunal may in suitable cases direct appellant or respondent to bear the cost of litigation of the other side, and in case of abuse of process of court, impose exemplary costs on defaulting party.</p>
+            </content>
+          </subrule>
+        </rule>
+      </part>
+      <part eId="part_IX">
+        <num>Part IX</num>
+        <heading>INSPECTION OF RECORD</heading>
+        <rule eId="rule_57" period="#tg_1">
+          <num>57.</num>
+          <heading>Inspection of the records</heading>
+          <subrule eId="rule_57__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The parties to any case or authorised representative may be allowed to inspect the record of the case by making an application in writing to the Registrar and fee prescribed therein.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_57__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Subject to such terms and conditions as may be prescribed by the Chairperson by a general or special order, a person who is not a party to the proceeding, may also be allowed to inspect the proceedings after obtaining the permission of the Registrar in writing.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_58" period="#tg_1">
+          <num>58.</num>
+          <heading>Grant of inspection</heading>
+          <content>
+            <p>Inspection of records of a pending or decided case before the Appellate Tribunal shall be allowed only on the order of the Registrar.</p>
+          </content>
+        </rule>
+        <rule eId="rule_59" period="#tg_1">
+          <num>59.</num>
+          <heading>Application for grant of inspection</heading>
+          <subrule eId="rule_59__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Application for inspection of record under <ref href="#rule_58">rule 58</ref> shall be in the Form NCLAT-3 and presented at the filing counter of the Registry between 10.30 AM and 3.00 PM on any working day and two days before the date on which inspection is sought, unless otherwise permitted by the Registrar.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_59__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Registry shall submit the application with its remarks before the Registrar, who shall on consideration of the same, pass appropriate orders.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_59__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>Inspection of records of a pending case shall not ordinarily be permitted on the date fixed for hearing of the case or on the preceding day.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_60" period="#tg_1">
+          <num>60.</num>
+          <heading>Fee payable for inspection</heading>
+          <content>
+            <p>Fee as given in <ref href="#sched_1">the Schedule</ref> of the fees appended to these rules shall be payable by way of Demand Draft or Indian Postal Order to be drawn in favour of the Pay and Accounts Officer, Ministry of Corporate Affairs, New Delhi on any application for inspection of records of a pending or decided case.</p>
+          </content>
+        </rule>
+        <rule eId="rule_61" period="#tg_1">
+          <num>61.</num>
+          <heading>Mode of inspection</heading>
+          <subrule eId="rule_61__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>On grant of permission for inspection of the records, the Deputy Registrar shall arrange to procure the records of the case and allow inspection of such records on the date and time fixed by the Registrar between 10.30 AM and 12.30 PM and between 2.30 PM and 4.30 PM in the immediate presence of an officer authorized in that behalf.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_61__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The person inspecting the records shall not in any manner cause dislocation, mutilation, tampering or damage to the records in the course of inspection.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_61__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The person inspecting the records shall not make any marking on any record or paper so inspected and taking notes, if any, of the documents or records inspected may be done only in pencil.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_61__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The person supervising the inspection, may at any time prohibit further inspection, if in his opinion, any of the records are likely to be damaged in the process of inspection or the person inspecting the records has violated or attempted to violate the provisions of these rules and shall immediately make a report about the matter to the Registrar and seek further orders from the Registrar and such notes shall be made in the Inspection Register.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_62" period="#tg_1">
+          <num>62.</num>
+          <heading>Maintenance of register of inspection</heading>
+          <content>
+            <p>The Deputy Registrar shall cause to maintain a Register for the purpose of inspection of documents or records and shall obtain therein the signature of the person making such inspection on the Register as well as on the application on the conclusion of inspection.</p>
+          </content>
+        </rule>
+      </part>
+      <part eId="part_X">
+        <num>Part X</num>
+        <heading>Appearance of authorised representative</heading>
+        <rule eId="rule_63__ver_20160722" wId="rule_63" period="#tg_3">
+          <num>63.</num>
+          <heading>Appearance of authorised representative</heading>
+          <content>
+            <p>Subject to provisions of <ref href="/akn/in/act/2013/18/~sec_432">Section 432 of the Act</ref>, a party to any proceedings or appeal before the Appellate Tribunal may either appear in person or authoise one or more chartered accountants or company secretaries of cost accountants or legal practitioners of any other person to present his case before the Appellate Tribunal.</p>
+          </content>
+        </rule>
+        <rule eId="rule_63" wId="rule_63" period="#tg_2">
+          <num>63.</num>
+          <heading>Appearance of authorised representative</heading>
+          <subrule eId="rule_63__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Subject to provisions of <ref href="/akn/in/act/2013/18/~sec_432">section 432 of the Act</ref>, a party to any proceedings or appeal before the Appellate Tribunal may either appear in person or authorise one or more chartered accountants or company secretaries or cost accountants or legal practitioners or any other person to present his case before the Appellate Tribunal.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_63__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Central Government, the Regional Director or the Registrar of Companies or Official Liquidator may authorise an officer or an Advocate to represent in the proceedings before the Appellate Tribunal.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_63__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The officer authorised by the Central Government or the Regional Director or the Registrar of Companies or the Official Liquidator shall be an officer not below the rank of Junior Time Scale or company prosecutor.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_64" period="#tg_1">
+          <num>64.</num>
+          <heading>Proof of engagement</heading>
+          <subrule eId="rule_64__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Where an advocate is engaged to appear for and on behalf of the parties, he shall submit Vakalatnama.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_64__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The professionals like chartered accountants or company secretaries or cost accountants shall submit Memorandum of Appearance.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_65" period="#tg_1">
+          <num>65.</num>
+          <heading>Restriction on party’s right to be heard</heading>
+          <content>
+            <p>The party who has engaged a authorised representative to appear for him before the Appellate Tribunal shall not be entitled to be heard in person unless permitted by the Appellate Tribunal.</p>
+          </content>
+        </rule>
+        <rule eId="rule_66" period="#tg_1">
+          <num>66.</num>
+          <heading>Professional dress for the authorised representative</heading>
+          <content>
+            <p>While appearing before the Appellate Tribunal, the authorised representative shall wear the same professional dress as prescribed in their Code of Conduct.</p>
+          </content>
+        </rule>
+      </part>
+      <part eId="part_XI">
+        <num>Part XI</num>
+        <heading>AFFIDAVITS</heading>
+        <rule eId="rule_67" period="#tg_1">
+          <num>67.</num>
+          <heading>Title of affidavits</heading>
+          <content>
+            <p>Every affidavit shall be titled as “Before the National Company Law Appellate Tribunal.” followed by the cause title of the application or other proceeding in which the affidavit is sought to be used.</p>
+          </content>
+        </rule>
+        <rule eId="rule_68" period="#tg_1">
+          <num>68.</num>
+          <heading>Form and contents of the affidavit</heading>
+          <content>
+            <p>The affidavit as per Form NCLAT-4 shall conform to the requirements of order XIX, rule 3 of Civil Procedure Code, 1908 (5 of 1908).</p>
+          </content>
+        </rule>
+        <rule eId="rule_69" period="#tg_1">
+          <num>69.</num>
+          <heading>Persons authorised to attest</heading>
+          <content>
+            <p>Affidavits shall be sworn or affirmed before an Advocate or Notary, who shall affix his official seal.</p>
+          </content>
+        </rule>
+        <rule eId="rule_70" period="#tg_1">
+          <num>70.</num>
+          <heading>Affidavits of illiterate, visually challenged persons</heading>
+          <content>
+            <p>Where an affidavit is sworn or affirmed by any person who appears to be illiterate, visually challenged or unacquainted with the language in which the affidavit is written shall be in Form NCLAT-5, the attestor shall certify that the affidavit was read, explained or translated by him or in his presence to the deponent and that he seemed to understand it, and made his signature or mark in the presence of the attestor.</p>
+          </content>
+        </rule>
+        <rule eId="rule_71" period="#tg_1">
+          <num>71.</num>
+          <heading>Identification of deponent</heading>
+          <content>
+            <p>If the deponent is not known to the attestor, his identity shall be testified by a person known to him and the person identifying shall affix his signature in token thereof.</p>
+          </content>
+        </rule>
+        <rule eId="rule_72" period="#tg_1">
+          <num>72.</num>
+          <heading>Annexures to the affidavit</heading>
+          <subrule eId="rule_72__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Document accompanying an affidavit shall be referred to therein as Annexure number and the attestor shall make the endorsement thereon that this is the document marked putting the Annexure number in the affidavit.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_72__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The attestor shall sign therein and shall mention the name and his designation.</p>
+            </content>
+          </subrule>
+        </rule>
+      </part>
+      <part eId="part_XII">
+        <num>Part XII</num>
+        <heading>DISCOVERY, PRODUCTION AND RETURN OF DOCUMENTS</heading>
+        <rule eId="rule_73" period="#tg_1">
+          <num>73.</num>
+          <heading>Application for production of documents, form of summons</heading>
+          <subrule eId="rule_73__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Except otherwise provided hereunder, discovery or production and return of documents shall be regulated by the provisions of the Code of Civil Procedure, 1908 (5 of 1908).</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_73__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>An application for summons to produce documents shall be on plain paper setting out the documents the production of which is sought, the relevancy of the documents and in case where the production of a certified copy would serve the purpose, whether application was made to the proper officer and the result thereof.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_73__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>A summons for production of documents in the custody of a public officer other than a court shall be addressed to the concerned Head of the Department or such other authority as may be specified by the Appellate Tribunal.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_74" period="#tg_1">
+          <num>74.</num>
+          <heading>Suo motu summoning of documents</heading>
+          <content>
+            <p>Notwithstanding anything contained in these rules, the Appellate Tribunal may, suo motu, issue summons for production of public document or other documents in the custody of a public officer in Form NCLAT-6.</p>
+          </content>
+        </rule>
+        <rule eId="rule_75" period="#tg_1">
+          <num>75.</num>
+          <heading>Marking of documents</heading>
+          <subrule eId="rule_75__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>The documents when produced shall be marked as follows:</p>
+            </intro>
+            <clause eId="rule_75__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>if relied upon by the appellant’s or petitioner’s side, they shall be numbered as ‘A’ series.</p>
+              </content>
+            </clause>
+            <clause eId="rule_75__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>if relied upon by the respondent’s side, they shall be marked as ‘B’ series.</p>
+              </content>
+            </clause>
+            <clause eId="rule_75__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>The Appellate Tribunal exhibits shall be marked as ‘C’ series.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_75__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Appellate Tribunal may direct the applicant to deposit with Appellate Tribunal by way of Demand Draft or Indian Postal Order drawn in favour of the Pay and Accounts Officer, Ministry of Corporate Affairs, New Delhi, a sum sufficient to defray the expenses for transmission of the records before the summons is issued.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_76" period="#tg_1">
+          <num>76.</num>
+          <heading>Return and transmission of documents</heading>
+          <subrule eId="rule_76__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>An application for return of the documents produced shall be numbered and such application shall be entertained after the destruction of the records.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_76__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Appellate Tribunal may, at any time, direct return of documents produced subject to such conditions as it deems fit.</p>
+            </content>
+          </subrule>
+        </rule>
+      </part>
+      <part eId="part_XIII">
+        <num>Part XIII</num>
+        <heading>EXAMINATION OF WITNESSES AND ISSUE OF COMMISSIONS</heading>
+        <rule eId="rule_77" period="#tg_1">
+          <num>77.</num>
+          <heading>Procedure for examination of witnesses, issue of Commissions</heading>
+          <content>
+            <p>The provisions of <ref href="/akn/in/act/2013/18/~sec_424">section 424 of the Act</ref> and relevant provisions of the Orders XVI and XXVI of the Code of Civil Procedure, 1908 (5 of 1908), shall apply in the matter of summoning and enforcing attendance of any person and examining him on oath and issuing commission for the examination of witnesses or for production of documents.</p>
+          </content>
+        </rule>
+        <rule eId="rule_78" period="#tg_1">
+          <num>78.</num>
+          <heading>Examination in camera</heading>
+          <content>
+            <p>The Appellate Tribunal may in its discretion examine any witness in camera.</p>
+          </content>
+        </rule>
+        <rule eId="rule_79" period="#tg_1">
+          <num>79.</num>
+          <heading>Form of oath or affirmation to witness</heading>
+          <content>
+            <p>Oath shall be administered to a witness in the following form : “ I do swear in the name of God/solemnly affirm that what I shall state shall be truth, the whole truth and nothing but the truth”.</p>
+          </content>
+        </rule>
+        <rule eId="rule_80" period="#tg_1">
+          <num>80.</num>
+          <heading>Form of oath or affirmation to interpreter</heading>
+          <content>
+            <p>Oath or solemn affirmation shall be administered to the Interpreter in the following form before his assistance as taken for examining a witness :</p>
+            <blockContainer class="quoted" eId="rule_80__quote_1__blockContainer_1">
+              <p>“I do swear in the name of God/solemnly affirm that I will faithfully and truly interpret and explain all questions put to and evidence given by witness and translate correctly and accurately all documents given to me for translation.”</p>
+            </blockContainer>
+          </content>
+        </rule>
+        <rule eId="rule_81" period="#tg_1">
+          <num>81.</num>
+          <heading>Officer to administer oath</heading>
+          <content>
+            <p>The oath or affirmation shall be administered by the Branch Officer or Court Master.</p>
+          </content>
+        </rule>
+        <rule eId="rule_82" period="#tg_1">
+          <num>82.</num>
+          <heading>Recording of deposition</heading>
+          <subrule eId="rule_82__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The deposition of a witness shall be recorded in Form NCLAT-7.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_82__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Each page of the deposition shall be initialed by the Members constituting the Bench.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_82__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>Corrections, if any, pointed out by the witness may, if the Bench is satisfied, be carried out and duly initialled, and if not satisfied, a note to the effect be appended at the bottom of the deposition.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_83" period="#tg_1">
+          <num>83.</num>
+          <heading>Numbering of witnesses</heading>
+          <content>
+            <p>The witnesses called by the applicant or petitioner shall be numbered consecutively as ‘PWs’ and those by the respondents as ‘RWs’.</p>
+          </content>
+        </rule>
+        <rule eId="rule_84" period="#tg_1">
+          <num>84.</num>
+          <heading>Grant of discharge certificate</heading>
+          <content>
+            <p>Witness discharged by the Appellate Tribunal may be granted a certificate in Form NCLAT-8 by the Registrar.</p>
+          </content>
+        </rule>
+        <rule eId="rule_85" period="#tg_1">
+          <num>85.</num>
+          <heading>Witness allowance payable</heading>
+          <subrule eId="rule_85__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Where the Appellate Tribunal issues summons to a Government servant to give evidence or to produce documents, the person so summoned may draw from the Government travelling and daily allowances admissible to him as per rules.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_85__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Where there is no provision for payment of Travelling Allowance and Daily Allowance by the employer to the person summoned to give evidence or to produce documents, he shall be entitled to be paid as allowance, (a sum found by the Registrar sufficient to defray the traveling and other expenses), having regard to the status and position of the witness.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_85__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The party applying for the summons shall deposit with the Registrar the amount of allowance as estimated by the Registrar well before the summons is issued.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_85__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>If the witness is summoned as a court witness, the amount estimated by the Registrar shall be paid as per the directions of the Appellate Tribunal.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_85__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The aforesaid provisions shall govern the payment of allowance to the interpreter as well.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_86" period="#tg_1">
+          <num>86.</num>
+          <heading>Records to be furnished to the Commissioner</heading>
+          <subrule eId="rule_86__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Commissioner shall be furnished by the Appellate Tribunal with such of the records of the case as the Appellate Tribunal considers necessary for executing the Commission.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_86__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Original documents shall be furnished only if a copy does not serve the purpose or cannot be obtained without unreasonable expense or delay.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_86__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>Delivery and return of records shall be made under proper acknowledgement.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_87" period="#tg_1">
+          <num>87.</num>
+          <heading>Taking of specimen handwriting, signature etc.</heading>
+          <content>
+            <p>The Commissioner may, if necessary, take specimen of the handwriting, signature or fingerprint of any witness examined before him.</p>
+          </content>
+        </rule>
+      </part>
+      <part eId="part_XIV">
+        <num>Part XIV</num>
+        <heading>PRONOUNCEMENT OF ORDERS</heading>
+        <rule eId="rule_88" period="#tg_1">
+          <num>88.</num>
+          <heading>Order</heading>
+          <content>
+            <p>The final decision of the Appellate Tribunal on an appeal or proceedings before the Appellate Tribunal shall be delivered by way of Judgment.</p>
+          </content>
+        </rule>
+        <rule eId="rule_89" period="#tg_1">
+          <num>89.</num>
+          <heading>Operative portion of the order</heading>
+          <content>
+            <p>All orders or directions of the Bench shall be stated in clear and precise terms in the last paragraph of the order.</p>
+          </content>
+        </rule>
+        <rule eId="rule_90" period="#tg_1">
+          <num>90.</num>
+          <heading>Corrections</heading>
+          <content>
+            <p>The Member of the Bench who has prepared the order shall initial all corrections and affix his initials at the bottom of each page.</p>
+          </content>
+        </rule>
+        <rule eId="rule_91" period="#tg_1">
+          <num>91.</num>
+          <heading>Pronouncement of order</heading>
+          <subrule eId="rule_91__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Appellate Tribunal shall as far as possible pronounce the order immediately after the hearing is concluded.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_91__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>When the orders are reserved, the date for pronouncement of order shall be notified in the cause list which shall be a valid notice of intimation of pronouncement.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_91__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>Reading of the operative portion of the order in the open court shall be deemed to be pronouncement of the order.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_92" period="#tg_1">
+          <num>92.</num>
+          <heading>Pronouncement of order by any one member of the Bench</heading>
+          <subrule eId="rule_92__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Any Member of the Appellate Tribunal may pronounce the order for and on behalf of the Bench.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_92__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>When an order is pronounced under this rule, the Court Master shall make a note in the order sheet, that the order of the Bench consisting of Chairperson and Members was pronounced in open court on behalf of the Bench .</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_93" period="#tg_1">
+          <num>93.</num>
+          <heading>Authorizing any Member to pronounce order</heading>
+          <subrule eId="rule_93__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>If the Members of the Bench who heard the case are not readily available or have ceased to be Members of the Appellate Tribunal, the Chairperson may authorise any other Member to pronounce the order on his behalf after being satisfied that the order has been duly prepared and signed by all the Members who heard the case and the order pronounced by the Member so authorised shall be deemed to be duly pronounced.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_93__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Member so authorised for pronouncement of the Order shall affix his signature in the Order sheet of the case stating that he has pronounced the order as provided in this rule.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_93__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>If the Order cannot be signed by reason of death, retirement or resignation or for any other reason by any one of the Members of the Appellate Tribunal who heard the case, it shall be deemed to have been released from part-heard and listed afresh for hearing.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_94" period="#tg_1">
+          <num>94.</num>
+          <heading>Making of entries by Court Master</heading>
+          <content>
+            <p>Immediately on pronouncement of an order by the Appellate Tribunal, the Court Master shall make necessary endorsement on the case file regarding the date of such pronouncement, the nature of disposal and the constitution of the Bench pronouncing the order and he shall also make necessary entries in the court diary maintained by him.</p>
+          </content>
+        </rule>
+        <rule eId="rule_95" period="#tg_1">
+          <num>95.</num>
+          <heading>Transmission of order by the Court Master</heading>
+          <subrule eId="rule_95__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Court Master shall immediately on pronouncement of order, transmit the order with the case file to the Deputy Registrar.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_95__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>On receipt of the order from the Court Master, the Deputy Registrar shall after due scrutiny, satisfy himself that the provisions of these rules have been duly compiled with and in token thereof affix his initials with date on the outer cover of the order.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_95__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The Deputy Registrar shall thereafter cause to transmit the case file and the order to the Registry for taking steps to prepare copies and their communication to the parties.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_96" period="#tg_1">
+          <num>96.</num>
+          <heading>Format of order</heading>
+          <subrule eId="rule_96__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>All orders shall be neatly and fairly typewritten in double space on one side only on durable foolscap folio paper of metric A-4 size (30.5 cm long and 21.5 cm wide) with left side margin of 5 cm and right side margin of 2.5 cm and corrections, if any, in the order shall be carried out neatly and sufficient space may be left both at the bottom and at the top of each page of the order to make its appearance elegant.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_96__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Members constituting the Bench shall affix their signatures in the order of their seniority from right to left.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_97" period="#tg_1">
+          <num>97.</num>
+          <heading>Indexing of case files after disposal</heading>
+          <content>
+            <p>After communication of the order to the parties or legal representative, the official concerned shall arrange the records with pagination and prepare in the Index Sheet in Form no. to be prescribed by the Appellate Tribunal and he shall affix initials and then transmit the records with the Index initials to the records room.</p>
+          </content>
+        </rule>
+        <rule eId="rule_98" period="#tg_1">
+          <num>98.</num>
+          <heading>Transmission of files or records or orders</heading>
+          <content>
+            <p>Transmission of files or records of the cases or orders shall be made only after obtaining acknowledgement in the movement register maintained at different sections or levels as per the directions of the Registrar.</p>
+          </content>
+        </rule>
+        <rule eId="rule_99" period="#tg_1">
+          <num>99.</num>
+          <heading>Copies of Orders in library</heading>
+          <subrule eId="rule_99__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The officer in charge of the Registry shall send copies of every final order to the library.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_99__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Copies of all Orders received in each month shall be kept at the library in a separate folder, arranged in the order of date of pronouncement, duly indexed and stitched.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_99__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>At the end of every year, a consolidated index shall also be prepared and kept in a separate file in the library.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_99__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The Order folders and the indices may be made available for reference in the library to the legal practitioners.</p>
+            </content>
+          </subrule>
+        </rule>
+      </part>
+      <part eId="part_XV">
+        <num>Part XV</num>
+        <heading>SUPREME COURT ORDERS</heading>
+        <rule eId="rule_100" period="#tg_1">
+          <num>100.</num>
+          <heading>Register of Special Leave Petitions/Appeal</heading>
+          <subrule eId="rule_100__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>A Register in Form NCLAT-9 shall be maintained in regard to Special Leave Petitions or Appeals against the orders of the Appellate Tribunal to the Supreme Court and necessary entries therein be promptly made by the Judicial Branch.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_100__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The register shall be placed for scrutiny by the Chairperson in the first week of every month.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_101" period="#tg_1">
+          <num>101.</num>
+          <heading>Placing of Supreme Court orders before Appellate Tribunal</heading>
+          <content>
+            <p>Whenever an interim or final order passed by the Supreme Court of India in an appeal or other proceeding preferred against a decision of the Appellate Tribunal is received, the same shall forthwith be placed before the Chairperson or Members for information and kept in the relevant case file and immediate attention of the Registrar shall be drawn to the directions requiring compliance.</p>
+          </content>
+        </rule>
+        <rule eId="rule_102" period="#tg_1">
+          <num>102.</num>
+          <heading>Registrar to ensure compliance of Supreme Court orders</heading>
+          <content>
+            <p>It shall be the duty of the Registrar to take expeditious steps to comply with the directions of the Supreme Court.</p>
+          </content>
+        </rule>
+      </part>
+      <part eId="part_XVI">
+        <num>Part XVI</num>
+        <heading>Miscellaneous</heading>
+        <rule eId="rule_103" period="#tg_1">
+          <num>103.</num>
+          <heading>Filling through electronic media</heading>
+          <content>
+            <p>The Appellate Tribunal may allow filing of appeal or proceedings through electronic mode such as online filing and provide for rectification of defects by e-mail or internet and in such filing, these rules shall be adopted as nearly as possible on and form a date to be notified separately and the Central Government may issue instructions in this behalf from time to time.</p>
+          </content>
+        </rule>
+        <rule eId="rule_104" period="#tg_1">
+          <num>104.</num>
+          <heading>Removal of difficulties and issue of directions</heading>
+          <content>
+            <p>Notwithstanding anything contained in the rules, wherever the rules are silent or not provisions is made, the Chairperson may issue appropriate directions to remove difficulties and issue such orders or circulars to govern the situation or contingency that may arise in the working of the Appellate Tribunal.</p>
+          </content>
+        </rule>
+      </part>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E" />
+                <FRBRalias value="The National Company Law Appellate Tribunal Rules, 2016: SCHEDULE OF FEES" name="title" />
+                <FRBRdate date="2016-07-22" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="717E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24" />
+                <FRBRdate date="2017-08-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE OF FEES</p>
+            <p class="heading">S.No. Section of the Companies Act, 2013/ Rule Nature of Appeal etc Fees (in Rupees)</p>
+          </preface>
+          <mainBody>
+            <paragraph eId="sched_1__para_1">
+              <num>1.</num>
+              <content>
+                <p>Sec. 218(3)) Protection of employee during investigation 1,000/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_2">
+              <num>2.</num>
+              <content>
+                <p>
+                  <ref href="/akn/in/act/2013/18/~sec_421__subsec_1">Section 421(1)</ref> Appeals to National Company Law Appellate Tribunal 5,000/-</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E" />
+                <FRBRalias value="The National Company Law Appellate Tribunal Rules, 2016: FORM NCLAT- 1" name="title" />
+                <FRBRdate date="2016-07-22" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="717E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24" />
+                <FRBRdate date="2017-08-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NCLAT- 1</p>
+            <p class="reference">[See Rule 22]</p>
+            <p class="heading">Memorandum of Appeal Preferred under Section 421 of</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>The Companies Act, 2013</p>
+                <p>IN THE NATIONAL COMPANY LAW APPELLATE TRIBUNAL</p>
+                <p>AT NEW DELHI</p>
+                <p>APPELLATE JURISDICTION</p>
+                <p>APPEAL NO. _____OF 20---CAUSE TITLE</p>
+                <p>Between A.B. ………..Appellant (s)</p>
+                <p>And</p>
+                <p>C.D. ………..Respondent(s) [including appropriate commission/adjudicating officer ] (with short address ) 1. Details of Appeal [Appeal under <ref href="/akn/in/act/2013/18/~sec_421">section 421 of the Companies Act, 2013</ref> against impugned order of the National Company Law Tribunal Order dated ……..passed under section ………………of the Companies Act, 2013.</p>
+                <p>2. Date on which the order appealed against is communicated and proof thereof, if any.</p>
+                <p>3. The address of the appellant for service is as set out hereunder: i) Postal address including PIN code ii) Phone number including mobile number. iii) E-mail iv) Fax No. v) Address of Legal Representative with Phone No., Fax No., e-mail</p>
+                <p>4. The address of the respondents for service of all notices in the appeal are as set out hereunder:</p>
+                <p>i) Postal address including PIN code</p>
+                <p>ii) Phone number</p>
+                <p>iii) E-mail</p>
+                <p>iv) Fax Number</p>
+                <p>v) Mobile Number</p>
+                <p>vi) Address of Counsel with Phone number, Fax number, e-mail and mobile number.</p>
+                <p>5. Jurisdiction of the Appellate Tribunal</p>
+                <p>The appellant declares that the subject matter of the appeal is within the jurisdiction of this Tribunal.</p>
+                <p>6. Limitation</p>
+                <p>The Appellant/s declare that the appeal is within the period specified in <ref href="/akn/in/act/2013/18/~sec_421__subsec_3">sub-section (3) of section 421 of the Act</ref>. (Explain how the appeal is within the period prescribed in case the appeal is preferred after the expiry of 45 days from the date of order/direction/decision against which this appeal is preferred). In case the appeal barred by limitation, the number of days of delay should be given along with interlocutory application for condonation of delay.</p>
+                <p>7. Facts of the case</p>
+                <p>The facts of the case are given below:</p>
+                <p>(Give here a concise statement of facts in a chronological order followed by elaboration of issues including the question of law arising in the appeal. Each paragraph should deal with, as far as possible a separate issue. )</p>
+                <p>8. Formulate (i) the facts in issue or specify the dispute between the parties and (ii) summarize the questions of law that arise for consideration in the appeal:</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>Facts in issue</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>Question of law</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_2__wrap_1" name="wrap">
+              <content>
+                <p>9. Grounds raised with legal provisions</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_2" name="wrap">
+              <content>
+                <p>10. Matters not previously filed or pending with any other court</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_3" name="wrap">
+              <content>
+                <p>The appellant further declares that the appellant had not previously filed any writ petition or suit regarding the matter in respect of which this appeal is preferred before any court or any other authority nor any such writ petition or suit is pending before any of them.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_4" name="wrap">
+              <content>
+                <p>[In case the appellant previously had filed any such writ petition or suit, the stage at which it is pending and, if decided, the outcome of the same should be specified and a copy of the order should also be annexed].</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_5" name="wrap">
+              <content>
+                <p>11. Specify below explaining the grounds for such relief (s) and the legal provisions, if any, relied upon.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_6" name="wrap">
+              <content>
+                <p>12. Details of Interim Application, if any, preferred along with appeal.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_7" name="wrap">
+              <content>
+                <p>13. Details of appeal/s, if any preferred before this Appellate Tribunal against the same impugned order/direction, by Respondents with numbers, dates… and interim order, if any passed in that appeal (if known).</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_8" name="wrap">
+              <content>
+                <p>14. Details of Index</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_9" name="wrap">
+              <content>
+                <p>[An index containing the details of the documents in chronological order relied upon is enclosed].</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_10" name="wrap">
+              <content>
+                <p>15. Particulars of fee payable and details of bank draft in favour of Pay and Accounts Officer, Ministry of Corporate Affairs, New Delhi.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_11" name="wrap">
+              <content>
+                <p>In respect of the fee for appeal.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_12" name="wrap">
+              <content>
+                <p>Name of the Bank _____________________Branch, ________ payable at Delhi. DD No. _________________Date.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_13" name="wrap">
+              <content>
+                <p>16. List of enclosures: 1. 2. 3. 4.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_14" name="wrap">
+              <content>
+                <p>17. Whether the order appealed as communicated in original is filed? If not, explain the reason for not filing the same.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_15" name="wrap">
+              <content>
+                <p>18. Whether the appellant/s is ready to file written submissions/arguments before the first hearing after serving the copy of the same on Respondents.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_16" name="wrap">
+              <content>
+                <p>19. Whether the copy of memorandum of appeal with all enclosures has been forwarded to all respondents and all interested parties, if so, enclose postal receipt/courier receipt in addition to payment of prescribed process fee.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_17" name="wrap">
+              <content>
+                <p>20. Any other relevant or material particulars / details which the appellant(s) deems necessary to set out:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_18" name="wrap">
+              <content>
+                <p>21. Reliefs Sought</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_19" name="wrap">
+              <content>
+                <p>In view of the facts mentioned in para 7 above, points in dispute and questions of law set out in Para 8, the appellant prays for the following relief (s) : a) b) c)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_20" name="wrap">
+              <content>
+                <p>Dated at ____________________this ________day of __________200 .</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_21" name="wrap">
+              <content>
+                <p>Counsel for Appellant(s) Appellant (s)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_22" name="wrap">
+              <content>
+                <p>DECLARATION BY APPELLANT</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_23" name="wrap">
+              <content>
+                <p>The appellant(s) above named hereby solemnly declare (s) that nothing material has been concealed or suppressed and further declare(s) that the enclosures and typed set of material papers relied upon and filed herewith are true copies of the original(s)/fair reproduction of the originals / true translation thereof.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_24" name="wrap">
+              <content>
+                <p>Verified at ________________on this at ____________day of ___________20---.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_25" name="wrap">
+              <content>
+                <p>Counsel for Appellant (s)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_26" name="wrap">
+              <content>
+                <p>APPELLANT(S)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_27" name="wrap">
+              <content>
+                <p>Verification</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_28" name="wrap">
+              <content>
+                <p>I _____________________(Name of the appellant ) S/o. W/o. D/o. [ indicate any one, as the case may be ] ___________ age_______________ working as _______________in the office of _______________resident of _____________do hereby verify that the contents of the paras _________ to ________________are true to my personal knowledge/derived from official record) and para _______________to ___________are believed to be true on legal advice and that I have not suppressed any material facts.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_29" name="wrap">
+              <content>
+                <p>Date :</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_30" name="wrap">
+              <content>
+                <p>Place :</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_31" name="wrap">
+              <content>
+                <p>Signature of the appellant or authorized officer</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E" />
+                <FRBRalias value="The National Company Law Appellate Tribunal Rules, 2016: FORM NCLAT-2" name="title" />
+                <FRBRdate date="2016-07-22" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="717E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24" />
+                <FRBRdate date="2017-08-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NCLAT-2</p>
+            <p class="reference">[See Rule 31]</p>
+            <p class="heading">INTERLOCUTORY APPLICATION</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__intro">
+              <content>
+                <p>IN THE NATIONAL COMPANY LAW APPELLATE TRIBUNAL</p>
+                <p>IA NO. ______OF 20</p>
+                <p>Appeal Petition No. ________of 20 .</p>
+                <p>CAUSE TITLE</p>
+                <p>Set out the Appeal No. _________________of 20</p>
+                <p>Appeal Petition short cause title</p>
+                <p>Set out the 1. Appeal No.____________20</p>
+                <p>Cause Title – Interlocutory Application</p>
+                <p>Petition for stay/direction/dispense with/condone delay/calling records The applicant above named state/s as follows :</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_3__para_1">
+              <num>1.</num>
+              <content>
+                <p>Set out the relief (s) 2. Brief facts</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_3__para_3">
+              <num>3.</num>
+              <content>
+                <p>Basis on which interim orders prayed for</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_3__para_4">
+              <num>4.</num>
+              <content>
+                <p>Balance of convenience, if any :</p>
+                <p>(All interlocutory applications shall be supported by an affidavit sworn by the</p>
+                <p>Applicant/on its behalf and attested by a Notary Public).</p>
+                <p>DECLARATION</p>
+                <p>The applicant above named hereby solemnly declare that nothing material has been concealed or suppressed and further declare that the enclosures and typed set of material papers relied upon and filed herewith are true copies of the originals or fair reproduction of the originals or true translation thereof.</p>
+                <p>Verified at_________dated at _______this day __________of _______20 .</p>
+                <p>Counsel for Applicant</p>
+                <p>Applicant</p>
+                <p>VERIFICATION</p>
+                <p>I __________________(Name of the applicant) S/o.W/o.D/o. (indicate any one, as the case may be ) ___________age ____________working as __________ in the office of _______________resident of _______________ do hereby verify that the contents of the paras _____________to ___________are true to my personal knowledge / derived from official record ) and para _________ to _______are believed to be true on legal advice and that I have not suppressed any material facts.</p>
+                <p>Date :</p>
+                <p>Place :</p>
+                <p>Signature of the Appellant/Petitioner or authorised officer</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E" />
+                <FRBRalias value="The National Company Law Appellate Tribunal Rules, 2016: FORM NCLAT-3" name="title" />
+                <FRBRdate date="2016-07-22" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="717E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24" />
+                <FRBRdate date="2017-08-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_4.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NCLAT-3</p>
+            <p class="reference">[See Rule 59]</p>
+            <p class="heading">Pending/Disposed of</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_4__intro">
+              <content>
+                <p>IN THE NATIONAL COMPANY LAW APPELLATE TRIBUNAL</p>
+                <p>New Delhi</p>
+                <p>Application No. in of 20 _________ Applicant/s/3rd party/Appellant/Petitioner vs Respondent/s</p>
+                <p>Application for Inspection of Documents/Records under <ref href="#rule_60">Rule 60</ref>
+                </p>
+                <p>I hereby apply for grant of permission to inspect the documents/records in the above case. The details are as follows :-1. Name and address of the person seeking inspection: _____________________________ 2. Whether he is a party to the case/his Legal Practitioner and if so, his rank therein. ----------------3. Details of the papers/documents sought to be inspected…………….</p>
+                <p>4. Reasons for seeking the Inspection …………………………….</p>
+                <p>5. The date and duration of the inspection sought for ……………….</p>
+                <p>6. Whether fee is paid and if so, the mode of payment……………….</p>
+                <p>7. If a third party, whether a vakalat has been filed with Court Fee Stamp …………………</p>
+                <p>Verification: I………………………….state that the above facts are true and correct. Place : Date : Applicant Office Use : Granted inspection for _____hours on __________/rejected. Registrar APTEL ……. Endorsement after inspection: I…………, the applicant above named inspected the documents/records on ……….in the presence of Mr……………………….between …………………..to ………..Hrs on .……….and inspection is completed/concluded. Dated …………..day……………20. Applicant/authorised Representative</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_5" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/!schedule_5" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E" />
+                <FRBRalias value="The National Company Law Appellate Tribunal Rules, 2016: Form NCLAT-4" name="title" />
+                <FRBRdate date="2016-07-22" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="717E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_5" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24" />
+                <FRBRdate date="2017-08-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_5.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form NCLAT-4</p>
+            <p class="reference">[See Rule 68]</p>
+            <p class="heading">IN THE NATIONAL COMPANY LAW APPELLATE TRIBUNAL</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_5__intro">
+              <content>
+                <p>______________BENCH</p>
+                <p>Appeal/Petition/ /No. of 20_________ Appellant/Applicant vs Respondent/s</p>
+                <p>AFFIDAVIT</p>
+                <p>I, …………………………….aged…………………..years, son/daughter/wife of ………… ……………………..(name and occupation of the deponent)………………………………. residing at (Full address) ………………………………….do hereby swear in the name of God/solemnly affirm and state as follows : Para. 1</p>
+                <p>Para. 2</p>
+                <p>Para. 3</p>
+                <p>………………………………………………..</p>
+                <p>Contents of Paragraphs Nos. ………………….are within my personal knowledge and contents of Paragraphs Nos……………are based on information received by me which I believe the same to be true (state the source of information wherever possible and the grounds for belief, if any ). Place : Signature of the Deponent Date : Name in Block Letters No. of corrections on page nos. Identified by : Before me *……………………………………………………………………………………………………. Sworn/solemnly affirmed before me on this the …………………..day of …200…………. Signature (Name and Designation of the Attesting Authority with Seal) *To add endorsement in Form No. when necessary</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_6" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/!schedule_6" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E" />
+                <FRBRalias value="The National Company Law Appellate Tribunal Rules, 2016: FORM NCLAT-5" name="title" />
+                <FRBRdate date="2016-07-22" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="717E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_6" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24" />
+                <FRBRdate date="2017-08-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_6.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NCLAT-5</p>
+            <p class="heading">IN THE NATIONAL COMPANY LAW APPELLATE TRIBUNAL</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_6__intro">
+              <content>
+                <p>[See <ref href="#rule_70">Rule 70</ref>]</p>
+                <p>Certification when deponent is unacquainted with the language of the affidavit or is blind or illiterate.</p>
+                <p>Contents of the affidavit were truly and audibly read over/translated into ………...............language known to the deponent and he seems to have understood the same and affixed his LTI/Signature/Mark.</p>
+                <p>(Signature)</p>
+                <p>Name and designation with date.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_7" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/!schedule_7" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E" />
+                <FRBRalias value="The National Company Law Appellate Tribunal Rules, 2016: Form NCLAT-6" name="title" />
+                <FRBRdate date="2016-07-22" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="717E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_7" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24" />
+                <FRBRdate date="2017-08-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_7.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form NCLAT-6</p>
+            <p class="reference">[See Rule 74]</p>
+            <p class="heading">IN THE NATIONAL COMPANY LAW APPELLATE TRIBUNAL</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_7__intro">
+              <content>
+                <p>New Delhi</p>
+                <p>Appeal No……… OF 20…………</p>
+                <p>Between</p>
+                <p>………………….. ……………. Appellant/Petitioner</p>
+                <p>(By Legal Representative Shri………….)</p>
+                <p>and</p>
+                <p>…………………. Respondent/s</p>
+                <p>(By Legal Representative Shri …………)</p>
+                <p>Under <ref href="/akn/in/act/2013/18/~sec_424">Section 424 of the Companies Act, 2013</ref> r/w corresponding power</p>
+                <p>vested under C.P.C.</p>
+                <p>Whereas the Tribunal suo motu or on consideration of the request made by Shri/ Smt/M/s …………………..( Appellant) having been satisfied that production of the following documents or records under your control or custody is necessary for proper decision of the above case, you are hereby directed to cause production of the said documents/records before this Tribunal /forward duly authenticated copies thereof on or before the …………………day of…..20………</p>
+                <p>(Enter description of documents requisitioned)</p>
+                <p>“By Order of Tribunal “</p>
+                <p>Registrar</p>
+                <p>Date :</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_8" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/!schedule_8" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E" />
+                <FRBRalias value="The National Company Law Appellate Tribunal Rules, 2016: FORM NCLAT-7" name="title" />
+                <FRBRdate date="2016-07-22" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="717E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_8" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24" />
+                <FRBRdate date="2017-08-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_8.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NCLAT-7</p>
+            <p class="reference">[See Rule 82]</p>
+            <p class="heading">IN THE NATIONAL COMPANY LAW APPELLATE TRIBUNAL</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_8__intro">
+              <content>
+                <p>NEW DELHI</p>
+                <p>Appeal/Petition No…………… of 20…………… Deposition of PW/RW 1. Name :</p>
+                <p>2. Father’s/Mother’s/Husband’s Name :</p>
+                <p>3. Age :</p>
+                <p>4. Occupation :</p>
+                <p>5. Place of Residence and address :</p>
+                <p>6. Name of the Officer administering the Oath / affirmation :</p>
+                <p>7. Name of the Interpreter if any, duly Sworn/ solemnly affirmed : Duly sworn/ solemnly/ affirmed Examination-in-chief: By</p>
+                <p>Date:</p>
+                <p>……………………………………………………………………. ……………………………………………………………………. Cross examination: By …………………………………………………………………… …………………………………………………………………… Re-examination, if any: …………………………………………………………………… (Signature of the witness on each page) Statement of witness as recorded was read over/translated to the witness, who admitted it to be correct. Signature of the Member of the Appellate Tribunal with date</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_9" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/!schedule_9" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E" />
+                <FRBRalias value="The National Company Law Appellate Tribunal Rules, 2016: FORM NCLAT-8" name="title" />
+                <FRBRdate date="2016-07-22" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="717E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_9" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24" />
+                <FRBRdate date="2017-08-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_9.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NCLAT-8</p>
+            <p class="reference">[See Rule 84]</p>
+            <p class="heading">CERTIFICATE OF DISCHARGE</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_9__intro">
+              <content>
+                <p>Certified that ……………………………………………appeared before this Appellate Tribunal as a witness/in/ No. …………………..of 20……, on behalf of the appellant or respondent as Court witness on this ……………day of ….20…… and that he was relieved at ………………….on…………………… He was paid/not paid any T.A. and D.A. or allowance of Rs……………….</p>
+                <p>Date : Signature of the Registrar</p>
+                <p>(Seal of theTribunal)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_10" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/!schedule_10" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E" />
+                <FRBRalias value="The National Company Law Appellate Tribunal Rules, 2016: FORM NCLAT -9" name="title" />
+                <FRBRdate date="2016-07-22" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="717E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_10" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24" />
+                <FRBRdate date="2017-08-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/717E/eng@2017-08-24/!schedule_10.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/717E/eng@2017-08-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NCLAT -9</p>
+            <p class="reference">[See Rule 100]</p>
+            <p class="heading">IN THE NATIONAL COMPANY LAW APPELLATE TRIBUNAL</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_10__intro">
+              <content>
+                <p>REGISTER No. of No. of Name of the Date of Date of SLP Interim Final order Direction Steps Remarks OF SLPs/ SLP/ the case Applicant/ dispatch receipt dismissed Direction In the appeal If any, for Taken for APPEALS appeal appealed Respondent Of of allowed If any, with date compliance compliance TO Before against records records with date with date by the SUPREME the to SC from SC Tribunal COURT Sl. Supreme No Court</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

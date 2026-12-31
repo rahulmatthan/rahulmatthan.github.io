@@ -1,0 +1,262 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2008/727E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2008/727E" />
+          <FRBRalias value="The Competition Commission of India (Return on Measures for the promotion of competition Advocacy, Awareness and Training on Competition issues) Rules, 2008" name="title" />
+          <FRBRdate date="2008-10-10" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="727E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2008/727E/eng@2010-05-24/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2008/727E/eng@2010-05-24" />
+          <FRBRdate date="2010-05-24" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2008/727E/eng@2010-05-24/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2008/727E/eng@2010-05-24.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2008-10-10" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="549" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2008-10-10" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20081010_1" date="2008-10-10" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20100524_2" date="2010-05-24" source="#gsr_2010_445E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20100524_3" date="2010-05-24" source="#gsr_2010_445E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2010_445E" />
+            <destination href="#rule_3__subrule_5" />
+            <force period="#tg_4" />
+            <old href="#rule_3__subrule_5__ver_20081010">
+              <h:p>(5) The matters relating to form and time of preparation of return, with respect to which no express provision has been made in these rules, shall be referred in each case to the Central Government for its decision and the decision of the Central Government thereon shall be binding on the Commission.</h:p>
+            </old>
+            <new href="#rule_3__subrule_5">
+              <h:p>(5) The matters relating to form and time of preparation of return, with respect to which no express provision has been made in these rules, shall be referred, in each case, to the Central Government for its final decision.</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_l" />
+            <source href="/akn/in/act/2003/12/~sec_53__subsec_1" />
+            <destination href="/akn/in/act/gsr/2008/727E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20081010_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20100524_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20081010_1" end="#e_amendment_20100524_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_amendment_20100524_3" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2008/727E/eng@2008-10-10" showAs="The Competition Commission of India (Return on Measures for the promotion of competition Advocacy, Awareness and Training on Competition issues) Rules, 2008" />
+        <passiveRef eId="gsr_2010_445E" href="/akn/in/act/gsr/2010/445E" showAs="The Competition Commission of India (Return on Measures for the promotion of Competition Advocacy, Awareness and Training on Competition Issues) (Amendment) Rules, 2010 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 287) is dated Monday 24 May 2010, the same as the notification; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2008-10-10">New Delhi, the 10th October, 2008</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 727(E).— In exercise of the powers conferred by clause (l) of sub-section (2) of the section 63 read with sub-section (1) of section 53 of the Competition Act, 2002 (Act 12 of 2003), the Central Government hereby makes the following rules, namely :-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These Rules may be called the Competition Commission of India (Return on Measures for the promotion of competition Advocacy, Awareness and Training on Competition issues) Rules, 2008.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>These rules shall come into force from the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these Rules, unless context otherwise requires,—</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Competition Act, 2002 (Act 12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Appellate Tribunal” means the Appellate Tribunal established under sub-section (1) of section 53A of the Act.</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Commission” means the Competition Commission of India established under section 7 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Year” means the financial year beginning on 1st April and ending on 31st March of the year immediately following.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expression used and defined in the Competition Act, 2002 but not defined in these rules, shall have the same meanings assigned to them in that Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Preparation and furnishing of the Return on Measures</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Commission shall furnish on the completion of every year return and statements in the form as laid down in <ref href="#sched_1">the Schedule</ref> annexed to these rules in regard to any proposed or existing measures for the promotion of competition advocacy, creating awareness and imparting training about competition issues to the Central Government, for the activities undertaken, giving a true and full account of its activities, performed during the previous year.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Central Government may seek from the Commission such other information with regards to any proposed or existing measures for the promotion of competition advocacy, creating awareness and imparting training about competition issues as it may decide from time to time.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Commission may also include in the return any other item, not included in <ref href="#sched_1">the Schedule</ref>, with the prior permission of the Central Government.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The Commission, shall forward the return to the Central Government within a period of thirty days immediately following the completion of year for which it has been prepared.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_5__ver_20081010" wId="rule_3__subrule_5" period="#tg_3">
+          <num>(5)</num>
+          <content>
+            <p>The matters relating to form and time of preparation of return, with respect to which no express provision has been made in these rules, shall be referred in each case to the Central Government for its decision and the decision of the Central Government thereon shall be binding on the Commission.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_5" wId="rule_3__subrule_5" period="#tg_2">
+          <num>(5)</num>
+          <content>
+            <p>The matters relating to form and time of preparation of return, with respect to which no express provision has been made in these rules, shall be referred, in each case, to the Central Government for its final decision.</p>
+          </content>
+        </subrule>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2008/727E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2008/727E" />
+                <FRBRalias value="The Competition Commission of India (Return on Measures for the promotion of competition Advocacy, Awareness and Training on Competition issues) Rules, 2008: SCHEDULE" name="title" />
+                <FRBRdate date="2008-10-10" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="727E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2008/727E/eng@2010-05-24/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2008/727E/eng@2010-05-24" />
+                <FRBRdate date="2010-05-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2008/727E/eng@2010-05-24/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2008/727E/eng@2010-05-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE</p>
+            <p class="reference">(see sub-rule (1) of rule 3)</p>
+            <p class="heading">Form of the Return on Measures on Competition Advocacy and Annexures</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>The return and statements shall be submitted in the following format:</p>
+                <p>I. Competition Advocacy</p>
+                <p>(i) Workshops, seminars and other interactions with public/experts/policy makers/regulatory bodies on Competition Advocacy and for creating awareness of competition issues.</p>
+                <p>Subject matter of the workshop/seminar</p>
+                <p>Number of participants</p>
+                <p>Dates during which held</p>
+                <p>Beneficiaries, i.e., government officials, industry, academician, professionals and others to be specified</p>
+                <p>Method of funding</p>
+                <p>(ii) Papers and studies published for competition advocacy and for creating awareness of competition issues.</p>
+                <p>Title of the publication</p>
+                <p>Brief purpose/target group</p>
+                <p>Month of publication</p>
+                <p>Whether original or reprint</p>
+                <p>II. Capacity building of stakeholders to participate in competition regulatory process.</p>
+                <p>Subject matter of the training programme</p>
+                <p>Number of participants</p>
+                <p>Dates during which held</p>
+                <p>Brief intent and the purpose</p>
+                <p>Method of funding</p>
+                <p>Remarks, if any</p>
+                <p>III. Competition related Sectoral/Regulatory impact assessment; Market studies and research projects carried out by the Commission.</p>
+                <p>Title of the market study/research project</p>
+                <p>Purpose</p>
+                <p>Date of initiation</p>
+                <p>Date of completion</p>
+                <p>Remarks if any</p>
+                <p>IV. Consultation papers published/placed on website of the Commission.</p>
+                <p>V. Any other effort made for competition advocacy, creating awareness and capacity building in competition matters.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

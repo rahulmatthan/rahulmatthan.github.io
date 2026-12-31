@@ -1,0 +1,1791 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2015/111E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2015/111E" />
+          <FRBRalias value="The Companies (Indian Accounting Standards) Rules, 2015" name="title" />
+          <FRBRdate date="2015-02-19" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="111E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2015/111E/eng@2026-08-12/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2015/111E/eng@2026-08-12" />
+          <FRBRdate date="2026-08-12" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2015/111E/eng@2026-08-12/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2015/111E/eng@2026-08-12.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2015-02-19" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="104" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2015-02-19" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20150401_1" date="2015-04-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20160330_2" date="2016-03-30" source="#gsr_2016_365E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20160330_7" date="2016-03-30" source="#gsr_2016_365E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20160330_11" date="2016-03-30" source="#gsr_2016_365E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_amendment_20170401_16" date="2017-04-01" source="#gsr_2017_258E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20180401_4" date="2018-04-01" source="#gsr_2018_310E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20180401_9" date="2018-04-01" source="#gsr_2018_310E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20180401_13" date="2018-04-01" source="#gsr_2018_310E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_amendment_20180920_17" date="2018-09-20" source="#gsr_2018_903E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20190401_5" date="2019-04-01" source="#gsr_2019_273E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20190401_10" date="2019-04-01" source="#gsr_2019_273E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20190401_14" date="2019-04-01" source="#gsr_2019_273E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_amendment_20190401_18" date="2019-04-01" source="#gsr_2019_274E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20200724_19" date="2020-07-24" source="#gsr_2020_463E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20210618_20" date="2021-06-18" source="#gsr_2021_419E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20220401_21" date="2022-04-01" source="#gsr_2022_255E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20230401_22" date="2023-04-01" source="#gsr_2023_242E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20240812_6" date="2024-08-12" source="#gsr_2024_492E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20240812_8" date="2024-08-12" source="#gsr_2024_492E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20240812_15" date="2024-08-12" source="#gsr_2024_492E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_amendment_20240909_23" date="2024-09-09" source="#gsr_2024_554E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20240928_3" date="2024-09-28" source="#gsr_2024_602E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20240928_12" date="2024-09-28" source="#gsr_2024_602E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20250507_24" date="2025-05-07" source="#gsr_2025_291E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20250813_25" date="2025-08-13" source="#gsr_2025_549E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20260812_26" date="2026-08-12" source="#gsr_2026_725E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="insertion" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2016_365E" />
+            <destination href="#rule_2__subrule_1__cl_g" />
+            <force period="#tg_11" />
+            <new>
+              <h:p>(g) “Non-Banking Financial Company” means a Non-Banking Financial Company as defined in clause (f) of section 45-I of the Reserve Bank of India Act, 1934 and includes Housing Finance Companies, Merchant Banking companies, Micro Finance Companies, Mutual Benefit Companies, Venture Capital Fund Companies, Stock Broker or Sub-Broker Companies, Nidhi Companies, Chit Companies, Securitisation and Reconstruction Companies, Mortgage Guarantee Companies, Pension Fund Companies, Asset Management Companies and Core Investment Companies.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2016_365E" />
+            <destination href="#rule_4__subrule_1__cl_i" />
+            <force period="#tg_11" />
+            <old href="#rule_4__subrule_1__cl_i__ver_20150401">
+              <h:p>any company</h:p>
+            </old>
+            <new href="#rule_4__subrule_1__cl_i">
+              <h:p>any company and its holding, subsidiary, joint venture or associate company</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2016_365E" />
+            <destination href="#rule_4__subrule_1__cl_iv" />
+            <destination href="#rule_4__subrule_1__cl_v" />
+            <force period="#tg_11" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2016_365E" />
+            <destination href="#rule_4__subrule_2" />
+            <destination href="#rule_4__subrule_2__cl_b" />
+            <destination href="#rule_4__subrule_2__cl_b__hcontainer_1" />
+            <force period="#tg_11" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2016_365E" />
+            <destination href="#rule_4__subrule_2A" />
+            <force period="#tg_11" />
+            <new>
+              <h:p>(2A) For the purposes of calculation of net worth of Non-Banking Financial Companies covered under clause (iv) of sub-rule (1), the following principles shall apply, namely:- (a) the net worth shall be calculated in accordance with the stand-alone financial statements of the NBFCs as on 31st March, 2016 or the first audited financial statements for accounting period which ends after that date; (b) for NBFCs which are not in existence on 31st March, 2016 or an existing NBFC falling first time, after 31st March, 2016, the net worth shall be calculated on the basis of the first audited stand-alone financial statements ending after that date, in respect of which it meets the thresholds. Explanation.- For the purposes of sub-clause (b), the NBFCs meeting the specified thresholds given in sub-clause (b) of clause (iv) of sub-rule (1) for the first time at the end of an accounting year shall apply Indian Accounting Standards (Ind ASs) from the immediate next accounting year in the manner specified in sub-clause (b) of clause (iv) of sub-rule (1). Illustration - (i) The NBFCs meeting threshold for the first time as on 31st March, 2019 shall apply Ind AS for the financial year 2019-20 onwards. (ii) The NBFCs meeting threshold for the first time as on 31st March, 2020 shall apply Ind AS for the financial year 2020-21 onwards and so on.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2016_365E" />
+            <destination href="#rule_4__subrule_4__hcontainer_1" />
+            <force period="#tg_11" />
+            <old href="#rule_4__subrule_4__hcontainer_1__ver_20150401">
+              <h:p>the Indian Accounting Standards (Ind AS) for the accounting period beginning on 1st April, 2016</h:p>
+            </old>
+            <new href="#rule_4__subrule_4__hcontainer_1">
+              <h:p>the Indian Accounting Standards (Ind AS) for the accounting period beginning on 1st April, 2016 or 1st April, 2018, as the case may be</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_7" bnl:basis="stated">
+            <source href="#gsr_2016_365E" />
+            <destination href="#rule_4__subrule_4__hcontainer_1" />
+            <force period="#tg_11" />
+            <old href="#rule_4__subrule_4__hcontainer_1__ver_20150401">
+              <h:p>effective for the financial year ending on 31st March, 2017</h:p>
+            </old>
+            <new href="#rule_4__subrule_4__hcontainer_1">
+              <h:p>effective for the financial year ending on 31st March, 2017 or 31st March, 2019, as the case may be</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_8" bnl:basis="stated">
+            <source href="#gsr_2016_365E" />
+            <destination href="#rule_4__subrule_5__proviso_1" />
+            <force period="#tg_12" />
+            <old href="#rule_4__subrule_5__proviso_1__ver_20150401">
+              <h:p>either voluntarily or mandatorily</h:p>
+            </old>
+            <new href="#rule_4__subrule_5__proviso_1" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_9" bnl:basis="stated">
+            <source href="#gsr_2016_365E" />
+            <destination href="#rule_4__subrule_6" />
+            <force period="#tg_12" />
+            <old href="#rule_4__subrule_6__ver_20150401">
+              <h:p>either voluntarily or mandatorily</h:p>
+            </old>
+            <new href="#rule_4__subrule_6" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_10" bnl:basis="stated">
+            <source href="#gsr_2016_365E" />
+            <destination href="#rule_4__subrule_9" />
+            <force period="#tg_12" />
+            <old href="#rule_4__subrule_9__ver_20150401">
+              <h:p>either voluntarily or mandatorily</h:p>
+            </old>
+            <new href="#rule_4__subrule_9" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_11" bnl:basis="inferred">
+            <source href="#gsr_2016_365E" />
+            <destination href="#rule_5" />
+            <force period="#tg_11" />
+            <old href="#rule_5__ver_20150401">
+              <h:p>5. [Exemptions] The insurance companies, banking companies and non-banking finance companies shall not be required to apply Indian Accounting Standards (Ind AS) for preparation of their financial statements either voluntarily or mandatorily as specified in sub-rule (1) of rule 4.</h:p>
+            </old>
+            <new href="#rule_5">
+              <h:p>5. The Banking Companies and Insurance Companies shall apply the Ind ASs as notified by the Reserve Bank of India (RBI) and Insurance Regulatory Development Authority (IRDA) respectively. An insurer or insurance company shall however, provide Ind AS compliant financial statement data for the purposes of preparation of consolidated financial statements by its parent or investor or venturer, as required by the parent or investor or venturer to comply with the requirements of these rules.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_12" bnl:basis="stated">
+            <source href="#gsr_2024_602E" />
+            <destination href="#rule_5__proviso_1" />
+            <force period="#tg_13" />
+            <new>
+              <h:p>Provided that an insurer or insurance company may provide its financial statement as per Ind AS 104 for the purposes of consolidated financial statements by its parent or investor or venturer till the Insurance Regulatory and Development Authority notifies the Ind AS 117 and for this purpose, Ind AS 104 shall, as specified in the Schedule to these rules, continue to apply.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_13" bnl:basis="stated">
+            <source href="#gsr_2016_365E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_115__ver_20160330" />
+            <force period="#tg_12" />
+            <old href="#sched_1__hcontainer_B__hcontainer_115__ver_20150401">
+              <h:p>Indian Accounting Standard (Ind AS) 115 Revenue from Contracts with Customers</h:p>
+            </old>
+            <new href="#sched_1__hcontainer_B__hcontainer_115__ver_20160330" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_14" bnl:basis="stated">
+            <source href="#gsr_2016_365E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_11" />
+            <force period="#tg_11" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_15" bnl:basis="stated">
+            <source href="#gsr_2016_365E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_18" />
+            <force period="#tg_11" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_16" bnl:basis="stated">
+            <source href="#gsr_2018_310E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_115" />
+            <force period="#tg_14" />
+            <old href="#sched_1__hcontainer_B__hcontainer_115__ver_20160330" />
+            <new href="#sched_1__hcontainer_B__hcontainer_115" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_17" bnl:basis="stated">
+            <source href="#gsr_2018_310E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_11" />
+            <force period="#tg_15" />
+            <old href="#sched_1__hcontainer_B__hcontainer_11__ver_20160330">
+              <h:p>Indian Accounting Standard (Ind AS) 11 Construction Contracts</h:p>
+            </old>
+            <new href="#sched_1__hcontainer_B__hcontainer_11" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_18" bnl:basis="stated">
+            <source href="#gsr_2018_310E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_18" />
+            <force period="#tg_15" />
+            <old href="#sched_1__hcontainer_B__hcontainer_18__ver_20160330">
+              <h:p>Indian Accounting Standard (Ind AS) 18 Revenue</h:p>
+            </old>
+            <new href="#sched_1__hcontainer_B__hcontainer_18" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_19" bnl:basis="stated">
+            <source href="#gsr_2019_273E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_116" />
+            <force period="#tg_16" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_20" bnl:basis="stated">
+            <source href="#gsr_2019_273E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_17" />
+            <force period="#tg_17" />
+            <old href="#sched_1__hcontainer_B__hcontainer_17__ver_20150401">
+              <h:p>Indian Accounting Standard (Ind AS) 17 Leases</h:p>
+            </old>
+            <new href="#sched_1__hcontainer_B__hcontainer_17" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_21" bnl:basis="stated">
+            <source href="#gsr_2024_492E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_104" />
+            <force period="#tg_18" />
+            <old href="#sched_1__hcontainer_B__hcontainer_104__ver_20150401">
+              <h:p>Indian Accounting Standard (Ind AS) 104 Insurance Contracts</h:p>
+            </old>
+            <new href="#sched_1__hcontainer_B__hcontainer_104" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_22" bnl:basis="stated">
+            <source href="#gsr_2024_492E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_117" />
+            <force period="#tg_19" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_23" bnl:basis="stated">
+            <source href="#gsr_2024_602E" />
+            <destination href="#sched_1A" />
+            <force period="#tg_13" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_24" bnl:basis="stated">
+            <source href="#gsr_2016_365E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_101" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_103" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_104__ver_20150401" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_105" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_107" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_109" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_110" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_112" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_1" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_2" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_12" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_16" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_17__ver_20150401" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_19" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_23" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_28" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_32" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_34" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_36" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_37" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_38" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_40" />
+            <force period="#tg_11" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_25" bnl:basis="stated">
+            <source href="#gsr_2017_258E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_102" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_7" />
+            <force period="#tg_20" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_26" bnl:basis="stated">
+            <source href="#gsr_2018_310E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_101" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_103" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_104__ver_20150401" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_107" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_109" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_112" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_1" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_2" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_8" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_12" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_16" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_17__ver_20150401" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_21" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_23" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_28" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_32" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_34" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_36" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_37" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_38" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_40" />
+            <force period="#tg_14" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_27" bnl:basis="stated">
+            <source href="#gsr_2018_903E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_20" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_12" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_16" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_38" />
+            <force period="#tg_21" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_28" bnl:basis="stated">
+            <source href="#gsr_2019_273E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_101" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_103" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_104__ver_20150401" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_107" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_109" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_113" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_115" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_1" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_2" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_7" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_12" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_16" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_21" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_23" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_32" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_37" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_38" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_40" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_41" />
+            <force period="#tg_16" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_29" bnl:basis="stated">
+            <source href="#gsr_2019_274E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_101" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_103" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_109" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_111" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_12" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_19" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_23" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_28" />
+            <force period="#tg_22" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_30" bnl:basis="stated">
+            <source href="#gsr_2020_463E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_103" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_107" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_109" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_116" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_1" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_8" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_10" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_34" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_37" />
+            <force period="#tg_23" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_31" bnl:basis="stated">
+            <source href="#gsr_2021_419E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_101" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_102" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_103" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_104__ver_20150401" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_105" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_106" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_107" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_109" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_111" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_114" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_115" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_116" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_1" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_8" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_12" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_16" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_27" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_28" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_34" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_37" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_38" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_40" />
+            <force period="#tg_24" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_32" bnl:basis="stated">
+            <source href="#gsr_2022_255E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_101" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_103" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_109" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_16" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_37" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_41" />
+            <force period="#tg_25" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_33" bnl:basis="stated">
+            <source href="#gsr_2023_242E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_101" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_102" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_103" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_107" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_109" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_115" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_1" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_8" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_12" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_34" />
+            <force period="#tg_26" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_34" bnl:basis="stated">
+            <source href="#gsr_2024_492E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_101" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_103" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_105" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_107" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_109" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_115" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_1" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_7" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_19" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_28" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_32" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_36" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_37" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_38" />
+            <force period="#tg_19" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_35" bnl:basis="stated">
+            <source href="#gsr_2024_554E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_116" />
+            <force period="#tg_27" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_36" bnl:basis="stated">
+            <source href="#gsr_2025_291E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_21" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_101" />
+            <force period="#tg_28" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_37" bnl:basis="stated">
+            <source href="#gsr_2025_549E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_101" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_107" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_108" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_109" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_115" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_1" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_7" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_10" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_12" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_28" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_32" />
+            <force period="#tg_29" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_38" bnl:basis="stated">
+            <source href="#gsr_2026_725E" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_101" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_107" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_109" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_110" />
+            <destination href="#sched_1__hcontainer_B__hcontainer_7" />
+            <force period="#tg_30" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_133" />
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <destination href="/akn/in/act/gsr/2015/111E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20150401_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20160330_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20240928_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20180401_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20190401_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20240812_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20150401_1" end="#e_amendment_20160330_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_commencement_20150401_1" end="#e_amendment_20240812_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_commencement_20160330_2" end="#e_amendment_20180401_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_commencement_20150401_1" end="#e_amendment_20190401_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_amendment_20160330_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_omission_20160330_11" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_amendment_20240928_12" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_amendment_20180401_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_15">
+          <timeInterval start="#e_omission_20180401_13" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_16">
+          <timeInterval start="#e_amendment_20190401_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_17">
+          <timeInterval start="#e_omission_20190401_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_18">
+          <timeInterval start="#e_omission_20240812_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_19">
+          <timeInterval start="#e_amendment_20240812_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_20">
+          <timeInterval start="#e_amendment_20170401_16" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_21">
+          <timeInterval start="#e_amendment_20180920_17" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_22">
+          <timeInterval start="#e_amendment_20190401_18" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_23">
+          <timeInterval start="#e_amendment_20200724_19" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_24">
+          <timeInterval start="#e_amendment_20210618_20" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_25">
+          <timeInterval start="#e_amendment_20220401_21" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_26">
+          <timeInterval start="#e_amendment_20230401_22" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_27">
+          <timeInterval start="#e_amendment_20240909_23" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_28">
+          <timeInterval start="#e_amendment_20250507_24" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_29">
+          <timeInterval start="#e_amendment_20250813_25" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_30">
+          <timeInterval start="#e_amendment_20260812_26" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2015/111E/eng@2015-04-01" showAs="The Companies (Indian Accounting Standards) Rules, 2015" />
+        <passiveRef eId="gsr_2016_365E" href="/akn/in/act/gsr/2016/365E" showAs="The Companies (Indian Accounting Standards) (Amendment) Rules, 2016 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 217) is dated 30 March 2016)" />
+        <passiveRef eId="gsr_2017_258E" href="/akn/in/act/gsr/2017/258E" showAs="The Companies (Indian Accounting Standards) (Amendment) Rules, 2017 (rule 1(2): “They shall come into force on the 1st day of April, 2017.”)" />
+        <passiveRef eId="gsr_2018_310E" href="/akn/in/act/gsr/2018/310E" showAs="The Companies (Indian Accounting Standards) Amendment Rules, 2018 (rule 1(2): “These rules shall come into force from the 1st day of April, 2018.”)" />
+        <passiveRef eId="gsr_2018_903E" href="/akn/in/act/gsr/2018/903E" showAs="The Companies (Indian Accounting Standards) Second Amendment Rules, 2018 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 667) is dated 20 September 2018)" />
+        <passiveRef eId="gsr_2019_273E" href="/akn/in/act/gsr/2019/273E" showAs="The Companies (Indian Accounting Standards) Amendment Rules, 2019 (rule 1(2): “They shall come into force on 1st day of April, 2019.”)" />
+        <passiveRef eId="gsr_2019_274E" href="/akn/in/act/gsr/2019/274E" showAs="The Companies (Indian Accounting Standards) Second Amendment Rules, 2019 (rule 1(2): “They shall come into force on 1st day of April, 2019.”)" />
+        <passiveRef eId="gsr_2020_463E" href="/akn/in/act/gsr/2020/463E" showAs="The Companies (Indian Accounting Standards) Amendment Rules, 2020 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 359) is dated 24 July 2020)" />
+        <passiveRef eId="gsr_2021_419E" href="/akn/in/act/gsr/2021/419E" showAs="The Companies (Indian Accounting Standards) Amendment Rules, 2021 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 335) is dated 18 June 2021)" />
+        <passiveRef eId="gsr_2022_255E" href="/akn/in/act/gsr/2022/255E" showAs="The Companies (Indian Accounting Standards) Amendment Rules, 2022 (rule 1(2): “They shall come into force with effect from 1st day of April, 2022.”)" />
+        <passiveRef eId="gsr_2023_242E" href="/akn/in/act/gsr/2023/242E" showAs="The Companies (Indian Accounting Standards) Amendment Rules, 2023 (rule 1(2): “They shall come into force with effect from 1st day of April, 2023.”)" />
+        <passiveRef eId="gsr_2024_492E" href="/akn/in/act/gsr/2024/492E" showAs="The Companies (Indian Accounting Standards) Amendment Rules, 2024 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 453) is dated 12 August 2024)" />
+        <passiveRef eId="gsr_2024_554E" href="/akn/in/act/gsr/2024/554E" showAs="The Companies (Indian Accounting Standards) Second Amendment Rules, 2024 (rule 1(2): “They shall come into force with effect from the date of their publication in the official gazette”; the Gazette issue (Extraordinary No. 512) is dated 9 September 2024)" />
+        <passiveRef eId="gsr_2024_602E" href="/akn/in/act/gsr/2024/602E" showAs="The Companies (Indian Accounting Standards) Third Amendment Rules, 2024 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 560) is dated 28 September 2024)" />
+        <passiveRef eId="gsr_2025_291E" href="/akn/in/act/gsr/2025/291E" showAs="The Companies (Indian Accounting Standards) Amendment Rules, 2025 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 248) is dated 7 May 2025)" />
+        <passiveRef eId="gsr_2025_549E" href="/akn/in/act/gsr/2025/549E" showAs="The Companies (Indian Accounting Standards) Second Amendment Rules, 2025 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 505) is dated 13 August 2025)" />
+        <passiveRef eId="gsr_2026_725E" href="/akn/in/act/gsr/2026/725E" showAs="The Companies (Indian Accounting Standards) Amendment Rules, 2026 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 661) is dated 12 August 2026)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+      <notes source="#lex-kernel">
+        <note eId="note_gap_101" marker="101">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 690 to 710. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_102" marker="102">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 710 to 729. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_103" marker="103">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 730 to 754. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_104" marker="104">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 754 to 769. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_105" marker="105">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 770 to 778. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_106" marker="106">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 778 to 781. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_107" marker="107">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 781 to 810. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_108" marker="108">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 810 to 816. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_109" marker="109">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 817 to 913. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_110" marker="110">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 914 to 939. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_111" marker="111">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 939 to 951. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_112" marker="112">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 951 to 962. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_113" marker="113">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 962 to 986. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_114" marker="114">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 986 to 995. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_115" marker="115">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 996 to 1031. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_1" marker="1">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1032 to 1051. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_2" marker="2">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1051 to 1056. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_7" marker="7">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1056 to 1063. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_8" marker="8">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1063 to 1070. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_10" marker="10">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1070 to 1075. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_12" marker="12">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1075 to 1095. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_16" marker="16">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1095 to 1108. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_17" marker="17">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1108 to 1122. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_19" marker="19">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1122 to 1152. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_20" marker="20">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1152 to 1157. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_21" marker="21">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1157 to 1165. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_23" marker="23">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1165 to 1168. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_24" marker="24">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1168 to 1174. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_27" marker="27">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1174 to 1176. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_28" marker="28">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1177 to 1183. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_29" marker="29">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1183 to 1187. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_32" marker="32">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1187 to 1208. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_33" marker="33">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1208 to 1221. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_34" marker="34">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1221 to 1229. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_36" marker="36">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1229 to 1253. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_37" marker="37">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1254 to 1267. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_38" marker="38">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1268 to 1286. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_40" marker="40">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1286 to 1294. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap_41" marker="41">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 104, 19 February 2015, G.S.R. 111(E), pages 1295 to 1300. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap365E_11" marker="11">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 217, 30 March 2016, G.S.R. 365(E), pages 59 to 72. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap365E_18" marker="18">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 217, 30 March 2016, G.S.R. 365(E), pages 73 to 83. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap310E_115" marker="115">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 199, 28 March 2018, G.S.R. 310(E), pages 75 to 114. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap273E_116" marker="116">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 226, 30 March 2019, G.S.R. 273(E), pages 60 to 86. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap492E_117" marker="117">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 453, 12 August 2024, G.S.R. 492(E), pages 94 to 150. Later amendments to it are recorded, not applied.</p>
+        </note>
+        <note eId="note_gap602_104" marker="104">
+          <p>lex-kernel note: the text of this Indian Accounting Standard is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 560, 28 September 2024, G.S.R. 602(E), pages 23 to 40.</p>
+        </note>
+      </notes>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2015-02-16">New Delhi, 16th February, 2015</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 111(E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_133">Section 133</ref> read with <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref> (18 of 2013) and sub-section (1) of Section 210A of the Companies Act, 1956 (1 of 1956), the Central Government, in consultation with the National Advisory Committee on Accounting Standards, hereby makes the following rules, namely:—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Indian Accounting Standards) Rules, 2015.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the 1st day of April, 2015</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Accounting Standards” means the standards of accounting, or any addendum thereto for companies or class of companies as specified in <ref href="#rule_3">rule 3</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Annexure” in relation to these rules means the Annexure containing the Indian Accounting Standards (Ind AS) appended to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“entity” means a company as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_20">clause (20) of Section 2 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“financial statements” means financial statements as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_40">clause (40) of Section 2 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“net worth” shall have the meaning assigned to it in <ref href="/akn/in/act/2013/18/~sec_2__cl_57">clause (57) of Section 2 of the Act</ref>.</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_g" period="#tg_2">
+            <num>(g)</num>
+            <content>
+              <p>“Non-Banking Financial Company” means a Non-Banking Financial Company as defined in clause (f) of section 45-I of the Reserve Bank of India Act, 1934 and includes Housing Finance Companies, Merchant Banking companies, Micro Finance Companies, Mutual Benefit Companies, Venture Capital Fund Companies, Stock Broker or Sub-Broker Companies, Nidhi Companies, Chit Companies, Securitisation and Reconstruction Companies, Mortgage Guarantee Companies, Pension Fund Companies, Asset Management Companies and Core Investment Companies.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used herein and not defined in these rules but defined in the Act shall have the same meaning respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Applicability of Accounting Standards</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The accounting standards as specified in the Annexure to these rules to be called the Indian Accounting Standards (Ind AS) shall be the accounting standards applicable to classes of companies specified in <ref href="#rule_4">rule 4</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Accounting standards as specified in Annexure to the Companies (Accounting Standards) Rules, 2006 shall be the Accounting Standards applicable to the companies other than the classes of companies specified in <ref href="#rule_4">rule 4</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>A company which follows the Indian Accounting Standards (Ind AS) specified in Annexure to these rules in accordance with the provisions of <ref href="#rule_4">rule 4</ref> shall follow such standards only.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>A company which follows the accounting standards specified in Annexure to the Companies (Accounting Standards) Rules, 2006 shall comply with such standards only and not the Standards specified in Annexure to these rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Obligation to comply with Indian Accounting Standards (Ind AS)</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The Companies and their auditors shall comply with the Indian Accounting Standards (Ind AS) specified in Annexure to these rulesinpreparation of their financial statements and audit respectively, in the following manner, namely:-</p>
+          </intro>
+          <clause eId="rule_4__subrule_1__cl_i__ver_20150401" wId="rule_4__subrule_1__cl_i" period="#tg_7">
+            <num>(i)</num>
+            <content>
+              <p>any company may comply with the Indian Accounting Standards (Ind AS) for financial statements for accounting periods beginning on or after 1st April, 2015, with the comparatives for the periods ending on 31st March, 2015, or thereafter;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_i" wId="rule_4__subrule_1__cl_i" period="#tg_2">
+            <num>(i)</num>
+            <content>
+              <p>any company and its holding, subsidiary, joint venture or associate company may comply with the Indian Accounting Standards (Ind AS) for financial statements for accounting periods beginning on or after 1st April, 2015, with the comparatives for the periods ending on 31st March, 2015, or thereafter;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_ii">
+            <num>(ii)</num>
+            <intro>
+              <p>the following companies shall comply with the Indian Accounting Standards (Ind AS) for the accounting periods beginning on or after 1st April, 2016, with the comparatives for the periods ending on 31st March, 2016, or thereafter, namely:-</p>
+            </intro>
+            <subclause eId="rule_4__subrule_1__cl_ii__subcl_a">
+              <num>(a)</num>
+              <content>
+                <p>companies whose equity or debt securities are listed or are in the process of being listed on any stock exchange in India or outside India and having net worth of rupees five hundred crore or more;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_4__subrule_1__cl_ii__subcl_b">
+              <num>(b)</num>
+              <content>
+                <p>companies other than those covered by <ref href="#rule_4__subrule_1__cl_ii__subcl_a">sub-clause (a) of clause (ii) of sub- rule (1)</ref> and having net worth of rupees five hundred crore or more;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_4__subrule_1__cl_ii__subcl_c">
+              <num>(c)</num>
+              <content>
+                <p>holding, subsidiary, joint venture or associate companies of companies covered by <ref href="#rule_4__subrule_1__cl_ii__subcl_a">sub-clause (a) of clause (ii) of sub- rule (1)</ref> and <ref href="#rule_4__subrule_1__cl_ii__subcl_b">sub-clause (b) of clause (ii) of sub- rule (1)</ref> as the case may be; and</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_iii">
+            <num>(iii)</num>
+            <intro>
+              <p>the following companies shall comply with the Indian Accounting Standards (Ind AS) for the accounting periods beginning on or after 1st April, 2017, with the comparatives for the periods ending on 31st March, 2017, or thereafter, namely:-</p>
+            </intro>
+            <subclause eId="rule_4__subrule_1__cl_iii__subcl_a">
+              <num>(a)</num>
+              <content>
+                <p>companies whose equity or debt securities are listed or are in the process of being listed on any stock exchange in India or outside India and having net worth of less than rupees five hundred crore;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_4__subrule_1__cl_iii__subcl_b">
+              <num>(b)</num>
+              <content>
+                <p>companies other than those covered in <ref href="#rule_4__subrule_1__cl_ii">clause (ii) of sub- rule (1)</ref> and <ref href="#rule_4__subrule_1__cl_iii__subcl_a">sub-clause (a) of clause (iii) of sub-rule (1)</ref>, that is, unlisted companies having net worth of rupees two hundred and fifty crore or more but less than rupees five hundred crore.</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_4__subrule_1__cl_iii__subcl_c">
+              <num>(c)</num>
+              <content>
+                <p>holding, subsidiary, joint venture or associate companies of companies covered under <ref href="#rule_4__subrule_1__cl_iii__subcl_a">sub-clause (a) of clause (iii) of sub- rule (1)</ref> and <ref href="#rule_4__subrule_1__cl_iii__subcl_b">sub-clause (b) of clause (iii) of sub- rule (1)</ref>, as the case may be:</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_iv" period="#tg_2">
+            <num>(iv)</num>
+            <intro>
+              <p>Notwithstanding the requirement of clauses <ref href="#rule_4__subrule_1__cl_i">(i)</ref> to <ref href="#rule_4__subrule_1__cl_iii">(iii)</ref>, Non-Banking Financial Companies (NBFCs) shall comply with the Indian Accounting Standards (Ind ASs) in preparation of their financial statements and audit respectively, in the following manner, namely:-</p>
+            </intro>
+            <subclause eId="rule_4__subrule_1__cl_iv__subcl_a">
+              <num>(a)</num>
+              <intro>
+                <p>The following NBFCs shall comply with the Indian Accounting Standards (Ind AS) for accounting periods beginning on or after the 1st April, 2018, with comparatives for the periods ending on 31st March, 2018, or thereafter—</p>
+              </intro>
+              <paragraph eId="rule_4__subrule_1__cl_iv__subcl_a__para_A">
+                <num>(A)</num>
+                <content>
+                  <p>NBFCs having net worth of rupees five hundred crore or more;</p>
+                </content>
+              </paragraph>
+              <paragraph eId="rule_4__subrule_1__cl_iv__subcl_a__para_B">
+                <num>(B)</num>
+                <content>
+                  <p>holding, subsidiary, joint venture or associate companies of companies covered under <ref href="#rule_4__subrule_1__cl_iv__subcl_a__para_A">item (A)</ref>, other than those already covered under clauses <ref href="#rule_4__subrule_1__cl_i">(i)</ref>, <ref href="#rule_4__subrule_1__cl_ii">(ii)</ref> and <ref href="#rule_4__subrule_1__cl_iii">(iii)</ref> of sub-rule (1) of rule 4.</p>
+                </content>
+              </paragraph>
+            </subclause>
+            <subclause eId="rule_4__subrule_1__cl_iv__subcl_b">
+              <num>(b)</num>
+              <intro>
+                <p>The following NBFCs shall comply with the Indian Accounting Standards (Ind AS) for accounting periods beginning on or after the 1st April, 2019, with comparatives for the periods ending on 31st March, 2019, or thereafter—</p>
+              </intro>
+              <paragraph eId="rule_4__subrule_1__cl_iv__subcl_b__para_A">
+                <num>(A)</num>
+                <content>
+                  <p>NBFCs whose equity or debt securities are listed or in the process of listing on any stock exchange in India or outside India and having net worth less than rupees five hundred crore;</p>
+                </content>
+              </paragraph>
+              <paragraph eId="rule_4__subrule_1__cl_iv__subcl_b__para_B">
+                <num>(B)</num>
+                <content>
+                  <p>NBFCs, that are unlisted companies, having net worth of rupees two-hundred and fifty crore or more but less than rupees five hundred crore; and</p>
+                </content>
+              </paragraph>
+              <paragraph eId="rule_4__subrule_1__cl_iv__subcl_b__para_C">
+                <num>(C)</num>
+                <content>
+                  <p>holding, subsidiary, joint venture or associate companies of companies covered under <ref href="#rule_4__subrule_1__cl_iv__subcl_b__para_A">item (A)</ref> or <ref href="#rule_4__subrule_1__cl_iv__subcl_b__para_B">item (B) of sub-clause (b)</ref>, other than those already covered in clauses <ref href="#rule_4__subrule_1__cl_i">(i)</ref>, <ref href="#rule_4__subrule_1__cl_ii">(ii)</ref> and <ref href="#rule_4__subrule_1__cl_iii">(iii)</ref> of sub-rule (1) or <ref href="#rule_4__subrule_1__cl_iv__subcl_a__para_B">item (B) of sub-clause (a) of clause (iv)</ref>.</p>
+                </content>
+              </paragraph>
+            </subclause>
+            <hcontainer eId="rule_4__subrule_1__cl_iv__hcontainer_1" name="explanation">
+              <num>Explanation.-</num>
+              <intro>
+                <p>For the purposes of <ref href="#rule_4__subrule_1__cl_iv">clause (iv)</ref>, if in a group of Companies, some entities apply Accounting Standards specified in the Annexure to the Companies (Accounting Standards) Rules, 2006 and others apply accounting standards as specified in the Annexure to these rules, in such cases, for the purpose of individual financial statements, the entities should apply respective standards applicable to them. For preparation of consolidated financial statements, the following conditions are to be followed, namely:-</p>
+              </intro>
+              <subclause eId="rule_4__subrule_1__cl_iv__hcontainer_1__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>where an NBFC is a parent (at ultimate level or at intermediate level), and prepares consolidated financial statements as per Accounting Standards specified in the Annexure to the Companies (Accounting Standards) Rules, 2006, and its subsidiaries, associates and joint ventures, if covered by clause <ref href="#rule_4__subrule_1__cl_i">(i)</ref>, <ref href="#rule_4__subrule_1__cl_ii">(ii)</ref> and <ref href="#rule_4__subrule_1__cl_iii">(iii)</ref> of sub-rule (1) has to provide the relevant financial statement data in accordance with the accounting policies followed by the parent company for consolidation purposes (until the NBFC is covered under <ref href="#rule_4__subrule_1__cl_iv">clause (iv) of sub-rule (1)</ref>;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_4__subrule_1__cl_iv__hcontainer_1__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>where a parent is a company covered under clause <ref href="#rule_4__subrule_1__cl_i">(i)</ref>, <ref href="#rule_4__subrule_1__cl_ii">(ii)</ref> and <ref href="#rule_4__subrule_1__cl_iii">(iii)</ref> of sub-rule (1) and has an NBFC subsidiary, associate or a joint venture, the parent has to prepare Ind AS-compliant consolidated financial statements and the NBFC subsidiary, associate and a joint venture has to provide the relevant financial statement data in accordance with the accounting policies followed by the parent company for consolidation purposes (until the NBFC is covered under <ref href="#rule_4__subrule_1__cl_iv">clause (iv) of sub-rule (1)</ref>.</p>
+                </content>
+              </subclause>
+            </hcontainer>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_v" period="#tg_2">
+            <num>(v)</num>
+            <content>
+              <p>Notwithstanding clauses <ref href="#rule_4__subrule_1__cl_i">(i)</ref> to <ref href="#rule_4__subrule_1__cl_iv">(iv)</ref>, the holding, subsidiary, joint venture or associate companies of Scheduled commercial banks (excluding RRBs) would be required to prepare Ind AS based financial statements for accounting periods beginning from 1st April, 2018 onwards, with comparatives for the periods ending 31st March, 2018 or thereafter:</p>
+            </content>
+          </clause>
+          <proviso eId="rule_4__subrule_1__proviso_1">
+            <content>
+              <p>Provided that nothing in this sub-rule, except <ref href="#rule_4__subrule_1__cl_i">clause (i)</ref>, shall apply to companies whose securities are listed or are in the process of being listed on SME exchange as referred to in Chapter XB or on the Institutional Trading Platform without initial public offering in accordance with the provisions of Chapter XC of the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2009.</p>
+            </content>
+          </proviso>
+          <hcontainer eId="rule_4__subrule_1__hcontainer_1" name="explanation">
+            <num>Explanation 1. -</num>
+            <content>
+              <p>SME Exchange shall have the same meaning as assigned to it in Chapter XB of the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2009.</p>
+            </content>
+          </hcontainer>
+          <hcontainer eId="rule_4__subrule_1__hcontainer_2" name="explanation">
+            <num>Explanation 2. -</num>
+            <content>
+              <p>“Comparatives” shall mean comparative figures for the preceding accounting period.</p>
+            </content>
+          </hcontainer>
+        </subrule>
+        <subrule eId="rule_4__subrule_2__ver_20150401" wId="rule_4__subrule_2" period="#tg_7">
+          <num>(2)</num>
+          <intro>
+            <p>For the purposes of calculation of net worth of companies under <ref href="#rule_4__subrule_1">sub-rule (1)</ref>, the following principles shall apply, namely:-</p>
+          </intro>
+          <clause eId="rule_4__subrule_2__ver_20150401__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the net worth shall be calculated in accordance with the stand-alone financial statements of the company as on 31st March, 2014 or the first audited financial statements for accounting period which ends after that date;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__ver_20150401__cl_b">
+            <num>(b)</num>
+            <intro>
+              <p>for companies which are not in existence on 31st March, 2014 or an existing company falling under any of thresholds specified in <ref href="#rule_4__subrule_1">sub-rule (1)</ref> for the first time after 31st March, 2014, the net worth shall be calculated on the basis of the first audited financial statements ending after that date in respect of which it meets the thresholds specified in <ref href="#rule_4__subrule_1">sub-rule (1)</ref>.</p>
+            </intro>
+            <hcontainer eId="rule_4__subrule_2__ver_20150401__cl_b__hcontainer_1" name="explanation">
+              <num>Explanation.-</num>
+              <intro>
+                <p>For the purposes of <ref href="#rule_4__subrule_2__ver_20150401__cl_b">sub-clause (b)</ref>, the companies meeting the specified thresholds given in <ref href="#rule_4__subrule_1">sub-rule (1)</ref> for the first time at the end of an accounting year shall apply Indian Accounting Standards (Ind AS) from the immediate next accounting year in the manner specified in <ref href="#rule_4__subrule_1">sub-rule (1)</ref>.</p>
+                <p>Illustration .-</p>
+              </intro>
+              <subclause eId="rule_4__subrule_2__ver_20150401__cl_b__hcontainer_1__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>The companies meeting threshold for the first time as on 31st March, 2017 shall apply Ind AS for the financial year 2017-18 onwards.</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_4__subrule_2__ver_20150401__cl_b__hcontainer_1__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>The companies meeting threshold for the first time as on 31st March, 2018 shall apply Ind AS for the financial year 2018-19 onwards and so on.</p>
+                </content>
+              </subclause>
+            </hcontainer>
+          </clause>
+        </subrule>
+        <subrule eId="rule_4__subrule_2" wId="rule_4__subrule_2" period="#tg_2">
+          <num>(2)</num>
+          <intro>
+            <p>For the purposes of calculation of net worth of companies under clause <ref href="#rule_4__subrule_1__cl_i">(i)</ref>, <ref href="#rule_4__subrule_1__cl_ii">(ii)</ref> and <ref href="#rule_4__subrule_1__cl_iii">(iii)</ref> of sub-rule (1), the following principles shall apply, namely:-</p>
+          </intro>
+          <clause eId="rule_4__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the net worth shall be calculated in accordance with the stand-alone financial statements of the company as on 31st March, 2014 or the first audited financial statements for accounting period which ends after that date;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_b__ver_20150401" wId="rule_4__subrule_2__cl_b" period="#tg_7">
+            <num>(b)</num>
+            <intro>
+              <p>for companies which are not in existence on 31st March, 2014 or an existing company falling under any of thresholds specified in <ref href="#rule_4__subrule_1">sub-rule (1)</ref> for the first time after 31st March, 2014, the net worth shall be calculated on the basis of the first audited financial statements ending after that date in respect of which it meets the thresholds specified in <ref href="#rule_4__subrule_1">sub-rule (1)</ref>.</p>
+            </intro>
+            <hcontainer eId="rule_4__subrule_2__cl_b__ver_20150401__hcontainer_1" name="explanation">
+              <num>Explanation.-</num>
+              <intro>
+                <p>For the purposes of <ref href="#rule_4__subrule_2__cl_b">sub-clause (b)</ref>, the companies meeting the specified thresholds given in <ref href="#rule_4__subrule_1">sub-rule (1)</ref> for the first time at the end of an accounting year shall apply Indian Accounting Standards (Ind AS) from the immediate next accounting year in the manner specified in <ref href="#rule_4__subrule_1">sub-rule (1)</ref>.</p>
+                <p>Illustration .-</p>
+              </intro>
+              <subclause eId="rule_4__subrule_2__cl_b__ver_20150401__hcontainer_1__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>The companies meeting threshold for the first time as on 31st March, 2017 shall apply Ind AS for the financial year 2017-18 onwards.</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_4__subrule_2__cl_b__ver_20150401__hcontainer_1__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>The companies meeting threshold for the first time as on 31st March, 2018 shall apply Ind AS for the financial year 2018-19 onwards and so on.</p>
+                </content>
+              </subclause>
+            </hcontainer>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_b" wId="rule_4__subrule_2__cl_b" period="#tg_2">
+            <num>(b)</num>
+            <intro>
+              <p>for companies which are not in existence on 31st March, 2014 or an existing company falling under any of thresholds specified in clause <ref href="#rule_4__subrule_1__cl_i">(i)</ref>, <ref href="#rule_4__subrule_1__cl_ii">(ii)</ref> and <ref href="#rule_4__subrule_1__cl_iii">(iii)</ref> of sub-rule (1) for the first time after 31st March, 2014, the net worth shall be calculated on the basis of the first audited financial statements ending after that date in respect of which it meets the thresholds specified in clause <ref href="#rule_4__subrule_1__cl_i">(i)</ref>, <ref href="#rule_4__subrule_1__cl_ii">(ii)</ref> and <ref href="#rule_4__subrule_1__cl_iii">(iii)</ref> of sub-rule (1).</p>
+            </intro>
+            <hcontainer eId="rule_4__subrule_2__cl_b__hcontainer_1__ver_20150401" wId="rule_4__subrule_2__cl_b__hcontainer_1" name="explanation" period="#tg_7">
+              <num>Explanation.-</num>
+              <intro>
+                <p>For the purposes of <ref href="#rule_4__subrule_2__cl_b">sub-clause (b)</ref>, the companies meeting the specified thresholds given in <ref href="#rule_4__subrule_1">sub-rule (1)</ref> for the first time at the end of an accounting year shall apply Indian Accounting Standards (Ind AS) from the immediate next accounting year in the manner specified in <ref href="#rule_4__subrule_1">sub-rule (1)</ref>.</p>
+                <p>Illustration .-</p>
+              </intro>
+              <subclause eId="rule_4__subrule_2__cl_b__hcontainer_1__ver_20150401__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>The companies meeting threshold for the first time as on 31st March, 2017 shall apply Ind AS for the financial year 2017-18 onwards.</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_4__subrule_2__cl_b__hcontainer_1__ver_20150401__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>The companies meeting threshold for the first time as on 31st March, 2018 shall apply Ind AS for the financial year 2018-19 onwards and so on.</p>
+                </content>
+              </subclause>
+            </hcontainer>
+            <hcontainer eId="rule_4__subrule_2__cl_b__hcontainer_1" wId="rule_4__subrule_2__cl_b__hcontainer_1" name="explanation" period="#tg_2">
+              <num>Explanation.-</num>
+              <intro>
+                <p>For the purposes of <ref href="#rule_4__subrule_2__cl_b">sub-clause (b)</ref>, the companies meeting the specified thresholds given in clause <ref href="#rule_4__subrule_1__cl_i">(i)</ref>, <ref href="#rule_4__subrule_1__cl_ii">(ii)</ref> and <ref href="#rule_4__subrule_1__cl_iii">(iii)</ref> of sub-rule (1) for the first time at the end of an accounting year shall apply Indian Accounting Standards (Ind AS) from the immediate next accounting year in the manner specified in clause <ref href="#rule_4__subrule_1__cl_i">(i)</ref>, <ref href="#rule_4__subrule_1__cl_ii">(ii)</ref> and <ref href="#rule_4__subrule_1__cl_iii">(iii)</ref> of sub-rule (1).</p>
+                <p>Illustration .-</p>
+              </intro>
+              <subclause eId="rule_4__subrule_2__cl_b__hcontainer_1__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>The companies meeting threshold for the first time as on 31st March, 2017 shall apply Ind AS for the financial year 2017-18 onwards.</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_4__subrule_2__cl_b__hcontainer_1__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>The companies meeting threshold for the first time as on 31st March, 2018 shall apply Ind AS for the financial year 2018-19 onwards and so on.</p>
+                </content>
+              </subclause>
+            </hcontainer>
+          </clause>
+        </subrule>
+        <subrule eId="rule_4__subrule_2A" period="#tg_2">
+          <num>(2A)</num>
+          <intro>
+            <p>For the purposes of calculation of net worth of Non-Banking Financial Companies covered under <ref href="#rule_4__subrule_1__cl_iv">clause (iv) of sub-rule (1)</ref>, the following principles shall apply, namely:-</p>
+          </intro>
+          <clause eId="rule_4__subrule_2A__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the net worth shall be calculated in accordance with the stand-alone financial statements of the NBFCs as on 31st March, 2016 or the first audited financial statements for accounting period which ends after that date;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2A__cl_b">
+            <num>(b)</num>
+            <intro>
+              <p>for NBFCs which are not in existence on 31st March, 2016 or an existing NBFC falling first time, after 31st March, 2016, the net worth shall be calculated on the basis of the first audited stand-alone financial statements ending after that date, in respect of which it meets the thresholds.</p>
+            </intro>
+            <hcontainer eId="rule_4__subrule_2A__cl_b__hcontainer_1" name="explanation">
+              <num>Explanation.-</num>
+              <intro>
+                <p>For the purposes of <ref href="#rule_4__subrule_2A__cl_b">sub-clause (b)</ref>, the NBFCs meeting the specified thresholds given in <ref href="#rule_4__subrule_1__cl_iv__subcl_b">sub-clause (b) of clause (iv) of sub-rule (1)</ref> for the first time at the end of an accounting year shall apply Indian Accounting Standards (Ind ASs) from the immediate next accounting year in the manner specified in <ref href="#rule_4__subrule_1__cl_iv__subcl_b">sub-clause (b) of clause (iv) of sub-rule (1)</ref>.</p>
+                <p>Illustration -</p>
+              </intro>
+              <subclause eId="rule_4__subrule_2A__cl_b__hcontainer_1__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>The NBFCs meeting threshold for the first time as on 31st March, 2019 shall apply Ind AS for the financial year 2019-20 onwards.</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_4__subrule_2A__cl_b__hcontainer_1__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>The NBFCs meeting threshold for the first time as on 31st March, 2020 shall apply Ind AS for the financial year 2020-21 onwards and so on.</p>
+                </content>
+              </subclause>
+            </hcontainer>
+          </clause>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Standards in Annexure to these rules once required to be complied with in accordance with these rules, shall apply to both stand-alone financial statements and consolidated financial statements.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>Companies to which Indian Accounting Standards (Ind AS) are applicable as specified in these rules shall prepare their first set of financial statements in accordance with the Indian Accounting Standards (Ind AS) effective at the end of its first Indian Accounting Standards (Ind AS) reporting period.</p>
+          </intro>
+          <hcontainer eId="rule_4__subrule_4__hcontainer_1__ver_20150401" wId="rule_4__subrule_4__hcontainer_1" name="explanation" period="#tg_7">
+            <num>Explanation.-</num>
+            <content>
+              <p>For the removal of doubts, it is hereby clarified that the companies preparing financial statements applying the Indian Accounting Standards (Ind AS) for the accounting period beginning on 1st April, 2016 shall apply the Indian Accounting Standards (Ind AS) effective for the financial year ending on 31st March, 2017.</p>
+            </content>
+          </hcontainer>
+          <hcontainer eId="rule_4__subrule_4__hcontainer_1" wId="rule_4__subrule_4__hcontainer_1" name="explanation" period="#tg_2">
+            <num>Explanation.-</num>
+            <content>
+              <p>For the removal of doubts, it is hereby clarified that the companies preparing financial statements applying the Indian Accounting Standards (Ind AS) for the accounting period beginning on 1st April, 2016 or 1st April, 2018, as the case may be shall apply the Indian Accounting Standards (Ind AS) effective for the financial year ending on 31st March, 2017 or 31st March, 2019, as the case may be.</p>
+            </content>
+          </hcontainer>
+        </subrule>
+        <subrule eId="rule_4__subrule_5">
+          <num>(5)</num>
+          <intro>
+            <p>Overseas subsidiary, associate, joint venture and other similar entities of an Indian company may prepare its standalone financial statements in accordance with the requirements of the specific jurisdiction:</p>
+          </intro>
+          <proviso eId="rule_4__subrule_5__proviso_1__ver_20150401" wId="rule_4__subrule_5__proviso_1" period="#tg_7">
+            <content>
+              <p>Provided that such Indian company shall prepare its consolidated financial statements in accordance with the Indian Accounting Standards (Ind AS) either voluntarily or mandatorily if it meets the criteria as specified in <ref href="#rule_4__subrule_1">sub-rule (1)</ref>.</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_4__subrule_5__proviso_1" wId="rule_4__subrule_5__proviso_1" period="#tg_2">
+            <content>
+              <p>Provided that such Indian company shall prepare its consolidated financial statements in accordance with the Indian Accounting Standards (Ind AS) if it meets the criteria as specified in <ref href="#rule_4__subrule_1">sub-rule (1)</ref>.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__subrule_6__ver_20150401" wId="rule_4__subrule_6" period="#tg_7">
+          <num>(6)</num>
+          <content>
+            <p>Indian company which is a subsidiary, associate, joint venture and other similar entities of a foreign company shall prepare its financial statements in accordance with the Indian Accounting Standards (Ind AS) either voluntarily or mandatorily if it meets the criteria as specified in <ref href="#rule_4__subrule_1">sub-rule (1)</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_6" wId="rule_4__subrule_6" period="#tg_2">
+          <num>(6)</num>
+          <content>
+            <p>Indian company which is a subsidiary, associate, joint venture and other similar entities of a foreign company shall prepare its financial statements in accordance with the Indian Accounting Standards (Ind AS) if it meets the criteria as specified in <ref href="#rule_4__subrule_1">sub-rule (1)</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>Any company opting to apply the Indian Accounting Standards (Ind AS) voluntarily as specified in <ref href="#rule_4__subrule_1">sub-rule (1)</ref> for its financial statements shall prepare its financial statements as per the Indian Accounting Standards (Ind AS) consistently.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_8">
+          <num>(8)</num>
+          <content>
+            <p>Once the Indian Accounting Standards (Ind AS) are applied voluntarily, it shall be irrevocable and such companies shall not be required to prepare another set of financial statements in accordance with Accounting Standards specified in Annexure to Companies (Accounting Standards) Rules, 2006.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_9__ver_20150401" wId="rule_4__subrule_9" period="#tg_7">
+          <num>(9)</num>
+          <content>
+            <p>Once a company starts following the Indian Accounting Standards (Ind AS) either voluntarily or mandatorily on the basis of criteria specified in <ref href="#rule_4__subrule_1">sub-rule (1)</ref>, it shall be required to follow the Indian Accounting Standards (Ind AS) for all the subsequent financial statements even if any of the criteria specified in this rule does not subsequently apply to it.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_9" wId="rule_4__subrule_9" period="#tg_2">
+          <num>(9)</num>
+          <content>
+            <p>Once a company starts following the Indian Accounting Standards (Ind AS) on the basis of criteria specified in <ref href="#rule_4__subrule_1">sub-rule (1)</ref>, it shall be required to follow the Indian Accounting Standards (Ind AS) for all the subsequent financial statements even if any of the criteria specified in this rule does not subsequently apply to it.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5__ver_20150401" wId="rule_5" period="#tg_7">
+        <num>5.</num>
+        <heading>Exemptions</heading>
+        <content>
+          <p>The insurance companies, banking companies and non-banking finance companies shall not be required to apply Indian Accounting Standards (Ind AS) for preparation of their financial statements either voluntarily or mandatorily as specified in <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" wId="rule_5" period="#tg_2">
+        <num>5.</num>
+        <heading>Exemptions</heading>
+        <intro>
+          <p>The Banking Companies and Insurance Companies shall apply the Ind ASs as notified by the Reserve Bank of India (RBI) and Insurance Regulatory Development Authority (IRDA) respectively. An insurer or insurance company shall however, provide Ind AS compliant financial statement data for the purposes of preparation of consolidated financial statements by its parent or investor or venturer, as required by the parent or investor or venturer to comply with the requirements of these rules.</p>
+        </intro>
+        <proviso eId="rule_5__proviso_1" period="#tg_3">
+          <content>
+            <p>Provided that an insurer or insurance company may provide its financial statement as per Ind AS 104 for the purposes of consolidated financial statements by its parent or investor or venturer till the Insurance Regulatory and Development Authority notifies the Ind AS 117 and for this purpose, Ind AS 104 shall, as specified in <ref href="#sched_1A" bnl:basis="inferred">the Schedule</ref> to these rules, continue to apply.</p>
+          </content>
+        </proviso>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2015/111E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2015/111E" />
+                <FRBRalias value="The Companies (Indian Accounting Standards) Rules, 2015: Annexure" name="title" />
+                <FRBRdate date="2015-02-19" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="111E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2015/111E/eng@2026-08-12/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2015/111E/eng@2026-08-12" />
+                <FRBRdate date="2026-08-12" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2015/111E/eng@2026-08-12/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2015/111E/eng@2026-08-12.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Annexure</p>
+            <p class="reference">[See rule 3]</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1__hcontainer_A" name="part">
+              <num>A.</num>
+              <heading>General Instruction.</heading>
+              <paragraph eId="sched_1__hcontainer_A__para_1">
+                <num>(1)</num>
+                <content>
+                  <p>Indian Accounting Standards, which are specified, are intended to be in conformity with the provisions of applicable laws. However, if due to subsequent amendments in the law, a particular Indian Accounting Standard is found to be not in conformity with such law, the provisions of the said law shall prevail and the financial statements shall be prepared in conformity with such law.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_1__hcontainer_A__para_2">
+                <num>(2)</num>
+                <content>
+                  <p>Indian Accounting Standards are intended to apply only to items which are material.</p>
+                </content>
+              </paragraph>
+              <paragraph eId="sched_1__hcontainer_A__para_3">
+                <num>(3)</num>
+                <content>
+                  <p>The Indian Accounting Standards include paragraphs set in bold italic type and plain type, which have equal authority. Paragraphs in bold italic type indicate the main principles. An individual Indian Accounting Standard shall be read in the context of the objective, if stated, in that Indian Accounting Standard and in accordance with these General Instructions.</p>
+                </content>
+              </paragraph>
+            </hcontainer>
+            <hcontainer eId="sched_1__hcontainer_B" name="part">
+              <num>B.</num>
+              <heading>Indian Accounting Standards (Ind AS)</heading>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_101" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 101</num>
+                <heading>First-time Adoption of Indian Accounting Standards</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_101" marker="101" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_102" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 102</num>
+                <heading>Share-based Payment</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_102" marker="102" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_103" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 103</num>
+                <heading>Business Combinations</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_103" marker="103" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_104__ver_20150401" wId="sched_1__hcontainer_B__hcontainer_104" name="standard" period="#tg_8">
+                <num>Indian Accounting Standard (Ind AS) 104</num>
+                <heading>Insurance Contracts</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_104" marker="104" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_104" wId="sched_1__hcontainer_B__hcontainer_104" name="standard" period="#tg_6" status="removed">
+                <num>Indian Accounting Standard (Ind AS) 104</num>
+                <heading>Insurance Contracts</heading>
+                <content>
+                  <p />
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_105" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 105</num>
+                <heading>Non-current Assets Held for Sale and Discontinued Operations</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_105" marker="105" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_106" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 106</num>
+                <heading>Exploration for and Evaluation of Mineral Resources</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_106" marker="106" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_107" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 107</num>
+                <heading>Financial Instruments: Disclosures</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_107" marker="107" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_108" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 108</num>
+                <heading>Operating Segments</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_108" marker="108" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_109" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 109</num>
+                <heading>Financial Instruments</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_109" marker="109" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_110" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 110</num>
+                <heading>Consolidated Financial Statements</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_110" marker="110" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_111" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 111</num>
+                <heading>Joint Arrangements</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_111" marker="111" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_112" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 112</num>
+                <heading>Disclosure of Interests in Other Entities</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_112" marker="112" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_113" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 113</num>
+                <heading>Fair Value Measurement</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_113" marker="113" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_114" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 114</num>
+                <heading>Regulatory Deferral Accounts</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_114" marker="114" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_115__ver_20150401" wId="sched_1__hcontainer_B__hcontainer_115" name="standard" period="#tg_7">
+                <num>Indian Accounting Standard (Ind AS) 115</num>
+                <heading>Revenue from Contracts with Customers</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_115" marker="115" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_115__ver_20160330" wId="sched_1__hcontainer_B__hcontainer_115" name="standard" period="#tg_9" status="removed">
+                <num>Indian Accounting Standard (Ind AS) 115</num>
+                <heading>Revenue from Contracts with Customers</heading>
+                <content>
+                  <p />
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_115" wId="sched_1__hcontainer_B__hcontainer_115" name="standard" period="#tg_4">
+                <num>Indian Accounting Standard (Ind AS) 115</num>
+                <heading>Revenue from Contracts with Customers</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap310E_115" marker="115" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_116" name="standard" period="#tg_5">
+                <num>Indian Accounting Standard (Ind AS) 116</num>
+                <heading>Leases</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap273E_116" marker="116" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_117" name="standard" period="#tg_6">
+                <num>Indian Accounting Standard (Ind AS) 117</num>
+                <heading>Insurance Contracts</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap492E_117" marker="117" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_1" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 1</num>
+                <heading>Presentation of Financial Statements</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_1" marker="1" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_2" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 2</num>
+                <heading>Inventories</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_2" marker="2" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_7" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 7</num>
+                <heading>Statement of Cash Flows</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_7" marker="7" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_8" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 8</num>
+                <heading>Accounting Policies, Changes in Accounting Estimates and Errors</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_8" marker="8" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_10" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 10</num>
+                <heading>Events after the Reporting Period</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_10" marker="10" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_11__ver_20160330" wId="sched_1__hcontainer_B__hcontainer_11" name="standard" period="#tg_9">
+                <num>Indian Accounting Standard (Ind AS) 11</num>
+                <heading>Construction Contracts</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap365E_11" marker="11" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_11" wId="sched_1__hcontainer_B__hcontainer_11" name="standard" period="#tg_4" status="removed">
+                <num>Indian Accounting Standard (Ind AS) 11</num>
+                <heading>Construction Contracts</heading>
+                <content>
+                  <p />
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_12" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 12</num>
+                <heading>Income Taxes</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_12" marker="12" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_16" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 16</num>
+                <heading>Property, Plant and Equipment</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_16" marker="16" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_17__ver_20150401" wId="sched_1__hcontainer_B__hcontainer_17" name="standard" period="#tg_10">
+                <num>Indian Accounting Standard (Ind AS) 17</num>
+                <heading>Leases</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_17" marker="17" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_17" wId="sched_1__hcontainer_B__hcontainer_17" name="standard" period="#tg_5" status="removed">
+                <num>Indian Accounting Standard (Ind AS) 17</num>
+                <heading>Leases</heading>
+                <content>
+                  <p />
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_18__ver_20160330" wId="sched_1__hcontainer_B__hcontainer_18" name="standard" period="#tg_9">
+                <num>Indian Accounting Standard (Ind AS) 18</num>
+                <heading>Revenue</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap365E_18" marker="18" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_18" wId="sched_1__hcontainer_B__hcontainer_18" name="standard" period="#tg_4" status="removed">
+                <num>Indian Accounting Standard (Ind AS) 18</num>
+                <heading>Revenue</heading>
+                <content>
+                  <p />
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_19" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 19</num>
+                <heading>Employee Benefits</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_19" marker="19" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_20" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 20</num>
+                <heading>Accounting for Government Grants and Disclosure of Government Assistance</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_20" marker="20" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_21" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 21</num>
+                <heading>The Effects of Changes in Foreign Exchange Rates</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_21" marker="21" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_23" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 23</num>
+                <heading>Borrowing Costs</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_23" marker="23" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_24" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 24</num>
+                <heading>Related Party Disclosures</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_24" marker="24" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_27" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 27</num>
+                <heading>Separate Financial Statements</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_27" marker="27" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_28" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 28</num>
+                <heading>Investments in Associates and Joint Ventures</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_28" marker="28" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_29" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 29</num>
+                <heading>Financial Reporting in Hyperinflationary Economies</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_29" marker="29" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_32" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 32</num>
+                <heading>Financial Instruments: Presentation</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_32" marker="32" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_33" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 33</num>
+                <heading>Earnings per Share</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_33" marker="33" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_34" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 34</num>
+                <heading>Interim Financial Reporting</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_34" marker="34" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_36" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 36</num>
+                <heading>Impairment of Assets</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_36" marker="36" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_37" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 37</num>
+                <heading>Provisions, Contingent Liabilities and Contingent Assets</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_37" marker="37" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_38" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 38</num>
+                <heading>Intangible Assets</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_38" marker="38" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_40" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 40</num>
+                <heading>Investment Property</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_40" marker="40" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+              <hcontainer eId="sched_1__hcontainer_B__hcontainer_41" name="standard">
+                <num>Indian Accounting Standard (Ind AS) 41</num>
+                <heading>Agriculture</heading>
+                <content>
+                  <p>
+                    <noteRef href="#note_gap_41" marker="41" placement="bottom" />
+                  </p>
+                </content>
+              </hcontainer>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1A" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2015/111E/!schedule_1A" />
+                <FRBRuri value="/akn/in/act/gsr/2015/111E" />
+                <FRBRalias value="The Companies (Indian Accounting Standards) Rules, 2015: Schedule" name="title" />
+                <FRBRdate date="2015-02-19" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="111E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2015/111E/eng@2026-08-12/!schedule_1A" />
+                <FRBRuri value="/akn/in/act/gsr/2015/111E/eng@2026-08-12" />
+                <FRBRdate date="2026-08-12" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2015/111E/eng@2026-08-12/!schedule_1A.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2015/111E/eng@2026-08-12.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Schedule</p>
+            <p class="reference">[See proviso to rule 5]</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1A__hcontainer_104" name="standard">
+              <num>Indian Accounting Standard (Ind AS) 104</num>
+              <heading>Insurance Contracts</heading>
+              <content>
+                <p>
+                  <noteRef href="#note_gap602_104" marker="104" placement="bottom" />
+                </p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

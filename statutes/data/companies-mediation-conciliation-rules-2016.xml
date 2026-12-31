@@ -1,0 +1,923 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2016/877E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2016/877E" />
+          <FRBRalias value="The Companies (Mediation and Conciliation) Rules, 2016" name="title" />
+          <FRBRdate date="2016-09-09" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="877E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2016/877E/eng@2016-09-09/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2016/877E/eng@2016-09-09" />
+          <FRBRdate date="2016-09-09" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2016/877E/eng@2016-09-09/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2016/877E/eng@2016-09-09.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2016-09-09" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="639" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2016-09-09" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20160909_1" date="2016-09-09" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_442" />
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <destination href="/akn/in/act/gsr/2016/877E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20160909_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2016/877E/eng@2016-09-09" showAs="The Companies (Mediation and Conciliation) Rules, 2016" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2016-09-09">New Delhi, the 9th September, 2016</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 877 (E).—In exercise of the powers conferred under <ref href="/akn/in/act/2013/18/~sec_442">section 442</ref> read with <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following rules, namely :</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short Title and Commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Mediation and Conciliation) Rules, 2016.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,─</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Regional Director” means the person appointed by the Central Government in the Ministry of Corporate Affairs as a Regional Director ;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Annexure” means the annexure attached to these rules ;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Form” or “e-Form” means a form set forth in the Annexure which shall be used for the matter to which it relates ;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“Panel” means the Mediation and Conciliation Panel.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The words and expressions used in these rules but not defined and defined in the Act or in the Companies (Specification of Definitions Details) Rules, 2014 shall have the meanings respectively assigned to them in the Act or the rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Panel of mediators or conciliators</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Regional Director shall prepare a panel of experts willing and eligible to be appointed as mediators or conciliators in the respective regions and such panel shall be placed on the website of the Ministry of Corporate Affairs or on any other website as may be notified by the Central Government.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Regional Director may invite applications from persons interested in getting empanelled as mediator or conciliator and possessing the requisite qualifications specified in <ref href="#rule_4">Rule 4</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>A person who intends to get empanelled as mediator or conciliator and possesses the requisite qualifications shall apply to the Regional Director in Form MDC-1.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Application received under <ref href="#rule_3__subrule_3">sub-rule (3)</ref>, if rejected by the Regional Director, the Regional Director shall record the reasons in writing for the same.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_5">
+          <num>(5)</num>
+          <intro>
+            <p>The Regional Director shall invite applications from persons interested in getting empanelled as mediator or conciliator every year during the month of February and update the Panel which shall be effective from 1st of April of every year:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_5__proviso_1">
+            <content>
+              <p>Provided that for Financial Year 2016-17, the Regional Director may call for applications from the persons interested in getting empanelled as mediator or conciliator, within 60 days from the date of publication of these rules and prepare the panel for the current financial year within a period of 30 days.</p>
+            </content>
+          </proviso>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Qualifications for empanelment</heading>
+        <intro>
+          <p>A person shall not be qualified for being empanelled as mediator or conciliator unless he ─</p>
+        </intro>
+        <clause eId="rule_4__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>has been a Judge of the Supreme Court of India ; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>has been a Judge of a High Court ; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>has been a District and Sessions Judge ; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>has been a Member or Registrar of a Tribunal constituted at the National level under any law for the time being in force ; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_e">
+          <num>(e)</num>
+          <content>
+            <p>has been an officer in the Indian Corporate Law Service or Indian Legal Service with fifteen years experience ; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_f">
+          <num>(f)</num>
+          <content>
+            <p>is a qualified legal practitioner for not less than ten years ; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_g">
+          <num>(g)</num>
+          <content>
+            <p>is or has been a professional for at least fifteen years of continuous practice as Chartered Accountant or Cost Accountant or Company Secretary ; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_h">
+          <num>(h)</num>
+          <content>
+            <p>has been a Member or President of any State Consumer Forum ; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_i">
+          <num>(i)</num>
+          <content>
+            <p>is an expert in mediation or conciliation who has successfully undergone training in mediation or conciliation.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Disqualifications for empanelment</heading>
+        <intro>
+          <p>A person shall be disqualified for being empanelled as mediator or conciliator, if he ─</p>
+        </intro>
+        <clause eId="rule_5__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>is an undischarged insolvent or has applied to be adjudicated as an insolvent and his application is pending ;</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>has been convicted for an offence which, in the opinion of the Central Government, involves moral turpitude ;</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>has been removed or dismissed from the service of the Government or the Corporation owned or controlled by the Government ;</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>has been punished in any disciplinary proceeding, by the appropriate disciplinary authority ; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_e">
+          <num>(e)</num>
+          <content>
+            <p>has, in the opinion of the Central Government, such financial or other interest in the subject matter of dispute or is related to any of the parties, as is likely to affect prejudicially the discharge by him of his functions as a mediator or conciliator.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Application for appointment of Mediator or Conciliator and his appointment</heading>
+        <subrule eId="rule_6__subrule_1">
+          <num>(1)</num>
+          <clause eId="rule_6__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>Parties concern may agree on the name of the sole mediator or conciliator for mediation or conciliation between them;</p>
+            </content>
+          </clause>
+          <clause eId="rule_6__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>Where, there are two or more sets of parties and are unable to agree on a sole mediator or conciliator, the Central Government or the Tribunal or the Appellate Tribunal may ask each party to nominate the mediator or conciliator or the Central Government or the Tribunal or the Appellate Tribunal may appoint the mediator or conciliator, as may be deemed necessary for mediation or conciliation between the parties.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_6__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The application to the Central Government or the Tribunal or the Appellate Tribunal, as the case may be, for referring the matter pertaining to any proceeding pending before it for mediation or conciliation shall be in Form MDC-2 and shall be accompanied with a fee of one thousand rupees.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>On receipt of an application under <ref href="#rule_6__subrule_2">sub-rule (2)</ref>, the Central Government or the Tribunal or the Appellate Tribunal shall appoint one or more experts from the panel.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The Central Government or the Tribunal or the Appellate Tribunal, as the case may be, before which any proceeding is pending may, suo motu, refer any matter pertaining to such proceeding to such number of experts from the Mediation and Conciliation Panel, if it deems fit in the interest of parties.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Deletion from the Panel</heading>
+        <content>
+          <p>The Regional Director may by recording reasons in writing and after giving him an opportunity of being heard, remove any person from the Panel.</p>
+        </content>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Withdrawing name from Panel</heading>
+        <content>
+          <p>Any person who intends to withdraw his name from the Mediation and Conciliation Panel may make an application to the Regional Director indicating the reasons for such withdrawal and the Regional Director shall take a decision on such application within fifteen days of receipt of such application and update the Panel accordingly.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Duty of mediator or conciliator to disclose certain facts</heading>
+        <subrule eId="rule_9__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>It shall be the duty of a mediator or conciliator to disclose to the Central Government or the Tribunal or the Appellate Tribunal, as the case may be, about any circumstances which may give rise to a reasonable doubt as to his independence or impartiality in carrying out his functions.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_9__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Every mediator or conciliator shall from the time of his appointment and throughout continuance of the mediation or conciliation proceedings, without any delay, disclose to the parties about existence of any circumstance referred to in <ref href="#rule_9__subrule_1">sub-rule (1)</ref>.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Withdrawal of appointment</heading>
+        <intro>
+          <p>The Central Government or the Tribunal or the Appellate Tribunal as the case may be, upon receiving any disclosure furnished by the mediator or conciliator under <ref href="#rule_9">rule 9</ref>, or after receiving any other information from a party or other person in any proceeding which is pending and on being satisfied that such disclosures or information has raised a reasonable doubt as to the independence or impartiality of such mediator or conciliator, may withdraw his appointment and in his place, appoint any other mediator or conciliator in that proceeding :</p>
+        </intro>
+        <proviso eId="rule_10__proviso_1">
+          <content>
+            <p>Provided that the mediator or conciliator may, offer to withdraw himself from such proceeding and request the Central Government or the Tribunal or the Appellate Tribunal as the case may be to appoint any other mediator or conciliator.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_11" period="#tg_1">
+        <num>11.</num>
+        <heading>Procedure for disposal of matters</heading>
+        <subrule eId="rule_11__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>For the purposes of mediation and conciliation, the mediator or conciliator shall follow the following procedure, namely :-</p>
+          </intro>
+          <subclause eId="rule_11__subrule_1__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>he shall fix, in consultation with the parties, the dates and the time of each mediation or conciliation session, where all parties have to be present ;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_11__subrule_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>he shall hold the mediation or conciliation at the place decided by the Central Government or the Tribunal or the Appellate Tribunal, as the case may be, or such other place where the parties and the mediator or conciliator jointly agree ;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_11__subrule_1__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>he may conduct joint or separate meetings with the parties ;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_11__subrule_1__subcl_iv">
+            <num>(iv)</num>
+            <intro>
+              <p>each party shall, ten days before a session, provide to the mediator or conciliator a brief memorandum setting forth the issues, which need to be resolved, and his position in respect of those issues and all information reasonably required for the mediator or conciliator to understand the issue and a copy of such memorandum shall also be given to the opposite party or parties:</p>
+            </intro>
+            <proviso eId="rule_11__subrule_1__subcl_iv__proviso_1">
+              <content>
+                <p>Provided that in suitable or appropriate cases, the above mentioned period may be reduced at the discretion of the mediator or conciliator;</p>
+              </content>
+            </proviso>
+          </subclause>
+          <subclause eId="rule_11__subrule_1__subcl_v">
+            <num>(v)</num>
+            <content>
+              <p>each party shall furnish to the mediator or conciliator such other information as may be required by him in connection with the issues to be resolved.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_11__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Where there is more than one mediator or conciliator, the mediator or conciliators may first concur with the party that agreed to nominate him and thereafter interact with the other mediator or conciliator, with a view to resolve the dispute.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_12" period="#tg_1">
+        <num>12.</num>
+        <heading>Mediator or Conciliator not bound by the <ref href="/akn/in/act/1872/1" bnl:deemed="/akn/in/act/2023/47" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Indian Evidence Act, 1872</ref> or the Code of Civil Procedure, 1908</heading>
+        <content>
+          <p>The mediator or conciliator shall not be bound by the <ref href="/akn/in/act/1872/1" bnl:deemed="/akn/in/act/2023/47" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Indian Evidence Act, 1872</ref> or the Code of Civil Procedure, 1908 while disposing the matter, but shall be guided by the principles of fairness and natural justice, having regard to the rights and obligations of the parties, usages of trade, if any, and the circumstances of the dispute.</p>
+        </content>
+      </rule>
+      <rule eId="rule_13" period="#tg_1">
+        <num>13.</num>
+        <heading>Representation of parties</heading>
+        <intro>
+          <p>The parties shall ordinarily be present personally or through an authorised attorney at the sessions or meetings notified by the mediator or conciliator:</p>
+        </intro>
+        <proviso eId="rule_13__proviso_1">
+          <content>
+            <p>Provided that the parties may be represented by an authorised person or counsel with the permission of the mediator or conciliator in such sessions or meetings and the mediator or conciliator or the Central Government or the Tribunal or the Appellate Tribunal as the case may be, shall be entitled to direct or ensure the presence of any party to appear in person:</p>
+          </content>
+        </proviso>
+        <proviso eId="rule_13__proviso_2">
+          <content>
+            <p>Provided further that the party not residing in India may, with the permission of the mediator or conciliator, be represented by his or her authorised representative at the sessions or meetings.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_14" period="#tg_1">
+        <num>14.</num>
+        <heading>Consequences of non-attendance of parties at sessions or meetings on due dates</heading>
+        <content>
+          <p>If a party fails to attend a session or a meeting fixed by the mediator or conciliator deliberately or wilfully for two consecutive times, the mediation or conciliation shall be deemed to have failed and mediator or conciliator shall report the matter to the Central Government or the Tribunal or the Appellate Tribunal, as the case may be.</p>
+        </content>
+      </rule>
+      <rule eId="rule_15" period="#tg_1">
+        <num>15.</num>
+        <heading>Administrative assistance</heading>
+        <content>
+          <p>In order to facilitate the conduct of mediation or conciliation proceedings, the mediator or conciliator with the consent of the parties, may arrange for administrative assistance by a suitable institution or person.</p>
+        </content>
+      </rule>
+      <rule eId="rule_16" period="#tg_1">
+        <num>16.</num>
+        <heading>Offer of settlement by parties</heading>
+        <subrule eId="rule_16__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Any party to the proceeding may, “without prejudice” offer a settlement to the other party at any stage of the proceedings, with a notice to the mediator or conciliator.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_16__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Any party to the proceeding may make a, “with prejudice” offer to the other party at any stage of the proceedings with a notice to the mediator or conciliator.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_17" period="#tg_1">
+        <num>17.</num>
+        <heading>Role of Mediator or Conciliator</heading>
+        <intro>
+          <p>The mediator or conciliator shall attempt to facilitate voluntary resolution of the dispute by the parties, and communicate the view of each party to the other, assist them in identifying issues, reducing misunderstandings, clarifying priorities, exploring areas of compromise and generating options in an attempt to resolve the dispute, emphasising that it is the responsibility of the parties to take decision which affect them and he shall not impose any terms of settlement on the parties :</p>
+        </intro>
+        <proviso eId="rule_17__proviso_1">
+          <content>
+            <p>Provided that on consent of both the parties, the mediator or conciliator may impose such terms and conditions on the parties for early settlement of the dispute as he may deem fit.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_18" period="#tg_1">
+        <num>18.</num>
+        <heading>Parties alone responsible for taking decision</heading>
+        <content>
+          <p>The parties shall be made to understand that the mediator or conciliator facilitates in arriving a decision to resolve the dispute and that he shall not and cannot impose any settlement nor the mediator or conciliator give any assurance that the mediation or conciliation shall result in a settlement and the mediator or conciliator shall not impose any decision on the parties.</p>
+        </content>
+      </rule>
+      <rule eId="rule_19" period="#tg_1">
+        <num>19.</num>
+        <heading>Time limit for completion of mediation or conciliation</heading>
+        <subrule eId="rule_19__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The process for any mediation or conciliation under these rules shall be completed within a period of three months from the date of appointment of expert or experts from the Panel.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_19__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>On the expiry of three months from the date of appointment of expert from the Panel, the mediation or conciliation process shall stand terminated.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_19__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>In case of mediation or conciliation in relation to any proceeding before Tribunal or Appellate Tribunal which could not be completed within three months, the Tribunal or as the case may be, the Appellate Tribunal, may on the application of mediator or conciliator or any of the party to the proceedings, extend the period for mediation or conciliation by such period not exceeding three months.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_20" period="#tg_1">
+        <num>20.</num>
+        <heading>Parties to act in good faith</heading>
+        <content>
+          <p>All the parties shall commit to participate in the proceedings in good faith with the intention to settle the dispute.</p>
+        </content>
+      </rule>
+      <rule eId="rule_21" period="#tg_1">
+        <num>21.</num>
+        <heading>Confidentiality, disclosure and inadmissibility of information</heading>
+        <subrule eId="rule_21__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>When a mediator or conciliator receives factual information concerning the dispute from any party, he shall disclose the substance of that information to the other party, so that the other party may have an opportunity to present such explanation as it may consider appropriate :</p>
+          </intro>
+          <proviso eId="rule_21__subrule_1__proviso_1">
+            <content>
+              <p>Provided that when a party gives information to the mediator or conciliator subject to a specific condition that the information may be kept confidential, the mediator or conciliator shall not disclose that information to the other party.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_21__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The receipt or perusal, or preparation of records, reports or other documents by the mediator or conciliator, while serving in that capacity shall be confidential and the mediator or conciliator shall not be compelled to divulge information regarding those documents nor as to what transpired during the mediation or conciliation before the Central Government or the Tribunal or the Appellate Tribunal or as the case may be, or any other authority or any person or group of persons.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_21__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>The parties shall maintain confidentiality in respect of events that transpired during the mediation and conciliation and shall not rely on or introduce the said information in other proceedings as to ─</p>
+          </intro>
+          <subclause eId="rule_21__subrule_3__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>views expressed by a party in the course of the mediation or conciliation proceedings ;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_21__subrule_3__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>documents obtained during the mediation or conciliation which were expressly required to be treated as confidential or other notes, drafts or information given by the parties or the mediator or conciliator.</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_21__subrule_3__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>proposals made or views expressed by the mediator or conciliator ;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_21__subrule_3__subcl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>admission made by a party in the course of mediation or conciliation proceedings.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_21__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>There shall be no audio or video recording of the mediation or conciliation proceedings.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_21__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>No statement of parties or the witnesses shall be recorded by the mediator or conciliator.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_22" period="#tg_1">
+        <num>22.</num>
+        <heading>Privacy</heading>
+        <content>
+          <p>The mediation or conciliation sessions or meetings shall be conducted in privacy where the persons as mentioned in <ref href="#rule_13">rule 13</ref> shall be entitled to represent parties but other persons may attend only with the permission of the parties and with the consent of the mediator or conciliator.</p>
+        </content>
+      </rule>
+      <rule eId="rule_23" period="#tg_1">
+        <num>23.</num>
+        <heading>Protection of action taken in good faith</heading>
+        <content>
+          <p>No mediator or conciliator shall be held liable for anything, which is done or omitted to be done by him, in good faith during the mediation or conciliation proceedings for civil or criminal action nor shall be summoned by any party to the suit or proceeding to appear before the Central Government or the Tribunal or the Appellate Tribunal, as the case may be, to testify regarding information received by him or action taken by him or in respect of drafts or records prepared by him or shown to him during the mediation or conciliation proceedings.</p>
+        </content>
+      </rule>
+      <rule eId="rule_24" period="#tg_1">
+        <num>24.</num>
+        <heading>Communication between mediator or conciliator and the Central Government or the Tribunal or the Appellate Tribunal</heading>
+        <intro>
+          <p>In order to preserve the confidence of parties in the Central Government or the Tribunal or the Appellate Tribunal as the case may be and the neutrality of the mediator or conciliator, there shall be no communication between the mediator or conciliator and the Central Government or the Tribunal or the Appellate Tribunal, as the case may be, in the subject matter :</p>
+        </intro>
+        <proviso eId="rule_24__proviso_1">
+          <content>
+            <p>Provided that, if any communication between the mediator or conciliator and the Central Government or the Tribunal or the Appellate Tribunal, as the case may be, is necessary, it shall be in writing and copies of the same shall be given to the parties or the authorised representative :</p>
+          </content>
+        </proviso>
+        <proviso eId="rule_24__proviso_2">
+          <intro>
+            <p>Provided further that communication between the mediator or conciliator and the Central Government or the Tribunal or the Appellate Tribunal, as the case may be, shall be limited to communication by the mediator or conciliator:</p>
+          </intro>
+          <subclause eId="rule_24__proviso_2__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>about the failure of the party to attend ;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_24__proviso_2__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>about the consent of the parties ;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_24__proviso_2__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>about his assessment that the case is not suited for settlement through the mediation or conciliation;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_24__proviso_2__subcl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>about settlement of dispute between the parties.</p>
+            </content>
+          </subclause>
+        </proviso>
+      </rule>
+      <rule eId="rule_25" period="#tg_1">
+        <num>25.</num>
+        <heading>Settlement agreement</heading>
+        <subrule eId="rule_25__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Where an agreement is reached between the parties in regard to all the issues or some of the issues in the proceeding, the same shall be reduced to writing and signed by the parties and if any counsel has represented the parties, the conciliator or mediator may also obtain the signature of such counsel on the settlement agreement.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_25__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The agreement of the parties so signed shall be submitted to the mediator or conciliator who shall, with a covering letter signed by him, forward the same to the Central Government or the Tribunal or the Appellate Tribunal, as the case may be.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_25__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Where no agreement is reached at between the parties, before the time limit specified in <ref href="#rule_19">rule 19</ref>, or where the mediator or conciliator is of the view that no settlement is possible, he shall report the same to the Central Government or the Tribunal or the Appellate Tribunal, as the case may be, in writing.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_26" period="#tg_1">
+        <num>26.</num>
+        <heading>Fixing date for recording settlement and passing order</heading>
+        <subrule eId="rule_26__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Central Government or the Tribunal or the Appellate Tribunal as the case may be, shall fix a date of hearing normally within fourteen days from the date of receipt of the report of the mediator or conciliator under <ref href="#rule_25">rule 25</ref> and on such date of hearing, if the Central Government or the Tribunal or the Appellate Tribunal, as the case may be, is satisfied that the parties have settled their dispute, it shall pass an order in accordance with terms thereof.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_26__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>If the settlement disposes of only certain issues arising in the proceeding, on the basis of which any order is passed as stated in <ref href="#rule_26__subrule_1">sub-rule (1)</ref>, the Central Government or the Tribunal or the Appellate Tribunal, as the case may be, shall proceed further to decide the remaining issues.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_27" period="#tg_1">
+        <num>27.</num>
+        <heading>Expenses of the mediation and conciliation</heading>
+        <subrule eId="rule_27__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>At the time of referring the matter to the mediation or conciliation, the Central Government or the Tribunal or the Appellate Tribunal, as the case may be, may fix the fee of the mediator or conciliator and as far as possible, a consolidated sum may be fixed rather than for each session or meeting.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_27__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The expense of the mediation or conciliation including the fee of the mediator or conciliator, costs of administrative assistance and other ancillary expenses concerned, shall be borne equally by the various contesting parties or as may be otherwise directed by the Central Government or the Tribunal or the Appellate Tribunal, as the case may be.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_27__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Each party shall bear the costs for production of witnesses on his side including experts or for production of documents.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_27__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The mediator or conciliator may, before the commencement of the mediation or conciliation, direct the parties to deposit equal share of the probable costs of the mediation or conciliation including the fees to be paid to the mediator or conciliator.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_27__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>If any party or parties do not pay the amount referred to <ref href="#rule_27__subrule_4">sub-rule (4)</ref>, the Central Government or the Tribunal or the Appellate Tribunal, as the case may be, shall on the application of the mediator or conciliator, or any party, issue appropriate directions to the concerned parties.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_27__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>The mediation or conciliation shall commence only on the deposit of amount referred to in <ref href="#rule_27__subrule_4">sub-rule (4)</ref> and in case amount is not paid before such commencement, the mediation or conciliation shall be deemed to have terminated.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_28" period="#tg_1">
+        <num>28.</num>
+        <heading>Ethics to be followed by Mediator or Conciliator</heading>
+        <intro>
+          <p>The mediator or conciliator shall─</p>
+        </intro>
+        <clause eId="rule_28__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>follow and observe the rules strictly and with due diligence ;</p>
+          </content>
+        </clause>
+        <clause eId="rule_28__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>not carry on any activity or conduct which shall reasonably be considered as conduct unbecoming of a mediator or conciliator ;</p>
+          </content>
+        </clause>
+        <clause eId="rule_28__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>uphold the integrity and fairness of the mediation or conciliation process;</p>
+          </content>
+        </clause>
+        <clause eId="rule_28__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>ensure that the parties involved in the mediation or conciliation are fairly informed and have an adequate understanding of the procedural aspects of the process ;</p>
+          </content>
+        </clause>
+        <clause eId="rule_28__cl_e">
+          <num>(e)</num>
+          <content>
+            <p>satisfy himself or herself that he or she is qualified to undertake and complete the assignment in a professional manner ;</p>
+          </content>
+        </clause>
+        <clause eId="rule_28__cl_f">
+          <num>(f)</num>
+          <content>
+            <p>disclose any interest or relationship likely to affect impartiality or which might seek an appearance of partiality or bias ;</p>
+          </content>
+        </clause>
+        <clause eId="rule_28__cl_g">
+          <num>(g)</num>
+          <content>
+            <p>avoid, while communicating with the parties, any impropriety or appearance of impropriety ;</p>
+          </content>
+        </clause>
+        <clause eId="rule_28__cl_h">
+          <num>(h)</num>
+          <content>
+            <p>be faithful to the relationship of trust and confidentiality imposed in the office of mediator or conciliator ;</p>
+          </content>
+        </clause>
+        <clause eId="rule_28__cl_i">
+          <num>(i)</num>
+          <content>
+            <p>conduct all proceedings related to the resolutions of a dispute, in accordance with the relevant applicable law ;</p>
+          </content>
+        </clause>
+        <clause eId="rule_28__cl_j">
+          <num>(j)</num>
+          <content>
+            <p>recognise that the mediation or conciliation is based on principles of self-determination by the parties and that the mediation or conciliation process relies upon the ability of parties to reach a voluntary, undisclosed agreement ; and</p>
+          </content>
+        </clause>
+        <clause eId="rule_28__cl_k">
+          <num>(k)</num>
+          <content>
+            <p>maintain the reasonable expectations of the parties as to confidentiality and refrain from promises or guarantees of results.</p>
+          </content>
+        </clause>
+        <proviso eId="rule_28__proviso_1">
+          <content>
+            <p>Provided that if any party finds conduct of mediator or conciliator violative of ethics laid down in this rule, the party may immediately bring it to the notice of the Regional Director.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_29" period="#tg_1">
+        <num>29.</num>
+        <heading>Resort to arbitral or judicial proceedings</heading>
+        <content>
+          <p>The parties shall not initiate, during the mediation or conciliation under these rules, any arbitral or judicial proceedings in respect of a matter that is the subject-matter of the mediation or conciliation, except that a party may initiate arbitral or Judicial proceedings, where, in his, opinion, such proceedings are necessary for protecting his rights.</p>
+        </content>
+      </rule>
+      <rule eId="rule_30" period="#tg_1">
+        <num>30.</num>
+        <heading>Matters not to be referred to the mediation or conciliation</heading>
+        <intro>
+          <p>The following matters shall not be referred to mediation or conciliation, namely :—</p>
+        </intro>
+        <clause eId="rule_30__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>the matters relating to proceedings in respect of inspection or investigation under Chapter XIV of the Act; or the matters which relate to defaults or offences for which applications for compounding have been made by one or more parties.</p>
+          </content>
+        </clause>
+        <clause eId="rule_30__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>cases involving serious and specific allegations of fraud, fabrication of documents forgery, impersonation, coercion etc.</p>
+          </content>
+        </clause>
+        <clause eId="rule_30__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>cases involving prosecution for criminal and non-compoundable offences.</p>
+          </content>
+        </clause>
+        <clause eId="rule_30__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>cases which involve public interest or interest of numerous persons who are not parties before the Central Government or the Tribunal or the Appellate Tribunal as the case may be.</p>
+          </content>
+        </clause>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/877E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2016/877E" />
+                <FRBRalias value="The Companies (Mediation and Conciliation) Rules, 2016: FORM MDC-l" name="title" />
+                <FRBRdate date="2016-09-09" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="877E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/877E/eng@2016-09-09/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2016/877E/eng@2016-09-09" />
+                <FRBRdate date="2016-09-09" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/877E/eng@2016-09-09/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/877E/eng@2016-09-09.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM MDC-l</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>[See <ref href="#rule_3__subrule_3">rule 3(3) of the Companies (Mediation and Conciliation) Rules, 2016</ref>]</p>
+                <p>Application for Empanelment of Mediator or Conciliator on the Panel</p>
+                <p>To</p>
+                <p>The Regional Director ________</p>
+                <p>I ........................................................... S/o or D/o or W/o*…………………….. resident of</p>
+                <p>.................................... (address) am hereby pleased to offer my services as Mediator or Conciliator so as to take up any assignment or matters referred by the Central Government at the places furnished hereunder:</p>
+                <p>1.________ 2._________ 3.___________ 4._______________</p>
+                <p>I possess requisite qualifications and experience in the following fields for the past _____years. In this regard, my resume or an illustrative memoranda as to my qualifications, experience, notable achievements with relevant proofs and declaration are enclosed hereto in two sets duly attested.</p>
+                <p>Area of Experience in brief :</p>
+                <p>I shall abide by the Companies (Mediation and Conciliation) Rules, 2016 and such other relevant rules or Code of Conduct or Guidelines as may be specified from time to time.</p>
+                <p>I state that upon the receipt of the intimation of offer of empanelment, the necessary documentation shall also be executed.</p>
+                <p>I request you to consider my application for empanelment in the Panel.</p>
+                <p>Place :</p>
+                <p>Dated : Signature</p>
+                <p>Encl :</p>
+                <p>(Seal)</p>
+                <p>*Strike off whichever is not applicable.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/877E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2016/877E" />
+                <FRBRalias value="The Companies (Mediation and Conciliation) Rules, 2016: FORM MDC-2" name="title" />
+                <FRBRdate date="2016-09-09" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="877E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/877E/eng@2016-09-09/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2016/877E/eng@2016-09-09" />
+                <FRBRdate date="2016-09-09" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/877E/eng@2016-09-09/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/877E/eng@2016-09-09.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM MDC-2</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>[See <ref href="#rule_6__subrule_2">rule 6(2) of the Companies (Mediation and Conciliation) Rules, 2016</ref>]</p>
+                <p>Application for referring the matter to the Panel</p>
+                <p>To</p>
+                <p>The (Designated Officer)</p>
+                <p>The Central Government/Tribunal/Appellate Tribunal.</p>
+                <p>I ………………………………………….S/o or D/o or W/o*……………………..resident of _______________________(address) being a party in the proceeding before Central Government/Tribunal/Appellate Tribunal under section ____________of the Act bearing reference number ___________(if any) hereby apply for referring the matter to the Mediation and Conciliation Panel.</p>
+                <p>The requisite fee has been paid vide …………………………(details of fees paid).</p>
+                <p>Place :</p>
+                <p>Dated :</p>
+                <p>SIGNATURE</p>
+                <p>* Strike off whichever is not applicable</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

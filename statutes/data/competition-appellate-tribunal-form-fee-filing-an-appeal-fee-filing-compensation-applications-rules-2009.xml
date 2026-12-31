@@ -1,0 +1,413 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2009/387E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2009/387E" />
+          <FRBRalias value="The Competition Appellate Tribunal (Form and fee for filing an appeal and fee for filing compensation applications) Rules, 2009" name="title" />
+          <FRBRdate date="2009-06-04" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="387E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2009/387E/eng@2009-06-04/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2009/387E/eng@2009-06-04" />
+          <FRBRdate date="2009-06-04" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2009/387E/eng@2009-06-04/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2009/387E/eng@2009-06-04.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2009-06-04" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="329" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2009-06-04" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20090604_1" date="2009-06-04" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_ma" />
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_me" />
+            <source href="/akn/in/act/2003/12/~sec_53B__subsec_2" />
+            <source href="/akn/in/act/2003/12/~sec_53N__subsec_2" />
+            <destination href="/akn/in/act/gsr/2009/387E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20090604_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2009/387E/eng@2009-06-04" showAs="The Competition Appellate Tribunal (Form and fee for filing an appeal and fee for filing compensation applications) Rules, 2009" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2009-06-04">New Delhi, the 4th June, 2009</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 387(E).—In exercise of the powers conferred by clauses (ma) and (me) of sub-section (2) of section 63 read with sub-section (2) of section 53B and sub-section (2) of section 53N, of the Competition Act, 2002 (12 of 2003) the Central Government hereby makes the following rules, namely: -</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Competition Appellate Tribunal (Form and fee for filing an appeal and fee for filing compensation applications) Rules, 2009.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires, -</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>‘Act’ means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>‘appeal’ means an appeal preferred under sub-section (1) of section 53B of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>‘Appellate Tribunal’ means the Competition Appellate Tribunal established under sub-section (1) of section 53A of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>‘Chairperson’ means the Chairperson of the Appellate Tribunal appointed under sub-section (1) of section 53D of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>‘Commission’ means the Competition Commission of India established under sub-section (1) of section 7 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>‘Form’ means the form specified in <ref href="#sched_1">the Schedule</ref> to these Rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>‘Member’ means the Member of the Competition Appellate Tribunal appointed under sub-section (2) of section 53D;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_h">
+            <num>(h)</num>
+            <content>
+              <p>‘party’ means a person who prefers an appeal before the Appellate Tribunal and includes respondent;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>‘Register’ means the Registrar of the Appellate Tribunal and includes an officer of such Appellate Tribunal who is authorized by the Chairperson to function as Registrar;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_j">
+            <num>(j)</num>
+            <content>
+              <p>‘Registry’ means the registry of the Appellate Tribunal.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The words and expressions used but not defined in these rules and defined in the Competition Act, 2002 (12 of 2003) shall have the same meaning assigned to them in that Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Form and verification while filing an appeal</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>A memorandum of appeal shall be presented in the Registry or shall be sent by registered post addressed to Registrar of the Appellate Tribunal in the Form appended to these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>A memorandum of appeal sent by post shall be deemed to have been presented on the day it was received in the registry.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Every Memorandum of Appeal shall be in five copies and shall be accompanied with the certified copy of the direction or decision or order against which the appeal is filed.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>where a party is represented by an authorized representative, a copy of the authorisation to act as the authorised representative and the written consent thereto by such authorized representative, shall be appended to memorandum of the appeal.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>Every memorandum of appeal presented to the Appellate Tribunal shall be in English and in case it is in some other Indian language, it shall be accompanied by a copy translated in English and shall be fairly and legibly type written, lithographed or printed in double spacing on one side of standard petition paper with an inner margin of about four centimeters width on top and with a right margin of 2.5 cm, and left margin of 5cm, duly paginated, indexed and stitched together in paper book form.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>Procedure for filing the appeal shall be as decided by the Appellate Tribunal.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Fee</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Every memorandum of appeal and compensation application shall be accompanied with a fee provided in <ref href="#rule_4__subrule_2">sub-rule (2)</ref> and such fee may be remitted in the form of demand draft drawn in favour of Pay and Accounts Officer, Ministry of Corporate Affairs, payable at New Delhi.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <subclause eId="rule_4__subrule_2__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>The amount of fee payable in respect of appeal and compensation application made to the Appellate Tribunal shall be as follows:-</p>
+              <p>Appeal</p>
+              <p>Amount of penalty imposed Amount of fees payable</p>
+              <p>1. Less than twenty thousand rupees : Rs.1,000</p>
+              <p>2. Twenty thousand or more rupees but less than one lakh : Rs.2,500</p>
+              <p>3. One lakh or more rupees : Rs.2,500 plus Rs.1,000 for every additional one lakh of penalty or fraction thereof, subject to a maximum of Rs.3,00,000.</p>
+              <p>Compensation application</p>
+              <p>Amount of compensation claimed Amount of fees payable</p>
+              <p>1. Less than one lakh rupees : Rs.1,000</p>
+              <p>2. More than one lakh rupees : Rs.1,000 plus Rs.1,000 for every additional one lakh of compensation claimed or fraction thereof, subject to a maximum of Rs.3,00,000.</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__subrule_2__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>Amount of fee payable in respect of any other appeal against a direction or decision or order of the Commission under the Act shall be rupees ten thousand only.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Tribunal may, to advance the cause of justice and in suitable cases, waive payment of fee or portion thereof, taking into consideration the economic condition or indigent circumstances of the petitioner or appellant or applicant or such other reason, as the case may be, by an order for reasons to be recorded.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The Central Government may review the fee under <ref href="#rule_4">rule 4</ref> after every two years and the fee may be amended by a notification.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Powers to relax</heading>
+        <content>
+          <p>The Central Government shall have power to relax any provision of these rules with respect to any class or category of cases.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2009/387E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2009/387E" />
+                <FRBRalias value="The Competition Appellate Tribunal (Form and fee for filing an appeal and fee for filing compensation applications) Rules, 2009: FORM" name="title" />
+                <FRBRdate date="2009-06-04" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="387E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2009/387E/eng@2009-06-04/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2009/387E/eng@2009-06-04" />
+                <FRBRdate date="2009-06-04" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2009/387E/eng@2009-06-04/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2009/387E/eng@2009-06-04.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM</p>
+            <p class="reference">{ See Rule 3 }</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>Memorandum of Appeal preferred under sub-section (1) and (2) of section 53B of</p>
+                <p>the Competition Act, 2002</p>
+                <p>IN THE COMPETITION APPELLATE TRIBUNAL</p>
+                <p>AT ____________</p>
+                <p>APPELLATE JURISDICTION</p>
+                <p>APPEAL NO. ______OF 200</p>
+                <p>CAUSE TITLE</p>
+                <p>Between</p>
+                <p>A.B. ...........Appellant (s)</p>
+                <p>And</p>
+                <p>C.D. ...........Respondent(s)</p>
+                <p>[ including appropriate commission/adjudicating officer ]</p>
+                <p>( with short address )</p>
+                <p>1. Details of Appeal</p>
+                <p>[ appeal under section..........of the Competition Act, 2002 against impugned order of the</p>
+                <p>(Competition Commission of India) dated ........passed under section ..................of the</p>
+                <p>Competition Act, 2002.</p>
+                <p>2. Date on which the order appealed against is communicated and proof thereof, if any.</p>
+                <p>3. The address of the appellant for service is as set out hereunder:</p>
+                <p>(i) Postal address including PIN code</p>
+                <p>(ii) Phone number including mobile number.</p>
+                <p>(iii) E-mail</p>
+                <p>(iv) Fax No.</p>
+                <p>(v) Address of authorized representative with Phone No., Fax No., e-mail</p>
+                <p>4. The address of the respondents for service of all notices in the appeal are as set out</p>
+                <p>hereunder :</p>
+                <p>(i) Postal address including PIN code</p>
+                <p>(ii) Phone number</p>
+                <p>(iii) E-mail</p>
+                <p>(iv) Fax Number</p>
+                <p>(v) Mobile Number</p>
+                <p>(vi) Address of authorized representative with Phone number, Fax number, e-mail and</p>
+                <p>mobile number.</p>
+                <p>5. Jurisdiction of the Appellate Tribunal</p>
+                <p>The appellant declares that the subject matter of the appeal is within the jurisdiction of this</p>
+                <p>Tribunal:</p>
+                <p>6. Limitation</p>
+                <p>The Appellant/s declare that the appeal is within the period specified in sub-section (2) of</p>
+                <p>section 53B of the Act. ( Explain how the appeal is within the period prescribed in case the</p>
+                <p>appeal is preferred after the expiry of 60 days from the date of order/direction/decision against</p>
+                <p>which this appeal is preferred ). In case the appeal is barred by limitation, the number of days of</p>
+                <p>delay should be given along with interlocutory application for condonation of delay.</p>
+                <p>7. Facts of the case</p>
+                <p>The facts of the case are given below :</p>
+                <p>(give here a concise statement of facts in a chronological order followed by elaboration of issues</p>
+                <p>including the question of law arising in the appeal. Each paragraph should deal with, as far as</p>
+                <p>possible a separate issue. )</p>
+                <p>8. Formulate (i) the facts in issue or specify the dispute between the parties and (ii)</p>
+                <p>summarize the questions of law that arise for consideration in the appeal :</p>
+                <p>(a) Facts in issue</p>
+                <p>(b) Question of law</p>
+                <p>9. Grounds raised with legal provisions</p>
+                <p>10. Matters not previously filed or pending with any other court</p>
+                <p>The appellant further declares that the appellant had not previously filed any writ petition or suit</p>
+                <p>regarding the matter in respect of which this appeal is preferred before any court or any other</p>
+                <p>authority nor any such writ petition or suit is pending before any of them.</p>
+                <p>[ In case the appellant previously had filed any such writ petition or suit, the stage at which it is</p>
+                <p>pending and, if decided, the outcome of the same should be specified and a copy of the order</p>
+                <p>should also be annexed ].</p>
+                <p>11. Specify below explaining the grounds for such relief (s) and the legal provisions, if any,</p>
+                <p>relied upon.</p>
+                <p>12. Details of interim application, if any, preferred along with appeal.</p>
+                <p>13. Details of appeal/s, if any preferred before this Appellate Tribunal against the same</p>
+                <p>impugned order/direction, by Respondents with numbers, dates... and interim order, if any</p>
+                <p>passed in that appeal (if known).</p>
+                <p>14. Index</p>
+                <p>[An index containing the details of the documents in chronological order relied upon is</p>
+                <p>enclosed].</p>
+                <p>15. Particulars of fee payable and details of bank draft in favour of Pay and Accounts</p>
+                <p>Officer, Ministry of Corporate Affairs, New Delhi.</p>
+                <p>In respect of the fee for appeal.</p>
+                <p>Name of the Bank ______________Branch________payable at Delhi. DD No.</p>
+                <p>________________Date.</p>
+                <p>16. List of enclosures :</p>
+                <p>1.</p>
+                <p>2.</p>
+                <p>3.</p>
+                <p>4.</p>
+                <p>17. Whether the order appealed as communicated in original is filed ? If not, explain the</p>
+                <p>reason for not filing the same.</p>
+                <p>18. Whether the appellant/s is ready to file written submissions/arguments before the first</p>
+                <p>hearing after serving the copy of the same on Respondents.</p>
+                <p>19. Whether the copy of memorandum of appeal with all enclosures has been forwarded to</p>
+                <p>all respondents and all interested parties, if so, enclose postal receipt/courier receipt in addition</p>
+                <p>to payment of process fee as prescribed.</p>
+                <p>20. Any other relevant or material particulars/details which the appellant(s) deems necessary to set out :</p>
+                <p>necessary to set out :</p>
+                <p>21. Relief sought</p>
+                <p>In view of the facts mentioned in para 7 above, points in dispute and questions of law set out in</p>
+                <p>Para 8, the appellant prays for the following relief (s) :</p>
+                <p>(a)</p>
+                <p>(b)</p>
+                <p>(c)</p>
+                <p>Dated at ____________________this ________day of __________200 .</p>
+                <p>Counsel for Appellant(s) Appellant (s)</p>
+                <p>DECLARATION BY APPELLANT</p>
+                <p>The appellant(s) above named hereby solemnly declare (s) that nothing material has</p>
+                <p>been concealed or suppressed and further declare(s) that the enclosures and typed set</p>
+                <p>of material papers relied upon and filed herewith are true copies of the original(s)/fair</p>
+                <p>reproduction of the originals / true translation thereof.</p>
+                <p>Verified at __________________on this at ______________day of ____________200 .</p>
+                <p>Counsel for Appellant (s)</p>
+                <p>APPELLANT(S)</p>
+                <p>Verification</p>
+                <p>I ________________________(Name of the appellant ) S/o. W/o. D/o. [ indicate any one,</p>
+                <p>as the case may be ] ____________age________________working as</p>
+                <p>________________in the office of ______________resident of ______________do</p>
+                <p>hereby verify that the contents of the paras__________to ________________are true to</p>
+                <p>my personal knowledge/derived from official record) and para ______________to</p>
+                <p>____________are believed to be true on legal advice and that I have not suppressed any material facts.</p>
+                <p>Date :</p>
+                <p>Place :</p>
+                <p>Signature of the appellant or authorized representative</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

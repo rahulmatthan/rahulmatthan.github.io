@@ -1,0 +1,2636 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2014/129E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/129E" />
+          <FRBRalias value="The Companies (Corporate Social Responsibility Policy) Rules, 2014" name="title" />
+          <FRBRdate date="2014-02-28" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="129E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2014/129E/eng@2026-05-27/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/129E/eng@2026-05-27" />
+          <FRBRdate date="2026-05-27" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2014/129E/eng@2026-05-27/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2014/129E/eng@2026-05-27.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2014-02-28" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="95" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2014-02-28" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20140401_1" date="2014-04-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20140912_6" date="2014-09-12" source="#gsr_2014_644E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20140912_16" date="2014-09-12" source="#gsr_2014_644E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20150119_7" date="2015-01-19" source="#gsr_2015_43E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20150119_17" date="2015-01-19" source="#gsr_2015_43E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20160523_8" date="2016-05-23" source="#gsr_2016_540E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20160523_18" date="2016-05-23" source="#gsr_2016_540E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20180919_9" date="2018-09-19" source="#gsr_2018_895E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20180919_14" date="2018-09-19" source="#gsr_2018_895E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20200824_11" date="2020-08-24" source="#gsr_2020_526E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20200824_15" date="2020-08-24" source="#gsr_2020_526E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20200824_19" date="2020-08-24" source="#gsr_2020_526E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20210122_2" date="2021-01-22" source="#gsr_2021_40E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20210122_10" date="2021-01-22" source="#gsr_2021_40E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20210122_20" date="2021-01-22" source="#gsr_2021_40E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20220920_4" date="2022-09-20" source="#gsr_2022_715E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20220920_12" date="2022-09-20" source="#gsr_2022_715E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20220920_21" date="2022-09-20" source="#gsr_2022_715E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20250714_5" date="2025-07-14" source="#gsr_2025_452E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20250714_13" date="2025-07-14" source="#gsr_2025_452E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20260527_3" date="2026-05-27" source="#gsr_2026_415E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20260527_22" date="2026-05-27" source="#gsr_2026_415E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2014_644E" />
+            <destination href="#rule_4__ver_20140912__subrule_6" />
+            <force period="#tg_23" />
+            <old>
+              <h:p>but such expenditure</h:p>
+            </old>
+            <new>
+              <h:p>but such expenditure including expenditure on administrative overheads,</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2015_43E" />
+            <destination href="#rule_4__ver_20150119__subrule_2" />
+            <force period="#tg_24" />
+            <old>
+              <h:p>established by the company or its holding or subsidiary or associate company under section 8 of the Act or otherwise</h:p>
+            </old>
+            <new>
+              <h:p>established under section 8 of the Act by the company, either singly or alongwith its holding or subsidiary or associate company, or alongwith any other company or holding or subsidiary or associate company of such other company, or otherwise</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="inferred">
+            <source href="#gsr_2015_43E" />
+            <destination href="#rule_4__ver_20150119__subrule_2__proviso_1__subcl_i" />
+            <force period="#tg_24" />
+            <old>
+              <h:p>not established by the company or its holding or subsidiary or associate company, it</h:p>
+            </old>
+            <new>
+              <h:p>not established by the company, either singly or alongwith its holding or subsidiary or associate company, or alongwith any other company or holding or subsidiary or associate company of such other company, it</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2016_540E" />
+            <destination href="#rule_4__ver_20160523__subrule_2" />
+            <force period="#tg_25" />
+            <old>
+              <h:p>(2) The Board of a company may decide to undertake its CSR activities approved by the CSR Committee, through a registered trust or a registered society or a company established under section 8 of the Act by the company, either singly or alongwith its holding or subsidiary or associate company, or alongwith any other company or holding or subsidiary or associate company of such other company, or otherwise: Provided that— (i) if such trust, society or company is not established by the company, either singly or alongwith its holding or subsidiary or associate company, or alongwith any other company or holding or subsidiary or associate company of such other company, it shall have an established track record of three years in undertaking similar programs or projects; (ii) the company has specified the project or programs to be undertaken through these entities, the modalities of utilization of funds on such projects and programs and the monitoring and reporting mechanism.</h:p>
+            </old>
+            <new>
+              <h:p>(2) The Board of a company may decide to undertake its CSR activities approved by the CSR Committee, through (a) a company established under section 8 of the Act or a registered trust or a registered society, established by the company, either singly or alongwith any other company, or (b) a company established under section 8 of the Act or a registered trust or a registered society, established by the Central Government or State Government or any entity established under an Act of Parliament or a State legislature : Provided that- if, the Board of a company decides to undertake its CSR activities through a company established under section 8 of the Act or a registered trust or a registered society, other than those specified in this sub-rule, such company or trust or society shall have an established track record of three years in undertaking similar programs or projects; and the company has specified the projects or programs to be undertaken, the modalities of utilisation of funds of such projects and programs and the monitoring and reporting mechanism</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2018_895E" />
+            <destination href="#rule_2__ver_20180919__subrule_1__cl_c__subcl_i" />
+            <force period="#tg_26" />
+            <old>
+              <h:p>relating to activities</h:p>
+            </old>
+            <new>
+              <h:p>relating to activities , areas or subjects</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2018_895E" />
+            <destination href="#rule_2__ver_20180919__subrule_1__cl_c__subcl_ii" />
+            <force period="#tg_26" />
+            <old>
+              <h:p>cover subjects enumerated</h:p>
+            </old>
+            <new>
+              <h:p>include activities, areas or subjects specified</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_7" bnl:basis="stated">
+            <source href="#gsr_2018_895E" />
+            <destination href="#rule_2__ver_20180919__subrule_1__cl_e" />
+            <force period="#tg_26" />
+            <old>
+              <h:p>company as</h:p>
+            </old>
+            <new>
+              <h:p>company in areas or subjects</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_8" bnl:basis="stated">
+            <source href="#gsr_2018_895E" />
+            <destination href="#rule_5__subrule_1__subcl_i" />
+            <force period="#tg_26" />
+            <old href="#rule_5__subrule_1__subcl_i__ver_20140401">
+              <h:p>an unlisted public company or a private company</h:p>
+            </old>
+            <new href="#rule_5__subrule_1__subcl_i">
+              <h:p>a company</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_9" bnl:basis="stated">
+            <source href="#gsr_2018_895E" />
+            <destination href="#rule_6__ver_20180919__subrule_1__cl_a" />
+            <force period="#tg_26" />
+            <old>
+              <h:p>falling within the purview of</h:p>
+            </old>
+            <new>
+              <h:p>areas or subjects specified in</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_10" bnl:basis="stated">
+            <source href="#gsr_2018_895E" />
+            <destination href="#rule_6__ver_20180919__subrule_1__proviso_2" />
+            <force period="#tg_26" />
+            <old>
+              <h:p>activities included in Schedule VII</h:p>
+            </old>
+            <new>
+              <h:p>areas or subjects specified in Schedule VII</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_11" bnl:basis="stated">
+            <source href="#gsr_2018_895E" />
+            <destination href="#rule_7__ver_20180919" />
+            <force period="#tg_26" />
+            <old href="#rule_7__ver_20140401">
+              <h:p>purview of</h:p>
+            </old>
+            <new href="#rule_7__ver_20180919">
+              <h:p>areas or subjects, specified in</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_12" bnl:basis="stated">
+            <source href="#gsr_2020_526E" />
+            <destination href="#rule_2__ver_20200824__subrule_1__cl_e__proviso_1" />
+            <force period="#tg_27" />
+            <new>
+              <h:p>Provided that any company engaged in research and development activity of new vaccine, drugs and medical devices in their normal course of business may undertake research and development activity of new vaccine, drugs and medical devices related to COVID-19 for financial years 2020-21, 2021-22 and 2022-23 subject to the conditions that- (i) such research and development activities shall be carried out in collaboration with any of the institutes or organisations mentioned in item (ix) of Schedule VII to the Act. (ii) details of such activity shall be disclosed separately in the Annual Report on CSR included in the Board’s Report</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_13" bnl:basis="stated">
+            <source href="#gsr_2020_526E" />
+            <destination href="#rule_4__ver_20200824__subrule_1" />
+            <force period="#tg_28" />
+            <old>
+              <h:p>excluding activities undertaken in pursuance of its normal course of business</h:p>
+            </old>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_14" bnl:basis="stated">
+            <source href="#gsr_2020_526E" />
+            <destination href="#rule_6__ver_20200824__subrule_1__proviso_1" />
+            <force period="#tg_28" />
+            <old>
+              <h:p>Provided that the CSR activities does not include the activities undertaken in pursuance of normal course of business of a company.</h:p>
+            </old>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_15" bnl:basis="stated">
+            <source href="#gsr_2020_526E" />
+            <destination href="#rule_6__ver_20200824__subrule_1__proviso_2" />
+            <force period="#tg_28" />
+            <old>
+              <h:p>further</h:p>
+            </old>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_16" bnl:basis="stated">
+            <source href="#gsr_2021_40E" />
+            <destination href="#rule_2" />
+            <force period="#tg_29" />
+            <old href="#rule_2__ver_20200824">
+              <h:p>2. [Definitions] (1) In these rules, unless the context otherwise requires, - (a) “Act” means the Companies Act, 2013; (b) “Annexure” means the Annexure appended to these rules; (c) “Corporate Social Responsibility (CSR)” means and includes but is not limited to :- (i) Projects or programs relating to activities, areas or subjects specified in Schedule VII to the Act; or (ii) Projects or programs relating to activities undertaken by the board of directors of a company (Board) in pursuance of recommendations of the CSR Committee of the Board as per declared CSR Policy of the company subject to the condition that such policy will include activities, areas or subjects specified in Schedule VII of the Act. (d) "CSR Committee” means the Corporate Social Responsibility Committee of the Board referred to in section 135 of the Act. (e) “CSR Policy” relates to the activities to be undertaken by the company in areas or subjects specified in Schedule VII to the Act and the expenditure thereon, excluding activities undertaken in pursuance of normal course of business of a company; Provided that any company engaged in research and development activity of new vaccine, drugs and medical devices in their normal course of business may undertake research and development activity of new vaccine, drugs and medical devices related to COVID-19 for financial years 2020-21, 2021-22 and 2022-23 subject to the conditions that- (i) such research and development activities shall be carried out in collaboration with any of the institutes or organisations mentioned in item (ix) of Schedule VII to the Act. (ii) details of such activity shall be disclosed separately in the Annual Report on CSR included in the Board’s Report (f) “Net profit” means the net profit of a company as per its financial statement prepared in accordance with the applicable provisions of the Act, but shall not include the following, namely :- (i) any profit arising from any overseas branch or branches of the company, whether operated as a separate company or otherwise; and (ii) any dividend received from other companies in India, which are covered under and complying with the provisions of section 135 of the Act: Provided that net profit in respect of a financial year for which the relevant financial statements were prepared in accordance with the provisions of the Companies Act, 1956, (1 of 1956) shall not be required to be re-calculated in accordance with the provisions of the Act: Provided further that in case of a foreign company covered under these rules, net profit means the net profit of such company as per profit and loss account prepared in terms of clause (a) of sub-section (1) of section 381 read with section 198 of the Act. (2) Words and expressions used and not defined in these rules but defined in the Act shall have the same meanings respectively assigned to them in the Act.</h:p>
+            </old>
+            <new href="#rule_2">
+              <h:p>2. [Definitions] (1) In these rules, unless the context otherwise requires,- (a) "Act" means the Companies Act, 2013 (18 of 2013); (b) “Administrative overheads” means the expenses incurred by the company for ‘general management and administration’ of Corporate Social Responsibility functions in the company but shall not include the expenses directly incurred for the designing, implementation, monitoring, and evaluation of a particular Corporate Social Responsibility project or programme; (c) "Annexure" means the Annexure appended to these rules; (d) “Corporate Social Responsibility (CSR)” means the activities undertaken by a Company in pursuance of its statutory obligation laid down in section 135 of the Act in accordance with the provisions contained in these rules, but shall not include the following, namely:- (i) activities undertaken in pursuance of normal course of business of the company: Provided that any company engaged in research and development activity of new vaccine, drugs and medical devices in their normal course of business may undertake research and development activity of new vaccine, drugs and medical devices related to COVID-19 for financial years 2020-21, 2021-22, 2022-23 subject to the conditions that- (a) such research and development activities shall be carried out in collaboration with any of the institutes or organisations mentioned in item (ix) of Schedule VII to the Act; (b) details of such activity shall be disclosed separately in the Annual report on CSR included in the Board’s Report; (ii) any activity undertaken by the company outside India except for training of Indian sports personnel representing any State or Union territory at national level or India at international level; (iii) contribution of any amount directly or indirectly to any political party under section 182 of the Act; (iv) activities benefitting employees of the company as defined in clause (k) of section 2 of the Code on Wages, 2019 (29 of 2019); (v) activities supported by the companies on sponsorship basis for deriving marketing benefits for its products or services; (vi) activities carried out for fulfilment of any other statutory obligations under any law in force in India; (e) "CSR Committee" means the Corporate Social Responsibility Committee of the Board referred to in section 135 of the Act; (f) "CSR Policy" means a statement containing the approach and direction given by the board of a company, taking into account the recommendations of its CSR Committee, and includes guiding principles for selection, implementation and monitoring of activities as well as formulation of the annual action plan; (g) “International Organisation” means an organisation notified by the Central Government as an international organisation under section 3 of the United Nations (Privileges and Immunities) Act, 1947 (46 of 1947), to which the provisions of the Schedule to the said Act apply; (h) "Net profit" means the net profit of a company as per its financial statement prepared in accordance with the applicable provisions of the Act, but shall not include the following, namely: - (i) any profit arising from any overseas branch or branches of the company, whether operated as a separate company or otherwise; and (ii) any dividend received from other companies in India, which are covered under and complying with the provisions of section 135 of the Act: Provided that in case of a foreign company covered under these rules, net profit means the net profit of such company as per profit and loss account prepared in terms of clause (a) of sub-section (1) of section 381, read with section 198 of the Act; (i) “Ongoing Project” means a multi-year project undertaken by a Company in fulfilment of its CSR obligation having timelines not exceeding three years excluding the financial year in which it was commenced, and shall include such project that was initially not approved as a multi-year project but whose duration has been extended beyond one year by the board based on reasonable justification; (j) “Public Authority” means ‘Public Authority’ as defined in clause (h) of section 2 of the Right to Information Act, 2005 (22 of 2005); (k) “section” means a section of the Act. (2) Words and expressions used and not defined in these rules but defined in the Act shall have the same meanings respectively assigned to them in the Act.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_17" bnl:basis="stated">
+            <source href="#gsr_2021_40E" />
+            <destination href="#rule_3__subrule_2__ver_20210122__cl_b" />
+            <force period="#tg_29" />
+            <old>
+              <h:p>sub-section (2) to (5)</h:p>
+            </old>
+            <new>
+              <h:p>sub-section (2) to (6)</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_18" bnl:basis="stated">
+            <source href="#gsr_2021_40E" />
+            <destination href="#rule_4" />
+            <force period="#tg_29" />
+            <old href="#rule_4__ver_20200824">
+              <h:p>4. [CSR Activities] (1) The CSR activities shall be undertaken by the company, as per its stated CSR Policy, as projects or programs or activities (either new or ongoing), . (2) The Board of a company may decide to undertake its CSR activities approved by the CSR Committee, through (a) a company established under section 8 of the Act or a registered trust or a registered society, established by the company, either singly or alongwith any other company, or (b) a company established under section 8 of the Act or a registered trust or a registered society, established by the Central Government or State Government or any entity established under an Act of Parliament or a State legislature : Provided that- if, the Board of a company decides to undertake its CSR activities through a company established under section 8 of the Act or a registered trust or a registered society, other than those specified in this sub-rule, such company or trust or society shall have an established track record of three years in undertaking similar programs or projects; and the company has specified the projects or programs to be undertaken, the modalities of utilisation of funds of such projects and programs and the monitoring and reporting mechanism (3) A company may also collaborate with other companies for undertaking projects or programs or CSR activities in such a manner that the CSR Committees of respective companies are in a position to report separately on such projects or programs in accordance with these rules. (4) Subject to provisions of sub-section (5) of section 135 of the Act, the CSR projects or programs or activities undertaken in India only shall amount to CSR Expenditure. (5) The CSR projects or programs or activities that benefit only the employees of the company and their families shall not be considered as CSR activities in accordance with section 135 of the Act. (6) Companies may build CSR capacities of their own personnel as well as those of their Implementing agencies through Institutions with established track records of at least three financial years but such expenditure including expenditure on administrative overheads, shall not exceed five percent. of total CSR expenditure of the company in one financial year. (7) Contribution of any amount directly or indirectly to any political party under section 182 of the Act, shall not be considered as CSR activity.</h:p>
+            </old>
+            <new href="#rule_4">
+              <h:p>4. [CSR Implementation] (1) The Board shall ensure that the CSR activities are undertaken by the company itself or through - (a) a company established under section 8 of the Act, or a registered public trust or a registered society, registered under section 12A and 80 G of the Income Tax Act, 1961 (43 of 1961), established by the company, either singly or along with any other company, or (b) a company established under section 8 of the Act or a registered trust or a registered society, established by the Central Government or State Government; or (c) any entity established under an Act of Parliament or a State legislature; or (d) a company established under section 8 of the Act, or a registered public trust or a registered society, registered under section 12A and 80G of the Income Tax Act, 1961, and having an established track record of at least three years in undertaking similar activities. (2) (a) Every entity, covered under sub-rule (1), who intends to undertake any CSR activity, shall register itself with the Central Government by filing the form CSR-1 electronically with the Registrar, with effect from the 01st day of April 2021: Provided that the provisions of this sub-rule shall not affect the CSR projects or programmes approved prior to the 01st day of April 2021. (b) Form CSR-1 shall be signed and submitted electronically by the entity and shall be verified digitally by a Chartered Accountant in practice or a Company Secretary in practice or a Cost Accountant in practice. (c) On the submission of the Form CSR-1 on the portal, a unique CSR Registration Number shall be generated by the system automatically. (3) A company may engage international organisations for designing, monitoring and evaluation of the CSR projects or programmes as per its CSR policy as well as for capacity building of their own personnel for CSR. (4) A company may also collaborate with other companies for undertaking projects or programmes or CSR activities in such a manner that the CSR committees of respective companies are in a position to report separately on such projects or programmes in accordance with these rules. (5) The Board of a company shall satisfy itself that the funds so disbursed have been utilised for the purposes and in the manner as approved by it and the Chief Financial Officer or the person responsible for financial management shall certify to the effect. (6) In case of ongoing project, the Board of a Company shall monitor the implementation of the project with reference to the approved timelines and year-wise allocation and shall be competent to make modifications, if any, for smooth implementation of the project within the overall permissible time period.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_19" bnl:basis="stated">
+            <source href="#gsr_2021_40E" />
+            <destination href="#rule_5__subrule_2" />
+            <force period="#tg_29" />
+            <old href="#rule_5__subrule_2__ver_20140401">
+              <h:p>(2) The CSR Committee shall institute a transparent monitoring mechanism for implementation of the CSR projects or programs or activities undertaken by the company.</h:p>
+            </old>
+            <new href="#rule_5__subrule_2">
+              <h:p>(2) The CSR Committee shall formulate and recommend to the Board, an annual action plan in pursuance of its CSR policy, which shall include the following, namely:- (a) the list of CSR projects or programmes that are approved to be undertaken in areas or subjects specified in Schedule VII of the Act; (b) the manner of execution of such projects or programmes as specified in sub-rule (1) of rule 4; (c) the modalities of utilisation of funds and implementation schedules for the projects or programmes; (d) monitoring and reporting mechanism for the projects or programmes; and (e) details of need and impact assessment, if any, for the projects undertaken by the company: Provided that Board may alter such plan at any time during the financial year, as per the recommendation of its CSR Committee, based on the reasonable justification to that effect.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_20" bnl:basis="stated">
+            <source href="#gsr_2021_40E" />
+            <destination href="#rule_6" />
+            <force period="#tg_30" />
+            <old href="#rule_6__ver_20200824">
+              <h:p>6. [CSR Policy] (1) The CSR Policy of the company shall, inter-alia, include the following, namely :- (a) a list of CSR projects or programs which a company plans to undertake areas or subjects specified in the Schedule VII of the Act, specifying modalities of execution of such project or programs and implementation schedules for the same; and (b) monitoring process of such projects or programs:  Provided that the Board of Directors shall ensure that activities included by a company in its Corporate Social Responsibility Policy are related to the areas or subjects specified in Schedule VII of the Act. (2) The CSR Policy of the company shall specify that the surplus arising out of the CSR projects or programs or activities shall not form part of the business profit of a company.</h:p>
+            </old>
+            <new href="#rule_6" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_21" bnl:basis="stated">
+            <source href="#gsr_2021_40E" />
+            <destination href="#rule_7" />
+            <force period="#tg_29" />
+            <old href="#rule_7__ver_20180919">
+              <h:p>7. [CSR Expenditure] CSR expenditure shall include all expenditure including contribution to corpus, for projects or programs relating to CSR activities approved by the Board on the recommendation of its CSR Committee, but does not include any expenditure on an item not in conformity or not in line with activities which fall within the areas or subjects, specified in Schedule VII of the Act.</h:p>
+            </old>
+            <new href="#rule_7">
+              <h:p>7. [CSR Expenditure] (1) The board shall ensure that the administrative overheads shall not exceed five percent of total CSR expenditure of the company for the financial year. (2) Any surplus arising out of the CSR activities shall not form part of the business profit of a company and shall be ploughed back into the same project or shall be transferred to the Unspent CSR Account and spent in pursuance of CSR policy and annual action plan of the company or transfer such surplus amount to a Fund specified in Schedule VII, within a period of six months of the expiry of the financial year. (3) Where a company spends an amount in excess of requirement provided under sub-section (5) of section 135 , such excess amount may be set off against the requirement to spend under sub-section (5) of section 135 up to immediate succeeding three financial years subject to the conditions that – (i) the excess amount available for set off shall not include the surplus arising out of the CSR activities, if any, in pursuance of sub-rule (2) of this rule. (ii) the Board of the company shall pass a resolution to that effect. (4) The CSR amount may be spent by a company for creation or acquisition of a capital asset, which shall be held by - (a) a company established under section 8 of the Act, or a Registered Public Trust or Registered Society, having charitable objects and CSR Registration Number under sub-rule (2) of rule 4; or (b) beneficiaries of the said CSR project, in the form of self-help groups, collectives, entities; or (c) a public authority: Provided that any capital asset created by a company prior to the commencement of the Companies (Corporate Social Responsibility Policy) Amendment Rules, 2021, shall within a period of one hundred and eighty days from such commencement comply with the requirement of this rule, which may be extended by a further period of not more than ninety days with the approval of the Board based on reasonable justification.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_22" bnl:basis="stated">
+            <source href="#gsr_2021_40E" />
+            <destination href="#rule_8" />
+            <force period="#tg_29" />
+            <old href="#rule_8__ver_20140401">
+              <h:p>8. [CSR Reporting] (1) The Board’s Report of a company covered under these rules pertaining to a financial year commencing on or after the 1st day of April, 2014 shall include an annual report on CSR containing particulars specified in Annexure. (2) In case of a foreign company, the balance sheet filed under sub-clause (b) of sub-section (1) of section 381 shall contain an Annexure regarding report on CSR.</h:p>
+            </old>
+            <new href="#rule_8">
+              <h:p>8. [CSR Reporting] (1) The Board's Report of a company covered under these rules pertaining to any financial year shall include an annual report on CSR containing particulars specified in Annexure I or Annexure II, as applicable. (2) In case of a foreign company, the balance sheet filed under clause (b) of sub-section (1) of section 381 of the Act, shall contain an annual report on CSR containing particulars specified in Annexure I or Annexure II, as applicable. (3) (a) Every company having average CSR obligation of ten crore rupees or more in pursuance of sub-section (5) of section 135 of the Act, in the three immediately preceding financial years, shall undertake impact assessment, through an independent agency, of their CSR projects having outlays of one crore rupees or more, and which have been completed not less than one year before undertaking the impact study. (b) The impact assessment reports shall be placed before the Board and shall be annexed to the annual report on CSR. (c) A Company undertaking impact assessment may book the expenditure towards Corporate Social Responsibility for that financial year, which shall not exceed five percent of the total CSR expenditure for that financial year or fifty lakh rupees, whichever is less.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_23" bnl:basis="stated">
+            <source href="#gsr_2021_40E" />
+            <destination href="#rule_9" />
+            <destination href="#rule_10" />
+            <force period="#tg_29" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_24" bnl:basis="stated">
+            <source href="#gsr_2022_715E" />
+            <destination href="#rule_3__subrule_1__proviso_2" />
+            <force period="#tg_31" />
+            <new>
+              <h:p>Provided further that a company having any amount in its Unspent Corporate Social Responsibility Account as per sub-section (6) of section 135 shall constitute a CSR Committee and comply with the provisions contained in sub-sections (2) to (6) of the said section.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_25" bnl:basis="stated">
+            <source href="#gsr_2022_715E" />
+            <destination href="#rule_3__subrule_2" />
+            <force period="#tg_32" />
+            <old href="#rule_3__subrule_2__ver_20210122">
+              <h:p>(2) Every company which ceases to be a company covered under sub-section (1) of section 135 of the Act for three consecutive financial years shall not be required to - (a) constitute a CSR Committee; and (b) comply with the provisions contained in sub-section (2) to (6) of the said section, till such time it meets the criteria specified in sub-section (1) of section 135.</h:p>
+            </old>
+            <new href="#rule_3__subrule_2" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_26" bnl:basis="stated">
+            <source href="#gsr_2022_715E" />
+            <destination href="#rule_4__subrule_1" />
+            <force period="#tg_31" />
+            <old href="#rule_4__subrule_1__ver_20210122">
+              <h:p>(1) The Board shall ensure that the CSR activities are undertaken by the company itself or through - (a) a company established under section 8 of the Act, or a registered public trust or a registered society, registered under section 12A and 80 G of the Income Tax Act, 1961 (43 of 1961), established by the company, either singly or along with any other company, or (b) a company established under section 8 of the Act or a registered trust or a registered society, established by the Central Government or State Government; or (c) any entity established under an Act of Parliament or a State legislature; or (d) a company established under section 8 of the Act, or a registered public trust or a registered society, registered under section 12A and 80G of the Income Tax Act, 1961, and having an established track record of at least three years in undertaking similar activities.</h:p>
+            </old>
+            <new href="#rule_4__subrule_1">
+              <h:p>(1) The Board shall ensure that the CSR activities are undertaken by the company itself or through, – (a) a company established under section 8 of the Act, or a registered public trust or a registered society, exempted under sub-clauses (iv), (v), (vi) or (via) of clause (23C) of section 10 or registered under section 12A and approved under 80 G of the Income Tax Act, 1961 (43 of 1961), established by the company, either singly or along with any other company; or (b) a company established under section 8 of the Act or a registered trust or a registered society, established by the Central Government or State Government; or (c) any entity established under an Act of Parliament or a State legislature; or (d) a company established under section 8 of the Act, or a registered public trust or a registered society, exempted under sub-clauses (iv), (v), (vi) or (via) of clause (23C) of section 10 or registered under section 12A and approved under 80 G of the Income Tax Act, 1961, and having an established track record of at least three years in undertaking similar activities. Explanation.- For the purpose of clause (c), the term “entity” shall mean a statutory body constituted under an Act of Parliament or State legislature to undertake activities covered in Schedule VII of the Act.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_27" bnl:basis="stated">
+            <source href="#gsr_2022_715E" />
+            <destination href="#rule_8__subrule_3__cl_c" />
+            <force period="#tg_31" />
+            <old href="#rule_8__subrule_3__cl_c__ver_20210122">
+              <h:p>five percent</h:p>
+            </old>
+            <new href="#rule_8__subrule_3__cl_c">
+              <h:p>two per cent.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_28" bnl:basis="stated">
+            <source href="#gsr_2022_715E" />
+            <destination href="#rule_8__subrule_3__cl_c" />
+            <force period="#tg_31" />
+            <old href="#rule_8__subrule_3__cl_c__ver_20210122">
+              <h:p>whichever is less</h:p>
+            </old>
+            <new href="#rule_8__subrule_3__cl_c">
+              <h:p>whichever is higher</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_29" bnl:basis="stated">
+            <source href="#gsr_2026_415E" />
+            <destination href="#rule_2__subrule_1__cl_ha" />
+            <force period="#tg_33" />
+            <new>
+              <h:p>(ha) “Not for Profit Organization” has the same meaning as in clause (e) of regulation 292A of the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_30" bnl:basis="stated">
+            <source href="#gsr_2026_415E" />
+            <destination href="#rule_2__subrule_1__cl_l" />
+            <force period="#tg_33" />
+            <new>
+              <h:p>(l) "zero coupon zero principal instrument" means an instrument declared as a security that is issued by a Not for Profit Organization registered with the Social Stock Exchange segment of a recognised Stock Exchange in accordance with the regulations made by the Securities and Exchange Board of India.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_31" bnl:basis="stated">
+            <source href="#gsr_2026_415E" />
+            <destination href="#rule_4A" />
+            <force period="#tg_33" />
+            <new>
+              <h:p>4A. [Corporate Social Responsibility implementation through zero coupon zero principal instrument] (1) A company may carry out Corporate Social Responsibility activities through a zero coupon zero principal instrument: Provided that the expenditure incurred for such instrument shall not exceed ten percent of the total Corporate Social Responsibility expenditure of such company for that financial year. (2) The company that has subscribed in a zero coupon zero principal instrument shall be exempted from undertaking impact assessment of any project funded by such an instrument. (3) The Not for Profit Organisation issuing the zero coupon zero principal instrument and raising fund therefrom shall - (a) undertake a project with a duration not more than three succeeding financial years from the issue of such zero coupon zero principal instrument; and (b) on termination of listing of such zero coupon zero principal instrument, transfer the unspent amount to any fund included in Schedule VII to the Act and submit its compliance report to the Securities Exchange Board of India; (4) The provisions of rule 4, except sub-rules (5) and (6) shall be applicable to the implementation of Corporate Social Responsibility through a zero coupon zero principal instrument.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_32" bnl:basis="stated">
+            <source href="#gsr_2021_40E" />
+            <destination href="#sched_1" />
+            <force period="#tg_29" />
+            <old href="#sched_1__ver_20140401" />
+            <new href="#sched_1" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_33" bnl:basis="stated">
+            <source href="#gsr_2021_40E" />
+            <destination href="#sched_1A__ver_20210122" />
+            <force period="#tg_29" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_34" bnl:basis="stated">
+            <source href="#gsr_2021_40E" />
+            <destination href="#sched_1B__ver_20210122" />
+            <force period="#tg_29" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_35" bnl:basis="stated">
+            <source href="#gsr_2022_715E" />
+            <destination href="#sched_1A" />
+            <force period="#tg_31" />
+            <old href="#sched_1A__ver_20210122" />
+            <new href="#sched_1A" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_36" bnl:basis="stated">
+            <source href="#gsr_2025_452E" />
+            <destination href="#sched_1B" />
+            <force period="#tg_34" />
+            <old href="#sched_1B__ver_20210122" />
+            <new href="#sched_1B" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_37" bnl:basis="stated">
+            <source href="#gsr_2022_715E" />
+            <destination href="#sched_1B__ver_20210122" />
+            <force period="#tg_31" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_135" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_2" />
+            <destination href="/akn/in/act/gsr/2014/129E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20140401_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20210122_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20260527_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20220920_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20250714_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20140912_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20150119_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_commencement_20160523_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_commencement_20180919_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_commencement_20180919_9" end="#e_amendment_20210122_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_commencement_20200824_11" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_commencement_20210122_2" end="#e_amendment_20220920_12" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_commencement_20210122_2" end="#e_amendment_20250714_13" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20180919_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_15">
+          <timeInterval start="#e_commencement_20180919_9" end="#e_amendment_20200824_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_16">
+          <timeInterval start="#e_commencement_20200824_11" end="#e_amendment_20210122_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_17">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20210122_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_18">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20140912_16" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_19">
+          <timeInterval start="#e_commencement_20140912_6" end="#e_amendment_20150119_17" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_20">
+          <timeInterval start="#e_commencement_20150119_7" end="#e_amendment_20160523_18" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_21">
+          <timeInterval start="#e_commencement_20160523_8" end="#e_amendment_20200824_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_22">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_omission_20200824_19" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_23">
+          <timeInterval start="#e_amendment_20140912_16" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_24">
+          <timeInterval start="#e_amendment_20150119_17" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_25">
+          <timeInterval start="#e_amendment_20160523_18" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_26">
+          <timeInterval start="#e_amendment_20180919_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_27">
+          <timeInterval start="#e_amendment_20200824_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_28">
+          <timeInterval start="#e_omission_20200824_19" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_29">
+          <timeInterval start="#e_amendment_20210122_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_30">
+          <timeInterval start="#e_omission_20210122_20" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_31">
+          <timeInterval start="#e_amendment_20220920_12" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_32">
+          <timeInterval start="#e_omission_20220920_21" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_33">
+          <timeInterval start="#e_amendment_20260527_22" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_34">
+          <timeInterval start="#e_amendment_20250714_13" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2014/129E/eng@2014-04-01" showAs="The Companies (Corporate Social Responsibility Policy) Rules, 2014" />
+        <passiveRef eId="gsr_2014_644E" href="/akn/in/act/gsr/2014/644E" showAs="The Companies (Corporate Social Responsibility Policy) Amendment Rules, 2014 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 472) is dated 12 September 2014)" />
+        <passiveRef eId="gsr_2015_43E" href="/akn/in/act/gsr/2015/43E" showAs="The Companies (Corporate Social Responsibility Policy) Amendment Rules, 2015 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 41) is dated 19 January 2015)" />
+        <passiveRef eId="gsr_2016_540E" href="/akn/in/act/gsr/2016/540E" showAs="The Companies (Corporate Social Responsibility Policy) Amendment Rules, 2016 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 365) is dated 23 May 2016)" />
+        <passiveRef eId="gsr_2018_895E" href="/akn/in/act/gsr/2018/895E" showAs="The Companies (Corporate Social Responsibility Policy) Amendment Rules, 2018 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 660) is dated 19 September 2018)" />
+        <passiveRef eId="gsr_2020_526E" href="/akn/in/act/gsr/2020/526E" showAs="The Companies (Corporate Social Responsibility Policy) Amendment Rules, 2020 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 420) is dated 24 August 2020)" />
+        <passiveRef eId="gsr_2021_40E" href="/akn/in/act/gsr/2021/40E" showAs="The Companies (Corporate Social Responsibility Policy) Amendment Rules, 2021 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette unless explicitly provided elsewhere in this notification”; the Gazette issue (Extraordinary No. 31) is dated 22 January 2021)" />
+        <passiveRef eId="gsr_2022_715E" href="/akn/in/act/gsr/2022/715E" showAs="The Companies (Corporate Social Responsibility Policy) Amendment Rules, 2022 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 634) is dated 20 September 2022)" />
+        <passiveRef eId="gsr_2025_452E" href="/akn/in/act/gsr/2025/452E" showAs="The Companies (Corporate Social Responsibility Policy) Amendment Rules, 2025 (rule 1(2), printed “(3)”: “They shall come into force with effect from the 14th day of July, 2025”)" />
+        <passiveRef eId="gsr_2026_415E" href="/akn/in/act/gsr/2026/415E" showAs="The Companies (Corporate Social Responsibility Policy) Amendment Rules, 2026 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 374) is dated 27 May 2026)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+      <notes source="#lex-kernel">
+        <note eId="note_L1" marker="L1">
+          <p>Not applied: G.S.R. 715(E), in force 20 September 2022, paragraph 6, substitutes serial number 1 (“Nature of the entity”) of this e-form with eight entries: a section 8 company, a registered public trust and a registered society, each either exempted under section 10(23C)(iv), (v), (vi) or (via) or registered under section 12A of the Income Tax Act, 1961, and in either case approved under section 80G; a section 8 company, trust or society established by the Central or a State Government; and an entity established under an Act of Parliament or State Legislature. The text shown here is as inserted on 22 January 2021 and does not include this change.</p>
+        </note>
+      </notes>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2014-02-27">New Delhi, the 27th February, 2014</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 129(E).— In exercise of the powers conferred under <ref href="/akn/in/act/2013/18/~sec_135">section 135</ref> and sub-sections (1) and</p>
+      <p>(2) of <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following rules, namely: -</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Corporate Social Responsibility Policy) Rules, 2014.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the 1st day of April, 2014.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2__ver_20140401" wId="rule_2" period="#tg_14">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__ver_20140401__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires, -</p>
+          </intro>
+          <clause eId="rule_2__ver_20140401__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__ver_20140401__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Annexure” means the Annexure appended to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__ver_20140401__subrule_1__cl_c">
+            <num>(c)</num>
+            <intro>
+              <p>“Corporate Social Responsibility (CSR)” means and includes but is not limited to :-</p>
+            </intro>
+            <subclause eId="rule_2__ver_20140401__subrule_1__cl_c__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>Projects or programs relating to activities specified in Schedule VII to the Act; or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__ver_20140401__subrule_1__cl_c__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>Projects or programs relating to activities undertaken by the board of directors of a company (Board) in pursuance of recommendations of the CSR Committee of the Board as per declared CSR Policy of the company subject to the condition that such policy will cover subjects enumerated in Schedule VII of the Act.</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_2__ver_20140401__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>"CSR Committee” means the Corporate Social Responsibility Committee of the Board referred to in <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref>.</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__ver_20140401__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“CSR Policy” relates to the activities to be undertaken by the company as specified in Schedule VII to the Act and the expenditure thereon, excluding activities undertaken in pursuance of normal course of business of a company;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__ver_20140401__subrule_1__cl_f">
+            <num>(f)</num>
+            <intro>
+              <p>“Net profit” means the net profit of a company as per its financial statement prepared in accordance with the applicable provisions of the Act, but shall not include the following, namely :-</p>
+            </intro>
+            <subclause eId="rule_2__ver_20140401__subrule_1__cl_f__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>any profit arising from any overseas branch or branches of the company, whether operated as a separate company or otherwise; and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__ver_20140401__subrule_1__cl_f__subcl_ii">
+              <num>(ii)</num>
+              <intro>
+                <p>any dividend received from other companies in India, which are covered under and complying with the provisions of <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref>:</p>
+              </intro>
+              <proviso eId="rule_2__ver_20140401__subrule_1__cl_f__subcl_ii__proviso_1">
+                <content>
+                  <p>Provided that net profit in respect of a financial year for which the relevant financial statements were prepared in accordance with the provisions of the Companies Act, 1956, (1 of 1956) shall not be required to be re-calculated in accordance with the provisions of the Act:</p>
+                </content>
+              </proviso>
+              <proviso eId="rule_2__ver_20140401__subrule_1__cl_f__subcl_ii__proviso_2">
+                <content>
+                  <p>Provided further that in case of a foreign company covered under these rules, net profit means the net profit of such company as per profit and loss account prepared in terms of <ref href="/akn/in/act/2013/18/~sec_381__subsec_1__cl_a">clause (a) of sub-section (1) of section 381</ref> read with <ref href="/akn/in/act/2013/18/~sec_198">section 198 of the Act</ref>.</p>
+                </content>
+              </proviso>
+            </subclause>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__ver_20140401__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used and not defined in these rules but defined in the Act shall have the same meanings respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2__ver_20180919" wId="rule_2" period="#tg_15">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__ver_20180919__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires, -</p>
+          </intro>
+          <clause eId="rule_2__ver_20180919__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__ver_20180919__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Annexure” means the Annexure appended to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__ver_20180919__subrule_1__cl_c">
+            <num>(c)</num>
+            <intro>
+              <p>“Corporate Social Responsibility (CSR)” means and includes but is not limited to :-</p>
+            </intro>
+            <subclause eId="rule_2__ver_20180919__subrule_1__cl_c__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>Projects or programs relating to activities, areas or subjects specified in Schedule VII to the Act; or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__ver_20180919__subrule_1__cl_c__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>Projects or programs relating to activities undertaken by the board of directors of a company (Board) in pursuance of recommendations of the CSR Committee of the Board as per declared CSR Policy of the company subject to the condition that such policy will include activities, areas or subjects specified in Schedule VII of the Act.</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_2__ver_20180919__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>"CSR Committee” means the Corporate Social Responsibility Committee of the Board referred to in <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref>.</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__ver_20180919__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“CSR Policy” relates to the activities to be undertaken by the company in areas or subjects specified in Schedule VII to the Act and the expenditure thereon, excluding activities undertaken in pursuance of normal course of business of a company;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__ver_20180919__subrule_1__cl_f">
+            <num>(f)</num>
+            <intro>
+              <p>“Net profit” means the net profit of a company as per its financial statement prepared in accordance with the applicable provisions of the Act, but shall not include the following, namely :-</p>
+            </intro>
+            <subclause eId="rule_2__ver_20180919__subrule_1__cl_f__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>any profit arising from any overseas branch or branches of the company, whether operated as a separate company or otherwise; and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__ver_20180919__subrule_1__cl_f__subcl_ii">
+              <num>(ii)</num>
+              <intro>
+                <p>any dividend received from other companies in India, which are covered under and complying with the provisions of <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref>:</p>
+              </intro>
+              <proviso eId="rule_2__ver_20180919__subrule_1__cl_f__subcl_ii__proviso_1">
+                <content>
+                  <p>Provided that net profit in respect of a financial year for which the relevant financial statements were prepared in accordance with the provisions of the Companies Act, 1956, (1 of 1956) shall not be required to be re-calculated in accordance with the provisions of the Act:</p>
+                </content>
+              </proviso>
+              <proviso eId="rule_2__ver_20180919__subrule_1__cl_f__subcl_ii__proviso_2">
+                <content>
+                  <p>Provided further that in case of a foreign company covered under these rules, net profit means the net profit of such company as per profit and loss account prepared in terms of <ref href="/akn/in/act/2013/18/~sec_381__subsec_1__cl_a">clause (a) of sub-section (1) of section 381</ref> read with <ref href="/akn/in/act/2013/18/~sec_198">section 198 of the Act</ref>.</p>
+                </content>
+              </proviso>
+            </subclause>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__ver_20180919__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used and not defined in these rules but defined in the Act shall have the same meanings respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2__ver_20200824" wId="rule_2" period="#tg_16">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__ver_20200824__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires, -</p>
+          </intro>
+          <clause eId="rule_2__ver_20200824__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__ver_20200824__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Annexure” means the Annexure appended to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__ver_20200824__subrule_1__cl_c">
+            <num>(c)</num>
+            <intro>
+              <p>“Corporate Social Responsibility (CSR)” means and includes but is not limited to :-</p>
+            </intro>
+            <subclause eId="rule_2__ver_20200824__subrule_1__cl_c__subcl_i" period="#tg_9">
+              <num>(i)</num>
+              <content>
+                <p>Projects or programs relating to activities, areas or subjects specified in Schedule VII to the Act; or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__ver_20200824__subrule_1__cl_c__subcl_ii" period="#tg_9">
+              <num>(ii)</num>
+              <content>
+                <p>Projects or programs relating to activities undertaken by the board of directors of a company (Board) in pursuance of recommendations of the CSR Committee of the Board as per declared CSR Policy of the company subject to the condition that such policy will include activities, areas or subjects specified in Schedule VII of the Act.</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_2__ver_20200824__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>"CSR Committee” means the Corporate Social Responsibility Committee of the Board referred to in <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref>.</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__ver_20200824__subrule_1__cl_e" period="#tg_9">
+            <num>(e)</num>
+            <intro>
+              <p>“CSR Policy” relates to the activities to be undertaken by the company in areas or subjects specified in Schedule VII to the Act and the expenditure thereon, excluding activities undertaken in pursuance of normal course of business of a company;</p>
+            </intro>
+            <proviso eId="rule_2__ver_20200824__subrule_1__cl_e__proviso_1" period="#tg_11">
+              <intro>
+                <p>Provided that any company engaged in research and development activity of new vaccine, drugs and medical devices in their normal course of business may undertake research and development activity of new vaccine, drugs and medical devices related to COVID-19 for financial years 2020-21, 2021-22 and 2022-23 subject to the conditions that-</p>
+              </intro>
+              <subclause eId="rule_2__ver_20200824__subrule_1__cl_e__proviso_1__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>such research and development activities shall be carried out in collaboration with any of the institutes or organisations mentioned in item (ix) of Schedule VII to the Act.</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_2__ver_20200824__subrule_1__cl_e__proviso_1__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>details of such activity shall be disclosed separately in the Annual Report on CSR included in the Board’s Report</p>
+                </content>
+              </subclause>
+            </proviso>
+          </clause>
+          <clause eId="rule_2__ver_20200824__subrule_1__cl_f">
+            <num>(f)</num>
+            <intro>
+              <p>“Net profit” means the net profit of a company as per its financial statement prepared in accordance with the applicable provisions of the Act, but shall not include the following, namely :-</p>
+            </intro>
+            <subclause eId="rule_2__ver_20200824__subrule_1__cl_f__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>any profit arising from any overseas branch or branches of the company, whether operated as a separate company or otherwise; and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__ver_20200824__subrule_1__cl_f__subcl_ii">
+              <num>(ii)</num>
+              <intro>
+                <p>any dividend received from other companies in India, which are covered under and complying with the provisions of <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref>:</p>
+              </intro>
+              <proviso eId="rule_2__ver_20200824__subrule_1__cl_f__subcl_ii__proviso_1">
+                <content>
+                  <p>Provided that net profit in respect of a financial year for which the relevant financial statements were prepared in accordance with the provisions of the Companies Act, 1956, (1 of 1956) shall not be required to be re-calculated in accordance with the provisions of the Act:</p>
+                </content>
+              </proviso>
+              <proviso eId="rule_2__ver_20200824__subrule_1__cl_f__subcl_ii__proviso_2">
+                <content>
+                  <p>Provided further that in case of a foreign company covered under these rules, net profit means the net profit of such company as per profit and loss account prepared in terms of <ref href="/akn/in/act/2013/18/~sec_381__subsec_1__cl_a">clause (a) of sub-section (1) of section 381</ref> read with <ref href="/akn/in/act/2013/18/~sec_198">section 198 of the Act</ref>.</p>
+                </content>
+              </proviso>
+            </subclause>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__ver_20200824__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used and not defined in these rules but defined in the Act shall have the same meanings respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" wId="rule_2" period="#tg_2">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>"Act" means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Administrative overheads” means the expenses incurred by the company for ‘general management and administration’ of Corporate Social Responsibility functions in the company but shall not include the expenses directly incurred for the designing, implementation, monitoring, and evaluation of a particular Corporate Social Responsibility project or programme;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>"Annexure" means the Annexure appended to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <intro>
+              <p>“Corporate Social Responsibility (CSR)” means the activities undertaken by a Company in pursuance of its statutory obligation laid down in <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref> in accordance with the provisions contained in these rules, but shall not include the following, namely:-</p>
+            </intro>
+            <subclause eId="rule_2__subrule_1__cl_d__subcl_i">
+              <num>(i)</num>
+              <intro>
+                <p>activities undertaken in pursuance of normal course of business of the company:</p>
+              </intro>
+              <proviso eId="rule_2__subrule_1__cl_d__subcl_i__proviso_1">
+                <intro>
+                  <p>Provided that any company engaged in research and development activity of new vaccine, drugs and medical devices in their normal course of business may undertake research and development activity of new vaccine, drugs and medical devices related to COVID-19 for financial years 2020-21, 2021-22, 2022-23 subject to the conditions that-</p>
+                </intro>
+                <clause eId="rule_2__subrule_1__cl_d__subcl_i__proviso_1__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>such research and development activities shall be carried out in collaboration with any of the institutes or organisations mentioned in item (ix) of Schedule VII to the Act;</p>
+                  </content>
+                </clause>
+                <clause eId="rule_2__subrule_1__cl_d__subcl_i__proviso_1__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>details of such activity shall be disclosed separately in the Annual report on CSR included in the Board’s Report;</p>
+                  </content>
+                </clause>
+              </proviso>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_d__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>any activity undertaken by the company outside India except for training of Indian sports personnel representing any State or Union territory at national level or India at international level;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_d__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>contribution of any amount directly or indirectly to any political party under <ref href="/akn/in/act/2013/18/~sec_182">section 182 of the Act</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_d__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>activities benefitting employees of the company as defined in clause (k) of section 2 of the</p>
+                <p>Code on Wages, 2019 (29 of 2019);</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_d__subcl_v">
+              <num>(v)</num>
+              <content>
+                <p>activities supported by the companies on sponsorship basis for deriving marketing benefits for its products or services;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_d__subcl_vi">
+              <num>(vi)</num>
+              <content>
+                <p>activities carried out for fulfilment of any other statutory obligations under any law in force in India;</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>"CSR Committee" means the Corporate Social Responsibility Committee of the Board referred to in <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>"CSR Policy" means a statement containing the approach and direction given by the board of a company, taking into account the recommendations of its CSR Committee, and includes guiding principles for selection, implementation and monitoring of activities as well as formulation of the annual action plan;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>“International Organisation” means an organisation notified by the Central Government as an international organisation under section 3 of the United Nations (Privileges and Immunities) Act, 1947 (46 of 1947), to which the provisions of <ref href="/akn/in/act/1947/46/~sched_1" bnl:basis="inferred">the Schedule</ref> to the said Act apply;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_h">
+            <num>(h)</num>
+            <intro>
+              <p>"Net profit" means the net profit of a company as per its financial statement prepared in accordance with the applicable provisions of the Act, but shall not include the following, namely: -</p>
+            </intro>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>any profit arising from any overseas branch or branches of the company, whether operated as a separate company or otherwise; and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_ii">
+              <num>(ii)</num>
+              <intro>
+                <p>any dividend received from other companies in India, which are covered under and complying with the provisions of <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref>:</p>
+              </intro>
+              <proviso eId="rule_2__subrule_1__cl_h__subcl_ii__proviso_1">
+                <content>
+                  <p>Provided that in case of a foreign company covered under these rules, net profit means the net profit of such company as per profit and loss account prepared in terms of <ref href="/akn/in/act/2013/18/~sec_381__subsec_1__cl_a">clause (a) of sub-section (1) of section 381</ref>, read with <ref href="/akn/in/act/2013/18/~sec_198">section 198 of the Act</ref>;</p>
+                </content>
+              </proviso>
+            </subclause>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_ha" period="#tg_3">
+            <num>(ha)</num>
+            <content>
+              <p>“Not for Profit Organization” has the same meaning as in clause (e) of regulation 292A of the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018.</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>“Ongoing Project” means a multi-year project undertaken by a Company in fulfilment of its CSR obligation having timelines not exceeding three years excluding the financial year in which it was commenced, and shall include such project that was initially not approved as a multi-year project but whose duration has been extended beyond one year by the board based on reasonable justification;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_j">
+            <num>(j)</num>
+            <content>
+              <p>“Public Authority” means ‘Public Authority’ as defined in clause (h) of section 2 of the Right to Information Act, 2005 (22 of 2005);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_k">
+            <num>(k)</num>
+            <content>
+              <p>“section” means a section of the Act.</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_l" period="#tg_3">
+            <num>(l)</num>
+            <content>
+              <p>"zero coupon zero principal instrument" means an instrument declared as a security that is issued by a Not for Profit Organization registered with the Social Stock Exchange segment of a recognised Stock Exchange in accordance with the regulations made by the Securities and Exchange Board of India.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used and not defined in these rules but defined in the Act shall have the same meanings respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Corporate Social Responsibility</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Every company including its holding or subsidiary, and a foreign company defined under <ref href="/akn/in/act/2013/18/~sec_2__cl_42">clause (42) of section 2 of the Act</ref> having its branch office or project office in India, which fulfills the criteria specified in <ref href="/akn/in/act/2013/18/~sec_135__subsec_1">sub-section (1) of section 135 of the Act</ref> shall comply with the provisions of <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref> and these rules:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_1__proviso_1">
+            <content>
+              <p>Provided that net worth, turnover or net profit of a foreign company of the Act shall be computed in</p>
+              <p>accordance with balance sheet and profit and loss account of such company prepared in accordance with the provisions of <ref href="/akn/in/act/2013/18/~sec_381__subsec_1__cl_a">clause (a) of sub-section (1) of section 381</ref> and <ref href="/akn/in/act/2013/18/~sec_198">section 198 of the Act</ref>.</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_3__subrule_1__proviso_2" period="#tg_4">
+            <content>
+              <p>Provided further that a company having any amount in its Unspent Corporate Social Responsibility</p>
+              <p>Account as per <ref href="/akn/in/act/2013/18/~sec_135__subsec_6">sub-section (6) of section 135</ref> shall constitute a CSR Committee and comply with the provisions contained in sub-sections (2) to (6) of the said section.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_2__ver_20140401" wId="rule_3__subrule_2" period="#tg_17">
+          <num>(2)</num>
+          <intro>
+            <p>Every company which ceases to be a company covered under <ref href="/akn/in/act/2013/18/~sec_135__subsec_1">sub-section (1) of section 135 of the Act</ref> for three consecutive financial years shall not be required to -</p>
+          </intro>
+          <clause eId="rule_3__subrule_2__ver_20140401__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>constitute a CSR Committee; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__ver_20140401__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>comply with the provisions contained in sub-section (2) to (5) of the said section,</p>
+            </content>
+          </clause>
+          <wrapUp>
+            <p>till such time it meets the criteria specified in <ref href="/akn/in/act/2013/18/~sec_135__subsec_1">sub-section (1) of section 135</ref>.</p>
+          </wrapUp>
+        </subrule>
+        <subrule eId="rule_3__subrule_2__ver_20210122" wId="rule_3__subrule_2" period="#tg_12">
+          <num>(2)</num>
+          <intro>
+            <p>Every company which ceases to be a company covered under <ref href="/akn/in/act/2013/18/~sec_135__subsec_1">sub-section (1) of section 135 of the Act</ref> for three consecutive financial years shall not be required to -</p>
+          </intro>
+          <clause eId="rule_3__subrule_2__ver_20210122__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>constitute a CSR Committee; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__ver_20210122__cl_b" period="#tg_2">
+            <num>(b)</num>
+            <content>
+              <p>comply with the provisions contained in sub-section (2) to (6) of the said section,</p>
+            </content>
+          </clause>
+          <wrapUp>
+            <p>till such time it meets the criteria specified in <ref href="/akn/in/act/2013/18/~sec_135__subsec_1">sub-section (1) of section 135</ref>.</p>
+          </wrapUp>
+        </subrule>
+        <subrule eId="rule_3__subrule_2" wId="rule_3__subrule_2" period="#tg_4" status="removed">
+          <num>(2)</num>
+          <content>
+            <p />
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4__ver_20140401" wId="rule_4" period="#tg_18">
+        <num>4.</num>
+        <heading>CSR Activities</heading>
+        <subrule eId="rule_4__ver_20140401__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The CSR activities shall be undertaken by the company, as per its stated CSR Policy, as projects or programs or activities (either new or ongoing), excluding activities undertaken in pursuance of its normal course of business.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20140401__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The Board of a company may decide to undertake its CSR activities approved by the CSR Committee, through a registered trust or a registered society or a company established by the company or its holding or subsidiary or associate company under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref> or otherwise:</p>
+          </intro>
+          <proviso eId="rule_4__ver_20140401__subrule_2__proviso_1">
+            <intro>
+              <p>Provided that—</p>
+            </intro>
+            <subclause eId="rule_4__ver_20140401__subrule_2__proviso_1__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>if such trust, society or company is not established by the company or its holding or subsidiary or associate company, it shall have an established track record of three years in undertaking similar programs or projects;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_4__ver_20140401__subrule_2__proviso_1__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>the company has specified the project or programs to be undertaken through these entities, the modalities of utilization of funds on such projects and programs and the monitoring and reporting mechanism.</p>
+              </content>
+            </subclause>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__ver_20140401__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>A company may also collaborate with other companies for undertaking projects or programs or CSR activities in such a manner that the CSR Committees of respective companies are in a position to report separately on such projects or programs in accordance with these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20140401__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Subject to provisions of <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">sub-section (5) of section 135 of the Act</ref>, the CSR projects or programs or activities undertaken in India only shall amount to CSR Expenditure.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20140401__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The CSR projects or programs or activities that benefit only the employees of the company and their families shall not be considered as CSR activities in accordance with <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20140401__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>Companies may build CSR capacities of their own personnel as well as those of their Implementing agencies through Institutions with established track records of at least three financial years but such expenditure shall not exceed five percent. of total CSR expenditure of the company in one financial year.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20140401__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>Contribution of any amount directly or indirectly to any political party under <ref href="/akn/in/act/2013/18/~sec_182">section 182 of the Act</ref>, shall not be considered as CSR activity.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4__ver_20140912" wId="rule_4" period="#tg_19">
+        <num>4.</num>
+        <heading>CSR Activities</heading>
+        <subrule eId="rule_4__ver_20140912__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The CSR activities shall be undertaken by the company, as per its stated CSR Policy, as projects or programs or activities (either new or ongoing), excluding activities undertaken in pursuance of its normal course of business.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20140912__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The Board of a company may decide to undertake its CSR activities approved by the CSR Committee, through a registered trust or a registered society or a company established by the company or its holding or subsidiary or associate company under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref> or otherwise:</p>
+          </intro>
+          <proviso eId="rule_4__ver_20140912__subrule_2__proviso_1">
+            <intro>
+              <p>Provided that—</p>
+            </intro>
+            <subclause eId="rule_4__ver_20140912__subrule_2__proviso_1__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>if such trust, society or company is not established by the company or its holding or subsidiary or associate company, it shall have an established track record of three years in undertaking similar programs or projects;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_4__ver_20140912__subrule_2__proviso_1__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>the company has specified the project or programs to be undertaken through these entities, the modalities of utilization of funds on such projects and programs and the monitoring and reporting mechanism.</p>
+              </content>
+            </subclause>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__ver_20140912__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>A company may also collaborate with other companies for undertaking projects or programs or CSR activities in such a manner that the CSR Committees of respective companies are in a position to report separately on such projects or programs in accordance with these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20140912__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Subject to provisions of <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">sub-section (5) of section 135 of the Act</ref>, the CSR projects or programs or activities undertaken in India only shall amount to CSR Expenditure.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20140912__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The CSR projects or programs or activities that benefit only the employees of the company and their families shall not be considered as CSR activities in accordance with <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20140912__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>Companies may build CSR capacities of their own personnel as well as those of their Implementing agencies through Institutions with established track records of at least three financial years but such expenditure including expenditure on administrative overheads, shall not exceed five percent. of total CSR expenditure of the company in one financial year.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20140912__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>Contribution of any amount directly or indirectly to any political party under <ref href="/akn/in/act/2013/18/~sec_182">section 182 of the Act</ref>, shall not be considered as CSR activity.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4__ver_20150119" wId="rule_4" period="#tg_20">
+        <num>4.</num>
+        <heading>CSR Activities</heading>
+        <subrule eId="rule_4__ver_20150119__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The CSR activities shall be undertaken by the company, as per its stated CSR Policy, as projects or programs or activities (either new or ongoing), excluding activities undertaken in pursuance of its normal course of business.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20150119__subrule_2" period="#tg_7">
+          <num>(2)</num>
+          <intro>
+            <p>The Board of a company may decide to undertake its CSR activities approved by the CSR Committee, through a registered trust or a registered society or a company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref> by the company, either singly or alongwith its holding or subsidiary or associate company, or alongwith any other company or holding or subsidiary or associate company of such other company, or otherwise:</p>
+          </intro>
+          <proviso eId="rule_4__ver_20150119__subrule_2__proviso_1">
+            <intro>
+              <p>Provided that—</p>
+            </intro>
+            <subclause eId="rule_4__ver_20150119__subrule_2__proviso_1__subcl_i" period="#tg_7">
+              <num>(i)</num>
+              <content>
+                <p>if such trust, society or company is not established by the company, either singly or alongwith its holding or subsidiary or associate company, or alongwith any other company or holding or subsidiary or associate company of such other company, it shall have an established track record of three years in undertaking similar programs or projects;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_4__ver_20150119__subrule_2__proviso_1__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>the company has specified the project or programs to be undertaken through these entities, the modalities of utilization of funds on such projects and programs and the monitoring and reporting mechanism.</p>
+              </content>
+            </subclause>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__ver_20150119__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>A company may also collaborate with other companies for undertaking projects or programs or CSR activities in such a manner that the CSR Committees of respective companies are in a position to report separately on such projects or programs in accordance with these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20150119__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Subject to provisions of <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">sub-section (5) of section 135 of the Act</ref>, the CSR projects or programs or activities undertaken in India only shall amount to CSR Expenditure.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20150119__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The CSR projects or programs or activities that benefit only the employees of the company and their families shall not be considered as CSR activities in accordance with <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20150119__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>Companies may build CSR capacities of their own personnel as well as those of their Implementing agencies through Institutions with established track records of at least three financial years but such expenditure including expenditure on administrative overheads, shall not exceed five percent. of total CSR expenditure of the company in one financial year.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20150119__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>Contribution of any amount directly or indirectly to any political party under <ref href="/akn/in/act/2013/18/~sec_182">section 182 of the Act</ref>, shall not be considered as CSR activity.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4__ver_20160523" wId="rule_4" period="#tg_21">
+        <num>4.</num>
+        <heading>CSR Activities</heading>
+        <subrule eId="rule_4__ver_20160523__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The CSR activities shall be undertaken by the company, as per its stated CSR Policy, as projects or programs or activities (either new or ongoing), excluding activities undertaken in pursuance of its normal course of business.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20160523__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The Board of a company may decide to undertake its CSR activities approved by the CSR Committee, through</p>
+          </intro>
+          <clause eId="rule_4__ver_20160523__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>a company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref> or a registered trust or a registered society, established by the company, either singly or alongwith any other company, or</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__ver_20160523__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>a company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref> or a registered trust or a registered society, established by the Central Government or State Government or any entity established under an Act of Parliament or a State legislature :</p>
+            </content>
+          </clause>
+          <proviso eId="rule_4__ver_20160523__subrule_2__proviso_1">
+            <content>
+              <p>Provided that- if, the Board of a company decides to undertake its CSR activities through a company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref> or a registered trust or a registered society, other than those specified in this sub-rule, such company or trust or society shall have an established track record of three years in undertaking similar programs or projects; and the company has specified the projects or programs to be undertaken, the modalities of utilisation of funds of such projects and programs and the monitoring and reporting mechanism</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__ver_20160523__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>A company may also collaborate with other companies for undertaking projects or programs or CSR activities in such a manner that the CSR Committees of respective companies are in a position to report separately on such projects or programs in accordance with these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20160523__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Subject to provisions of <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">sub-section (5) of section 135 of the Act</ref>, the CSR projects or programs or activities undertaken in India only shall amount to CSR Expenditure.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20160523__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The CSR projects or programs or activities that benefit only the employees of the company and their families shall not be considered as CSR activities in accordance with <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20160523__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>Companies may build CSR capacities of their own personnel as well as those of their Implementing agencies through Institutions with established track records of at least three financial years but such expenditure including expenditure on administrative overheads, shall not exceed five percent. of total CSR expenditure of the company in one financial year.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20160523__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>Contribution of any amount directly or indirectly to any political party under <ref href="/akn/in/act/2013/18/~sec_182">section 182 of the Act</ref>, shall not be considered as CSR activity.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4__ver_20200824" wId="rule_4" period="#tg_16">
+        <num>4.</num>
+        <heading>CSR Activities</heading>
+        <subrule eId="rule_4__ver_20200824__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The CSR activities shall be undertaken by the company, as per its stated CSR Policy, as projects or programs or activities (either new or ongoing), .</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20200824__subrule_2" period="#tg_8">
+          <num>(2)</num>
+          <intro>
+            <p>The Board of a company may decide to undertake its CSR activities approved by the CSR Committee, through</p>
+          </intro>
+          <clause eId="rule_4__ver_20200824__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>a company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref> or a registered trust or a registered society, established by the company, either singly or alongwith any other company, or</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__ver_20200824__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>a company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref> or a registered trust or a registered society, established by the Central Government or State Government or any entity established under an Act of Parliament or a State legislature :</p>
+            </content>
+          </clause>
+          <proviso eId="rule_4__ver_20200824__subrule_2__proviso_1">
+            <content>
+              <p>Provided that- if, the Board of a company decides to undertake its CSR activities through a company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref> or a registered trust or a registered society, other than those specified in this sub-rule, such company or trust or society shall have an established track record of three years in undertaking similar programs or projects; and the company has specified the projects or programs to be undertaken, the modalities of utilisation of funds of such projects and programs and the monitoring and reporting mechanism</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__ver_20200824__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>A company may also collaborate with other companies for undertaking projects or programs or CSR activities in such a manner that the CSR Committees of respective companies are in a position to report separately on such projects or programs in accordance with these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20200824__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Subject to provisions of <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">sub-section (5) of section 135 of the Act</ref>, the CSR projects or programs or activities undertaken in India only shall amount to CSR Expenditure.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20200824__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The CSR projects or programs or activities that benefit only the employees of the company and their families shall not be considered as CSR activities in accordance with <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Act</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20200824__subrule_6" period="#tg_6">
+          <num>(6)</num>
+          <content>
+            <p>Companies may build CSR capacities of their own personnel as well as those of their Implementing agencies through Institutions with established track records of at least three financial years but such expenditure including expenditure on administrative overheads, shall not exceed five percent. of total CSR expenditure of the company in one financial year.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__ver_20200824__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>Contribution of any amount directly or indirectly to any political party under <ref href="/akn/in/act/2013/18/~sec_182">section 182 of the Act</ref>, shall not be considered as CSR activity.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" wId="rule_4" period="#tg_2">
+        <num>4.</num>
+        <heading>CSR Implementation</heading>
+        <subrule eId="rule_4__subrule_1__ver_20210122" wId="rule_4__subrule_1" period="#tg_12">
+          <num>(1)</num>
+          <intro>
+            <p>The Board shall ensure that the CSR activities are undertaken by the company itself or through -</p>
+          </intro>
+          <clause eId="rule_4__subrule_1__ver_20210122__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>a company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref>, or a registered public trust or a registered society, registered under section 12A and 80 G of the Income Tax Act, 1961 (43 of 1961), established by the company, either singly or along with any other company, or</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__ver_20210122__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>a company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref> or a registered trust or a registered society, established by the Central Government or State Government; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__ver_20210122__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>any entity established under an Act of Parliament or a State legislature; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__ver_20210122__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>a company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref>, or a registered public trust or a registered society, registered under section 12A and 80G of the Income Tax Act, 1961, and having an established track record of at least three years in undertaking similar activities.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_4__subrule_1" wId="rule_4__subrule_1" period="#tg_4">
+          <num>(1)</num>
+          <intro>
+            <p>The Board shall ensure that the CSR activities are undertaken by the company itself or through, –</p>
+          </intro>
+          <clause eId="rule_4__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>a company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref>, or a registered public trust or a registered society, exempted under sub-clauses (iv), (v), (vi) or (via) of clause (23C) of section 10 or registered under section 12A and approved under 80 G of the Income Tax Act, 1961 (43 of 1961), established by the company, either singly or along with any other company; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>a company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref> or a registered trust or a registered society, established by the Central Government or State Government; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>any entity established under an Act of Parliament or a State legislature; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>a company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref>, or a registered public trust or a registered society, exempted under sub-clauses (iv), (v), (vi) or (via) of clause (23C) of section 10 or registered under section 12A and approved under 80 G of the Income Tax Act, 1961, and having an established track record of at least three years in undertaking similar activities.</p>
+            </content>
+          </clause>
+          <hcontainer eId="rule_4__subrule_1__hcontainer_1" name="explanation">
+            <num>Explanation.-</num>
+            <content>
+              <p>For the purpose of <ref href="#rule_4__subrule_1__cl_c">clause (c)</ref>, the term “entity” shall mean a statutory body constituted under an</p>
+              <p>Act of Parliament or State legislature to undertake activities covered in Schedule VII of the Act.</p>
+            </content>
+          </hcontainer>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <clause eId="rule_4__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>Every entity, covered under <ref href="#rule_4__subrule_1">sub-rule (1)</ref>, who intends to undertake any CSR activity, shall register itself with the Central Government by filing the form CSR-1 electronically with the Registrar, with effect from the 01st day of April 2021:</p>
+            </content>
+          </clause>
+          <proviso eId="rule_4__subrule_2__proviso_1">
+            <content>
+              <p>Provided that the provisions of this sub-rule shall not affect the CSR projects or programmes approved prior to the 01st day of April 2021.</p>
+            </content>
+          </proviso>
+          <clause eId="rule_4__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>Form CSR-1 shall be signed and submitted electronically by the entity and shall be verified digitally by a Chartered Accountant in practice or a Company Secretary in practice or a Cost Accountant in practice.</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>On the submission of the Form CSR-1 on the portal, a unique CSR Registration Number shall be generated by the system automatically.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>A company may engage international organisations for designing, monitoring and evaluation of the CSR projects or programmes as per its CSR policy as well as for capacity building of their own personnel for CSR.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>A company may also collaborate with other companies for undertaking projects or programmes or CSR activities in such a manner that the CSR committees of respective companies are in a position to report separately on such projects or programmes in accordance with these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The Board of a company shall satisfy itself that the funds so disbursed have been utilised for the purposes and in the manner as approved by it and the Chief Financial Officer or the person responsible for financial management shall certify to the effect.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>In case of ongoing project, the Board of a Company shall monitor the implementation of the project with reference to the approved timelines and year-wise allocation and shall be competent to make modifications, if any, for smooth implementation of the project within the overall permissible time period.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4A" period="#tg_3">
+        <num>4A.</num>
+        <heading>Corporate Social Responsibility implementation through zero coupon zero principal instrument</heading>
+        <subrule eId="rule_4A__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>A company may carry out Corporate Social Responsibility activities through a zero coupon zero principal instrument:</p>
+          </intro>
+          <proviso eId="rule_4A__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the expenditure incurred for such instrument shall not exceed ten percent of the total Corporate Social Responsibility expenditure of such company for that financial year.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4A__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The company that has subscribed in a zero coupon zero principal instrument shall be exempted from undertaking impact assessment of any project funded by such an instrument.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4A__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>The Not for Profit Organisation issuing the zero coupon zero principal instrument and raising fund therefrom shall -</p>
+          </intro>
+          <clause eId="rule_4A__subrule_3__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>undertake a project with a duration not more than three succeeding financial years from the issue of such zero coupon zero principal instrument; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_4A__subrule_3__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>on termination of listing of such zero coupon zero principal instrument, transfer the unspent amount to any fund included in Schedule VII to the Act and submit its compliance report to the Securities Exchange Board of India;</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_4A__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The provisions of <ref href="#rule_4">rule 4</ref>, except sub-rules (5) and (6) shall be applicable to the implementation of Corporate Social Responsibility through a zero coupon zero principal instrument.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>CSR Committees</heading>
+        <subrule eId="rule_5__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The companies mentioned in the <ref href="#rule_3">rule 3</ref> shall constitute CSR Committee as under.-</p>
+          </intro>
+          <subclause eId="rule_5__subrule_1__subcl_i__ver_20140401" wId="rule_5__subrule_1__subcl_i" period="#tg_14">
+            <num>(i)</num>
+            <content>
+              <p>an unlisted public company or a private company covered under <ref href="/akn/in/act/2013/18/~sec_135__subsec_1">sub-section (1) of section 135</ref> which is not required to appoint an independent director pursuant to <ref href="/akn/in/act/2013/18/~sec_149__subsec_4">sub-section (4) of section 149 of the Act</ref>, shall have its CSR Committee without such director ;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_i" wId="rule_5__subrule_1__subcl_i" period="#tg_9">
+            <num>(i)</num>
+            <content>
+              <p>a company covered under <ref href="/akn/in/act/2013/18/~sec_135__subsec_1">sub-section (1) of section 135</ref> which is not required to appoint an independent director pursuant to <ref href="/akn/in/act/2013/18/~sec_149__subsec_4">sub-section (4) of section 149 of the Act</ref>, shall have its CSR Committee without such director;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>a private company having only two directors on its Board shall constitute its CSR Committee with two such directors;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__subrule_1__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>with respect to a foreign company covered under these rules, the CSR Committee shall comprise of at least two persons of which one person shall be as specified under <ref href="/akn/in/act/2013/18/~sec_380__subsec_1__cl_d">clause (d) of sub-section (1) of section 380 of the Act</ref> and another person shall be nominated by the foreign company.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_5__subrule_2__ver_20140401" wId="rule_5__subrule_2" period="#tg_17">
+          <num>(2)</num>
+          <content>
+            <p>The CSR Committee shall institute a transparent monitoring mechanism for implementation of the CSR projects or programs or activities undertaken by the company.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_2" wId="rule_5__subrule_2" period="#tg_2">
+          <num>(2)</num>
+          <intro>
+            <p>The CSR Committee shall formulate and recommend to the Board, an annual action plan in pursuance of its</p>
+            <p>CSR policy, which shall include the following, namely:-</p>
+          </intro>
+          <clause eId="rule_5__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the list of CSR projects or programmes that are approved to be undertaken in areas or subjects specified in Schedule VII of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the manner of execution of such projects or programmes as specified in <ref href="#rule_4__subrule_1">sub-rule (1) of rule 4</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>the modalities of utilisation of funds and implementation schedules for the projects or programmes;</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>monitoring and reporting mechanism for the projects or programmes; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_e">
+            <num>(e)</num>
+            <intro>
+              <p>details of need and impact assessment, if any, for the projects undertaken by the company:</p>
+            </intro>
+            <proviso eId="rule_5__subrule_2__cl_e__proviso_1">
+              <content>
+                <p>Provided that Board may alter such plan at any time during the financial year, as per the recommendation of its CSR Committee, based on the reasonable justification to that effect.</p>
+              </content>
+            </proviso>
+          </clause>
+        </subrule>
+      </rule>
+      <rule eId="rule_6__ver_20140401" wId="rule_6" period="#tg_14">
+        <num>6.</num>
+        <heading>CSR Policy</heading>
+        <subrule eId="rule_6__ver_20140401__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The CSR Policy of the company shall, inter-alia, include the following, namely :-</p>
+          </intro>
+          <clause eId="rule_6__ver_20140401__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>a list of CSR projects or programs which a company plans to undertake falling within the purview of the Schedule VII of the Act, specifying modalities of execution of such project or programs and implementation schedules for the same; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_6__ver_20140401__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>monitoring process of such projects or programs:</p>
+            </content>
+          </clause>
+          <proviso eId="rule_6__ver_20140401__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the CSR activities does not include the activities undertaken in pursuance of normal</p>
+              <p>course of business of a company.</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_6__ver_20140401__subrule_1__proviso_2">
+            <content>
+              <p>Provided further that the Board of Directors shall ensure that activities included by a company in its</p>
+              <p>Corporate Social Responsibility Policy are related to the activities included in Schedule VII of the Act.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_6__ver_20140401__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The CSR Policy of the company shall specify that the surplus arising out of the CSR projects or programs or activities shall not form part of the business profit of a company.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_6__ver_20180919" wId="rule_6" period="#tg_15">
+        <num>6.</num>
+        <heading>CSR Policy</heading>
+        <subrule eId="rule_6__ver_20180919__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The CSR Policy of the company shall, inter-alia, include the following, namely :-</p>
+          </intro>
+          <clause eId="rule_6__ver_20180919__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>a list of CSR projects or programs which a company plans to undertake areas or subjects specified in the Schedule VII of the Act, specifying modalities of execution of such project or programs and implementation schedules for the same; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_6__ver_20180919__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>monitoring process of such projects or programs:</p>
+            </content>
+          </clause>
+          <proviso eId="rule_6__ver_20180919__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the CSR activities does not include the activities undertaken in pursuance of normal</p>
+              <p>course of business of a company.</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_6__ver_20180919__subrule_1__proviso_2">
+            <content>
+              <p>Provided further that the Board of Directors shall ensure that activities included by a company in its</p>
+              <p>Corporate Social Responsibility Policy are related to the areas or subjects specified in Schedule VII of the Act.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_6__ver_20180919__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The CSR Policy of the company shall specify that the surplus arising out of the CSR projects or programs or activities shall not form part of the business profit of a company.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_6__ver_20200824" wId="rule_6" period="#tg_16">
+        <num>6.</num>
+        <heading>CSR Policy</heading>
+        <subrule eId="rule_6__ver_20200824__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The CSR Policy of the company shall, inter-alia, include the following, namely :-</p>
+          </intro>
+          <clause eId="rule_6__ver_20200824__subrule_1__cl_a" period="#tg_9">
+            <num>(a)</num>
+            <content>
+              <p>a list of CSR projects or programs which a company plans to undertake areas or subjects specified in the Schedule VII of the Act, specifying modalities of execution of such project or programs and implementation schedules for the same; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_6__ver_20200824__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>monitoring process of such projects or programs:</p>
+            </content>
+          </clause>
+          <proviso eId="rule_6__ver_20200824__subrule_1__proviso_1" period="#tg_22" status="removed">
+            <content>
+              <p />
+            </content>
+          </proviso>
+          <proviso eId="rule_6__ver_20200824__subrule_1__proviso_2" period="#tg_9">
+            <content>
+              <p>Provided that the Board of Directors shall ensure that activities included by a company in its</p>
+              <p>Corporate Social Responsibility Policy are related to the areas or subjects specified in Schedule VII of the Act.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_6__ver_20200824__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The CSR Policy of the company shall specify that the surplus arising out of the CSR projects or programs or activities shall not form part of the business profit of a company.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" wId="rule_6" period="#tg_2" status="removed">
+        <num>6.</num>
+        <heading>CSR Policy</heading>
+        <content>
+          <p />
+        </content>
+      </rule>
+      <rule eId="rule_7__ver_20140401" wId="rule_7" period="#tg_14">
+        <num>7.</num>
+        <heading>CSR Expenditure</heading>
+        <content>
+          <p>CSR expenditure shall include all expenditure including contribution to corpus, for projects or programs relating to CSR activities approved by the Board on the recommendation of its CSR Committee, but does not include any expenditure on an item not in conformity or not in line with activities which fall within the purview of Schedule VII of the Act.</p>
+        </content>
+      </rule>
+      <rule eId="rule_7__ver_20180919" wId="rule_7" period="#tg_10">
+        <num>7.</num>
+        <heading>CSR Expenditure</heading>
+        <content>
+          <p>CSR expenditure shall include all expenditure including contribution to corpus, for projects or programs relating to CSR activities approved by the Board on the recommendation of its CSR Committee, but does not include any expenditure on an item not in conformity or not in line with activities which fall within the areas or subjects, specified in Schedule VII of the Act.</p>
+        </content>
+      </rule>
+      <rule eId="rule_7" wId="rule_7" period="#tg_2">
+        <num>7.</num>
+        <heading>CSR Expenditure</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The board shall ensure that the administrative overheads shall not exceed five percent of total CSR expenditure of the company for the financial year.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Any surplus arising out of the CSR activities shall not form part of the business profit of a company and shall be ploughed back into the same project or shall be transferred to the Unspent CSR Account and spent in pursuance of CSR policy and annual action plan of the company or transfer such surplus amount to a Fund specified in Schedule VII, within a period of six months of the expiry of the financial year.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>Where a company spends an amount in excess of requirement provided under <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">sub-section (5) of section 135</ref> , such excess amount may be set off against the requirement to spend under <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">sub-section (5) of section 135</ref> up to immediate succeeding three financial years subject to the conditions that –</p>
+          </intro>
+          <subclause eId="rule_7__subrule_3__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>the excess amount available for set off shall not include the surplus arising out of the CSR activities, if any, in pursuance of <ref href="#rule_7__subrule_2">sub-rule (2)</ref> of this rule.</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_7__subrule_3__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>the Board of the company shall pass a resolution to that effect.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_7__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>The CSR amount may be spent by a company for creation or acquisition of a capital asset, which shall be held by -</p>
+          </intro>
+          <clause eId="rule_7__subrule_4__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>a company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref>, or a Registered Public Trust or Registered Society, having charitable objects and CSR Registration Number under <ref href="#rule_4__subrule_2">sub-rule (2) of rule 4</ref>; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_7__subrule_4__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>beneficiaries of the said CSR project, in the form of self-help groups, collectives, entities; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_7__subrule_4__cl_c">
+            <num>(c)</num>
+            <intro>
+              <p>a public authority:</p>
+            </intro>
+            <proviso eId="rule_7__subrule_4__cl_c__proviso_1">
+              <content>
+                <p>Provided that any capital asset created by a company prior to the commencement of the Companies (Corporate Social Responsibility Policy) Amendment Rules, 2021, shall within a period of one hundred and eighty days from such commencement comply with the requirement of this rule, which may be extended by a further period of not more than ninety days with the approval of the Board based on reasonable justification.</p>
+              </content>
+            </proviso>
+          </clause>
+        </subrule>
+      </rule>
+      <rule eId="rule_8__ver_20140401" wId="rule_8" period="#tg_17">
+        <num>8.</num>
+        <heading>CSR Reporting</heading>
+        <subrule eId="rule_8__ver_20140401__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Board’s Report of a company covered under these rules pertaining to a financial year commencing on or after the 1st day of April, 2014 shall include an annual report on CSR containing particulars specified in Annexure.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__ver_20140401__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>In case of a foreign company, the balance sheet filed under <ref href="/akn/in/act/2013/18/~sec_381__subsec_1__cl_b">sub-clause (b) of sub-section (1) of section 381</ref> shall contain an Annexure regarding report on CSR.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" wId="rule_8" period="#tg_2">
+        <num>8.</num>
+        <heading>CSR Reporting</heading>
+        <subrule eId="rule_8__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Board's Report of a company covered under these rules pertaining to any financial year shall include an annual report on CSR containing particulars specified in Annexure I or Annexure II, as applicable.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>In case of a foreign company, the balance sheet filed under <ref href="/akn/in/act/2013/18/~sec_381__subsec_1__cl_b">clause (b) of sub-section (1) of section 381 of the Act</ref>, shall contain an annual report on CSR containing particulars specified in Annexure I or Annexure II, as applicable.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_3">
+          <num>(3)</num>
+          <clause eId="rule_8__subrule_3__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>Every company having average CSR obligation of ten crore rupees or more in pursuance of <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">sub-section (5) of section 135 of the Act</ref>, in the three immediately preceding financial years, shall undertake impact assessment, through an independent agency, of their CSR projects having outlays of one crore rupees or more, and which have been completed not less than one year before undertaking the impact study.</p>
+            </content>
+          </clause>
+          <clause eId="rule_8__subrule_3__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>The impact assessment reports shall be placed before the Board and shall be annexed to the annual report on CSR.</p>
+            </content>
+          </clause>
+          <clause eId="rule_8__subrule_3__cl_c__ver_20210122" wId="rule_8__subrule_3__cl_c" period="#tg_12">
+            <num>(c)</num>
+            <content>
+              <p>A Company undertaking impact assessment may book the expenditure towards Corporate Social Responsibility for that financial year, which shall not exceed five percent of the total CSR expenditure for that financial year or fifty lakh rupees, whichever is less.</p>
+            </content>
+          </clause>
+          <clause eId="rule_8__subrule_3__cl_c" wId="rule_8__subrule_3__cl_c" period="#tg_4">
+            <num>(c)</num>
+            <content>
+              <p>A Company undertaking impact assessment may book the expenditure towards Corporate Social Responsibility for that financial year, which shall not exceed two per cent. of the total CSR expenditure for that financial year or fifty lakh rupees, whichever is higher.</p>
+            </content>
+          </clause>
+        </subrule>
+      </rule>
+      <rule eId="rule_9__ver_20140401" wId="rule_9" period="#tg_17">
+        <num>9.</num>
+        <heading>Display of CSR activities on its website</heading>
+        <content>
+          <p>The Board of Directors of the company shall, after taking into account the recommendations of CSR Committee, approve the CSR Policy for the company and disclose contents of such policy in its report and the same shall be displayed on the company’s website, if any, as per the particulars specified in the Annexure.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" wId="rule_9" period="#tg_2">
+        <num>9.</num>
+        <heading>Display of CSR activities on its website</heading>
+        <content>
+          <p>The Board of Directors of the Company shall mandatorily disclose the composition of the CSR Committee, and CSR Policy and Projects approved by the Board on their website, if any, for public access.</p>
+        </content>
+      </rule>
+      <rule eId="rule_10" period="#tg_2">
+        <num>10.</num>
+        <heading>Transfer of unspent CSR amount</heading>
+        <content>
+          <p>Until a fund is specified in Schedule VII for the purposes of sub-section <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">(5)</ref> and<ref href="/akn/in/act/2013/18/~sec_135__subsec_6">(6)</ref> of section 135 of the Act, the unspent CSR amount, if any, shall be transferred by the company to any fund included in schedule VII of the Act.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1__ver_20140401" wId="sched_1" period="#tg_17">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/!schedule_1_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E" />
+                <FRBRalias value="The Companies (Corporate Social Responsibility Policy) Rules, 2014: ANNEXURE" name="title" />
+                <FRBRdate date="2014-02-28" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="129E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/eng@2026-05-27/!schedule_1_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E/eng@2026-05-27" />
+                <FRBRdate date="2026-05-27" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/eng@2026-05-27/!schedule_1_20140401.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E/eng@2026-05-27.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">ANNEXURE</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1__ver_20140401__wrap_1" name="printedText">
+              <content>
+                <p>FORMAT FOR THE ANNUAL REPORT ON CSR ACTIVITIES TO BE INCLUDED IN</p>
+                <p>THE BOARD’S REPORT</p>
+                <p>1. A brief outline of the company’s CSR policy, including overview of projects or programs proposed to be undertaken and a reference to the web-link to the CSR policy and projects or programs.</p>
+                <p>2. The Composition of the CSR Committee.</p>
+                <p>3. Average net profit of the company for last three financial years</p>
+                <p>4. Prescribed CSR Expenditure (two per cent. of the amount as in item 3 above)</p>
+                <p>5. Details of CSR spent during the financial year.</p>
+                <p>(a) Total amount to be spent for the financial year;</p>
+                <p>(b) Amount unspent , if any;</p>
+                <p>(c) Manner in which the amount spent during the financial year is detailed below.</p>
+                <p>(1) (2) (3) (4) (5) (6) (7) (8)</p>
+                <p>S.No CSR Sector Projects or Amount Amount Cumul- Amount spent:</p>
+                <p>project or in programs outlay spent on the ative Direct or through activity which (1) Local area or (budget) projects or expend- implementing agency identified. the other project programs iture upto</p>
+                <p>Project (2) Specify or Sub-heads: to the</p>
+                <p>is the State and programs (1) Direct report-</p>
+                <p>covered. district where wise expenditure ing</p>
+                <p>projects or on projects period.</p>
+                <p>programs was or programs.</p>
+                <p>undertaken. (2) Overheads:</p>
+                <p>1</p>
+                <p>2</p>
+                <p>3</p>
+                <p>TOTAL</p>
+                <p>*Give details of implementing agency:</p>
+                <p>6. In case the company has failed to spend the two per cent of the average net profit of the last three financial years or any part thereof, the company shall provide the reasons for not spending the amount in its Board report.</p>
+                <p>7. A responsibility statement of the CSR Committee that the implementation and monitoring of CSR</p>
+                <p>Policy, is in compliance with CSR objectives and Policy of the company.</p>
+                <p>Sd/- Sd/- Sd/-</p>
+                <p>(Chief Executive Officer or Managing (Chairman CSR [Person specified under clause (d) of</p>
+                <p>Director or Director) Committee) <ref href="/akn/in/act/2013/18/~sec_380__subsec_1">sub-section (1) of section 380 of the Act</ref>]</p>
+                <p>(wherever applicable)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E" />
+                <FRBRalias value="The Companies (Corporate Social Responsibility Policy) Rules, 2014: Annexure –I" name="title" />
+                <FRBRdate date="2014-02-28" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="129E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/eng@2026-05-27/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E/eng@2026-05-27" />
+                <FRBRdate date="2026-05-27" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/eng@2026-05-27/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E/eng@2026-05-27.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Annexure –I</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1__wrap_1" name="printedText">
+              <content>
+                <p>FORMAT FOR THE ANNUAL REPORT ON CSR ACTIVITIES TO BE INCLUDED IN</p>
+                <p>THE BOARD’S REPORT FOR FINANCIAL YEAR COMMENCED PRIOR TO 1ST DAY OF APRIL, 2020</p>
+                <p>1. A brief outline of the company’s CSR policy, including overview of projects or programs proposed to be undertaken and a reference to the web-link to the CSR policy and projects or programs.</p>
+                <p>2. The Composition of the CSR Committee.</p>
+                <p>3. Average net profit of the company for last three financial years</p>
+                <p>4. Prescribed CSR Expenditure (two per cent. of the amount as in item 3 above)</p>
+                <p>5. Details of CSR spent during the financial year.</p>
+                <p>(a) Total amount to be spent for the financial year;</p>
+                <p>(b) Amount unspent , if any;</p>
+                <p>(c) Manner in which the amount spent during the financial year is detailed below.</p>
+                <p>(1) (2) (3) (4) (5) (6) (7) (8)</p>
+                <p>S.No CSR Sector Projects or Amount Amount Cumul- Amount spent:</p>
+                <p>project or in programs outlay spent on the ative Direct or through activity which (1) Local area or (budget) projects or expend- implementing agency identified. the other project programs iture upto</p>
+                <p>Project (2) Specify or Sub-heads: to the</p>
+                <p>is the State and programs (1) Direct report-</p>
+                <p>covered. district where wise expenditure ing</p>
+                <p>projects or on projects period.</p>
+                <p>programs was or programs.</p>
+                <p>undertaken. (2) Overheads:</p>
+                <p>1</p>
+                <p>2</p>
+                <p>3</p>
+                <p>TOTAL</p>
+                <p>*Give details of implementing agency:</p>
+                <p>6. In case the company has failed to spend the two per cent of the average net profit of the last three financial years or any part thereof, the company shall provide the reasons for not spending the amount in its Board report.</p>
+                <p>7. A responsibility statement of the CSR Committee that the implementation and monitoring of CSR</p>
+                <p>Policy, is in compliance with CSR objectives and Policy of the company.</p>
+                <p>Sd/- Sd/- Sd/-</p>
+                <p>(Chief Executive Officer or Managing (Chairman CSR [Person specified under clause (d) of</p>
+                <p>Director or Director) Committee) <ref href="/akn/in/act/2013/18/~sec_380__subsec_1">sub-section (1) of section 380 of the Act</ref>]</p>
+                <p>(wherever applicable)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1A__ver_20210122" wId="sched_1A" period="#tg_12">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/!schedule_1A_20210122" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E" />
+                <FRBRalias value="The Companies (Corporate Social Responsibility Policy) Rules, 2014: ANNEXURE -II" name="title" />
+                <FRBRdate date="2014-02-28" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="129E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/eng@2026-05-27/!schedule_1A_20210122" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E/eng@2026-05-27" />
+                <FRBRdate date="2026-05-27" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/eng@2026-05-27/!schedule_1A_20210122.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E/eng@2026-05-27.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">ANNEXURE -II</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1A__ver_20210122__wrap_1" name="printedText">
+              <content>
+                <p>FORMAT FOR THE ANNUAL REPORT ON CSR ACTIVITIES</p>
+                <p>TO BE INCLUDED IN THE BOARD’S REPORT FOR FINANCIAL</p>
+                <p>YEAR COMMENCING ON OR AFTER 1ST DAY OF APRIL, 2020</p>
+                <p>1. Brief outline on CSR Policy of the Company.</p>
+                <p>2. Composition of CSR Committee:</p>
+                <p>Sl. No. Name of Director Designation / Number of meetings of Number of meetings of CSR</p>
+                <p>Nature of CSR Committee held Committee attended during</p>
+                <p>Directorship during the year the year</p>
+                <p>3. Provide the web-link where Composition of CSR</p>
+                <p>committee, CSR Policy and CSR projects approved by</p>
+                <p>the board are disclosed on the website of the company.</p>
+                <p>4. Provide the details of Impact assessment of CSR</p>
+                <p>projects carried out in pursuance of <ref href="#rule_8__subrule_3">sub-rule (3) of rule 8</ref>
+                </p>
+                <p>of the Companies (Corporate Social responsibility</p>
+                <p>Policy) Rules, 2014, if applicable (attach the report).</p>
+                <p>Details of the amount available for set off in pursuance</p>
+                <p>of <ref href="#rule_7__subrule_3">sub-rule (3) of rule 7</ref> of the Companies (Corporate</p>
+                <p>5. Social responsibility Policy) Rules, 2014 and amount</p>
+                <p>required for set off for the financial year, if any</p>
+                <p>Sl. No. Financial Year Amount available for set-off Amount required to be set-from preceding financial off for the financial year, if</p>
+                <p>years (in Rs) any (in Rs)</p>
+                <p>1</p>
+                <p>2</p>
+                <p>3</p>
+                <p>TOTAL</p>
+                <p>6. Average net profit of the company as per <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">section 135(5)</ref>.</p>
+                <p>7. (a) Two percent of average net profit of the company as</p>
+                <p>per <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">section 135(5)</ref>
+                </p>
+                <p>(b) Surplus arising out of the CSR projects or</p>
+                <p>programmes or activities of the previous financial years.</p>
+                <p>(c) Amount required to be set off for the financial year,</p>
+                <p>if any</p>
+                <p>(d) Total CSR obligation for the financial year (7a+7b-</p>
+                <p>7c).</p>
+                <p>8. (a) CSR amount spent or unspent for the financial year:</p>
+                <p>Amount Unspent (in Rs.)</p>
+                <p>Total Amount</p>
+                <p>Total Amount transferred to Amount transferred to any fund specified under</p>
+                <p>Spent for the</p>
+                <p>Unspent CSR Account as per Schedule VII as per second proviso to <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">section 135(5)</ref>.</p>
+                <p>Financial Year.</p>
+                <p>
+                  <ref href="/akn/in/act/2013/18/~sec_135__subsec_6">section 135(6)</ref>.</p>
+                <p>(in Rs.)</p>
+                <p>Name of the</p>
+                <p>Amount. Date of transfer. Fund Amount. Date of transfer.</p>
+                <p>(b) Details of CSR amount spent against ongoing projects for the financial year:</p>
+                <p>(1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11)</p>
+                <p>Sl. Name Item from the Local Location of the Project Amount Amount spent in Amount Mode of Mode of Implementation -</p>
+                <p>No. of the list of activities area project. duration. allocated the current transferred to Implementa Through Implementing</p>
+                <p>Project. in Schedule VII (Yes/No). for the financial Year (in Unspent CSR tion - Agency to the Act. project Rs.). Account for the</p>
+                <p>(in Rs.). project as per Direct</p>
+                <p>
+                  <ref href="/akn/in/act/2013/18/~sec_135__subsec_6">Section 135(6)</ref> (in</p>
+                <p>Rs.). (Yes/No).</p>
+                <p>CSR</p>
+                <p>State. District. Name Registration</p>
+                <p>number.</p>
+                <p>1.</p>
+                <p>2.</p>
+                <p>3.</p>
+                <p>TOTAL</p>
+                <p>(c) Details of CSR amount spent against other than ongoing projects for the financial year:</p>
+                <p>(1) (2) (3) (4) (5) (6) (7) (8)</p>
+                <p>Sl. Name of Item from Local Location of the project. Amount Mode of Mode of implementation -</p>
+                <p>No. the the list of area spent for implementati Through implementing</p>
+                <p>Project activities in (Yes/ the on - agency.</p>
+                <p>schedule No). project Direct</p>
+                <p>VII to the (in Rs.). (Yes/No).</p>
+                <p>Act.</p>
+                <p>CSR</p>
+                <p>State. District. Name. registration</p>
+                <p>number.</p>
+                <p>1.</p>
+                <p>2.</p>
+                <p>3.</p>
+                <p>TOTAL</p>
+                <p>(d)</p>
+                <p>Amount spent in Administrative Overheads</p>
+                <p>(e) Amount spent on Impact Assessment, if applicable</p>
+                <p>(f) Total amount spent for the Financial Year</p>
+                <p>(8b+8c+8d+8e)</p>
+                <p>(g) Excess amount for set off, if any</p>
+                <p>Sl. No. Particular Amount (in Rs.)</p>
+                <p>(i) Two percent of average net profit of the company as per</p>
+                <p>
+                  <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">section 135(5)</ref>
+                </p>
+                <p>(ii) Total amount spent for the Financial Year</p>
+                <p>(iii) Excess amount spent for the financial year [(ii)-(i)]</p>
+                <p>(iv) Surplus arising out of the CSR projects or programmes or</p>
+                <p>activities of the previous financial years, if any</p>
+                <p>(v) Amount available for set off in succeeding financial years</p>
+                <p>[(iii)-(iv)]</p>
+                <p>9. (a) Details of Unspent CSR amount for the preceding three financial years:</p>
+                <p>Sl. Preceding Amount Amount spent Amount transferred to any fund specified Amount</p>
+                <p>No. Financial transferred to in the under Schedule VII as per <ref href="/akn/in/act/2013/18/~sec_135__subsec_6">section 135(6)</ref>, if remaining to</p>
+                <p>Year. Unspent CSR reporting any. be spent in</p>
+                <p>Account under Financial Year succeeding</p>
+                <p>
+                  <ref href="/akn/in/act/2013/18/~sec_135">section 135</ref> (6) (in Rs.). Name financial</p>
+                <p>(in Rs.) of the years. (in Rs.)</p>
+                <p>Amount (in Rs). Date of transfer.</p>
+                <p>Fund</p>
+                <p>1.</p>
+                <p>2.</p>
+                <p>3.</p>
+                <p>TOTAL</p>
+                <p>(b) Details of CSR amount spent in the financial year for ongoing projects of the preceding financial year(s):</p>
+                <p>(1) (2) (3) (4) (5) (6) (7) (8) (9)</p>
+                <p>Sl. Project Name of Financial Project Total Amount Cumulative Status of the</p>
+                <p>No. ID. the Year in duration. amount spent on the amount spent project -</p>
+                <p>Project. which the allocated project in at the end of</p>
+                <p>project was for the the reporting Completed</p>
+                <p>commenced. project reporting Financial /Ongoing.</p>
+                <p>(in Rs.). Financial Year. (in Rs.)</p>
+                <p>Year (in</p>
+                <p>Rs).</p>
+                <p>1.</p>
+                <p>2.</p>
+                <p>3.</p>
+                <p>TOTAL</p>
+                <p>10. In case of creation or acquisition of capital asset, furnish the details relating to the</p>
+                <p>asset so created or acquired through CSR spent in the financial year</p>
+                <p>(asset-wise details).</p>
+                <p>(a) Date of creation or acquisition of the capital asset(s).</p>
+                <p>(b) Amount of CSR spent for creation or acquisition of capital</p>
+                <p>asset.</p>
+                <p>(c) Details of the entity or public authority or beneficiary under</p>
+                <p>whose name such capital asset is registered, their address etc.</p>
+                <p>(d) Provide details of the capital asset(s) created or acquired</p>
+                <p>(including complete address and location of the capital</p>
+                <p>asset).</p>
+                <p>11. Specify the reason(s), if the company has failed to spend</p>
+                <p>two per cent of the average net profit as per <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">section 135(5)</ref>.</p>
+                <p>Sd/- Sd/- Sd/-</p>
+                <p>(Chief Executive Officer or (Chairman CSR Committee). [Person specified under clause (d)</p>
+                <p>Managing Director or Director). of <ref href="/akn/in/act/2013/18/~sec_380__subsec_1">sub-section (1) of section 380 of the Act</ref>]</p>
+                <p>(Wherever applicable).</p>
+                <p />
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1A" wId="sched_1A" period="#tg_4">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/!schedule_1A" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E" />
+                <FRBRalias value="The Companies (Corporate Social Responsibility Policy) Rules, 2014: ANNEXURE -II" name="title" />
+                <FRBRdate date="2014-02-28" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="129E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/eng@2026-05-27/!schedule_1A" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E/eng@2026-05-27" />
+                <FRBRdate date="2026-05-27" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/eng@2026-05-27/!schedule_1A.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E/eng@2026-05-27.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">ANNEXURE -II</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1A__wrap_1" name="printedText">
+              <content>
+                <p>FORMAT FOR THE ANNUAL REPORT ON CSR ACTIVITIES TO BE INCLUDED IN THE BOARD’S REPORT</p>
+                <p>FOR FINANCIAL YEAR COMMENCING ON OR AFTER THE 1ST DAY OF APRIL, 2020</p>
+                <p>1. Brief outline on CSR</p>
+                <p>Policy of the Company:</p>
+                <p>2. Composition of CSR Committee:</p>
+                <p>Sl. Name of Designation Number of meetings of CSR Committee Number of meetings of CSR</p>
+                <p>No. Director / Nature of held during the year Committee attended during the</p>
+                <p>Directorship year</p>
+                <p>3. Provide the web-link(s) where Composition of CSR Committee, CSR Policy and</p>
+                <p>CSR Projects approved by the board are disclosed on the website of the</p>
+                <p>company.</p>
+                <p>4. Provide the executive summary along with web-link(s) of Impact Assessment of</p>
+                <p>CSR Projects carried out in pursuance of <ref href="#rule_8__subrule_3">sub-rule (3) of rule 8</ref>, if applicable.</p>
+                <p>(a) Average net profit of the company as per <ref href="/akn/in/act/2013/18/~sec_135__subsec_5">sub-section (5) of section 135</ref>.</p>
+                <p>5.</p>
+                <p>(b) Two percent of average net profit of the company as per sub-section (5) of</p>
+                <p>
+                  <ref href="/akn/in/act/2013/18/~sec_135">section 135</ref>.</p>
+                <p>(c) Surplus arising out of the CSR Projects or programmes or activities of the</p>
+                <p>previous financial years.</p>
+                <p>(d) Amount required to be set-off for the financial year, if any.</p>
+                <p>(e) Total CSR obligation for the financial year [(b)+(c)-(d)].</p>
+                <p>6. (a) Amount spent on CSR Projects (both Ongoing Project and other</p>
+                <p>than Ongoing Project).</p>
+                <p>(b) Amount spent in Administrative Overheads.</p>
+                <p>(c) Amount spent on Impact Assessment, if applicable.</p>
+                <p>(d) Total amount spent for the Financial Year [(a)+(b)+(c)].</p>
+                <p>(e) CSR amount spent or unspent for the Financial Year:</p>
+                <p>Amount Unspent (in Rs.)</p>
+                <p>Total Amount</p>
+                <p>Total Amount transferred to Amount transferred to any fund specified under</p>
+                <p>Spent for the</p>
+                <p>Unspent CSR Account as per sub- Schedule VII as per second proviso to sub-section (5)</p>
+                <p>Financial Year.</p>
+                <p>section (6) of section 135. of <ref href="/akn/in/act/2013/18/~sec_135">section 135</ref>.</p>
+                <p>(in Rs.)</p>
+                <p>Amount. Date of transfer. Name of the Fund Amount. Date of transfer.</p>
+                <p>(f) Excess amount for set-off, if any:</p>
+                <p>Sl. No. Particular Amount</p>
+                <p>(in Rs.)</p>
+                <p>(1) (2) (3)</p>
+                <p>Two percent of average net profit of the company as per sub-section (5) of section</p>
+                <p>(i)</p>
+                <p>135</p>
+                <p>(ii) Total amount spent for the Financial Year</p>
+                <p>(iii) Excess amount spent for the Financial Year [(ii)-(i)]</p>
+                <p>Surplus arising out of the CSR projects or programmes or activities of the previous</p>
+                <p>(iv)</p>
+                <p>Financial Years, if any</p>
+                <p>Amount available for set off in succeeding Financial Years [(iii)-(iv)]</p>
+                <p>(v)</p>
+                <p>7. Details of Unspent Corporate Social Responsibility amount for the preceding three Financial Years:</p>
+                <p>1 2 3 4 5 6 7 8</p>
+                <p>Sl. Preceding Amount Balance Amount Amount transferred to a Amount Deficie</p>
+                <p>No. Financial transferred to Amount in Spent in Fund as specified under remaining to be ncy, if</p>
+                <p>Year(s) Unspent CSR Unspent the Schedule VII as per spent in any</p>
+                <p>Account CSR Financial second proviso to sub- succeeding</p>
+                <p>under sub- Account Year (in section (5) of section 135, Financial Years</p>
+                <p>
+                  <ref href="/akn/in/act/2013/18/~sec_135__subsec_6" bnl:basis="inferred">section (6)</ref> of under sub- Rs) if any (in Rs)</p>
+                <p>
+                  <ref href="/akn/in/act/2013/18/~sec_135">section 135</ref>
+                  <ref href="/akn/in/act/2013/18/~sec_135__subsec_6" bnl:basis="inferred">section (6)</ref> of</p>
+                <p>(in Rs.) <ref href="/akn/in/act/2013/18/~sec_135">section 135</ref>
+                </p>
+                <p>(in Rs.)</p>
+                <p>Amount Date of</p>
+                <p>(in Rs) Transfer</p>
+                <p>1</p>
+                <p>FY-1</p>
+                <p>2</p>
+                <p>FY-2</p>
+                <p>3</p>
+                <p>FY-3</p>
+                <p>8. Whether any capital assets have been created or acquired through Corporate Social Responsibility amount spent in the Financial Year:</p>
+                <p>Yes No</p>
+                <p>If Yes, enter the number of Capital assets created/ acquired</p>
+                <p>Furnish the details relating to such asset(s) so created or acquired through Corporate Social Responsibility amount spent in the Financial Year:</p>
+                <p>Sl. Short Pincode of Date of Amount Details of entity/ Authority/</p>
+                <p>No. particulars of the creation of CSR beneficiary of the registered owner the property or property amount</p>
+                <p>asset(s) or asset(s) spent</p>
+                <p>[including</p>
+                <p>complete</p>
+                <p>address and</p>
+                <p>location of the</p>
+                <p>property]</p>
+                <p>(1) (2) (3) (4) (5) (6)</p>
+                <p>CSR Name Registered</p>
+                <p>Registration address</p>
+                <p>Number, if</p>
+                <p>applicable</p>
+                <p>(All the fields should be captured as appearing in the revenue record, flat no, house no, Municipal</p>
+                <p>Office/Municipal Corporation/ Gram panchayat are to be specified and also the area of the immovable property as well as boundaries)</p>
+                <p>9. Specify the reason(s), if the company has failed to</p>
+                <p>spend two per cent of the average net profit as per sub-</p>
+                <p>section (5) of section 135.</p>
+                <p>Sd/- Sd/- Sd/-</p>
+                <p>(Chief Executive Officer or (Chairman CSR Committee). [Person specified under clause (d) of sub-</p>
+                <p>Managing Director or Director). section (1) of section 380]</p>
+                <p>(Wherever applicable).</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1B__ver_20210122" wId="sched_1B" period="#tg_13">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/!schedule_1B_20210122" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E" />
+                <FRBRalias value="The Companies (Corporate Social Responsibility Policy) Rules, 2014: e-form CSR-1" name="title" />
+                <FRBRdate date="2014-02-28" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="129E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/eng@2026-05-27/!schedule_1B_20210122" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E/eng@2026-05-27" />
+                <FRBRdate date="2026-05-27" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/eng@2026-05-27/!schedule_1B_20210122.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E/eng@2026-05-27.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">e-form CSR-1</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1B__ver_20210122__wrap_1" name="printedText">
+              <content>
+                <p>CSR-1 Registration of Entities for undertaking<noteRef href="#note_L1" marker="L1" placement="bottom" />
+                </p>
+                <p>CSR Activities</p>
+                <p>(Pursuant to <ref href="/akn/in/act/2013/18/~sec_135">section 135</ref> of the</p>
+                <p>Companies Act, 2013 and <ref href="#rule_4__subrule_1">rule 4(1)</ref> and</p>
+                <p>(2) of the Companies (CSR Policy) Rules,</p>
+                <p>2014 )</p>
+                <p>Form language o English o Hindi</p>
+                <p>Refer the instruction kit for filing the form.</p>
+                <p>1. *Nature of the Entity: Company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8</ref> of the</p>
+                <p>Companies Act, 2013 with section 12A and</p>
+                <p>section 80G registrations under the Income</p>
+                <p>Tax Act, 1961.</p>
+                <p>Registered Public Trust with section 12A and</p>
+                <p>section 80G registrations under the Income</p>
+                <p>Tax Act, 1961.</p>
+                <p>Registered Society with section 12A and section</p>
+                <p>80G registrations under the Income Tax Act, 1961.</p>
+                <p>Company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8</ref> of the</p>
+                <p>Companies Act, 2013 or Registered Trust or</p>
+                <p>Registered Society established by the Central</p>
+                <p>Government or State Government.</p>
+                <p>Entity established under an Act of Parliament or</p>
+                <p>State Legislature.</p>
+                <p>2. (a)Whether the Entity is established by any company or group of companies:</p>
+                <p>Yes No</p>
+                <p>(b)(i) If yes, then provide the details of such company (s):</p>
+                <p>CIN of Company Pre-fill Add</p>
+                <p>Name of Company</p>
+                <p>(ii) If no, whether the entity has an established track record of three years in undertaking</p>
+                <p>similar activities : Yes No</p>
+                <p>3. (a)* Type of existing entity:</p>
+                <p>*CIN/ Registration Number: Pre-fill</p>
+                <p>(In case of a <ref href="/akn/in/act/2013/18/~sec_8">section 8</ref> company, enter CIN. Else, enter registration number)</p>
+                <p>(b) *Name of the entity</p>
+                <p>(c) *Date of incorporation of the entity (DD/MM/YYYY)</p>
+                <p>(d) *Address of the entity:</p>
+                <p>Line I</p>
+                <p>Line II</p>
+                <p>City</p>
+                <p>State/ Union territory</p>
+                <p>District Pin Code</p>
+                <p>(e)* E-Mail ID of the entity Send OTP</p>
+                <p>(f)*Enter OTP for email ID Verify OTP</p>
+                <p>(g) *PAN of the entity</p>
+                <p>4.*Details of Directors/ Board of Trustees/ Chairman/ CEO/ Secretary/ Authorised Representatives of the entity:</p>
+                <p>Sl. No. Name Designation DIN/PAN Email ID</p>
+                <p>Attachments: List of Attachments</p>
+                <p>Attach</p>
+                <p>1.* Copy of Certificate of Registration;</p>
+                <p>2.*Copy of PAN of entity ; Attach</p>
+                <p>Remove Attachment</p>
+                <p>*Declaration</p>
+                <p>I am authorized by the Entity vide *resolution number *dated to sign this form and declare that the particulars given in the form herein above are true and also are in agreement with the documents maintained by the Entity.</p>
+                <p>To be digitally signed by one director in case of <ref href="/akn/in/act/2013/18/~sec_8">Section 8</ref> company</p>
+                <p>To be digitally signed by one of the Trustee/ CEO in case of Registered Public Trust</p>
+                <p>To be digitally signed by Chairperson/ CEO/ Secretary in case of Registered Society</p>
+                <p>To be digitally signed by Authorised Representative in case of Entity established under an Act of Parliament or State</p>
+                <p>Legislature</p>
+                <p>DSC Box</p>
+                <p>*To be digitally signed by</p>
+                <p>*Designation</p>
+                <p>*DIN of the director; or DIN or PAN of the Trustee or</p>
+                <p>CEO or Chairperson or Chief functionary or</p>
+                <p>authorised representative of the Entity;</p>
+                <p>*Certificate by Practicing Professional</p>
+                <p>I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder for the subject matter of this form and matters incidental thereto and I have verified the above particulars (including attachment(s)) from the original/certified records maintained by the Company/ applicant which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed. I further certify that:</p>
+                <p>1. The said records have been properly prepared, signed by the required officers/ authorised representatives of the entity and were found to be in order;</p>
+                <p>2. All the required attachments have been completely and legibly attached to this form;</p>
+                <p>3. It is understood that I shall be liable for action under <ref href="/akn/in/act/2013/18/~sec_448">Section 448 of the Companies Act, 2013</ref> for wrong certification, if any found at any stage.</p>
+                <p>DSC Box</p>
+                <p>*To be digitally signed by</p>
+                <p>Chartered accountant (in whole-time practice) Company secretary (in whole-time practice)</p>
+                <p>Cost accountant (in whole-time practice)</p>
+                <p>*Whether associate or fellow Associate Fellow</p>
+                <p>*Membership number</p>
+                <p>Certificate of practice number</p>
+                <p>Note: Attention is drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> of the Companies Act, 2013 which provide for punishment for false statement/ certificate and punishment for false evidence respectively.</p>
+                <p>Modify Check form Pre Scrutiny Submit</p>
+                <p>This e-form has been taken on file maintained by the registrar of companies through electronic mode on the basis of statement of correctness given by the authorised person and professional.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1B" wId="sched_1B" period="#tg_5">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/!schedule_1B" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E" />
+                <FRBRalias value="The Companies (Corporate Social Responsibility Policy) Rules, 2014: e-form No. CSR-1" name="title" />
+                <FRBRdate date="2014-02-28" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="129E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/eng@2026-05-27/!schedule_1B" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E/eng@2026-05-27" />
+                <FRBRdate date="2026-05-27" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/129E/eng@2026-05-27/!schedule_1B.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/129E/eng@2026-05-27.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">e-form No. CSR-1</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1B__wrap_1" name="printedText">
+              <content>
+                <p>e-form language</p>
+                <p>Registration of Entities for undertaking CSR Activities</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_135">section 135 of the Companies Act, 2013</ref> and rule English Hindi and 4(2) of Companies (CSR Policy) Rules, 2014]</p>
+                <p>Refer instruction kit for filing the e-form</p>
+                <p>All fields marked in * are mandatory</p>
+                <p>Entity Details</p>
+                <p>1 *Nature of the Entity</p>
+                <p>Company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8</ref>, exempted under sub-clauses (iv), (v), (vi) or (via) of clause</p>
+                <p>(23C) of section 10 and approved under section 80G of the Income Tax Act, 1961.</p>
+                <p>Company established under section 8, registered under section 12A and approved under section 80G of the Income Tax Act, 1961</p>
+                <p>Registered public trust, exempted under sub-clauses (iv), (v), (vi) or (via) of clause (23C) of section 10 and approved under section 80G of the Income Tax Act, 1961.</p>
+                <p>Registered Public trust, registered under section 12A and approved under section 80G of the Income</p>
+                <p>Tax Act, 1961</p>
+                <p>Registered society, exempted under sub-clauses (iv), (v), (vi) or (via) of clause (23C) of section 10 and approved under section 80G of the Income Tax Act, 1961.</p>
+                <p>Registered society, registered under section 12A and approved under section 80G of the Income Tax</p>
+                <p>Act, 1961</p>
+                <p>Company established under <ref href="/akn/in/act/2013/18/~sec_8">section 8</ref> or registered Trust or registered Society established by the</p>
+                <p>Central Government or State Government</p>
+                <p>Entity established under an Act of Parliament or State Legislature</p>
+                <p>2 (a) Whether the Entity is established by any company or group of companies Yes No</p>
+                <p>(b)(i) If yes, then provide the details of such company (s)</p>
+                <p>CIN of Company Name of Company</p>
+                <p>Add</p>
+                <p>(ii) If no, whether the entity has an established track record of three years in Yes No undertaking similar activities</p>
+                <p>3 (a) *Type of Existing entity</p>
+                <p>(<ref href="/akn/in/act/2013/18/~sec_8">section 8</ref> Company/Trust/Society/Others)</p>
+                <p>(b) *CIN/ Registration Number</p>
+                <p>(In case of a <ref href="/akn/in/act/2013/18/~sec_8">section 8</ref>/ company, enter CIN. Else, enter registration number)</p>
+                <p>(c) *Name of the entity</p>
+                <p>(d) *Date of incorporation of the entity (DD/MM/YYYY)</p>
+                <p>(e) Address of the entity</p>
+                <p>*Address Line I</p>
+                <p>Address Line II</p>
+                <p>*Country</p>
+                <p>*Pin code</p>
+                <p>*Area/Locality</p>
+                <p>*City</p>
+                <p>District</p>
+                <p>*State/Union Territory</p>
+                <p>(f) *E-mail ID of the entity</p>
+                <p>Send OTP</p>
+                <p>(g) *Enter OTP for E-mail Id Verify</p>
+                <p>OTP</p>
+                <p>(h) *PAN of the entity</p>
+                <p>Authorised representatives details</p>
+                <p>4 *Details of Directors/ Board of Trustees/ Chairman/ CEO/ Secretary/ Authorised Representatives of the entity</p>
+                <p>Designation DIN / PAN E-mail ID</p>
+                <p>Sl. No. Name</p>
+                <p>Add row Delete row</p>
+                <p>Attachments</p>
+                <p>Choose File Remove Download</p>
+                <p>(c) *Copy of Certificate of Registration</p>
+                <p>Choose File Remove Download</p>
+                <p>(d) *Copy of PAN of Entity</p>
+                <p>Declaration</p>
+                <p>I am authorised by the entity vide resolution number* dated*</p>
+                <p>(DD/MM/YYYY) to sign this e-form and declare that the particulars given in the e-form herein above are true and also are in agreement with the documents maintained by the Entity.</p>
+                <p>To be digitally signed by one director in case of <ref href="/akn/in/act/2013/18/~sec_8">section 8</ref>/ company; or</p>
+                <p>To be digitally signed by one of the Trustee/ CEO in case of Registered Public Trust; or</p>
+                <p>To be digitally signed by Chairperson/ CEO/ Secretary in case of Registered Society; or</p>
+                <p>To be digitally signed by Authorised Representative in case of Entity established under an Act of</p>
+                <p>Parliament or State Legislature.</p>
+                <p>*To be digitally signed by DSC BOX</p>
+                <p>*Designation</p>
+                <p>(Director/Trustee/CEO/Chairperson/ Secretary/Authorised Representative)</p>
+                <p>*DIN of the director; or DIN or PAN of the Trustee or CEO or Chairperson or</p>
+                <p>Secretary or authorised representative of the Entity;</p>
+                <p>Certificate by practicing professional</p>
+                <p>I declare that I have been duly engaged for the purpose of certification of this e-form. It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder for the subject matter of this e-form and matters incidental thereto and I have verified the above particulars (including attachment(s)) from the original/certified records maintained by the Company/ applicant which is subject matter of this e-form and found them to be true, correct and complete and no information material to this e-form has been suppressed. I further certify that:</p>
+                <p>1. The said records have been properly prepared, signed by the required officers/ authorised representatives of the entity and were found to be in order;</p>
+                <p>2. All the required attachments have been completely and legibly attached to this e-form;</p>
+                <p>3. It is understood that I shall be liable for action under <ref href="/akn/in/act/2013/18/~sec_448">section 448 of the Companies Act, 2013</ref> for wrong certification, if any found at any stage.</p>
+                <p>DSC BOX</p>
+                <p>* To be digitally signed by</p>
+                <p>Chartered accountant (in whole time practice) Cost accountant (in whole time practice)</p>
+                <p>Company secretary (in whole-time practice)</p>
+                <p>*Whether associate or fellow</p>
+                <p>Associate Fellow</p>
+                <p>Membership number</p>
+                <p>Certificate of Practice number</p>
+                <p>Save Submit</p>
+                <p>Note: Attention is drawn to provisions of section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> of the Companies Act, 2013 which provide for punishment for false statement / certificate and punishment for false evidence respectively.</p>
+                <p>For office use only:</p>
+                <p>e-form Service request number (SRN)</p>
+                <p>e-form filing date (DD/MM/YYYY)</p>
+                <p>This e-form has been taken on file maintained by the Registrar of Companies through electronic mode on the basis of statement of correctness given by the authorised person and professional.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

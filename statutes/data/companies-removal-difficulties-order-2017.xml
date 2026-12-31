@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="so" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/so/2017/2042E/!main" />
+          <FRBRuri value="/akn/in/act/so/2017/2042E" />
+          <FRBRalias value="The Companies (Removal of Difficulties) Order, 2017" name="title" />
+          <FRBRdate date="2017-06-30" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="so" />
+          <FRBRnumber value="2042E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/so/2017/2042E/eng@2017-06-30/!main" />
+          <FRBRuri value="/akn/in/act/so/2017/2042E/eng@2017-06-30" />
+          <FRBRdate date="2017-06-30" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/so/2017/2042E/eng@2017-06-30/!main.xml" />
+          <FRBRuri value="/akn/in/act/so/2017/2042E/eng@2017-06-30.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2017-06-30" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii)" showAs="Gazette of India" number="1820" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_commencement_20170629_1" date="2017-06-29" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_original" date="2017-06-30" source="#original" type="generation" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_470__subsec_1" />
+            <destination href="/akn/in/act/so/2017/2042E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20170629_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/so/2017/2042E/eng@2017-06-30" showAs="The Companies (Removal of Difficulties) Order, 2017" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docAuthority">MINISTRY OF CORPORATE AFFAIRS</p>
+      <p class="docType">ORDER</p>
+      <p>
+        <docDate date="2017-06-29">New Delhi, the 29th June, 2017.</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>S.O. 2042(E).—Whereas <ref href="/akn/in/act/2013/18/~sec_434__subsec_1__cl_c">clause (c) of sub-section (1) of section 434 of the Companies Act, 2013</ref> (hereinafter referred to as the 2013 Act) provides that on a date which may be notified by the Central Government for the purpose of transfer of pending proceedings, all proceedings under the Companies Act, 1956 (hereinafter referred to as the 1956 Act) including proceedings relating to arbitration, compromise, arrangements and reconstruction and winding up of companies, pending immediately before such date before any District Court or High Court, shall stand transferred to the Tribunal and the Tribunal may proceed to deal with such proceedings from the stage before their transfer;</p>
+      <p>And, whereas, the proviso to the said <ref href="/akn/in/act/2013/18/~sec_434__subsec_1__cl_c" bnl:basis="inferred">clause (c)</ref> provides that only such proceedings relating to the winding up of companies shall be transferred to the Tribunal that are at a stage as may be prescribed by the Central Government;</p>
+      <p>And, whereas, the said <ref href="/akn/in/act/2013/18/~sec_434__subsec_1__cl_c">clause (c) of sub-section (1) of section 434</ref> of the 2013 Act has come into force from the 15th December, 2016;</p>
+      <p>And, whereas, in pursuance of the third proviso to the said <ref href="/akn/in/act/2013/18/~sec_434__subsec_1__cl_c" bnl:basis="inferred">clause (c)</ref>, as inserted by S.O. 3676 (E) dated 7th December, 2016, the proceedings relating to winding up of companies which have not been transferred from the High Courts shall be dealt with in accordance with provisions of the 1956 Act and the Companies (Court) Rules, 1959;</p>
+      <p>And, whereas, in accordance with the said third proviso read with <ref href="/akn/in/act/gsr/2016/1119E/~rule_4" bnl:basis="inferred">rule 4</ref> of Companies (Transfer of Pending Proceedings) Rules, 2016, all applications and petitions relating to voluntary winding up of companies pending before a High Court as on 1st April, 2017 shall continue with and dealt with by the High Court in accordance with provisions of the 1956 Act;</p>
+      <p>And, whereas, provisions of section 59 of the Insolvency and Bankruptcy Code, 2016 (hereinafter referred to as the Code) which provide for voluntary winding up have been brought into force on 1st April, 2017;</p>
+      <p>And, whereas, provisions of <ref href="/akn/in/act/2013/18/~sec_304">sections 304 to 323</ref> of the 2013 Act, which sought to replace the corresponding provisions of the 1956 Act, were omitted by the Code;</p>
+      <p>And, whereas, difficulties have arisen regarding transfer of proceedings relating to those cases of voluntary winding-up of a company where notice of the resolution by advertisement has been given under <ref href="/akn/in/act/1956/1/~sec_485__subsec_1" bnl:basis="inferred">sub-section (1) of section 485</ref> of the 1956 Act but the company has not been dissolved before the 1st April, 2017, since the Code provides for a substantially different framework for persons who may be appointed as liquidators and for making of an application for dissolution by the liquidator. While under the 1956 Act, any person could be appointed as a liquidator, only an insolvency professional registered with the Insolvency and Bankruptcy Board of India can be appointed as a liquidator subject to certain conditions. Further, under the 1956 Act, liquidator is required to make a report to the Official Liquidator who, in turn, makes a report to the High Court for dissolution of the company, whereas under the Code, the liquidator is required to make an application for dissolution directly to the Tribunal;</p>
+      <p>And, whereas, re-appointment of liquidators by companies which had passed resolutions for voluntary winding up under the 1956 Act before 1st April, 2017 and making of report by the Official Liquidators to the High Court (wherein reports have been made by liquidators to the Official Liquidators) would create difficulties;</p>
+      <p>Now, therefore, in exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_470__subsec_1">sub-section (1) of section 470 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following Order to remove the above said difficulties, namely:-</p>
+    </preamble>
+    <body>
+      <paragraph eId="para_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subparagraph eId="para_1__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>This Order may be called the Companies (Removal of Difficulties) Order, 2017.</p>
+          </content>
+        </subparagraph>
+        <subparagraph eId="para_1__subpara_2">
+          <num>(2)</num>
+          <content>
+            <p>It shall come into force with effect from the 29th day of June, 2017.</p>
+          </content>
+        </subparagraph>
+      </paragraph>
+      <paragraph eId="para_2" period="#tg_1">
+        <num>2.</num>
+        <intro>
+          <p>In the Companies Act, 2013, in <ref href="/akn/in/act/2013/18/~sec_434">section 434</ref>, in sub-section (1), in <ref href="/akn/in/act/2013/18/~sec_434__subsec_1__cl_c" bnl:basis="inferred">clause (c)</ref>,-</p>
+        </intro>
+        <subclause eId="para_2__subcl_a">
+          <num>(a)</num>
+          <content>
+            <p>in the third proviso, for “Provided further that-”, the following shall be substituted, namely:-</p>
+            <p>“Provided also that-”;</p>
+          </content>
+        </subclause>
+        <subclause eId="para_2__subcl_b">
+          <num>(b)</num>
+          <content>
+            <p>after the third proviso, the following proviso shall be inserted, namely:-</p>
+            <p>“Provided also that proceedings relating to cases of voluntary winding up of a company where notice of the resolution by advertisement has been given under <ref href="/akn/in/act/1956/1/~sec_485__subsec_1" bnl:basis="inferred">sub-section (1) of section 485</ref> of the Companies Act, 1956 but the company has not been dissolved before the 1st April, 2017 shall continue to be dealt with in accordance with provisions of the Companies Act, 1956 and the Companies (Court) Rules, 1959.”.</p>
+          </content>
+        </subclause>
+      </paragraph>
+    </body>
+    <conclusions>
+      <p>[F. No. 16/61/2016-Legal]</p>
+      <p>AMARDEEP S. BHATIA, Jt. Secy.</p>
+    </conclusions>
+  </act>
+</akomaNtoso>

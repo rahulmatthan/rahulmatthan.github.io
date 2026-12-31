@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2011/314E/eng@2021-02-25/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2011/314E/eng@2021-02-25.akn" />
-          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRdate date="2026-12-31" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -540,7 +540,7 @@
       </p>
     </preface>
     <preamble>
-      <p>G.S.R. 314(E).— In exercise of the powers conferred by clause (zg) of subsection (2) of <ref href="/akn/in/act/2000/21/~sec_87">section 87</ref> read with sub-section (2) of section 79 of the Information Technology Act, 2000 (21 of 2000), the Central Government hereby makes the following rules, namely.-</p>
+      <p>G.S.R. 314(E).— In exercise of the powers conferred by clause (zg) of subsection (2) of <ref href="/akn/in/act/2000/21/~sec_87">section 87</ref> read with <ref href="/akn/in/act/2000/21/~sec_79__subsec_2">sub-section (2) of section 79 of the Information Technology Act, 2000</ref> (21 of 2000), the Central Government hereby makes the following rules, namely.-</p>
     </preamble>
     <body>
       <rule eId="rule_1" period="#tg_1">
@@ -606,8 +606,7 @@
           <clause eId="rule_2__subrule_1__cl_g">
             <num>(g)</num>
             <content>
-              <p>"Indian Computer Emergency Response Team” means the Indian Computer Emergency Response Team appointed under sub <ref href="/akn/in/act/2000/21/~sec_1">section (1)</ref>
-                <ref href="/akn/in/act/2000/21/~sec_70">section 70</ref> (B) of the Act;</p>
+              <p>"Indian Computer Emergency Response Team” means the Indian Computer Emergency Response Team appointed under sub section (1) <ref href="/akn/in/act/2000/21/~sec_70">section 70</ref> (B) of the Act;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_h">

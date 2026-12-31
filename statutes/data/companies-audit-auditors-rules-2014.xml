@@ -1,0 +1,2740 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2014/246E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/246E" />
+          <FRBRalias value="The Companies (Audit and Auditors) Rules, 2014" name="title" />
+          <FRBRdate date="2014-03-31" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="246E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14" />
+          <FRBRdate date="2025-07-14" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2014-03-31" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="178" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2014-03-31" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20140401_1" date="2014-04-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20141014_12" date="2014-10-14" source="#gsr_2014_722E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20141014_18" date="2014-10-14" source="#gsr_2014_722E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20151214_3" date="2015-12-14" source="#gsr_2015_972E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20151214_16" date="2015-12-14" source="#gsr_2015_972E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20170330_13" date="2017-03-30" source="#gsr_2017_307E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20170330_19" date="2017-03-30" source="#gsr_2017_307E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20170622_6" date="2017-06-22" source="#gsr_2017_621E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20170622_11" date="2017-06-22" source="#gsr_2017_621E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20180216_9" date="2018-02-16" source="#gsr_2018_174E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20180216_17" date="2018-02-16" source="#gsr_2018_174E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20180507_2" date="2018-05-07" source="#gsr_2018_432E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20180507_10" date="2018-05-07" source="#gsr_2018_432E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20180507_20" date="2018-05-07" source="#gsr_2018_432E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20210401_5" date="2021-04-01" source="#gsr_2021_206E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20210401_7" date="2021-04-01" source="#gsr_2021_248E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20210401_14" date="2021-04-01" source="#gsr_2021_206E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20210401_15" date="2021-04-01" source="#gsr_2021_248E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20210401_21" date="2021-04-01" source="#gsr_2021_206E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20250714_4" date="2025-07-14" source="#gsr_2025_359E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20250714_8" date="2025-07-14" source="#gsr_2025_359E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20250714_22" date="2025-07-14" source="#gsr_2025_359E" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="insertion" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2014_722E" />
+            <destination href="#rule_10A" />
+            <force period="#tg_18" />
+            <new>
+              <h:p>10A. For the purposes of clause (i) of sub-section (3) of section 143, for the financial years commencing on or after 1st April, 2015, the report of the auditor shall state about existence of adequate internal financial controls system and its operating effectiveness: Provided that auditor of a company may voluntarily include the statement referred to in this rule for the financial year commencing on or after 1st April, 2014 and ending on or before 31st March, 2015.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2015_972E" />
+            <destination href="#rule_13" />
+            <force period="#tg_19" />
+            <old href="#rule_13__ver_20140401">
+              <h:p>13. [Reporting of frauds by auditor] (1) For the purpose of sub-section (12) of section 143, in case the auditor has sufficient reason to believe that an offence involving fraud, is being or has been committed against the company by officers or employees of the company, he shall report the matter to the Central Government immediately but not later than sixty days of his knowledge and after following the procedure indicated herein below: (i) auditor shall forward his report to the Board or the Audit Committee, as the case may be, immediately after he comes to knowledge of the fraud, seeking their reply or observations within forty-five days; (ii) on receipt of such reply or observations the auditor shall forward his report and the reply or observations of the Board or the Audit Committee along with his comments (on such reply or observations of the Board or the Audit Committee) to the Central Government within fifteen days of receipt of such reply or observations; (iii) in case the auditor fails to get any reply or observations from the Board or the Audit Committee within the stipulated period of forty-five days, he shall forward his report to the Central Government along with a note containing the details of his report that was earlier forwarded to the Board or the Audit Committee for which he failed to receive any reply or observations within the stipulated time. (2) The report shall be sent to the Secretary, Ministry of Corporate Affairs in a sealed cover by Registered Post with Acknowledgement Due or by Speed post followed by an e-mail in confirmation of the same. (3) The report shall be on the letter-head of the auditor containing postal address, e-mail address and contact number and be signed by the auditor with his seal and shall indicate his Membership Number. (4) The report shall be in the form of a statement as specified in Form ADT-4. (5) The provision of this rule shall also apply, mutatis mutandis, to a cost auditor and a secretarial auditor during the performance of his duties under section 148 and section 204 respectively.</h:p>
+            </old>
+            <new href="#rule_13">
+              <h:p>13. Reporting of frauds by auditor and other matters: (1) If an auditor of a company, in the course of the performance of his duties as statutory auditor, has reason to believe that an offence of fraud, which involves or is expected to involve individually an amount of rupees one crore or above, is being or has been committed against the company by its officers or employees, the auditor shall report the matter to the Central Government. (2) The auditor shall report the matter to the Central Government as under:- (a) the auditor shall report the matter to the Board or the Audit Committee, as the case may be, immediately but not later than two days of his knowledge of the fraud, seeking their reply or observations within forty-five days; (b) on receipt of such reply or observations, the auditor shall forward his report and the reply or observations of the Board or the Audit Committee along with his comments (on such reply or observations of the Board or the Audit Committee) to the Central Government within fifteen days from the date of receipt of such reply or observations; (c) in case the auditor fails to get any reply or observations from the Board or the Audit Committee within the stipulated period of forty-five days, he shall forward his report to the Central Government along with a note containing the details of his report that was earlier forwarded to the Board or the Audit Committee for which he has not received any reply or observations; (d) the report shall be sent to the Secretary, Ministry of Corporate Affairs in a sealed cover by Registered Post with Acknowledgement Due or by Speed Post followed by an e-mail in confirmation of the same; (e) the report shall be on the letter-head of the auditor containing postal address, e-mail address and contact telephone number or mobile number and be signed by the auditor with his seal and shall indicate his Membership Number; and (f) the report shall be in the form of a statement as specified in Form ADT-4. (3) In case of a fraud involving lesser than the amount specified in sub-rule (1), the auditor shall report the matter to Audit Committee constituted under section 177 or to the Board immediately but not later than two days of his knowledge of the fraud and he shall report the matter specifying the following:- (a) Nature of Fraud with description; (b) Approximate amount involved; and (c) Parties involved. (4) The following details of each of the fraud reported to the Audit Committee or the Board under sub-rule (3) during the year shall be disclosed in the Board’s Report:- (a) Nature of Fraud with description; (b) Approximate Amount involved; (c) Parties involved, if remedial action not taken; and (d) Remedial actions taken. (5) The provision of this rule shall also apply, mutatis mutandis, to a Cost Auditor and a Secretarial Auditor during the performance of his duties under section 148 and section 204 respectively.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2017_307E" />
+            <destination href="#rule_11__cl_d" />
+            <force period="#tg_20" />
+            <new>
+              <h:p>(d) whether the company had provided requisite disclosures in its financial statements as to holdings as well as dealings in Specified Bank Notes during the period from 8th November, 2016 to 30th December, 2016 and if so, whether these are in accordance with the books of accounts maintained by the company.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2017_621E" />
+            <destination href="#rule_5__cl_b" />
+            <force period="#tg_21" />
+            <old href="#rule_5__cl_b__ver_20140401">
+              <h:p>twenty</h:p>
+            </old>
+            <new href="#rule_5__cl_b">
+              <h:p>fifty</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2018_432E" />
+            <destination href="#rule_3__hcontainer_1" />
+            <force period="#tg_22" />
+            <old href="#rule_3__hcontainer_1__ver_20140401">
+              <h:p>Explanation.- For the purposes of this rule, it is hereby clarified that, if the appointment is not ratified by the members of the company, the Board of Directors shall appoint another individual or firm as its auditor or auditors after following the procedure laid down in this behalf under the Act.</h:p>
+            </old>
+            <new href="#rule_3__hcontainer_1" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2018_432E" />
+            <destination href="#rule_3__subrule_7__proviso_1" />
+            <force period="#tg_22" />
+            <old href="#rule_3__subrule_7__proviso_1__ver_20140401">
+              <h:p>Provided that such appointment shall be subject to ratification in every annual general meeting till the sixth such meeting by way of passing of an ordinary resolution.</h:p>
+            </old>
+            <new href="#rule_3__subrule_7__proviso_1" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_7" bnl:basis="stated">
+            <source href="#gsr_2018_432E" />
+            <destination href="#rule_9" />
+            <force period="#tg_22" />
+            <old href="#rule_9__ver_20140401">
+              <h:p>9. [Liability to devolve on concerned partners only] In case of criminal liability of any audit firm, the liability other than fine, shall devolve only on the concerned partner or partners, who acted in a fraudulent manner or abetted or, as the case may be, colluded in any fraud.</h:p>
+            </old>
+            <new href="#rule_9" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_8" bnl:basis="stated">
+            <source href="#gsr_2018_432E" />
+            <destination href="#rule_10A" />
+            <force period="#tg_23" />
+            <old href="#rule_10A__ver_20141014">
+              <h:p>adequate internal financial controls system</h:p>
+            </old>
+            <new href="#rule_10A">
+              <h:p>internal financial controls with reference to financial statements</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_9" bnl:basis="stated">
+            <source href="#gsr_2018_432E" />
+            <destination href="#rule_14__cl_a__subcl_i" />
+            <force period="#tg_23" />
+            <old href="#rule_14__cl_a__subcl_i__ver_20140401">
+              <h:p>who is a cost accountant in practice</h:p>
+            </old>
+            <new href="#rule_14__cl_a__subcl_i">
+              <h:p>who is a cost accountant</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_10" bnl:basis="stated">
+            <source href="#gsr_2018_432E" />
+            <destination href="#rule_14__cl_b" />
+            <force period="#tg_23" />
+            <old href="#rule_14__cl_b__ver_20140401">
+              <h:p>who is a cost accountant in practice</h:p>
+            </old>
+            <new href="#rule_14__cl_b">
+              <h:p>who is a cost accountant</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_11" bnl:basis="stated">
+            <source href="#gsr_2021_206E" />
+            <destination href="#rule_11__cl_d" />
+            <force period="#tg_24" />
+            <old href="#rule_11__cl_d__ver_20170330">
+              <h:p>(d) whether the company had provided requisite disclosures in its financial statements as to holdings as well as dealings in Specified Bank Notes during the period from 8th November, 2016 to 30th December, 2016 and if so, whether these are in accordance with the books of accounts maintained by the company.</h:p>
+            </old>
+            <new href="#rule_11__cl_d" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_12" bnl:basis="stated">
+            <source href="#gsr_2021_206E" />
+            <destination href="#rule_11__cl_e" />
+            <destination href="#rule_11__cl_f" />
+            <destination href="#rule_11__cl_g" />
+            <force period="#tg_25" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_13" bnl:basis="stated">
+            <source href="#gsr_2021_248E" />
+            <destination href="#rule_11__cl_g" />
+            <force period="#tg_26" />
+            <old href="#rule_11__cl_g__ver_20210401">
+              <h:p>Whether the company</h:p>
+            </old>
+            <new href="#rule_11__cl_g">
+              <h:p>Whether the company, in respect of financial years commencing on or after the 1st April, 2022,</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_14" bnl:basis="stated">
+            <source href="#gsr_2025_359E" />
+            <destination href="#rule_13__subrule_2__cl_d" />
+            <force period="#tg_27" />
+            <old href="#rule_13__subrule_2__cl_d__ver_20151214">
+              <h:p>(d) the report shall be sent to the Secretary, Ministry of Corporate Affairs in a sealed cover by Registered Post with Acknowledgement Due or by Speed Post followed by an e-mail in confirmation of the same;</h:p>
+            </old>
+            <new href="#rule_13__subrule_2__cl_d">
+              <h:p>(d) the report shall be filed electronically in form ADT-4.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_15" bnl:basis="stated">
+            <source href="#gsr_2025_359E" />
+            <destination href="#rule_13__subrule_2__cl_e" />
+            <force period="#tg_28" />
+            <old href="#rule_13__subrule_2__cl_e__ver_20151214">
+              <h:p>(e) the report shall be on the letter-head of the auditor containing postal address, e-mail address and contact telephone number or mobile number and be signed by the auditor with his seal and shall indicate his Membership Number; and</h:p>
+            </old>
+            <new href="#rule_13__subrule_2__cl_e" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_16" bnl:basis="stated">
+            <source href="#gsr_2025_359E" />
+            <destination href="#rule_13__subrule_2__cl_f" />
+            <force period="#tg_28" />
+            <old href="#rule_13__subrule_2__cl_f__ver_20151214">
+              <h:p>(f) the report shall be in the form of a statement as specified in Form ADT-4.</h:p>
+            </old>
+            <new href="#rule_13__subrule_2__cl_f" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_17" bnl:basis="stated">
+            <source href="#gsr_2015_972E" />
+            <destination href="#sched_4__ver_20151214" />
+            <force period="#tg_19" />
+            <old href="#sched_4__ver_20140401">
+              <h:p>rule 13(4)</h:p>
+            </old>
+            <new href="#sched_4__ver_20151214">
+              <h:p>rule 13(2)(f)</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_18" bnl:basis="stated">
+            <source href="#gsr_2015_972E" />
+            <destination href="#sched_4__ver_20151214" />
+            <force period="#tg_19" />
+            <old href="#sched_4__ver_20140401">
+              <h:p>rule 13(1)</h:p>
+            </old>
+            <new href="#sched_4__ver_20151214">
+              <h:p>rule 13(2)(a)</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_19" bnl:basis="stated">
+            <source href="#gsr_2018_174E" />
+            <destination href="#sched_1__ver_20180216" />
+            <force period="#tg_29" />
+            <old href="#sched_1__ver_20140401" />
+            <new href="#sched_1__ver_20180216" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_20" bnl:basis="stated">
+            <source href="#gsr_2018_174E" />
+            <destination href="#sched_2__ver_20180216" />
+            <force period="#tg_29" />
+            <old href="#sched_2__ver_20140401" />
+            <new href="#sched_2__ver_20180216" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_21" bnl:basis="stated">
+            <source href="#gsr_2025_359E" />
+            <destination href="#sched_1" />
+            <force period="#tg_27" />
+            <old href="#sched_1__ver_20180216" />
+            <new href="#sched_1" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_22" bnl:basis="stated">
+            <source href="#gsr_2025_359E" />
+            <destination href="#sched_2" />
+            <force period="#tg_27" />
+            <old href="#sched_2__ver_20180216" />
+            <new href="#sched_2" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_23" bnl:basis="stated">
+            <source href="#gsr_2025_359E" />
+            <destination href="#sched_3" />
+            <force period="#tg_27" />
+            <old href="#sched_3__ver_20140401" />
+            <new href="#sched_3" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_24" bnl:basis="stated">
+            <source href="#gsr_2025_359E" />
+            <destination href="#sched_4" />
+            <force period="#tg_27" />
+            <old href="#sched_4__ver_20151214" />
+            <new href="#sched_4" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_139__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_139__subsec_2" />
+            <source href="/akn/in/act/2013/18/~sec_139__subsec_4" />
+            <source href="/akn/in/act/2013/18/~sec_140__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_140__subsec_2" />
+            <source href="/akn/in/act/2013/18/~sec_141__subsec_3" />
+            <source href="/akn/in/act/2013/18/~sec_143__subsec_2" />
+            <source href="/akn/in/act/2013/18/~sec_143__subsec_3" />
+            <source href="/akn/in/act/2013/18/~sec_143__subsec_8" />
+            <source href="/akn/in/act/2013/18/~sec_143__subsec_12" />
+            <source href="/akn/in/act/2013/18/~sec_148__subsec_3" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_2" />
+            <destination href="/akn/in/act/gsr/2014/246E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20140401_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20180507_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20151214_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20250714_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20210401_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20170622_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20210401_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_commencement_20151214_3" end="#e_amendment_20250714_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_commencement_20180216_9" end="#e_amendment_20250714_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20180507_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20170622_11" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_commencement_20141014_12" end="#e_amendment_20180507_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_commencement_20170330_13" end="#e_amendment_20210401_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_commencement_20210401_5" end="#e_amendment_20210401_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_15">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20151214_16" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_16">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20180216_17" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_17">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20250714_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_18">
+          <timeInterval start="#e_amendment_20141014_18" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_19">
+          <timeInterval start="#e_amendment_20151214_16" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_20">
+          <timeInterval start="#e_amendment_20170330_19" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_21">
+          <timeInterval start="#e_amendment_20170622_11" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_22">
+          <timeInterval start="#e_omission_20180507_20" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_23">
+          <timeInterval start="#e_amendment_20180507_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_24">
+          <timeInterval start="#e_omission_20210401_21" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_25">
+          <timeInterval start="#e_amendment_20210401_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_26">
+          <timeInterval start="#e_amendment_20210401_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_27">
+          <timeInterval start="#e_amendment_20250714_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_28">
+          <timeInterval start="#e_omission_20250714_22" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_29">
+          <timeInterval start="#e_amendment_20180216_17" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2014/246E/eng@2014-04-01" showAs="The Companies (Audit and Auditors) Rules, 2014" />
+        <passiveRef eId="gsr_2014_722E" href="/akn/in/act/gsr/2014/722E" showAs="The Companies (Audit and Auditors) Amendment Rules, 2014 (rule 1(2): on publication in the Official Gazette)" />
+        <passiveRef eId="gsr_2015_972E" href="/akn/in/act/gsr/2015/972E" showAs="The Companies (Audit and Auditors) Amendment Rules, 2015 (rule 1(2): on publication in the Official Gazette)" />
+        <passiveRef eId="gsr_2017_307E" href="/akn/in/act/gsr/2017/307E" showAs="The Companies (Audit and Auditors) Amendment Rules, 2017 (rule 1(2): on publication in the Official Gazette)" />
+        <passiveRef eId="gsr_2017_621E" href="/akn/in/act/gsr/2017/621E" showAs="The Companies (Audit and Auditors) Second Amendment Rules, 2017 (rule 1(2): on publication in the Official Gazette)" />
+        <passiveRef eId="gsr_2018_174E" href="/akn/in/act/gsr/2018/174E" showAs="The Companies (Audit and Auditors) Amendment Rules, 2018 (rule 1(2): on publication in the Official Gazette)" />
+        <passiveRef eId="gsr_2018_432E" href="/akn/in/act/gsr/2018/432E" showAs="The Companies (Audit and Auditors) Second Amendment Rules, 2018 (rule 1(2): on publication in the Official Gazette)" />
+        <passiveRef eId="gsr_2021_206E" href="/akn/in/act/gsr/2021/206E" showAs="The Companies (Audit and Auditors) Amendment Rules, 2021 (rule 1(2): with effect from 1 April 2021)" />
+        <passiveRef eId="gsr_2021_248E" href="/akn/in/act/gsr/2021/248E" showAs="The Companies (Audit and Auditors) Second Amendment Rules, 2021 (rule 1(2): with effect from 1 April 2021)" />
+        <passiveRef eId="gsr_2025_359E" href="/akn/in/act/gsr/2025/359E" showAs="The Companies (Audit and Auditors) Amendment Rules, 2025 (rule 1(2): with effect from 14 July 2025)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2014-03-31">New Delhi, the 31st March, 2014</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 246(E).—In exercise of powers conferred by sub-sections <ref href="/akn/in/act/2013/18/~sec_139__subsec_1">(1)</ref>, <ref href="/akn/in/act/2013/18/~sec_139__subsec_2">(2)</ref> and <ref href="/akn/in/act/2013/18/~sec_139__subsec_4">(4)</ref> of section 139, sub-sections <ref href="/akn/in/act/2013/18/~sec_140__subsec_1">(1)</ref> and <ref href="/akn/in/act/2013/18/~sec_140__subsec_2">(2)</ref> of section 140, <ref href="/akn/in/act/2013/18/~sec_141__subsec_3">sub-section (3) of section 141</ref>, sub-sections <ref href="/akn/in/act/2013/18/~sec_143__subsec_2">(2)</ref>, <ref href="/akn/in/act/2013/18/~sec_143__subsec_3">(3)</ref>, <ref href="/akn/in/act/2013/18/~sec_143__subsec_8">(8)</ref> and <ref href="/akn/in/act/2013/18/~sec_143__subsec_12">(12)</ref> of section 143, <ref href="/akn/in/act/2013/18/~sec_148__subsec_3">sub-section (3) of section 148</ref> read with sub-sections (1) and (2) of section 469 of the Companies Act, 2013 (18 of 2013) and in supersession of the Companies (Central Government’s) General Rules and Forms, 1956 in so far as they relate to matters covered under these rules, except as respects things done or omitted to be done before such supersession, the Central Government hereby makes the following rules, namely:-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called as the Companies (Audit and Auditors) Rules, 2014.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the 1st day of April, 2014.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Annexure” means the Annexure enclosed to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“fees” means fees specified in the Companies (Registration Offices and Fees) Rules, 2014.</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Form” or “e-Form” means a form set forth under these rules which shall be used for the matter to which it relates;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“section” means section of the Act.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The words and expressions used in these rules but not defined and defined in the Act or in the Companies (Specification of definitions details) Rules, 2014 shall have the meanings respectively assigned to them in the Act or in the said rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Manner and procedure of selection and appointment of auditors</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In case of a company that is required to constitute an Audit Committee under section 177, the committee, and, in cases where such a committee is not required to be constituted, the Board, shall take into consideration the qualifications and experience of the individual or the firm proposed to be considered for appointment as auditor and whether such qualifications and experience are commensurate with the size and requirements of the company:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_1__proviso_1">
+            <content>
+              <p>Provided that while considering the appointment, the Audit Committee or the Board, as the case may be, shall have regard to any order or pending proceeding relating to professional matters of conduct against the proposed auditor before the Institute of Chartered Accountants of India or any competent authority or any Court.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Audit Committee or the Board, as the case may be, may call for such other information from the proposed auditor as it may deem fit.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Subject to the provisions of <ref href="#rule_3__subrule_1">sub-rule (1)</ref>, where a company is required to constitute the Audit Committee, the committee shall recommend the name of an individual or a firm as auditor to the Board for consideration and in other cases, the Board shall consider and recommend an individual or a firm as auditor to the members in the annual general meeting for appointment.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>If the Board agrees with the recommendation of the Audit Committee, it shall further recommend the appointment of an individual or a firm as auditor to the members in the annual general meeting.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>If the Board disagrees with the recommendation of the Audit Committee, it shall refer back the recommendation to the committee for reconsideration citing reasons for such disagreement.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>If the Audit Committee, after considering the reasons given by the Board, decides not to reconsider its original recommendation, the Board shall record reasons for its disagreement with the committee and send its own recommendation for consideration of the members in the annual general meeting; and if the Board agrees with the recommendations of the Audit Committee, it shall place the matter for consideration by members in the annual general meeting.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_7">
+          <num>(7)</num>
+          <intro>
+            <p>The auditor appointed in the annual general meeting shall hold office from the conclusion of that meeting till the conclusion of the sixth annual general meeting, with the meeting wherein such appointment has been made being counted as the first meeting:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_7__proviso_1__ver_20140401" wId="rule_3__subrule_7__proviso_1" period="#tg_10">
+            <content>
+              <p>Provided that such appointment shall be subject to ratification in every annual general meeting till the sixth such meeting by way of passing of an ordinary resolution.</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_3__subrule_7__proviso_1" wId="rule_3__subrule_7__proviso_1" period="#tg_2" status="removed">
+            <content>
+              <p />
+            </content>
+          </proviso>
+        </subrule>
+        <hcontainer eId="rule_3__hcontainer_1__ver_20140401" wId="rule_3__hcontainer_1" name="explanation" period="#tg_10">
+          <num>Explanation.-</num>
+          <content>
+            <p>For the purposes of this rule, it is hereby clarified that, if the appointment is not ratified by the members of the company, the Board of Directors shall appoint another individual or firm as its auditor or auditors after following the procedure laid down in this behalf under the Act.</p>
+          </content>
+        </hcontainer>
+        <hcontainer eId="rule_3__hcontainer_1" wId="rule_3__hcontainer_1" name="explanation" period="#tg_2" status="removed">
+          <num>Explanation.-</num>
+          <content>
+            <p />
+          </content>
+        </hcontainer>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Conditions for appointment and notice to Registrar</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The auditor appointed under <ref href="#rule_3">rule 3</ref> shall submit a certificate that -</p>
+          </intro>
+          <clause eId="rule_4__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the individual or the firm, as the case may be, is eligible for appointment and is not disqualified for appointment under the Act, the Chartered Accountants Act, 1949 and the rules or regulations made thereunder;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the proposed appointment is as per the term provided under the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>the proposed appointment is within the limits laid down by or under the authority of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>the list of proceedings against the auditor or audit firm or any partner of the audit firm pending with respect to professional matters of conduct, as disclosed in the certificate, is true and correct.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The notice to Registrar about appointment of auditor under fourth proviso to <ref href="/akn/in/act/2013/18/~sec_139__subsec_1">sub-section (1) of section 139</ref> shall be in Form ADT-1.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Class of Companies</heading>
+        <intro>
+          <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_139__subsec_2">sub-section (2) of section 139</ref>, the class of companies shall mean the following classes of companies excluding one person companies and small companies:-</p>
+        </intro>
+        <clause eId="rule_5__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>all unlisted public companies having paid up share capital of rupees ten crore or more;</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_b__ver_20140401" wId="rule_5__cl_b" period="#tg_11">
+          <num>(b)</num>
+          <content>
+            <p>all private limited companies having paid up share capital of rupees twenty crore or more;</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_b" wId="rule_5__cl_b" period="#tg_6">
+          <num>(b)</num>
+          <content>
+            <p>all private limited companies having paid up share capital of rupees fifty crore or more;</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>all companies having paid up share capital of below threshold limit mentioned in (a) and (b) above, but having public borrowings from financial institutions, banks or public deposits of rupees fifty crores or more.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Manner of rotation of auditors by the companies on expiry of their term</heading>
+        <subrule eId="rule_6__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Audit Committee shall recommend to the Board, the name of an individual auditor or of an audit firm who may replace the incumbent auditor on expiry of the term of such incumbent.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Where a company is required to constitute an Audit Committee, the Board shall consider the recommendation of such committee, and in other cases, the Board shall itself consider the matter of rotation of auditors and make its recommendation for appointment of the next auditor by the members in annual general meeting.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>For the purpose of the rotation of auditors-</p>
+          </intro>
+          <subclause eId="rule_6__subrule_3__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>in case of an auditor (whether an individual or audit firm), the period for which the individual or the firm has held office as auditor prior to the commencement of the Act shall be taken into account for calculating the period of five consecutive years or ten consecutive years, as the case may be;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_6__subrule_3__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>the incoming auditor or audit firm shall not be eligible if such auditor or audit firm is associated with the outgoing auditor or audit firm under the same network of audit firms.</p>
+            </content>
+          </subclause>
+          <hcontainer eId="rule_6__subrule_3__hcontainer_1" name="explanation">
+            <num>Explanation. I -</num>
+            <content>
+              <p>For the purposes of these rules the term “same network” includes the firms operating or functioning, hitherto or in future, under the same brand name, trade name or common control.</p>
+            </content>
+          </hcontainer>
+          <hcontainer eId="rule_6__subrule_3__hcontainer_2" name="explanation">
+            <num>Explanation. II -</num>
+            <intro>
+              <p>For the purpose of rotation of auditors,-</p>
+            </intro>
+            <clause eId="rule_6__subrule_3__hcontainer_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>a break in the term for a continuous period of five years shall be considered as fulfilling the requirement of rotation;</p>
+              </content>
+            </clause>
+            <clause eId="rule_6__subrule_3__hcontainer_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>if a partner, who is in charge of an audit firm and also certifies the financial statements of the company, retires from the said firm and joins another firm of chartered accountants, such other firm shall also be ineligible to be appointed for a period of five years.</p>
+              </content>
+            </clause>
+          </hcontainer>
+          <hcontainer eId="rule_6__subrule_3__hcontainer_3" name="illustration">
+            <num>Illustration 1:-</num>
+            <heading>Illustration explaining rotation in case of individual auditor</heading>
+            <hcontainer name="table" eId="rule_6__subrule_3__hcontainer_3__table_1">
+              <content>
+                <table eId="rule_6__subrule_3__hcontainer_3__table_1__table_1">
+                  <tr>
+                    <th>
+                      <p>Number of consecutive years for which an individual auditor has been functioning as auditor in the same company [in the first AGM held after the commencement of provisions of section 139(2)]</p>
+                    </th>
+                    <th>
+                      <p>Maximum number of consecutive years for which he may be appointed in the same company (including transitional period)</p>
+                    </th>
+                    <th>
+                      <p>Aggregate period which the auditor would complete in the same company in view of column I and II</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <th>
+                      <p>I</p>
+                    </th>
+                    <th>
+                      <p>II</p>
+                    </th>
+                    <th>
+                      <p>III</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>5 years (or more than 5 years)</p>
+                    </td>
+                    <td>
+                      <p>3 years</p>
+                    </td>
+                    <td>
+                      <p>8 years or more</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>4 years</p>
+                    </td>
+                    <td>
+                      <p>3 years</p>
+                    </td>
+                    <td>
+                      <p>7 years</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>3 years</p>
+                    </td>
+                    <td>
+                      <p>3 years</p>
+                    </td>
+                    <td>
+                      <p>6 years</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>2 years</p>
+                    </td>
+                    <td>
+                      <p>3 years</p>
+                    </td>
+                    <td>
+                      <p>5 years</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>1 year</p>
+                    </td>
+                    <td>
+                      <p>4 years</p>
+                    </td>
+                    <td>
+                      <p>5 years</p>
+                    </td>
+                  </tr>
+                </table>
+              </content>
+            </hcontainer>
+            <hcontainer eId="rule_6__subrule_3__hcontainer_3__hcontainer_1" name="note">
+              <content>
+                <p>Note: 1. Individual auditor shall include other individuals or firms whose name or trade mark or brand is used by such individual, if any.</p>
+                <p>2. Consecutive years shall mean all the preceding financial years for which the individual auditor has been the auditor until there has been a break by five years or more.</p>
+              </content>
+            </hcontainer>
+          </hcontainer>
+          <hcontainer eId="rule_6__subrule_3__hcontainer_4" name="illustration">
+            <num>Illustration 2:-</num>
+            <heading>Illustration explaining rotation in case of audit firm</heading>
+            <hcontainer name="table" eId="rule_6__subrule_3__hcontainer_4__table_1">
+              <content>
+                <table eId="rule_6__subrule_3__hcontainer_4__table_1__table_1">
+                  <tr>
+                    <th>
+                      <p>Number of consecutive years for which an audit firm has been functioning as auditor in the same company [in the first AGM held after the commencement of provisions of section 139(2)]</p>
+                    </th>
+                    <th>
+                      <p>Maximum number of consecutive years for which the firm may be appointed in the same company (including transitional period)</p>
+                    </th>
+                    <th>
+                      <p>Aggregate period which the firm would complete in the same company in view of column I and II</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <th>
+                      <p>I</p>
+                    </th>
+                    <th>
+                      <p>II</p>
+                    </th>
+                    <th>
+                      <p>III</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>10 years (or more than 10 years)</p>
+                    </td>
+                    <td>
+                      <p>3 years</p>
+                    </td>
+                    <td>
+                      <p>13 years or more</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>9 years</p>
+                    </td>
+                    <td>
+                      <p>3 years</p>
+                    </td>
+                    <td>
+                      <p>12 years</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>8 years</p>
+                    </td>
+                    <td>
+                      <p>3 years</p>
+                    </td>
+                    <td>
+                      <p>11 years</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>7 years</p>
+                    </td>
+                    <td>
+                      <p>3 years</p>
+                    </td>
+                    <td>
+                      <p>10 years</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>6 years</p>
+                    </td>
+                    <td>
+                      <p>4 years</p>
+                    </td>
+                    <td>
+                      <p>10 years</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>5 years</p>
+                    </td>
+                    <td>
+                      <p>5 years</p>
+                    </td>
+                    <td>
+                      <p>10 years</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>4 years</p>
+                    </td>
+                    <td>
+                      <p>6 years</p>
+                    </td>
+                    <td>
+                      <p>10 years</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>3 years</p>
+                    </td>
+                    <td>
+                      <p>7 years</p>
+                    </td>
+                    <td>
+                      <p>10 years</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>2 years</p>
+                    </td>
+                    <td>
+                      <p>8 years</p>
+                    </td>
+                    <td>
+                      <p>10 years</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>1 year</p>
+                    </td>
+                    <td>
+                      <p>9 years</p>
+                    </td>
+                    <td>
+                      <p>10 years</p>
+                    </td>
+                  </tr>
+                </table>
+              </content>
+            </hcontainer>
+            <hcontainer eId="rule_6__subrule_3__hcontainer_4__hcontainer_1" name="note">
+              <content>
+                <p>Note:1. Audit Firm shall include other firms whose name or trade mark or brand is used by the firm or any of its partners.</p>
+                <p>2. Consecutive years shall mean all the preceding financial years for which the firm has been the auditor until there has been a break by five years or more.</p>
+              </content>
+            </hcontainer>
+          </hcontainer>
+        </subrule>
+        <subrule eId="rule_6__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Where a company has appointed two or more individuals or firms or a combination thereof as joint auditors, the company may follow the rotation of auditors in such a manner that both or all of the joint auditors, as the case may be, do not complete their term in the same year.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Removal of the auditor before expiry of his term</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The application to the Central Government for removal of auditor shall be made in Form ADT-2 and shall be accompanied with fees as provided for this purpose under the Companies (Registration Offices and Fees) Rules, 2014.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The application shall be made to the Central Government within thirty days of the resolution passed by the Board.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The company shall hold the general meeting within sixty days of receipt of approval of the Central Government for passing the special resolution.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Resignation of auditor</heading>
+        <content>
+          <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_140__subsec_2">sub-section (2) of section 140</ref>, when an auditor has resigned from the company, he shall file a statement in Form ADT-3.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9__ver_20140401" wId="rule_9" period="#tg_10">
+        <num>9.</num>
+        <heading>Liability to devolve on concerned partners only</heading>
+        <content>
+          <p>In case of criminal liability of any audit firm, the liability other than fine, shall devolve only on the concerned partner or partners, who acted in a fraudulent manner or abetted or, as the case may be, colluded in any fraud.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" wId="rule_9" period="#tg_2" status="removed">
+        <num>9.</num>
+        <heading>Liability to devolve on concerned partners only</heading>
+        <content>
+          <p />
+        </content>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Disqualifications of auditor</heading>
+        <subrule eId="rule_10__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>For the purpose of proviso to <ref href="/akn/in/act/2013/18/~sec_141__subsec_3__cl_d__subcl_i">sub-clause (i) of clause (d) of sub-section (3) of section 141</ref>, a relative of an auditor may hold securities in the company of face value not exceeding rupees one lakh:</p>
+          </intro>
+          <proviso eId="rule_10__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the condition under this sub-rule shall, wherever relevant, be also applicable in the case of a company not having share capital or other securities:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_10__subrule_1__proviso_2">
+            <content>
+              <p>Provided further that in the event of acquiring any security or interest by a relative, above the threshold prescribed, the corrective action to maintain the limits as specified above shall be taken by the auditor within sixty days of such acquisition or interest.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_10__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>For the purpose of <ref href="/akn/in/act/2013/18/~sec_141__subsec_3__cl_d__subcl_ii">sub-clause (ii) of clause (d) of sub-section (3) of section 141</ref>, a person who or whose relative or partner is indebted to the company or its subsidiary or its holding or associate company or a subsidiary of such holding company, in excess of rupees five lakh shall not be eligible for appointment.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>For the purpose of <ref href="/akn/in/act/2013/18/~sec_141__subsec_3__cl_d__subcl_iii">sub-clause (iii) of clause (d) of sub-section (3) of section 141</ref>, a person who or whose relative or partner has given a guarantee or provided any security in connection with the indebtedness of any third person to the company, or its subsidiary, or its holding or associate company or a subsidiary of such holding company, in excess of one lakh rupees shall not be eligible for appointment.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>For the purpose of <ref href="/akn/in/act/2013/18/~sec_141__subsec_3__cl_e">clause (e) of sub-section (3) of section 141</ref>, the term “business relationship” shall be construed as any transaction entered into for a commercial purpose, except -</p>
+          </intro>
+          <subclause eId="rule_10__subrule_4__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>commercial transactions which are in the nature of professional services permitted to be rendered by an auditor or audit firm under the Act and the Chartered Accountants Act, 1949 and the rules or the regulations made under those Acts;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_10__subrule_4__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>commercial transactions which are in the ordinary course of business of the company at arm’s length price - like sale of products or services to the auditor, as customer, in the ordinary course of business, by companies engaged in the business of telecommunications, airlines, hospitals, hotels and such other similar businesses.</p>
+            </content>
+          </subclause>
+        </subrule>
+      </rule>
+      <rule eId="rule_10A__ver_20141014" wId="rule_10A" period="#tg_12">
+        <num>10A.</num>
+        <intro>
+          <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_143__subsec_3__cl_i">clause (i) of sub-section (3) of section 143</ref>, for the financial years commencing on or after 1st April, 2015, the report of the auditor shall state about existence of adequate internal financial controls system and its operating effectiveness:</p>
+        </intro>
+        <proviso eId="rule_10A__ver_20141014__proviso_1">
+          <content>
+            <p>Provided that auditor of a company may voluntarily include the statement referred to in this rule for the financial year commencing on or after 1st April, 2014 and ending on or before 31st March, 2015.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_10A" wId="rule_10A" period="#tg_2">
+        <num>10A.</num>
+        <intro>
+          <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_143__subsec_3__cl_i">clause (i) of sub-section (3) of section 143</ref>, for the financial years commencing on or after 1st April, 2015, the report of the auditor shall state about existence of internal financial controls with reference to financial statements and its operating effectiveness:</p>
+        </intro>
+        <proviso eId="rule_10A__proviso_1">
+          <content>
+            <p>Provided that auditor of a company may voluntarily include the statement referred to in this rule for the financial year commencing on or after 1st April, 2014 and ending on or before 31st March, 2015.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_11" period="#tg_1">
+        <num>11.</num>
+        <heading>Other matters to be included in auditors report</heading>
+        <intro>
+          <p>The auditor’s report shall also include their views and comments on the following matters, namely:-</p>
+        </intro>
+        <clause eId="rule_11__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>whether the company has disclosed the impact, if any, of pending litigations on its financial position in its financial statement;</p>
+          </content>
+        </clause>
+        <clause eId="rule_11__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>whether the company has made provision, as required under any law or accounting standards, for material foreseeable losses, if any, on long term contracts including derivative contracts;</p>
+          </content>
+        </clause>
+        <clause eId="rule_11__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>whether there has been any delay in transferring amounts, required to be transferred, to the Investor Education and Protection Fund by the company.</p>
+          </content>
+        </clause>
+        <clause eId="rule_11__cl_d__ver_20170330" wId="rule_11__cl_d" period="#tg_13">
+          <num>(d)</num>
+          <content>
+            <p>whether the company had provided requisite disclosures in its financial statements as to holdings as well as dealings in Specified Bank Notes during the period from 8th November, 2016 to 30th December, 2016 and if so, whether these are in accordance with the books of accounts maintained by the company.</p>
+          </content>
+        </clause>
+        <clause eId="rule_11__cl_d" wId="rule_11__cl_d" period="#tg_5" status="removed">
+          <num>(d)</num>
+          <content>
+            <p />
+          </content>
+        </clause>
+        <clause eId="rule_11__cl_e" period="#tg_5">
+          <num>(e)</num>
+          <subclause eId="rule_11__cl_e__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>Whether the management has represented that, to the best of it’s knowledge and belief, other than as disclosed in the notes to the accounts, no funds have been advanced or loaned or invested (either from borrowed funds or share premium or any other sources or kind of funds) by the company to or in any other person(s) or entity(ies), including foreign entities (“Intermediaries”), with the understanding, whether recorded in writing or otherwise, that the Intermediary shall, whether, directly or indirectly lend or invest in other persons or entities identified in any manner whatsoever by or on behalf of the company (“Ultimate Beneficiaries”) or provide any guarantee, security or the like on behalf of the Ultimate Beneficiaries;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_11__cl_e__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>Whether the management has represented, that, to the best of it’s knowledge and belief, other than as disclosed in the notes to the accounts, no funds have been received by the company from any person(s) or entity(ies), including foreign entities (“Funding Parties”), with the understanding, whether recorded in writing or otherwise, that the company shall, whether, directly or indirectly, lend or invest in other persons or entities identified in any manner whatsoever by or on behalf of the Funding Party (“Ultimate Beneficiaries”) or provide any guarantee, security or the like on behalf of the Ultimate Beneficiaries; and</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_11__cl_e__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>Based on such audit procedures that the auditor has considered reasonable and appropriate in the circumstances, nothing has come to their notice that has caused them to believe that the representations under sub-clause <ref href="#rule_11__cl_e__subcl_i">(i)</ref> and <ref href="#rule_11__cl_e__subcl_ii">(ii)</ref> contain any material mis-statement.</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="rule_11__cl_f" period="#tg_5">
+          <num>(f)</num>
+          <content>
+            <p>Whether the dividend declared or paid during the year by the company is in compliance with section 123 of the Companies Act, 2013.</p>
+          </content>
+        </clause>
+        <clause eId="rule_11__cl_g__ver_20210401" wId="rule_11__cl_g" period="#tg_14">
+          <num>(g)</num>
+          <content>
+            <p>Whether the company has used such accounting software for maintaining its books of account which has a feature of recording audit trail (edit log) facility and the same has been operated throughout the year for all transactions recorded in the software and the audit trail feature has not been tampered with and the audit trail has been preserved by the company as per the statutory requirements for record retention.</p>
+          </content>
+        </clause>
+        <clause eId="rule_11__cl_g" wId="rule_11__cl_g" period="#tg_7">
+          <num>(g)</num>
+          <content>
+            <p>Whether the company, in respect of financial years commencing on or after the 1st April, 2022, has used such accounting software for maintaining its books of account which has a feature of recording audit trail (edit log) facility and the same has been operated throughout the year for all transactions recorded in the software and the audit trail feature has not been tampered with and the audit trail has been preserved by the company as per the statutory requirements for record retention.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_12" period="#tg_1">
+        <num>12.</num>
+        <heading>Duties and powers of the company’s auditor with reference to the audit of the branch and the branch auditor</heading>
+        <subrule eId="rule_12__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_143__subsec_8">sub-section (8) of section 143</ref>, the duties and powers of the company’s auditor with reference to the audit of the branch and the branch auditor, if any, shall be as contained in <ref href="/akn/in/act/2013/18/~sec_143__subsec_1">sub-sections (1) to (4) of section 143</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The branch auditor shall submit his report to the company’s auditor.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The provisions of <ref href="/akn/in/act/2013/18/~sec_143__subsec_12">sub-section (12) of section 143</ref> read with <ref href="#rule_13" bnl:basis="inferred">rule 12</ref> hereunder regarding reporting of fraud by the auditor shall also extend to such branch auditor to the extent it relates to the concerned branch.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_13__ver_20140401" wId="rule_13" period="#tg_15">
+        <num>13.</num>
+        <heading>Reporting of frauds by auditor</heading>
+        <subrule eId="rule_13__ver_20140401__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>For the purpose of <ref href="/akn/in/act/2013/18/~sec_143__subsec_12">sub-section (12) of section 143</ref>, in case the auditor has sufficient reason to believe that an offence involving fraud, is being or has been committed against the company by officers or employees of the company, he shall report the matter to the Central Government immediately but not later than sixty days of his knowledge and after following the procedure indicated herein below:</p>
+          </intro>
+          <subclause eId="rule_13__ver_20140401__subrule_1__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>auditor shall forward his report to the Board or the Audit Committee, as the case may be, immediately after he comes to knowledge of the fraud, seeking their reply or observations within forty-five days;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_13__ver_20140401__subrule_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>on receipt of such reply or observations the auditor shall forward his report and the reply or observations of the Board or the Audit Committee along with his comments (on such reply or observations of the Board or the Audit Committee) to the Central Government within fifteen days of receipt of such reply or observations;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_13__ver_20140401__subrule_1__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>in case the auditor fails to get any reply or observations from the Board or the Audit Committee within the stipulated period of forty-five days, he shall forward his report to the Central Government along with a note containing the details of his report that was earlier forwarded to the Board or the Audit Committee for which he failed to receive any reply or observations within the stipulated time.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_13__ver_20140401__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The report shall be sent to the Secretary, Ministry of Corporate Affairs in a sealed cover by Registered Post with Acknowledgement Due or by Speed post followed by an e-mail in confirmation of the same.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_13__ver_20140401__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The report shall be on the letter-head of the auditor containing postal address, e-mail address and contact number and be signed by the auditor with his seal and shall indicate his Membership Number.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_13__ver_20140401__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The report shall be in the form of a statement as specified in Form ADT-4.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_13__ver_20140401__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The provision of this rule shall also apply, mutatis mutandis, to a cost auditor and a secretarial auditor during the performance of his duties under <ref href="/akn/in/act/2013/18/~sec_148">section 148</ref> and section 204 respectively.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_13" wId="rule_13" period="#tg_3">
+        <num>13.</num>
+        <intro>
+          <p>Reporting of frauds by auditor and other matters:</p>
+        </intro>
+        <subrule eId="rule_13__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>If an auditor of a company, in the course of the performance of his duties as statutory auditor, has reason to believe that an offence of fraud, which involves or is expected to involve individually an amount of rupees one crore or above, is being or has been committed against the company by its officers or employees, the auditor shall report the matter to the Central Government.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_13__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The auditor shall report the matter to the Central Government as under:-</p>
+          </intro>
+          <clause eId="rule_13__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the auditor shall report the matter to the Board or the Audit Committee, as the case may be, immediately but not later than two days of his knowledge of the fraud, seeking their reply or observations within forty-five days;</p>
+            </content>
+          </clause>
+          <clause eId="rule_13__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>on receipt of such reply or observations, the auditor shall forward his report and the reply or observations of the Board or the Audit Committee along with his comments (on such reply or observations of the Board or the Audit Committee) to the Central Government within fifteen days from the date of receipt of such reply or observations;</p>
+            </content>
+          </clause>
+          <clause eId="rule_13__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>in case the auditor fails to get any reply or observations from the Board or the Audit Committee within the stipulated period of forty-five days, he shall forward his report to the Central Government along with a note containing the details of his report that was earlier forwarded to the Board or the Audit Committee for which he has not received any reply or observations;</p>
+            </content>
+          </clause>
+          <clause eId="rule_13__subrule_2__cl_d__ver_20151214" wId="rule_13__subrule_2__cl_d" period="#tg_8">
+            <num>(d)</num>
+            <content>
+              <p>the report shall be sent to the Secretary, Ministry of Corporate Affairs in a sealed cover by Registered Post with Acknowledgement Due or by Speed Post followed by an e-mail in confirmation of the same;</p>
+            </content>
+          </clause>
+          <clause eId="rule_13__subrule_2__cl_d" wId="rule_13__subrule_2__cl_d" period="#tg_4">
+            <num>(d)</num>
+            <content>
+              <p>the report shall be filed electronically in form ADT-4.</p>
+            </content>
+          </clause>
+          <clause eId="rule_13__subrule_2__cl_e__ver_20151214" wId="rule_13__subrule_2__cl_e" period="#tg_8">
+            <num>(e)</num>
+            <content>
+              <p>the report shall be on the letter-head of the auditor containing postal address, e-mail address and contact telephone number or mobile number and be signed by the auditor with his seal and shall indicate his Membership Number; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_13__subrule_2__cl_e" wId="rule_13__subrule_2__cl_e" period="#tg_4" status="removed">
+            <num>(e)</num>
+            <content>
+              <p />
+            </content>
+          </clause>
+          <clause eId="rule_13__subrule_2__cl_f__ver_20151214" wId="rule_13__subrule_2__cl_f" period="#tg_8">
+            <num>(f)</num>
+            <content>
+              <p>the report shall be in the form of a statement as specified in Form ADT-4.</p>
+            </content>
+          </clause>
+          <clause eId="rule_13__subrule_2__cl_f" wId="rule_13__subrule_2__cl_f" period="#tg_4" status="removed">
+            <num>(f)</num>
+            <content>
+              <p />
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_13__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>In case of a fraud involving lesser than the amount specified in <ref href="#rule_13__subrule_1">sub-rule (1)</ref>, the auditor shall report the matter to Audit Committee constituted under section 177 or to the Board immediately but not later than two days of his knowledge of the fraud and he shall report the matter specifying the following:-</p>
+          </intro>
+          <clause eId="rule_13__subrule_3__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>Nature of Fraud with description;</p>
+            </content>
+          </clause>
+          <clause eId="rule_13__subrule_3__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>Approximate amount involved; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_13__subrule_3__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>Parties involved.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_13__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>The following details of each of the fraud reported to the Audit Committee or the Board under <ref href="#rule_13__subrule_3">sub-rule (3)</ref> during the year shall be disclosed in the Board’s Report:-</p>
+          </intro>
+          <clause eId="rule_13__subrule_4__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>Nature of Fraud with description;</p>
+            </content>
+          </clause>
+          <clause eId="rule_13__subrule_4__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>Approximate Amount involved;</p>
+            </content>
+          </clause>
+          <clause eId="rule_13__subrule_4__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>Parties involved, if remedial action not taken; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_13__subrule_4__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>Remedial actions taken.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_13__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The provision of this rule shall also apply, mutatis mutandis, to a Cost Auditor and a Secretarial Auditor during the performance of his duties under <ref href="/akn/in/act/2013/18/~sec_148">section 148</ref> and section 204 respectively.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_14" period="#tg_1">
+        <num>14.</num>
+        <heading>Remuneration of the Cost Auditor</heading>
+        <intro>
+          <p>For the purpose of <ref href="/akn/in/act/2013/18/~sec_148__subsec_3">sub-section (3) of section 148</ref>,—</p>
+        </intro>
+        <clause eId="rule_14__cl_a">
+          <num>(a)</num>
+          <intro>
+            <p>in the case of companies which are required to constitute an audit committee—</p>
+          </intro>
+          <subclause eId="rule_14__cl_a__subcl_i__ver_20140401" wId="rule_14__cl_a__subcl_i" period="#tg_10">
+            <num>(i)</num>
+            <content>
+              <p>the Board shall appoint an individual, who is a cost accountant in practice, or a firm of cost accountants in practice, as cost auditor on the recommendations of the Audit committee, which shall also recommend remuneration for such cost auditor;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_14__cl_a__subcl_i" wId="rule_14__cl_a__subcl_i" period="#tg_2">
+            <num>(i)</num>
+            <content>
+              <p>the Board shall appoint an individual, who is a cost accountant, or a firm of cost accountants in practice, as cost auditor on the recommendations of the Audit committee, which shall also recommend remuneration for such cost auditor;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_14__cl_a__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>the remuneration recommended by the Audit Committee under (i) shall be considered and approved by the Board of Directors and ratified subsequently by the shareholders;</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="rule_14__cl_b__ver_20140401" wId="rule_14__cl_b" period="#tg_10">
+          <num>(b)</num>
+          <content>
+            <p>in the case of other companies which are not required to constitute an audit committee, the Board shall appoint an individual who is a cost accountant in practice or a firm of cost accountants in practice as cost auditor and the remuneration of such cost auditor shall be ratified by shareholders subsequently.</p>
+          </content>
+        </clause>
+        <clause eId="rule_14__cl_b" wId="rule_14__cl_b" period="#tg_2">
+          <num>(b)</num>
+          <content>
+            <p>in the case of other companies which are not required to constitute an audit committee, the Board shall appoint an individual who is a cost accountant or a firm of cost accountants in practice as cost auditor and the remuneration of such cost auditor shall be ratified by shareholders subsequently.</p>
+          </content>
+        </clause>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1__ver_20140401" wId="sched_1" period="#tg_16">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/!schedule_1_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E" />
+                <FRBRalias value="The Companies (Audit and Auditors) Rules, 2014: FORM NO. ADT-1" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="246E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_1_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_1_20140401.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. ADT-1</p>
+            <p class="reference">[See rule 4(2) of the Companies (Audit and Auditors) Rules, 2014]</p>
+            <p class="heading">Notice of appointment of auditor by the company</p>
+          </preface>
+          <mainBody>
+            <paragraph eId="sched_1__ver_20140401__para_1">
+              <num>1.</num>
+              <clause eId="sched_1__ver_20140401__para_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Corporate identity number (CIN) or foreign company registration number (FCRN) of the company</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20140401__para_1__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Global Location Number (GLN) of company 2. (a) Name of the company: (b) Address of the registered office or of the principal place of business in India of the company: (c) E-mail ID of the company</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_3">
+              <num>3.</num>
+              <content>
+                <p>Date of meeting at which the auditor appointed _____________</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_4">
+              <num>4.</num>
+              <content>
+                <p>Category of Auditor Individual Firm</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_5">
+              <num>5.</num>
+              <clause eId="sched_1__ver_20140401__para_5__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Income Tax PAN of Auditor or auditor’s firm (b) Name of the Auditor or Auditor’s firm (c ) Membership Number of Auditor or auditor’s firm’s registration number (d) Address of the Auditor or auditor’s firm (e) City (f) State (g) Pin code (h) E-mail id of the auditor or auditor’s firm</p>
+                  <p>Place:</p>
+                  <p>Date:</p>
+                  <p>Verification</p>
+                  <p>I am authorised by the Board of Directors of the Company vide resolution no…………. dated…………… to sign this form and declare that all the requirements of Companies Act, 2013 (18 of 2013) and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I also declare that all the information given herein above is true, correct and complete including the attachments to this form and nothing material has been suppressed.</p>
+                  <p>To be digitally signed by</p>
+                  <p>Designation (to be given)</p>
+                  <p>DIN of the person signing the form.</p>
+                </content>
+              </clause>
+            </paragraph>
+            <hcontainer eId="sched_1__ver_20140401__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>This eform has been taken on file maintained by the Registrar of companies through electronic mode and on the basis of statement of correctness given by the filing company. Attention is also drawn to provisions of section 448 of the Act which provide for punishment for false statement.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1__ver_20180216" wId="sched_1" period="#tg_9">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/!schedule_1_20180216" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E" />
+                <FRBRalias value="The Companies (Audit and Auditors) Rules, 2014: FORM NO. ADT-1 Notice to the Registrar by company for" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="246E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_1_20180216" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_1_20180216.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. ADT-1 Notice to the Registrar by company for</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__ver_20180216__intro">
+              <content>
+                <p>[Pursuant to section 139 of the Companies appointment of auditor Act, 2013 and <ref href="#rule_4__subrule_2">Rule 4(2) of the Companies (Audit and Auditors) Rules, 2014</ref>]</p>
+                <p>Form language o English o Hindi</p>
+                <p>Refer instruction kit for Filing the form.</p>
+                <p>(c )*email id of the company 3. (a) *Whether company is falling under any class of companies as per <ref href="/akn/in/act/2013/18/~sec_139__subsec_2">section 139(2)</ref> O Yes O No</p>
+                <p>3. (b) Nature of appointment</p>
+                <p>4. *Whether joint auditors have been appointed O Yes O No</p>
+                <p>*Number of auditor(s) appointed</p>
+                <p>(h) *Whether the appointment of auditor is within the limit of twenty companies as specified in sub-section 3(g) of <ref href="/akn/in/act/2013/18/~sec_141">section 141</ref> O Yes O No</p>
+              </content>
+            </hcontainer>
+            <subclause eId="sched_1__ver_20180216__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>Specify the tenure of previous appointment(s) of the auditor or auditor’s firm or its member in the same company in which audit was conducted or is functioning (excluding previous years having break of five or more years as specified in <ref href="#rule_6">Rule 6</ref>) *Number of financial year(s)</p>
+                <p>S. No. Person appointed as auditor Financial year Financial year</p>
+                <p>Start date End date</p>
+                <p>7. (a) *Whether auditor is appointed due to casual vacancy in the office of auditor O Yes O No (b) *Specify the SRN of relevant form (c) *Person vacated the office o Individual o Auditor’s firm (d) *Mention the membership number of auditor or Registration number of auditor’s firm who has vacated the office (e) *Mention the date of such vacancy (f) *Reasons of the casual vacancy</p>
+                <p>Attachments List of attachments 1. Copy of the intimation sent by company; Attach</p>
+                <p>2. *Copy of written consent given by auditor; Attach</p>
+                <p>3. *Copy of resolution passed by the company; Attach</p>
+                <p>4. Copy of the letter of appointment from C&amp;AG Attach</p>
+                <p>5. Copy of the order of the Tribunal Attach</p>
+                <p>6. Optional attachments, if any.</p>
+                <p>Attach</p>
+                <p>Remove Attachments</p>
+                <p>Declaration</p>
+              </content>
+            </subclause>
+            <hcontainer eId="sched_1__ver_20180216__wrap_1" name="wrap">
+              <content>
+                <p>I am authorized by the Board of Directors of the Company vide resolution number * dated* to sign this form and declare that all the requirements of Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I also declare that all the information given herein above is true, correct and complete including the attachments to this form and nothing material has been suppressed.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180216__wrap_2" name="wrap">
+              <content>
+                <p>*To be digitally signed by</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180216__wrap_3" name="wrap">
+              <content>
+                <p>DSC Box</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180216__wrap_4" name="wrap">
+              <content>
+                <p>*Designation</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180216__wrap_5" name="wrap">
+              <content>
+                <p>*Director identification number of the director; or DIN or PAN of the manager/CEO/CFO; or Membership number of the Company Secretary</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180216__wrap_6" name="wrap">
+              <content>
+                <p>Note: Attention is also drawn to provisions of Section 448 of the Companies Act which provide for punishment for</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__ver_20180216__wrap_7" name="wrap">
+              <content>
+                <p>false statement. _________________________________________________________________________________________________ _</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_4">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E" />
+                <FRBRalias value="The Companies (Audit and Auditors) Rules, 2014: Form No. ADT-1 Form language" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="246E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. ADT-1 Form language</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>Notice to the Registrar by company for appointment of English Hindi auditor [Pursuant to <ref href="/akn/in/act/2013/18/~sec_139">section 139 of the Companies Act,2013</ref> and <ref href="#rule_4__subrule_2">Rule 4(2) of the Companies (Audit and Auditors) Rules, 2014</ref>]</p>
+                <p>Refer instruction kit for filing the form.</p>
+                <p>All fields marked in * are mandatory</p>
+                <p>Company Information</p>
+                <p>1 * Corporate Identity Number (CIN)</p>
+                <p>2 (a) *Name of the company (b) *Address of the registered office of the company (c) *Email ID of the company</p>
+                <p>Appointment and Auditor Details</p>
+                <p>3 (a) *Whether company is falling under any class of companies as per <ref href="/akn/in/act/2013/18/~sec_139__subsec_2">section 139(2)</ref> Yes No (b) *Nature of appointment First auditor by Board of directors/members/C&amp;AG Appointment of Auditors in AGM Re-appointment of Auditors in AGM</p>
+                <p>Appointment/Re-appointment by C&amp;AG Auditor appointed in case of casual</p>
+                <p>vacancy</p>
+                <p>Auditor appointed in case of non-re-appointment/ Auditor appointed by Central Auditor appointed by the Tribunal Others removal of the previous auditor Government</p>
+                <p>(b)(i) If Others, please specify</p>
+                <p>(c) *Whether auditor(s) has been appointed in the annual general meeting (AGM) Yes No</p>
+                <p>(d) If yes, date of AGM (DD/MM/YYYY) 4 (a) *Date of appointment (DD/MM/YYYY) (b) *Whether joint auditors have been appointed Yes No (c) *Number of auditor(s) appointed (d) *Category of Auditor Auditor’s Firm Individual (e) Firm Registration Number (f) Name of the Auditor’s Firm (f) (i) Income Tax permanent account number of auditor’s firm (ii) Address of the auditor's firm Address Line 1 Address Line 2 Country Pin Code/Zip code Area/Locality City District State/UT Email ID (g) *Membership Number of Auditor signing the balance sheet of the company (h) *Name of the Auditor (h)(i) *Income Tax permanent account number of auditor (ii) Address of the auditor *Address Line 1 Address Line 2</p>
+                <p>*Country</p>
+                <p>*Pin Code/Zip Code</p>
+                <p>*Area/Locality</p>
+                <p>*City</p>
+                <p>District</p>
+                <p>*State/UT</p>
+                <p>*Email ID</p>
+              </content>
+            </hcontainer>
+            <subclause eId="sched_1__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>Period of account for which appointed</p>
+                <p>*From (DD/MM/YYYY)</p>
+                <p>*To (DD/MM/YYYY)</p>
+                <p>(j) *Number of financial year(s) to which appointment relates</p>
+                <p>(k) *Whether the appointment of auditor is within the limits of twenty companies Yes No as specified in sub section 3(g) of <ref href="/akn/in/act/2013/18/~sec_141">section 141</ref>
+                </p>
+                <p>(l) Has the auditor or auditor’s firm or its member previously conducted audit or Yes No was in the same company, excluding previous years having break of five or more years as specified in <ref href="#rule_6">Rule 6</ref>
+                </p>
+                <p>(m) Specify the tenure of previous appointment(s) of the auditor or auditor’s firm or its member in the same company in which audit was conducted or is functioning (excluding previous years having break of five or more years as specified in <ref href="#rule_6">Rule 6</ref>)</p>
+                <p>(n) *Number of financial year(s)</p>
+                <p>(o) *S. no.</p>
+                <p>(p) Firm Registration Number</p>
+                <p>(q) *Membership Number of Auditor</p>
+                <p>(r) *Financial Year Start Date (DD/MM/YYYY)</p>
+                <p>(s) *Financial Year End Date (DD/MM/YYYY)</p>
+              </content>
+            </subclause>
+            <hcontainer eId="sched_1__wrap_1" name="wrap">
+              <content>
+                <p>5 *Whether the recommendation of the Audit Committee constituted u/s 177 of the Companies Act, 2013 has been considered by the Board of Directors before the appointment.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_2" name="wrap">
+              <content>
+                <p>Yes No Not Applicable</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_3" name="wrap">
+              <content>
+                <p>6 Specify the SRN of INC-28 filed with ROC for Notice of order of the Tribunal for appointment of Auditor</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_4" name="wrap">
+              <content>
+                <p>7 Appointment of Auditor due to casual vacancy</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>Auditor is appointed due to casual vacancy in the office of auditor due to Resignation Others (death, disqualification)</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_a_dup">
+              <num>(a)</num>
+              <subclause eId="sched_1__cl_a_dup__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>If Others, please specify</p>
+                </content>
+              </subclause>
+            </clause>
+            <clause eId="sched_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>Specify the SRN of relevant form</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>Mention the date of casual vacancy (DD/MM/YYYY)</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>Registration number of auditor’s firm who has vacated the office</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>Membership number of the auditor</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>Reasons of the casual vacancy</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_1__wrap_5" name="wrap">
+              <content>
+                <p>Attachments</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_1__cl_a_dup_dup">
+              <num>(a)</num>
+              <content>
+                <p>*Copy of the intimation sent by company Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_b_dup">
+              <num>(b)</num>
+              <content>
+                <p>*Copy of written consent given by auditor Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_c_dup">
+              <num>(c)</num>
+              <content>
+                <p>Copy of resignation letter tendered by the auditor to the Max 2 MB Choose Remove Download company at the time of resignation File</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_d_dup">
+              <num>(d)</num>
+              <content>
+                <p>Copy of Central Government Order for appointment of Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+                <p>Auditor</p>
+                <p>Max 2 MB Choose Remove Download</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_e_dup">
+              <num>(e)</num>
+              <content>
+                <p>Optional attachment(s) - if any</p>
+                <p>File</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_1__wrap_6" name="wrap">
+              <content>
+                <p>Declaration</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_7" name="wrap">
+              <content>
+                <p>I am authorised by the Board of Directors of the Company vide resolution number*</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_8" name="wrap">
+              <content>
+                <p>dated (DD/MM/YYYY)* to sign this form and declare that all the requirements of</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_9" name="wrap">
+              <content>
+                <p>Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_10" name="wrap">
+              <content>
+                <p>thereto have been complied with.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_11" name="wrap">
+              <content>
+                <p>I also declare that all the information given herein above is true, correct and complete including the attachments to this</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_12" name="wrap">
+              <content>
+                <p>form and nothing material has been suppressed.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_13" name="wrap">
+              <content>
+                <p>DSC BOX * To be digitally signed by</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_14" name="wrap">
+              <content>
+                <p>* Designation</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_15" name="wrap">
+              <content>
+                <p>(Director/Manager/ Company Secretary/CEO/CFO/Liquidator/Interim Resolution Professional (IRP)/ Resolution Professional (RP)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_16" name="wrap">
+              <content>
+                <p>* Director identification number of the director; or DIN or PAN of the Manager/ CEO /</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_17" name="wrap">
+              <content>
+                <p>CFO; Interim Resolution Professional (IRP) or Resolution Professional (RP) or Liquidator</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_18" name="wrap">
+              <content>
+                <p>or Membership number of the secretary</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_19" name="wrap">
+              <content>
+                <p>Save Submit</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is drawn to provisions of Section 448 and 449 of the Companies Act, 2013 which provide for</p>
+                <p>punishment for false statement/certificate and punishment for false evidence respectively.</p>
+                <p>This eForm has been taken on file maintained by the registrar of companies through electronic mode and based on</p>
+                <p>statement of correctness given by the company. For office use only: eForm Service request number (SRN) eForm filing date (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2__ver_20140401" wId="sched_2" period="#tg_16">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/!schedule_2_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E" />
+                <FRBRalias value="The Companies (Audit and Auditors) Rules, 2014: FORM NO. ADT-2" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="246E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_2_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_2_20140401.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. ADT-2</p>
+            <p class="heading">Application for removal of auditor(s) from his/their office</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__ver_20140401__intro">
+              <content>
+                <p>before expiry of term</p>
+                <p>[See <ref href="#rule_7__subrule_1">rule 7(1) of Companies (Audit and Auditors) Rules, 2014</ref>]</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_2__ver_20140401__para_1">
+              <num>1.</num>
+              <clause eId="sched_2__ver_20140401__para_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Corporate identity number (CIN) or foreign company registration number (FCRN) of the company:</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__ver_20140401__para_1__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Global Location Number (GLN) of company:</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_2">
+              <num>2.</num>
+              <clause eId="sched_2__ver_20140401__para_2__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Name of the company:</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__ver_20140401__para_2__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Address of the registered office or of the principal place of business in India of the company:</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__ver_20140401__para_2__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>E-mail ID of the company:</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_3">
+              <num>3.</num>
+              <clause eId="sched_2__ver_20140401__para_3__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Service request number of relevant special resolution (b) date of filing the form (c) date of passing the special resolution (d) date of the annual/extraordinary general meeting 4. Details of the application clearly indicating the grounds for seeking removal of auditor 5. Whether the accounts have been qualified during last three years (if yes, give details)</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_6">
+              <num>6.</num>
+              <content>
+                <p>Details of opportunity given to auditor concerned for being heard 7. Whether any civil or criminal proceedings are pending between the company and the concerned officers. ___ Yes ____ No. If yes, give complete details.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_8">
+              <num>8.</num>
+              <content>
+                <p>Date of appointment of the concerned auditor and SRN of notice of his appointment and period for which the auditor was appointed.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_9">
+              <num>9.</num>
+              <content>
+                <p>Whether any special notice has been received for removal of auditors. Yes or No. If yes, the date of receipt of notice and the percentage of capital held by the members giving such notice or percentage of the number of members in case of company limited by members.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_10">
+              <num>10.</num>
+              <content>
+                <p>Whether all due audit fee has been paid to the concerned auditors. If no mention the amount of arrears.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_11">
+              <num>11.</num>
+              <content>
+                <p>Details of other services been rendered by such auditors to the company.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_12">
+              <num>12.</num>
+              <content>
+                <p>Pendency of Audit i.e, number of financial years for which audit is pending.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_13">
+              <num>13.</num>
+              <content>
+                <p>Stage of accounts of the company for each of such financial year i.e, yet to be approved by the Board or approved by the Board but yet to be handed over to auditors or approved by the Board, handed over to auditors but audit not yet completed or audit completed, draft report not yet given by the auditors.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20140401__para_14">
+              <num>14.</num>
+              <content>
+                <p>Whether there is any dispute with regard to the Books of Accounts in the possession of auditors but not delivered back to the company. Yes or No.</p>
+                <p>Verification</p>
+                <p>I am authorized by the Board of Directors of the Company vide resolution no…………. dated…………… to sign</p>
+                <p>this form and declare that all the requirements of Companies Act, 2013 and the rules made thereunder in respect of the</p>
+                <p>subject matter of this form and matters incidental thereto have been complied with. I also declare that all the</p>
+                <p>information given herein above is true, correct and complete including the attachments to this form and nothing</p>
+                <p>material has been suppressed.</p>
+                <p>To be digitally signed by</p>
+                <p>Designation (to be given)</p>
+                <p>DIN of the person signing the form</p>
+                <p>Attachments:</p>
+                <p>1. Copy of the special resolution</p>
+                <p>2. Details of the grounds for seeking removal of auditor</p>
+                <p>3. Minutes of the annual general meeting or extraordinary general meeting</p>
+                <p>4. Optional attachments, if any</p>
+                <p>____________________________________________________________</p>
+              </content>
+            </paragraph>
+            <hcontainer eId="sched_2__ver_20140401__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is also drawn to provisions of Section 448 and 449 which provide for punishment for false statement and</p>
+                <p>punishment for false evidence respectively.</p>
+                <p>____________________________________________________________</p>
+                <p>For office use only: E-form Service Request Number (SRN)……………… E-form filing date….</p>
+                <p>Digital signature of the authorizing officer</p>
+                <p>This e-form is hereby approved/rejected</p>
+                <p>Date of signing</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2__ver_20180216" wId="sched_2" period="#tg_9">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/!schedule_2_20180216" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E" />
+                <FRBRalias value="The Companies (Audit and Auditors) Rules, 2014: FORM NO. ADT-2 Application for removal of auditor(s)" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="246E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_2_20180216" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_2_20180216.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. ADT-2 Application for removal of auditor(s)</p>
+            <p class="heading">[Pursuant to section 140(1) of the Companies from his/their office before expiry of</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__ver_20180216__intro">
+              <content>
+                <p>Act, 2013 and rule 7(1) of the Companies term (Audit and Auditors) Rules, 2014]</p>
+                <p>Form language o English o Hindi Refer instruction kit for details. Pre-fill 1. *(a) Corporate identity number (CIN) of the company (b) Global location number (GLN) of company</p>
+                <p>2. (a) Name of the company (b) Address of the registered office of the company (c) *email ID of the company</p>
+                <p>3. *Details of the application clearly indicating the grounds for seeking removal of auditor</p>
+                <p>4. *Whether the accounts have been qualified during last three years o Yes o No o Not applicable If Yes, give details</p>
+                <p>5. *Details of opportunity given to auditor concerned for being heard</p>
+                <p>6. *Whether any civil or criminal proceedings are pending between the company and the concerned officers O Yes O No If yes, give complete details 7. (a) *Date of appointment of the concerned auditor (b) *SRN of relevant form filed for appointment of the auditor (c) *Category of auditor O Individual O Auditor’s firm (d) *Membership number of the auditor or Registration number of the firm (e) *Period for which the auditor was appointed From to</p>
+                <p>8. *Whether any special notice has been received for removal of auditors O Yes O No If yes, mention the date of receipt of notice Percentage of capital held by the members giving such notice or percentage of the number of members in case of company limited by members</p>
+                <p>9. *Whether all due audit fee has been paid to the concerned auditors O Yes O No If no mention the amount of arrears</p>
+                <p>10. Details of other services been rendered by such auditors to the company</p>
+                <p>11. *Pendency of Audit i.e. number of financial years for which audit is pending</p>
+                <p>12. *Stage of accounts of the company for each of such financial year which is yet to be approved by the Board or approved by the Board but yet to be handed over to auditors or approved by the Board, handed over to auditors but audit not yet completed or audit completed, draft report not yet given by the auditors.</p>
+                <p>Financial year end State of accounts Particulars date 13. *Whether there is any dispute with regard to the Books of Accounts in the possession of auditors but not delivered back to the company O Yes O No</p>
+                <p>Attachments List of attachments</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_2__ver_20180216__para_1">
+              <num>1.</num>
+              <content>
+                <p>Details of the grounds for seeking removal of auditor Attach 2. copy of special resolution</p>
+                <p>Attach</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20180216__para_3">
+              <num>3.</num>
+              <content>
+                <p>Optional attachments, if any Remove Attachments</p>
+                <p>Declaration</p>
+              </content>
+            </paragraph>
+            <hcontainer eId="sched_2__ver_20180216__wrap_1" name="wrap">
+              <content>
+                <p>I am authorized by the Board of Directors of the Company vide resolution number * *dated to sign this form and declare that all the requirements of Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I also declare that all the information given herein above is true, correct and complete including the attachments to this form and nothing material has been suppressed.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20180216__wrap_2" name="wrap">
+              <content>
+                <p>*To be digitally signed by</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20180216__wrap_3" name="wrap">
+              <content>
+                <p>DSC Box</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20180216__wrap_4" name="wrap">
+              <content>
+                <p>*Designation</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__ver_20180216__wrap_5" name="wrap">
+              <content>
+                <p>*Director identification number of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of the Company Secretary _________________________________________________________________________________________________ Note: Attention is also drawn to provisions of Section 448 and section 449 which provide for punishment for false statement and false evidence. _________________________________________________________________________________________________</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" wId="sched_2" period="#tg_4">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E" />
+                <FRBRalias value="The Companies (Audit and Auditors) Rules, 2014: Form No. ADT-2 Form language" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="246E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. ADT-2 Form language</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>Application for removal of auditor(s) from English Hindi his/their office before expiry of term [Pursuant to <ref href="/akn/in/act/2013/18/~sec_140__subsec_1">section 140(1) of the Companies Act, 2013</ref> and <ref href="#rule_7__subrule_1">rule 7(1) of the Companies (Audit and Auditors) Rules, 2014</ref>]</p>
+                <p>Refer instruction kit for filing the form.</p>
+                <p>All fields marked in * are mandatory</p>
+                <p>Company's Details</p>
+                <p>1 *Corporate Identity Number (CIN)</p>
+                <p>2 (a) *Name of the company (b) *Address of the registered office of the company (c) *Email ID of the company</p>
+                <p>3 (a) *Details of the grounds for seeking removal of auditor (b) *Whether the accounts have been qualified during last three years Yes No Not Applicable</p>
+                <p>(c) If yes, give details</p>
+                <p>(d) *Details of opportunity given to auditor concerned for being heard</p>
+                <p>(e) *Whether any civil/criminal proceedings are pending between the company and Yes No the concerned officers?</p>
+                <p>(f) If yes, give details</p>
+                <p>4 Auditor’s details</p>
+                <p>4 (a) *Specify the SRN of relevant form filed for appointment of the auditor (b) *Date of appointment of the concerned Auditor (DD/MM/YYYY)</p>
+                <p>(c) *Category of Auditor Individual Auditor’s firm (d) *Membership number of the auditor</p>
+                <p>(e) Firm Registration Number</p>
+                <p>(f) Period for which the auditor was appointed</p>
+                <p>*From (DD/MM/YYYY)</p>
+                <p>*To (DD/MM/YYYY)</p>
+                <p>5 *Whether any special notice has been received for removal of Auditors Yes No</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>If yes, mention the date of receipt of notice (DD/MM/YYYY)</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>Percentage of capital held by the members giving such notice or percentage of the number of members in case of company limited by shares/guarantee</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_2__wrap_1" name="wrap">
+              <content>
+                <p>6 *Whether all due audit fee has been paid to the concerned Auditors Yes No</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_2__cl_a_dup">
+              <num>(a)</num>
+              <content>
+                <p>If no, mention the amount of arrears</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_2__wrap_2" name="wrap">
+              <content>
+                <p>7 Details of other services been rendered by such Auditors to the company</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_3" name="wrap">
+              <content>
+                <p>8 *Pendency of Audit i.e. number of financial years for which audit is pending</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_4" name="wrap">
+              <content>
+                <p>9 Stage of accounts of the company for each of such financial year which is yet to be approved by the Board or approved by the Board but yet to be handed over to auditors or approved by the Board, handed over to auditors but audit not yet completed or audit completed, draft report not yet given by the auditors</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_2__cl_a_dup_dup">
+              <num>(a)</num>
+              <content>
+                <p>(b) (c) Financial year end date State of accounts Particulars (DD/MM/YYYY)</p>
+                <p>Add Row Delete Row</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_2__wrap_5" name="wrap">
+              <content>
+                <p>10 *Whether there is any dispute with regard to the Books of Accounts in the possession Yes No of Auditors but not delivered back to the company</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_6" name="wrap">
+              <content>
+                <p>Attachments</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_2__cl_a_dup_dup_dup">
+              <num>(a)</num>
+              <content>
+                <p>*Details of the grounds for seeking removal of auditor Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_b_dup">
+              <num>(b)</num>
+              <content>
+                <p>*Proof of service to the defending/ responding auditor Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>Optional attachment(s) - if any Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_2__wrap_7" name="wrap">
+              <content>
+                <p>Declaration</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_8" name="wrap">
+              <content>
+                <p>I am authorised by the Board of Directors of the Company vide resolution no* dated (DD/MM/YYYY)* to sign this form and declare that all the requirements of Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I also declare that all the information given herein above is true, correct and complete including the attachments to this form and nothing material has been suppressed. * To be digitally signed by DSC BOX</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_9" name="wrap">
+              <content>
+                <p>* Designation</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_10" name="wrap">
+              <content>
+                <p>(Director/Manager/Company Secretary/CEO/CFO)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_11" name="wrap">
+              <content>
+                <p>* Director identification number of the director; or DIN or PAN of the Manager or CEO or CFO; or Membership number of the Company Secretary</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_12" name="wrap">
+              <content>
+                <p>Save Submit</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is drawn to provisions of Section 448 and 449 of the Companies Act, 2013 which provide for punishment for false statement/certificate and punishment for false evidence respectively.</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date (DD/MM/YYYY)</p>
+                <p>Digital signature of the authorising officer</p>
+                <p>This eForm is hereby approved DSC BOX</p>
+                <p>This eForm is hereby rejected DSC BOX</p>
+                <p>Date of signing (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3__ver_20140401" wId="sched_3" period="#tg_17">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/!schedule_3_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E" />
+                <FRBRalias value="The Companies (Audit and Auditors) Rules, 2014: FORM NO. ADT-3" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="246E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_3_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_3_20140401.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. ADT-3</p>
+            <p class="reference">[See rule 8 of Companies (Audit and Auditors) Rules, 2014]</p>
+            <p class="heading">Notice of Resignation by the Auditor</p>
+          </preface>
+          <mainBody>
+            <paragraph eId="sched_3__ver_20140401__para_1">
+              <num>1.</num>
+              <clause eId="sched_3__ver_20140401__para_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Corporate identity number (CIN) or foreign company registration number (FCRN) of the company:</p>
+                </content>
+              </clause>
+              <clause eId="sched_3__ver_20140401__para_1__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Global Location Number (GLN) of company:</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_2">
+              <num>2.</num>
+              <clause eId="sched_3__ver_20140401__para_2__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Name of the company:</p>
+                </content>
+              </clause>
+              <clause eId="sched_3__ver_20140401__para_2__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Address of the registered office or of the principal place of business in India of the company:</p>
+                </content>
+              </clause>
+              <clause eId="sched_3__ver_20140401__para_2__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>E-mail ID of the company:</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_3">
+              <num>3.</num>
+              <content>
+                <p>Category of Auditor Individual Firm</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_4">
+              <num>4.</num>
+              <clause eId="sched_3__ver_20140401__para_4__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Income Tax PAN of auditor or auditor’s firm (b) Name of the auditor or auditor’s firm (c ) Membership Number of auditor or auditor’s firm’s registration number (d) Address of the auditor or auditor’s firm (e) City (f) State (g) Pin code (h) Email id of the auditor or auditor’s firm 5. Reasons for resignation 6. Whether letter of resignation is attached Yes/No 7. Any other facts relevant to the resignation</p>
+                  <p>Verification</p>
+                  <p>I hereby confirm that the information given in this form and its attachments is correct and complete. I am duly authorised to sign and submit this form. To be digitally signed by Auditor / Partner of the audit firm Whether Associate or Fellow: ____ Associate _____ Fellow Membership Number: Attachments:</p>
+                  <p>1. Resignation letter, if attached 2. optional attachments, if any.</p>
+                </content>
+              </clause>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" wId="sched_3" period="#tg_4">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E" />
+                <FRBRalias value="The Companies (Audit and Auditors) Rules, 2014: Form No. ADT-3 Form language" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="246E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. ADT-3 Form language</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__intro">
+              <content>
+                <p>Notice of resignation by the auditor English Hindi [Pursuant to <ref href="/akn/in/act/2013/18/~sec_140__subsec_2">section 140(2) of the Companies Act, 2013</ref> and <ref href="#rule_8">rule 8 of the Companies (Audit and Auditors) Rules, 2014</ref>] Refer instruction kit for filing the form. All fields marked in * are mandatory Company's details 1 *Corporate Identity Number (CIN) 2 (a) *Name of the company (b) *Address of the registered office of the company (c) *Email ID of the company</p>
+                <p>3 *SRN of ADT-1</p>
+                <p>4 Auditor’s information (a) *Category of Auditor (b) Firm Registration Number (c) Name of the Auditor ‘s Firm (c)(i) Income Tax permanent account number of auditor’s firm (ii) Address of the auditor's firm Address Line 1 Address Line 2 Country Pin Code/Zip code Area/Locality City District</p>
+                <p>State/UT (d) *Membership Number of Auditor signing the audited accounts of the company (e) *Name of the Auditor</p>
+                <p>(e)(i) *Income Tax permanent account number of auditor</p>
+                <p>(ii) Address of the auditor</p>
+                <p>*Address Line 1</p>
+                <p>Address Line 2</p>
+                <p>*Country</p>
+                <p>*Pin Code/Zip Code</p>
+                <p>*Area/Locality</p>
+                <p>*City</p>
+                <p>District</p>
+                <p>*State/UT</p>
+                <p>(f) *Date of appointment of the auditor or auditor’s firm (DD/MM/YYYY)</p>
+                <p>5 (a) *Date of resignation of the auditor or auditor’s firm (DD/MM/YYYY) (b) *Reasons for resignation (c) Any other facts relevant to the resignation</p>
+                <p>Attachments Max 2 MB Choose Remove Download (a) *Resignation letter File Max 2 MB Choose Remove Download (b) Optional attachment(s) - if any</p>
+                <p>File</p>
+                <p>Declaration I hereby confirm that the information given in this form and its attachments is correct and complete. I am duly authorised to sign and submit this form.</p>
+                <p>*To be digitally signed by DSC BOX</p>
+                <p>*Designation (Auditor/Partner of the audit firm)</p>
+                <p>*Whether associate or fellow:</p>
+                <p>Associate Fellow</p>
+                <p>*Membership Number</p>
+                <p>Save Submit Note: Attention is drawn to provisions of Section 448 and 449 of the Companies Act, 2013 which provide for punishment for false statement / certificate and punishment for false evidence respectively.</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4__ver_20140401" wId="sched_4" period="#tg_15">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/!schedule_4_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E" />
+                <FRBRalias value="The Companies (Audit and Auditors) Rules, 2014: Form No.ADT-4" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="246E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_4_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_4_20140401.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No.ADT-4</p>
+            <p class="heading">REPORT TO THE CENTRAL GOVERNMENT</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_4__ver_20140401__intro">
+              <content>
+                <p>[See <ref href="#rule_13__subrule_4">rule 13(4) of the Companies (Audit and Auditors) Rules, 2014</ref>]</p>
+                <p>Date:</p>
+                <p>Subject: Report under <ref href="/akn/in/act/2013/18/~sec_143__subsec_12">sub- section (12) of section 143 of the Companies Act, 2013</ref> on suspected offence involving fraud being committed or having been committed</p>
+                <p>1) (a) Name of the Company (b) CIN: (c) Address of the Registered Office:</p>
+                <p>2) (a) Name of the auditor or auditor’s Firm (b) Membership Number (c) Address</p>
+                <p>3) Date of the annual general meeting when the Auditor was appointed or reappointed</p>
+                <p>4) SRN and date of filing 5) Address of the office or location where the suspected offence is believed to have been or is being committed 6) Full details of the suspected offence involving fraud (attach documents in support) 7) Particulars of the officers or employees who are suspected to be involved in the commission of the offence, if any:</p>
+                <p>a) Name(s) : b) Designation c) If Director, his DIN d) PAN</p>
+                <p>8) Basis on which fraud is suspected: 9) Period during which the suspected fraud has occurred 10) Date of sending report to the Board or Audit committee as per <ref href="#rule_13__subrule_1">rule 13(1)</ref> 11) Date of reply received from Board or Audit committee, if any and if so received, attach copy thereof and give gist of the reply 12) Whether the auditor is satisfied with the reply of the Board or Audit committee. Yes _____ No _____. 13) Estimated amount involved in the suspected fraud; 14) Details of steps , if any, taken by the company in this regard; (Furnish full details with references) 15) Any other relevant information.</p>
+                <p>VERIFICATION</p>
+                <p>I, ………………, Proprietor/Partner of ……………………………, Chartered Accountants do hereby declare that the information furnished above is true, correct and complete in all respects including the attachments to this form.</p>
+                <p>(Name, Signature and</p>
+                <p>Seal of the Auditor)</p>
+                <p>Attachments:</p>
+                <p>1 Optional attachments</p>
+                <p>________________________________________________________</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__ver_20140401__hcontainer_1" name="note">
+              <num>Note :</num>
+              <content>
+                <p>The report on this form along with attachments thereto is to be given in a sealed cover to the Secretary, Ministry of Corporate Affairs in the manner provided in <ref href="#rule_13">Rule 13</ref>.</p>
+                <p>[F. No. 1/33/2013-CL-V] RENUKA KUMAR, Jt. Secy.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4__ver_20151214" wId="sched_4" period="#tg_8">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/!schedule_4_20151214" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E" />
+                <FRBRalias value="The Companies (Audit and Auditors) Rules, 2014: Form No.ADT-4" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="246E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_4_20151214" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_4_20151214.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No.ADT-4</p>
+            <p class="heading">REPORT TO THE CENTRAL GOVERNMENT</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_4__ver_20151214__intro">
+              <content>
+                <p>[See <ref href="#rule_13__subrule_2__cl_f">rule 13(2)(f) of the Companies (Audit and Auditors) Rules, 2014</ref>]</p>
+                <p>Date:</p>
+                <p>Subject: Report under <ref href="/akn/in/act/2013/18/~sec_143__subsec_12">sub- section (12) of section 143 of the Companies Act, 2013</ref> on suspected offence involving fraud being committed or having been committed</p>
+                <p>1) (a) Name of the Company (b) CIN: (c) Address of the Registered Office:</p>
+                <p>2) (a) Name of the auditor or auditor’s Firm (b) Membership Number (c) Address</p>
+                <p>3) Date of the annual general meeting when the Auditor was appointed or reappointed</p>
+                <p>4) SRN and date of filing 5) Address of the office or location where the suspected offence is believed to have been or is being committed 6) Full details of the suspected offence involving fraud (attach documents in support) 7) Particulars of the officers or employees who are suspected to be involved in the commission of the offence, if any:</p>
+                <p>a) Name(s) : b) Designation c) If Director, his DIN d) PAN</p>
+                <p>8) Basis on which fraud is suspected: 9) Period during which the suspected fraud has occurred 10) Date of sending report to the Board or Audit committee as per <ref href="#rule_13__subrule_2__cl_a">rule 13(2)(a)</ref> 11) Date of reply received from Board or Audit committee, if any and if so received, attach copy thereof and give gist of the reply 12) Whether the auditor is satisfied with the reply of the Board or Audit committee. Yes _____ No _____. 13) Estimated amount involved in the suspected fraud; 14) Details of steps , if any, taken by the company in this regard; (Furnish full details with references) 15) Any other relevant information.</p>
+                <p>VERIFICATION</p>
+                <p>I, ………………, Proprietor/Partner of ……………………………, Chartered Accountants do hereby declare that the information furnished above is true, correct and complete in all respects including the attachments to this form.</p>
+                <p>(Name, Signature and</p>
+                <p>Seal of the Auditor)</p>
+                <p>Attachments:</p>
+                <p>1 Optional attachments</p>
+                <p>________________________________________________________</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__ver_20151214__hcontainer_1" name="note">
+              <num>Note :</num>
+              <content>
+                <p>The report on this form along with attachments thereto is to be given in a sealed cover to the Secretary, Ministry of Corporate Affairs in the manner provided in <ref href="#rule_13">Rule 13</ref>.</p>
+                <p>[F. No. 1/33/2013-CL-V] RENUKA KUMAR, Jt. Secy.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4" wId="sched_4" period="#tg_4">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E" />
+                <FRBRalias value="The Companies (Audit and Auditors) Rules, 2014: Form No. ADT-4 Form language" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="246E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/246E/eng@2025-07-14/!schedule_4.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/246E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. ADT-4 Form language</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_4__intro">
+              <content>
+                <p>Report to the Central Government [Pursuant to <ref href="/akn/in/act/2013/18/~sec_143__subsec_12">sub-section (12) of section 143 of the English Hindi Companies Act, 2013</ref> read with <ref href="#rule_13">rule 13 of the Companies (Audit and Auditors) Rules, 2014</ref>]</p>
+                <p>Refer instruction kit for filing the form All fields marked in * are mandatory</p>
+                <p>*Form filed by Statutory Auditor Cost Auditor Secretarial Auditor</p>
+                <p>Company Details 1 *Corporate Identity Number (CIN)</p>
+                <p>2 (a) *Name of the company (b) *Registered office address (c) *E-mail ID of the company</p>
+                <p>Auditor’s Details 3 (a) SRN of ADT-1/CRA-2 (as applicable) (b) Date of filing (DD/MM/YYYY)</p>
+                <p>4 Details of auditor or auditor's firm (a) *Name of the auditor (b) Name of the auditor's firm</p>
+                <p>(c) *Membership number</p>
+                <p>(d) Firm Registration number (FRN)</p>
+                <p>(e) *Address Line 1</p>
+                <p>Address Line 2 *Country</p>
+                <p>*Pin code/Zip code</p>
+                <p>*Area/Locality</p>
+                <p>*City</p>
+                <p>District</p>
+                <p>*State/UT</p>
+                <p>(f) *E-mail ID</p>
+                <p>Offence Details</p>
+                <p>5 Details of the office or location where the suspected offence is believed to have been or is being committed</p>
+                <p>(b) Period during which suspected fraud has occurred</p>
+                <p>(b) *Whether reply was received from Board or Audit Committee Yes No</p>
+                <p>(c) Date of reply received from Board or Audit Committee (DD/MM/YYYY)</p>
+                <p>(d) Summary of reply received</p>
+                <p>(b) If no, reasons thereof</p>
+                <p>(b) Details of steps, if any, taken by the company in this regard</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_4__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>*Number of offices</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_4__wrap_1" name="wrap">
+              <content>
+                <p>Is location of Address Address Country Pincode/Zip Area/Locality City District State/UT suspected offence Line 1 Line 2 code same as the registered office of the company? Yes No</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_2" name="wrap">
+              <content>
+                <p>Yes No</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_3" name="wrap">
+              <content>
+                <p>6 (a) *Full details of the suspected offence involving fraud and the basis on which fraud is suspected</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_4" name="wrap">
+              <content>
+                <p>*From (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_5" name="wrap">
+              <content>
+                <p>*To (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_6" name="wrap">
+              <content>
+                <p>Officer(s) Details</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_7" name="wrap">
+              <content>
+                <p>7 Particulars of officers or employees who are suspected to be involved in the commission of the offence, if any</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_4__cl_a_dup">
+              <num>(a)</num>
+              <content>
+                <p>Number of officers</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_4__wrap_8" name="wrap">
+              <content>
+                <p>Whether the suspect is Name Name - Designation Director Identification Permanent Account Director or Employee Others Number (DIN) Number (PAN) Other Details</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_9" name="wrap">
+              <content>
+                <p>8 (a) *Date of sending report to the Board or Audit Committee as per <ref href="#rule_13__subrule_1">rule 13(1)</ref>
+                </p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_10" name="wrap">
+              <content>
+                <p>(DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_11" name="wrap">
+              <content>
+                <p>9 (a) Whether auditor is satisfied with the reply of the Board or Audit Committee Yes No</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_12" name="wrap">
+              <content>
+                <p>10 *Estimated amount involved in suspected fraud.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_13" name="wrap">
+              <content>
+                <p>Please enter the amount in INR only</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_14" name="wrap">
+              <content>
+                <p>11 (a) *Has company taken any steps in this regard? Yes No</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_15" name="wrap">
+              <content>
+                <p>(Furnish full details with references)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_16" name="wrap">
+              <content>
+                <p>12 Any other relevant information</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_17" name="wrap">
+              <content>
+                <p>Attachments</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_4__cl_a_dup_dup">
+              <num>(a)</num>
+              <content>
+                <p>Copy of reply received from Board or Audit Committee Copy of reply received Choose Remove Download</p>
+                <p>from Board or Audit File</p>
+                <p>Committee</p>
+              </content>
+            </clause>
+            <clause eId="sched_4__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>Optional attachment(s) - if any Copy of reply received Choose Remove Download</p>
+                <p>from Board or Audit File</p>
+                <p>Committee</p>
+                <p>Verification</p>
+                <p>I, * Proprietor/Partner of * , CharteredAccountants/Company</p>
+                <p>Secretaries/Cost Accountants do hereby declare that the information furnished above is true, correct and complete in all respects including the attachments to this form.</p>
+                <p>*To be digitally signed by DSC BOX</p>
+                <p>Chartered Accountant (in whole-time practice)</p>
+                <p>Cost Accountant (in whole-time practice)</p>
+                <p>Company Secretary (in whole-time practice)</p>
+                <p>*Whether Associate or Fellow</p>
+                <p>Associate Fellow</p>
+                <p>*Membership number</p>
+                <p>*Certificate of Practice number Note: Attention is drawn to provisions of section 448 and 449 of the Companies Act, 2013 which provide for punishment for false statement / certificate and punishment for false evidence respectively.</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date (DD/MM/YYYY)</p>
+                <p>Digital signature of the authorising officer DSC BOX This eForm is hereby registered</p>
+                <p>Date of signing (DD/MM/YYYY)</p>
+              </content>
+            </clause>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

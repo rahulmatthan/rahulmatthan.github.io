@@ -1,0 +1,2779 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2014/240E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/240E" />
+          <FRBRalias value="The Companies (Meetings of Board and its Powers) Rules, 2014" name="title" />
+          <FRBRdate date="2014-03-31" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="240E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2014/240E/eng@2025-11-03/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/240E/eng@2025-11-03" />
+          <FRBRdate date="2025-11-03" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2014/240E/eng@2025-11-03/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2014/240E/eng@2025-11-03.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2014-03-31" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="172" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2014-03-31" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20140401_1" date="2014-04-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20140612_5" date="2014-06-12" source="#gsr_2014_398E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20140612_25" date="2014-06-12" source="#gsr_2014_398E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20140814_6" date="2014-08-14" source="#gsr_2014_590E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20140814_15" date="2014-08-14" source="#gsr_2014_590E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20140814_32" date="2014-08-14" source="#gsr_2014_590E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20150319_7" date="2015-03-19" source="#gsr_2015_206E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20150319_26" date="2015-03-19" source="#gsr_2015_206E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20150319_33" date="2015-03-19" source="#gsr_2015_206E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20151215_4" date="2015-12-15" source="#gsr_2015_971E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20151215_27" date="2015-12-15" source="#gsr_2015_971E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20151215_34" date="2015-12-15" source="#gsr_2015_971E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_amendment_20170330_29" date="2017-03-30" source="#gsr_2017_309E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20170330_30" date="2017-03-30" source="#gsr_2017_309E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20170714_9" date="2017-07-14" source="#gsr_2017_880E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20170714_14" date="2017-07-14" source="#gsr_2017_880E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20180507_3" date="2018-05-07" source="#gsr_2018_429E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20180507_16" date="2018-05-07" source="#gsr_2018_429E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20191011_10" date="2019-10-11" source="#gsr_2019_777E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20191011_28" date="2019-10-11" source="#gsr_2019_777E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20191118_8" date="2019-11-18" source="#gsr_2019_857E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20191118_31" date="2019-11-18" source="#gsr_2019_857E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20191118_35" date="2019-11-18" source="#gsr_2019_857E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20200319_12" date="2020-03-19" source="#gsr_2020_186E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20200319_17" date="2020-03-19" source="#gsr_2020_186E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20200623_18" date="2020-06-23" source="#gsr_2020_395E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20200623_19" date="2020-06-23" source="#gsr_2020_395E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20200928_20" date="2020-09-28" source="#gsr_2020_590E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20200928_21" date="2020-09-28" source="#gsr_2020_590E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20201230_22" date="2020-12-30" source="#gsr_2020_806E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20201230_23" date="2020-12-30" source="#gsr_2020_806E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20210615_2" date="2021-06-15" source="#gsr_2021_409E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20210615_24" date="2021-06-15" source="#gsr_2021_409E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20210615_36" date="2021-06-15" source="#gsr_2021_409E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_amendment_20251103_11" date="2025-11-03" source="#gsr_2025_811E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20251103_13" date="2025-11-03" source="#gsr_2025_811E" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="insertion" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2014_398E" />
+            <destination href="#rule_6__ver_20140612__proviso_1" />
+            <destination href="#rule_6__ver_20140612__proviso_2" />
+            <force period="#tg_31" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2014_590E" />
+            <destination href="#rule_3__subrule_6" />
+            <force period="#tg_32" />
+            <old href="#rule_3__subrule_6__ver_20140401">
+              <h:p>, which shall be in India,</h:p>
+            </old>
+            <new href="#rule_3__subrule_6" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2014_590E" />
+            <destination href="#rule_4__ver_20140814__subrule_1" />
+            <force period="#tg_33" />
+            <old>
+              <h:p>(1) The</h:p>
+            </old>
+            <new>
+              <h:p>The</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2014_590E" />
+            <destination href="#rule_4__ver_20140814__subrule_1__subcl_iv" />
+            <force period="#tg_33" />
+            <old>
+              <h:p>consideration of accounts</h:p>
+            </old>
+            <new>
+              <h:p>consideration of financial statement including consolidated financial statement, if any, to be approved by the Board under sub-section (1) of section 134 of the Act</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2014_590E" />
+            <destination href="#rule_15__subrule_3__ver_20140814" />
+            <force period="#tg_33" />
+            <old href="#rule_15__subrule_3__ver_20140401">
+              <h:p>(3) For the purposes of first proviso to sub-section (1) of section 188, except with the prior approval of the company by a special resolution- (i) a company having a paid-up share capital of ten crore rupees or more shall not enter into a contract or arrangement with any related party; or (ii) a company shall not enter into a transaction or transactions, where the transaction or transactions to be entered into— (a) as contracts or arrangements with respect to clauses (a) to (e) of sub-section (1) of section 188 with criteria, as mentioned below— (i) sale, purchase or supply of any goods or materials directly or through appointment of agents exceeding twenty five percent. of the annual turnover as mentioned in clause (a) and clause (e) respectively of sub-section (1) of section 188; (ii) selling or otherwise disposing of, or buying, property of any kind directly or through appointment of agents exceeding ten percent of net worth as mentioned in clause (b) and clause (e) respectively of sub-section (1) of section 188; (iii) leasing of property of any kind exceeding ten percent of the net worth or exceeding ten percent of turnover as mentioned in clause (c) of sub-section (1) of section 188; (iv) availing or rendering of any services directly or through appointment of agents exceeding ten percent of the net worth as mentioned in clause (d) and clause (e) of sub-section (1) of section 188; (b) appointment to any office or place of profit in the company, its subsidiary company or associate company at a monthly remuneration exceeding two and half lakh rupees as mentioned in clause (f) of sub-section (1) of section 188; or (c) remuneration for underwriting the subscription of any securities or derivatives thereof of the company exceeding one percent of the net worth as mentioned in clause (g) of sub-section (1) of section 188. Explanation.- (1) The Turnover or Net Worth referred in the above sub-rules shall be on the basis of the Audited Financial Statement of the preceding Financial year. (2) In case of wholly owned subsidiary, the special resolution passed by the holding company shall be sufficient for the purpose of entering into the transactions between wholly owned subsidiary and holding company. (3) The explanatory statement to be annexed to the notice of a general meeting convened pursuant to section 101 shall contain the following particulars namely:- (a) name of the related party ; (b) name of the director or key managerial personnel who is related, if any; (c) nature of relationship; (d) nature, material terms, monetary value and particulars of the contract or arrangement; (e) any other information relevant or important for the members to take a decision on the proposed resolution.</h:p>
+            </old>
+            <new href="#rule_15__subrule_3__ver_20140814">
+              <h:p>(3) For the purposes of first proviso to sub-section (1) of section 188, except with the prior approval of the company by a special resolution, a company shall not enter into a transaction or transactions, where the transaction or transactions to be entered into,— (a) as contracts or arrangements with respect to clauses (a) to (e) of sub-section (1) of section 188, with criteria as mentioned below - (i) sale, purchase or supply of any goods or materials, directly or through appointment of agent, exceeding ten per cent. of the turnover of the company or rupees one hundred crore, whichever is lower, as mentioned in clause (a) and clause (e) respectively of sub-section (1) of section 188; (ii) selling or otherwise disposing of or buying property of any kind, directly or through appointment of agent, exceeding ten per cent. of net worth of the company or rupees one hundred crore, whichever is lower, as mentioned in clause (b) and clause (e) respectively of sub-section (1) of section 188; (iii) leasing of property of any kind exceeding ten per cent. of the net worth of the company or ten per cent. of turnover of the company or rupees one hundred crore, whichever is lower, as mentioned in clause (c) of sub-section (1) of section 188; (iv) availing or rendering of any services, directly or through appointment of agent, exceeding ten per cent. of the turnover of the company or rupees fifty crore, whichever is lower, as mentioned in clause (d) and clause (e) respectively of sub-section (1) of section 188: Explanation.— It is hereby clarified that the limits specified in sub-clauses (i) to (iv) shall apply for transaction or transactions to be entered into either individually or taken together with the previous transactions during a financial year. (b) is for appointment to any office or place of profit in the company, its subsidiary company or associate company at a monthly remuneration exceeding two and half lakh rupees as mentioned in clause (f) of sub-section (1) of section 188; or (c) is for remuneration for underwriting the subscription of any securities or derivatives thereof, of the company exceeding one per cent. of the net worth as mentioned in clause (g) of sub-section (1) of section 188. Explanation.- (1) The Turnover or Net Worth referred in the above sub-rules shall be computed on the basis of the Audited Financial Statement of the preceding Financial year. (2) In case of a wholly owned subsidiary, the special resolution passed by the holding company shall be sufficient for the purpose of entering into the transactions between the wholly owned subsidiary and the holding company. (3) The explanatory statement to be annexed to the notice of a general meeting convened pursuant to section 101 shall contain the following particulars, namely:— (a) name of the related party ; (b) name of the director or key managerial personnel who is related, if any; (c) nature of relationship; (d) nature, material terms, monetary value and particulars of the contract or arrangement; (e) any other information relevant or important for the members to take a decision on the proposed resolution.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2015_206E" />
+            <destination href="#rule_8__subrule_3" />
+            <force period="#tg_34" />
+            <old href="#rule_8__subrule_3__ver_20140401">
+              <h:p>(3) to take note of appointment(s) or removal(s) of one level below the Key Management Personnel;</h:p>
+            </old>
+            <new href="#rule_8__subrule_3" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_7" bnl:basis="stated">
+            <source href="#gsr_2015_206E" />
+            <destination href="#rule_8__subrule_5" />
+            <force period="#tg_34" />
+            <old href="#rule_8__subrule_5__ver_20140401">
+              <h:p>(5) to take note of the disclosure of director’s interest and shareholding;</h:p>
+            </old>
+            <new href="#rule_8__subrule_5" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_8" bnl:basis="stated">
+            <source href="#gsr_2015_206E" />
+            <destination href="#rule_8__subrule_6" />
+            <force period="#tg_34" />
+            <old href="#rule_8__subrule_6__ver_20140401">
+              <h:p>(6) to buy, sell investments held by the company (other than trade investments), constituting five percent or more of the paid up share capital and free reserves of the investee company;</h:p>
+            </old>
+            <new href="#rule_8__subrule_6" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_9" bnl:basis="stated">
+            <source href="#gsr_2015_206E" />
+            <destination href="#rule_8__subrule_7" />
+            <force period="#tg_34" />
+            <old href="#rule_8__subrule_7__ver_20140401">
+              <h:p>(7) to invite or accept or renew public deposits and related matters;</h:p>
+            </old>
+            <new href="#rule_8__subrule_7" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_10" bnl:basis="stated">
+            <source href="#gsr_2015_206E" />
+            <destination href="#rule_8__subrule_8" />
+            <force period="#tg_34" />
+            <old href="#rule_8__subrule_8__ver_20140401">
+              <h:p>(8) to review or change the terms and conditions of public deposit;</h:p>
+            </old>
+            <new href="#rule_8__subrule_8" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_11" bnl:basis="stated">
+            <source href="#gsr_2015_206E" />
+            <destination href="#rule_8__subrule_9" />
+            <force period="#tg_34" />
+            <old href="#rule_8__subrule_9__ver_20140401">
+              <h:p>(9) to approve quarterly, half yearly and annual financial statements or financial results as the case may be.</h:p>
+            </old>
+            <new href="#rule_8__subrule_9" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_12" bnl:basis="stated">
+            <source href="#gsr_2015_206E" />
+            <destination href="#rule_10__ver_20150319__proviso_1" />
+            <force period="#tg_35" />
+            <old>
+              <h:p>principle</h:p>
+            </old>
+            <new>
+              <h:p>principal</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_13" bnl:basis="stated">
+            <source href="#gsr_2015_971E" />
+            <destination href="#rule_6A" />
+            <force period="#tg_36" />
+            <new>
+              <h:p>6A. [Omnibus approval for related party transactions on annual basis] All related party transactions shall require approval of the Audit Committee and the Audit Committee may make omnibus approval for related party transactions proposed to be entered into by the company subject to the following conditions, namely:- (1) The Audit Committee shall, after obtaining approval of the Board of Directors, specify the criteria for making the omnibus approval which shall include the following, namely:- (a) maximum value of the transactions, in aggregate, which can be allowed under the omnibus route in a year; (b) the maximum value per transaction which can be allowed; (c) extent and manner of disclosures to be made to the Audit Committee at the time of seeking omnibus approval; (d) review, at such intervals as the Audit Committee may deem fit, related party transaction entered into by the company pursuant to each of the omnibus approval made; (e) transactions which cannot be subject to the omnibus approval by the Audit Committee. (2) The Audit Committee shall consider the following factors while specifying the criteria for making omnibus approval, namely: - (a) repetitiveness of the transactions (in past or in future); (b) justification for the need of omnibus approval. (3) The Audit Committee shall satisfy itself on the need for omnibus approval for transactions of repetitive nature and that such approval is in the interest of the company. (4) The omnibus approval shall contain or indicate the following: - (a) name of the related parties; (b) nature and duration of the transaction; (c) maximum amount of transaction that can be entered into; (d) the indicative base price or current contracted price and the formula for variation in the price, if any; and (e) any other information relevant or important for the Audit Committee to take a decision on the proposed transaction: Provided that where the need for related party transaction cannot be foreseen and aforesaid details are not available, audit committee may make omnibus approval for such transactions subject to their value not exceeding rupees one crore per transaction. (5) Omnibus approval shall be valid for a period not exceeding one financial year and shall require fresh approval after the expiry of such financial year. (6) Omnibus approval shall not be made for transactions in respect of selling or disposing of the undertaking of the company. (7) Any other conditions as the Audit Committee may deem fit.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_14" bnl:basis="stated">
+            <source href="#gsr_2015_971E" />
+            <destination href="#rule_10" />
+            <force period="#tg_37" />
+            <old href="#rule_10__ver_20150319">
+              <h:p>10. [Loans to Director etc. under section 185] (1) Any loan made by a holding company to its wholly owned subsidiary company or any guarantee given or security provided by a holding company in respect of any loan made to its wholly owned subsidiary company is exempted from the requirements under this section; and (2) Any guarantee given or security provided by a holding company in respect of loan made by any bank or financial institution to its subsidiary company is exempted from the requirements under this section: Provided that such loans made under sub-rule (1) and (2) are utilised by the subsidiary company for its principal business activities.</h:p>
+            </old>
+            <new href="#rule_10" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_15" bnl:basis="stated">
+            <source href="#gsr_2015_971E" />
+            <destination href="#rule_15__subrule_3" />
+            <destination href="#rule_15__subrule_3__hcontainer_1__subrule_2" />
+            <force period="#tg_36" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_16" bnl:basis="stated">
+            <source href="#gsr_2017_309E" />
+            <destination href="#rule_15__subrule_3__cl_a__subcl_i__ver_20170330" />
+            <force period="#tg_38" />
+            <old href="#rule_15__subrule_3__cl_a__subcl_i__ver_20140814">
+              <h:p>exceeding ten per cent.</h:p>
+            </old>
+            <new href="#rule_15__subrule_3__cl_a__subcl_i__ver_20170330">
+              <h:p>amounting to ten per cent. or more</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_17" bnl:basis="stated">
+            <source href="#gsr_2017_309E" />
+            <destination href="#rule_15__subrule_3__cl_a__subcl_ii__ver_20170330" />
+            <force period="#tg_38" />
+            <old href="#rule_15__subrule_3__cl_a__subcl_ii__ver_20140814">
+              <h:p>exceeding ten per cent.</h:p>
+            </old>
+            <new href="#rule_15__subrule_3__cl_a__subcl_ii__ver_20170330">
+              <h:p>amounting to ten per cent. or more</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_18" bnl:basis="stated">
+            <source href="#gsr_2017_309E" />
+            <destination href="#rule_15__subrule_3__cl_a__subcl_iii__ver_20170330" />
+            <force period="#tg_38" />
+            <old href="#rule_15__subrule_3__cl_a__subcl_iii__ver_20140814">
+              <h:p>exceeding ten per cent.</h:p>
+            </old>
+            <new href="#rule_15__subrule_3__cl_a__subcl_iii__ver_20170330">
+              <h:p>amounting to ten per cent. or more</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_19" bnl:basis="stated">
+            <source href="#gsr_2017_309E" />
+            <destination href="#rule_15__subrule_3__cl_a__subcl_iv__ver_20170330" />
+            <force period="#tg_38" />
+            <old href="#rule_15__subrule_3__cl_a__subcl_iv__ver_20140814">
+              <h:p>exceeding ten per cent.</h:p>
+            </old>
+            <new href="#rule_15__subrule_3__cl_a__subcl_iv__ver_20170330">
+              <h:p>amounting to ten per cent. or more</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_20" bnl:basis="stated">
+            <source href="#gsr_2017_309E" />
+            <destination href="#rule_15__subrule_3__cl_a__subcl_iii__ver_20170330" />
+            <force period="#tg_38" />
+            <old href="#rule_15__subrule_3__cl_a__subcl_iii__ver_20140814">
+              <h:p>ten per cent. of turnover</h:p>
+            </old>
+            <new href="#rule_15__subrule_3__cl_a__subcl_iii__ver_20170330">
+              <h:p>ten per cent. or more of turnover</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_21" bnl:basis="stated">
+            <source href="#gsr_2017_880E" />
+            <destination href="#rule_3__subrule_3__cl_e" />
+            <force period="#tg_39" />
+            <old href="#rule_3__subrule_3__cl_e__ver_20140401">
+              <h:p>(e) The director, who desire, to participate may intimate his intention of participation through the electronic mode at the beginning of the calendar year and such declaration shall be valid for one calendar year.</h:p>
+            </old>
+            <new href="#rule_3__subrule_3__cl_e">
+              <h:p>(e) Any director who intends to participate in the meeting through electronic mode may intimate about such participation at the beginning of the calendar year and such declaration shall be valid for one year : Provided that such declaration shall not debar him from participation in the meeting in person in which case he shall intimate the company sufficiently in advance of his intention to participate in person.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_22" bnl:basis="stated">
+            <source href="#gsr_2017_880E" />
+            <destination href="#rule_3__subrule_11__cl_a" />
+            <force period="#tg_39" />
+            <old href="#rule_3__subrule_11__cl_a__ver_20140401">
+              <h:p>decision taken by majority</h:p>
+            </old>
+            <new href="#rule_3__subrule_11__cl_a">
+              <h:p>decision taken by majority and the draft minutes so recorded shall be preserved by the company till the confirmation of the draft minutes in accordance with sub-rule (12)</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_23" bnl:basis="stated">
+            <source href="#gsr_2017_880E" />
+            <destination href="#rule_6__ver_20170714" />
+            <force period="#tg_39" />
+            <old href="#rule_6__ver_20140612">
+              <h:p>6. [Committees of the Board] The Board of directors of every listed companies and the following classes of companies shall constitute an Audit Committee and a Nomination and Remuneration Committee of the Board- (i) all public companies with a paid up capital of ten crore rupees or more; (ii) all public companies having turnover of one hundred crore rupees or more; (iii) all public companies, having in aggregate, outstanding loans or borrowings or debentures or deposits exceeding fifty crore rupees or more. Explanation.- The paid up share capital or turnover or outstanding loans, or borrowings or debentures or deposits, as the case may be, as existing on the date of last audited Financial Statements shall be taken into account for the purposes of this rule. Provided that public companies covered under this rule which were not required to constitute Audit Committee under section 292A of the Companies Act, 1956 (1 of 1956) shall constitute their Audit Committee within one year from the commencement of these rules or appointment of independent directors by them, whichever is earlier : Provided further that public companies covered under this rule shall constitute their Nomination and Remuneration Committee within one year from the commencement of these rules or appointment of independent directors by them, whichever is earlier.</h:p>
+            </old>
+            <new href="#rule_6__ver_20170714">
+              <h:p>6. [Committees of the Board] The Board of directors of every listed company and a company covered under rule 4 of the Companies (Appointment and Qualification of Directors) Rules, 2014 shall constitute an ‘Audit Committee’ and a ‘Nomination and Remuneration Committee of the Board’.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_24" bnl:basis="stated">
+            <source href="#gsr_2018_429E" />
+            <destination href="#rule_4__ver_20180507__proviso_1" />
+            <force period="#tg_40" />
+            <new>
+              <h:p>Provided that where there is quorum in a meeting through physical presence of directors, any other director may participate through video conferencing or other audio visual means.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_25" bnl:basis="stated">
+            <source href="#gsr_2018_429E" />
+            <destination href="#rule_6" />
+            <force period="#tg_40" />
+            <old href="#rule_6__ver_20170714">
+              <h:p>every listed company</h:p>
+            </old>
+            <new href="#rule_6">
+              <h:p>every listed public company</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_26" bnl:basis="stated">
+            <source href="#gsr_2018_429E" />
+            <destination href="#rule_13" />
+            <force period="#tg_40" />
+            <old href="#rule_13__ver_20140401">
+              <h:p>13. [Special Resolution] (1) Where the aggregate of the loans and investment so far made, the amount for which guarantee or security so far provided to or in all other bodies corporate along with the investment, loan, guarantee or security proposed to be made or given by the Board, exceed the limits specified under section 186, no investment or loan shall be made or guarantee shall be given or security shall be provided unless previously authorised by a special resolution passed in a general meeting. Explanation.- For the purpose of this sub-rule, it is clarified that it would sufficient compliance if such special resolution is passed within one year from the date of notification of this section. (2) A resolution passed at a general meeting in terms of sub-section (3) of section 186 to give any loan or guarantee or investment or providing any security or the acquisition under sub section (2) of section 186 shall specify the total amount up to which the Board of Directors are authorised to give such loan or guarantee, to provide such security or make such acquisition: Provided, that the company shall disclose to the members in the financial statement the full particulars in accordance with the provision of sub-section (4) of section 186.</h:p>
+            </old>
+            <new href="#rule_13">
+              <h:p>13. [Special Resolution] A resolution passed at a general meeting in terms of sub-section (3) of section 186 to give any loan or guarantee or investment or providing any security or the acquisition under sub-section (2) of section 186 shall specify the total amount up to which the Board of Directors are authorised to give such loan or guarantee, to provide such security or make such acquisition: Provided that the company shall disclose to the members in the financial statement the full particulars in accordance with the provisions of sub-section (4) of section 186.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_27" bnl:basis="stated">
+            <source href="#gsr_2019_777E" />
+            <destination href="#rule_11__subrule_2__ver_20191011" />
+            <force period="#tg_41" />
+            <old href="#rule_11__subrule_2__ver_20140401">
+              <h:p>business of financing of companies</h:p>
+            </old>
+            <new href="#rule_11__subrule_2__ver_20191011">
+              <h:p>business of financing industrial enterprises</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_28" bnl:basis="stated">
+            <source href="#gsr_2019_857E" />
+            <destination href="#rule_15__subrule_3__cl_a__subcl_i" />
+            <force period="#tg_42" />
+            <old href="#rule_15__subrule_3__cl_a__subcl_i__ver_20170330">
+              <h:p>or rupees one hundred crore, whichever is lower</h:p>
+            </old>
+            <new href="#rule_15__subrule_3__cl_a__subcl_i" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_29" bnl:basis="stated">
+            <source href="#gsr_2019_857E" />
+            <destination href="#rule_15__subrule_3__cl_a__subcl_ii" />
+            <force period="#tg_42" />
+            <old href="#rule_15__subrule_3__cl_a__subcl_ii__ver_20170330">
+              <h:p>or rupees one hundred crore, whichever is lower</h:p>
+            </old>
+            <new href="#rule_15__subrule_3__cl_a__subcl_ii" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_30" bnl:basis="stated">
+            <source href="#gsr_2019_857E" />
+            <destination href="#rule_15__subrule_3__cl_a__subcl_iii" />
+            <force period="#tg_43" />
+            <old href="#rule_15__subrule_3__cl_a__subcl_iii__ver_20170330">
+              <h:p>amounting to ten per cent. or more of the net worth of the company or ten per cent. or more of turnover of the company or rupees one hundred crore, whichever is lower</h:p>
+            </old>
+            <new href="#rule_15__subrule_3__cl_a__subcl_iii">
+              <h:p>amounting to ten per cent or more of the turnover of the company</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_31" bnl:basis="stated">
+            <source href="#gsr_2019_857E" />
+            <destination href="#rule_15__subrule_3__cl_a__subcl_iv" />
+            <force period="#tg_42" />
+            <old href="#rule_15__subrule_3__cl_a__subcl_iv__ver_20170330">
+              <h:p>or rupees fifty crore, whichever is lower</h:p>
+            </old>
+            <new href="#rule_15__subrule_3__cl_a__subcl_iv" />
+          </textualMod>
+          <textualMod type="renumbering" eId="mod_32" bnl:basis="stated">
+            <source href="#gsr_2020_186E" />
+            <destination href="#rule_4__ver_20200319__subrule_1" />
+            <force period="#tg_44" />
+            <old>
+              <h:p>rule 4</h:p>
+            </old>
+            <new>
+              <h:p>sub-rule (1) of rule 4</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_33" bnl:basis="stated">
+            <source href="#gsr_2020_186E" />
+            <destination href="#rule_4__ver_20200319__subrule_2" />
+            <force period="#tg_44" />
+            <new>
+              <h:p>(2) For the period beginning from the commencement of the Companies (Meetings of Board and its Powers) Amendment Rules, 2020 and ending on the 30th June, 2020, the meetings on matters referred to in sub-rule (1) may be held through video conferencing or other audio visual means in accordance with rule 3.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_34" bnl:basis="stated">
+            <source href="#gsr_2020_395E" />
+            <destination href="#rule_4__ver_20200623__subrule_2" />
+            <force period="#tg_45" />
+            <old>
+              <h:p>30th June, 2020</h:p>
+            </old>
+            <new>
+              <h:p>30th September, 2020</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_35" bnl:basis="stated">
+            <source href="#gsr_2020_590E" />
+            <destination href="#rule_4__ver_20200928__subrule_2" />
+            <force period="#tg_46" />
+            <old>
+              <h:p>30th September, 2020</h:p>
+            </old>
+            <new>
+              <h:p>31st December, 2020</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_36" bnl:basis="stated">
+            <source href="#gsr_2020_806E" />
+            <destination href="#rule_4__ver_20201230__subrule_2" />
+            <force period="#tg_47" />
+            <old>
+              <h:p>31st December, 2020</h:p>
+            </old>
+            <new>
+              <h:p>30th June, 2021</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_37" bnl:basis="stated">
+            <source href="#gsr_2021_409E" />
+            <destination href="#rule_4" />
+            <force period="#tg_48" />
+            <old href="#rule_4__ver_20201230">
+              <h:p>4. [Matters not to be dealt with in a meeting through video conferencing or other audio visual means] (1) The following matters shall not be dealt with in any meeting held through video conferencing or other audio visual means.- (i) the approval of the annual financial statements; (ii) the approval of the Board’s report; (iii) the approval of the prospectus; (iv) the Audit Committee Meetings for consideration of financial statement including consolidated financial statement, if any, to be approved by the Board under sub-section (1) of section 134 of the Act; and (v) the approval of the matter relating to amalgamation, merger, demerger, acquisition and takeover. Provided that where there is quorum in a meeting through physical presence of directors, any other director may participate through video conferencing or other audio visual means. (2) For the period beginning from the commencement of the Companies (Meetings of Board and its Powers) Amendment Rules, 2020 and ending on the 30th June, 2021, the meetings on matters referred to in sub-rule (1) may be held through video conferencing or other audio visual means in accordance with rule 3.</h:p>
+            </old>
+            <new href="#rule_4" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_38" bnl:basis="stated">
+            <source href="#gsr_2025_811E" />
+            <destination href="#rule_11__subrule_2" />
+            <force period="#tg_49" />
+            <old href="#rule_11__subrule_2__ver_20191011">
+              <h:p>(2) For the purposes of clause (a) of sub-section (11) of section 186, the expression “business of financing industrial enterprises” shall include, with regard to a Non-Banking Financial Company registered with the Reserve Bank of India, “business of giving of any loan to a person or providing any guaranty or security for due repayment of any loan availed by any person in the ordinary course of its business”.</h:p>
+            </old>
+            <new href="#rule_11__subrule_2">
+              <h:p>(2) For the purposes of clause (a) of sub-section (11) of section 186 of the Act, the expression “business of financing industrial enterprises” shall include – (i) with regard to a Non-Banking Financial Company registered with the Reserve Bank of India, “business of giving of any loan to a person or providing any guaranty or security for due repayment of any loan availed by any person in the ordinary course of its business”; and (ii) with regard to a Finance Company registered with the International Financial Services Centres Authority, “activities as provided in sub-clause (a), or sub-clause (e) of clause (ii) of sub-regulation (1) of regulation 5 of the International Financial Services Centres Authority (Finance Company) Regulations, 2021 in the ordinary course of its business".</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_173" />
+            <source href="/akn/in/act/2013/18/~sec_175" />
+            <source href="/akn/in/act/2013/18/~sec_177" />
+            <source href="/akn/in/act/2013/18/~sec_178" />
+            <source href="/akn/in/act/2013/18/~sec_179" />
+            <source href="/akn/in/act/2013/18/~sec_184" />
+            <source href="/akn/in/act/2013/18/~sec_185" />
+            <source href="/akn/in/act/2013/18/~sec_186" />
+            <source href="/akn/in/act/2013/18/~sec_187" />
+            <source href="/akn/in/act/2013/18/~sec_188" />
+            <source href="/akn/in/act/2013/18/~sec_189" />
+            <source href="/akn/in/act/2013/18/~sec_191" />
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <destination href="/akn/in/act/gsr/2014/240E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20140401_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20210615_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20180507_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20151215_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20140612_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20140814_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20150319_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_commencement_20191118_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_commencement_20170714_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_commencement_20191011_10" end="#e_amendment_20251103_11" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_commencement_20200319_12" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_commencement_20251103_13" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20170714_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20140814_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_15">
+          <timeInterval start="#e_commencement_20140814_6" end="#e_amendment_20180507_16" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_16">
+          <timeInterval start="#e_commencement_20180507_3" end="#e_amendment_20200319_17" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_17">
+          <timeInterval start="#e_commencement_20200319_12" end="#e_amendment_20200623_18" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_18">
+          <timeInterval start="#e_commencement_20200623_19" end="#e_amendment_20200928_20" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_19">
+          <timeInterval start="#e_commencement_20200928_21" end="#e_amendment_20201230_22" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_20">
+          <timeInterval start="#e_commencement_20201230_23" end="#e_amendment_20210615_24" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_21">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20140612_25" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_22">
+          <timeInterval start="#e_commencement_20140612_5" end="#e_amendment_20170714_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_23">
+          <timeInterval start="#e_commencement_20170714_9" end="#e_amendment_20180507_16" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_24">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20150319_26" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_25">
+          <timeInterval start="#e_commencement_20150319_7" end="#e_amendment_20151215_27" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_26">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20191011_28" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_27">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20180507_16" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_28">
+          <timeInterval start="#e_commencement_20140814_6" end="#e_amendment_20151215_27" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_29">
+          <timeInterval start="#e_commencement_20140814_6" end="#e_amendment_20170330_29" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_30">
+          <timeInterval start="#e_commencement_20170330_30" end="#e_amendment_20191118_31" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_31">
+          <timeInterval start="#e_amendment_20140612_25" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_32">
+          <timeInterval start="#e_omission_20140814_32" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_33">
+          <timeInterval start="#e_amendment_20140814_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_34">
+          <timeInterval start="#e_omission_20150319_33" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_35">
+          <timeInterval start="#e_amendment_20150319_26" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_36">
+          <timeInterval start="#e_amendment_20151215_27" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_37">
+          <timeInterval start="#e_omission_20151215_34" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_38">
+          <timeInterval start="#e_amendment_20170330_29" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_39">
+          <timeInterval start="#e_amendment_20170714_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_40">
+          <timeInterval start="#e_amendment_20180507_16" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_41">
+          <timeInterval start="#e_amendment_20191011_28" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_42">
+          <timeInterval start="#e_omission_20191118_35" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_43">
+          <timeInterval start="#e_amendment_20191118_31" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_44">
+          <timeInterval start="#e_amendment_20200319_17" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_45">
+          <timeInterval start="#e_amendment_20200623_18" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_46">
+          <timeInterval start="#e_amendment_20200928_20" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_47">
+          <timeInterval start="#e_amendment_20201230_22" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_48">
+          <timeInterval start="#e_omission_20210615_36" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_49">
+          <timeInterval start="#e_amendment_20251103_11" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2014/240E/eng@2014-04-01" showAs="The Companies (Meetings of Board and its Powers) Rules, 2014" />
+        <passiveRef eId="gsr_2014_398E" href="/akn/in/act/gsr/2014/398E" showAs="The Companies (Meetings and Powers of Board) Amendment Rules, 2014 (rule 1(2): “on the date of their publication in the Official Gazette”)" />
+        <passiveRef eId="gsr_2014_590E" href="/akn/in/act/gsr/2014/590E" showAs="The Companies (Meetings of Board and its Powers) Second Amendment Rules, 2014 (rule 1(2): “on the date of their publication in the Official Gazette”)" />
+        <passiveRef eId="gsr_2015_206E" href="/akn/in/act/gsr/2015/206E" showAs="The Companies (Meetings of Board and its Powers) Amendment Rules, 2015 (rule 1(2): “on the date of their publication in the Official Gazette”; the Gazette issue is dated 19 March 2015, the notification 18 March)" />
+        <passiveRef eId="gsr_2015_971E" href="/akn/in/act/gsr/2015/971E" showAs="The Companies (Meetings of Board and its Powers) Second Amendment Rules, 2015 (rule 1(2): “on the date of their publication in the Official Gazette”; the Gazette issue is dated 15 December 2015, the notification 14 December)" />
+        <passiveRef eId="gsr_2017_309E" href="/akn/in/act/gsr/2017/309E" showAs="The Companies (Meetings of Board and its Powers) Amendment Rules, 2017 (rule 1(2): “on the date of their publication in the Official Gazette”)" />
+        <passiveRef eId="gsr_2017_880E" href="/akn/in/act/gsr/2017/880E" showAs="The Companies (Meetings of Board and its Powers) Second Amendment Rules, 2017 (rule 1(2): “on the date of their publication in the Official Gazette”; the Gazette issue is dated 14 July 2017, the notification 13 July)" />
+        <passiveRef eId="gsr_2018_429E" href="/akn/in/act/gsr/2018/429E" showAs="The Companies (Meetings of Board and its Powers) Amendment Rules, 2018 (rule 1(2): “on the date of their publication in the Official Gazette”)" />
+        <passiveRef eId="gsr_2019_777E" href="/akn/in/act/gsr/2019/777E" showAs="The Companies (Meetings of Board and its Powers) Amendment Rules, 2019 (rule 1(2): “on the date of their publication in the Official Gazette”)" />
+        <passiveRef eId="gsr_2019_857E" href="/akn/in/act/gsr/2019/857E" showAs="The Companies (Meetings of Board and its Powers) Second Amendment Rules, 2019 (rule 1(2): “on the date of their publication in the Official Gazette”)" />
+        <passiveRef eId="gsr_2020_186E" href="/akn/in/act/gsr/2020/186E" showAs="The Companies (Meetings of Board and its Powers) Amendment Rules, 2020 (rule 1(2): “on the date of their publication in the Official Gazette”)" />
+        <passiveRef eId="gsr_2020_395E" href="/akn/in/act/gsr/2020/395E" showAs="The Companies (Meetings of Board and its Powers) Second Amendment Rules, 2020 (rule 1(2): “on the date of their publication in the Official Gazette”)" />
+        <passiveRef eId="gsr_2020_590E" href="/akn/in/act/gsr/2020/590E" showAs="The Companies (Meetings of Board and its Powers) Third Amendment Rules, 2020 (rule 1(2): “on the date of their publication in the Official Gazette”)" />
+        <passiveRef eId="gsr_2020_806E" href="/akn/in/act/gsr/2020/806E" showAs="The Companies (Meetings of Board and its Powers) Fourth Amendment Rules, 2020 (rule 1(2): “on the date of their publication in the Official Gazette”; the Gazette issue (No. 671) is dated 30 December 2020; its identifier, CG-DL-E-01012021-224075, and digital signature are of 1 January 2021)" />
+        <passiveRef eId="gsr_2021_409E" href="/akn/in/act/gsr/2021/409E" showAs="The Companies (Meetings of Board and its Powers) Amendment Rules, 2021 (rule 1(2): “on the date of their publication in the Official Gazette”)" />
+        <passiveRef eId="gsr_2025_811E" href="/akn/in/act/gsr/2025/811E" showAs="The Companies (Meetings of Board and its Powers) Amendment Rules, 2025 (rule 1(2): “on the date of their publication in the Official Gazette”; the Gazette issue (No. 725) is dated 3 November 2025; its identifier, CG-DL-E-06112025-267408, and digital signature are of 6 November 2025)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2014-03-31">New Delhi, the 31st March, 2014</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 240 (E).—In exercise of powers conferred under sections <ref href="/akn/in/act/2013/18/~sec_173">173</ref>, <ref href="/akn/in/act/2013/18/~sec_175">175</ref>, <ref href="/akn/in/act/2013/18/~sec_177">177</ref>, <ref href="/akn/in/act/2013/18/~sec_178">178</ref>, <ref href="/akn/in/act/2013/18/~sec_179">179</ref>, <ref href="/akn/in/act/2013/18/~sec_184">184</ref>, <ref href="/akn/in/act/2013/18/~sec_185">185</ref>, <ref href="/akn/in/act/2013/18/~sec_186">186</ref>, <ref href="/akn/in/act/2013/18/~sec_187">187</ref>, <ref href="/akn/in/act/2013/18/~sec_188">188</ref>, <ref href="/akn/in/act/2013/18/~sec_189">189</ref> and <ref href="/akn/in/act/2013/18/~sec_191">section 191</ref> read with <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref> and in supersession of the Companies (Central Government’s) General Rules and Forms, 1956 or any other Rules prescribed under the Companies Act, 1956 on matters covered under these rules, except as respects things done or omitted to be done before such suppression, the Central Government hereby makes the following rules, namely:—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Meetings of Board and its Powers) Rules, 2014.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the 1st day of April, 2014.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,—</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Annexure” means the Annexure appended to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Fees” means the fees as specified in the Companies (Registration Offices and Fees) Rules, 2014;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Form” or “e-Form” means a form set forth in Annexure to these rules which shall be used for the matter to which it relates;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“section” means the section of the Act.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used in these rules but not defined and defined in the Act or in the Companies (Specification of Definitions Details) Rules, 2014, shall have the same meanings respectively assigned to them in the Act or in the said Rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Meetings of Board through video conferencing or other audio visual means</heading>
+        <intro>
+          <p>A company shall comply with the following procedure, for convening and conducting the Board meetings through video conferencing or other audio visual means.</p>
+        </intro>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Every Company shall make necessary arrangements to avoid failure of video or audio visual connection.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The Chairperson of the meeting and the company secretary, if any, shall take due and reasonable care-</p>
+          </intro>
+          <clause eId="rule_3__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>to safeguard the integrity of the meeting by ensuring sufficient security and identification procedures;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>to ensure availability of proper video conferencing or other audio visual equipment or facilities for providing transmission of the communications for effective participation of the directors and other authorised participants at the Board meeting;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>to record proceedings and prepare the minutes of the meeting;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>to store for safekeeping and marking the tape recording(s) or other electronic recording mechanism as part of the records of the company at least before the time of completion of audit of that particular year.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>to ensure that no person other than the concerned director are attending or have access to the proceedings of the meeting through video conferencing mode or other audio visual means; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>to ensure that participants attending the meeting through audio visual means are able to hear and see the other participants clearly during the course of the meeting:</p>
+            </content>
+          </clause>
+          <proviso eId="rule_3__subrule_2__proviso_1">
+            <content>
+              <p>Provided that the persons, who are differently abled, may make request to the Board to allow a person to accompany him.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <clause eId="rule_3__subrule_3__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>The notice of the meeting shall be sent to all the directors in accordance with the provisions of <ref href="/akn/in/act/2013/18/~sec_173__subsec_3">sub-section (3) of section 173 of the Act</ref>.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_3__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>The notice of the meeting shall inform the directors regarding the option available to them to participate through video conferencing mode or other audio visual means, and shall provide all the necessary information to enable the directors to participate through video conferencing mode or other audio visual means.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_3__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>A director intending to participate through video conferencing or audio visual means shall communicate his intention to the Chairperson or the company secretary of the company.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_3__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>If the director intends to participate through video conferencing or other audio visual means, he shall give prior intimation to that effect sufficiently in advance so that company is able to make suitable arrangements in this behalf.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_3__cl_e__ver_20140401" wId="rule_3__subrule_3__cl_e" period="#tg_13">
+            <num>(e)</num>
+            <content>
+              <p>The director, who desire, to participate may intimate his intention of participation through the electronic mode at the beginning of the calendar year and such declaration shall be valid for one calendar year.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_3__cl_e" wId="rule_3__subrule_3__cl_e" period="#tg_9">
+            <num>(e)</num>
+            <intro>
+              <p>Any director who intends to participate in the meeting through electronic mode may intimate about such participation at the beginning of the calendar year and such declaration shall be valid for one year :</p>
+            </intro>
+            <proviso eId="rule_3__subrule_3__cl_e__proviso_1">
+              <content>
+                <p>Provided that such declaration shall not debar him from participation in the meeting in person in which case he shall intimate the company sufficiently in advance of his intention to participate in person.</p>
+              </content>
+            </proviso>
+          </clause>
+          <clause eId="rule_3__subrule_3__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>In the absence of any intimation under <ref href="#rule_3__subrule_3__cl_c">clause (c)</ref>, it shall be assumed that the director shall attend the meeting in person.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>At the commencement of the meeting, a roll call shall be taken by the Chairperson when every director participating through video conferencing or other audio visual means shall state, for the record, the following namely:-</p>
+          </intro>
+          <clause eId="rule_3__subrule_4__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>name;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_4__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the location from where he is participating;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_4__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>that he has received the agenda and all the relevant material for the meeting; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_4__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>that no one other than the concerned director is attending or having access to the proceedings of the meeting at the location mentioned in <ref href="#rule_3__subrule_4__cl_b">clause (b)</ref>;</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_5">
+          <num>(5)</num>
+          <clause eId="rule_3__subrule_5__cl_a">
+            <num>(a)</num>
+            <intro>
+              <p>After the roll call, the Chairperson or the Company Secretary shall inform the Board about the names of persons other than the directors who are present for the said meeting at the request or with the permission of the Chairperson and confirm that the required quorum is complete.</p>
+            </intro>
+            <hcontainer eId="rule_3__subrule_5__cl_a__hcontainer_1" name="explanation">
+              <num>Explanation.-</num>
+              <content>
+                <p>A director participating in a meeting through video conferencing or other audio visual means shall be counted for the purpose of quorum, unless he is to be excluded for any items of business under any provisions of the Act or the rules.</p>
+              </content>
+            </hcontainer>
+          </clause>
+          <clause eId="rule_3__subrule_5__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>The Chairperson shall ensure that the required quorum is present throughout the meeting.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_6__ver_20140401" wId="rule_3__subrule_6" period="#tg_14">
+          <num>(6)</num>
+          <content>
+            <p>With respect to every meeting conducted through video conferencing or other audio visual means authorised under these rules, the scheduled venue of the meeting as set forth in the notice convening the meeting, which shall be in India, shall be deemed to be the place of the said meeting and all recordings of the proceedings at the meeting shall be deemed to be made at such place.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_6" wId="rule_3__subrule_6" period="#tg_6">
+          <num>(6)</num>
+          <content>
+            <p>With respect to every meeting conducted through video conferencing or other audio visual means authorised under these rules, the scheduled venue of the meeting as set forth in the notice convening the meeting shall be deemed to be the place of the said meeting and all recordings of the proceedings at the meeting shall be deemed to be made at such place.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>The statutory registers which are required to be placed in the Board meeting as per the provisions of the Act shall be placed at the scheduled venue of the meeting and where such registers are required to be signed by the directors, the same shall be deemed to have been signed by the directors participating through electronic mode, if they have given their consent to this effect and it is so recorded in the minutes of the meeting.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_8">
+          <num>(8)</num>
+          <clause eId="rule_3__subrule_8__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>Every participant shall identify himself for the record before speaking on any item of business on the agenda.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_8__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>If a statement of a director in the meeting through video conferencing or other audio visual means is interrupted or garbled, the Chairperson or Company Secretary shall request for a repeat or reiteration by the Director.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_9">
+          <num>(9)</num>
+          <content>
+            <p>If a motion is objected to and there is a need to put it to vote, the Chairperson shall call the roll and note the vote of each director who shall identify himself while casting his vote.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_10">
+          <num>(10)</num>
+          <content>
+            <p>From the commencement of the meeting and until the conclusion of such meeting, no person other than the Chairperson, Directors, Company Secretary and any other person whose presence is required by the Board shall be allowed access to the place where any director is attending the meeting either physically or through video conferencing without the permission of the Board.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_11">
+          <num>(11)</num>
+          <clause eId="rule_3__subrule_11__cl_a__ver_20140401" wId="rule_3__subrule_11__cl_a" period="#tg_13">
+            <num>(a)</num>
+            <content>
+              <p>At the end of discussion on each agenda item, the Chairperson of the meeting shall announce the summary of the decision taken on such item along with names of the directors, if any, who dissented from the decision taken by majority.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_11__cl_a" wId="rule_3__subrule_11__cl_a" period="#tg_9">
+            <num>(a)</num>
+            <content>
+              <p>At the end of discussion on each agenda item, the Chairperson of the meeting shall announce the summary of the decision taken on such item along with names of the directors, if any, who dissented from the decision taken by majority and the draft minutes so recorded shall be preserved by the company till the confirmation of the draft minutes in accordance with <ref href="#rule_3__subrule_12">sub-rule (12)</ref>.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_11__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>The minutes shall disclose the particulars of the directors who attended the meeting through video conferencing or other audio visual means.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_12">
+          <num>(12)</num>
+          <clause eId="rule_3__subrule_12__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>The draft minutes of the meeting shall be circulated among all the directors within fifteen days of the meeting either in writing or in electronic mode as may be decided by the Board.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_12__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>Every director who attended the meeting, whether personally or through video conferencing or other audio visual means, shall confirm or give his comments in writing, about the accuracy of recording of the proceedings of that particular meeting in the draft minutes, within seven days or some reasonable time as decided by the Board, after receipt of the draft minutes failing which his approval shall be presumed.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_12__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>After completion of the meeting, the minutes shall be entered in the minute book as specified under <ref href="/akn/in/act/2013/18/~sec_118">section 118 of the Act</ref> and signed by the Chairperson.</p>
+            </content>
+          </clause>
+        </subrule>
+        <hcontainer eId="rule_3__hcontainer_1" name="explanation">
+          <num>Explanation.-</num>
+          <content>
+            <p>For the purposes of this rule, “video conferencing or other audio visual means” means audio- visual electronic communication facility employed which enables all the persons participating in a meeting to communicate concurrently with each other without an intermediary and to participate effectively in the meeting.</p>
+          </content>
+        </hcontainer>
+      </rule>
+      <rule eId="rule_4__ver_20140401" wId="rule_4" period="#tg_14">
+        <num>4.</num>
+        <heading>Matters not to be dealt with in a meeting through video conferencing or other audio visual means</heading>
+        <subrule eId="rule_4__ver_20140401__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The following matters shall not be dealt with in any meeting held through video conferencing or other audio visual means.-</p>
+          </intro>
+          <subclause eId="rule_4__ver_20140401__subrule_1__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>the approval of the annual financial statements;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20140401__subrule_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>the approval of the Board’s report;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20140401__subrule_1__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>the approval of the prospectus;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20140401__subrule_1__subcl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>the Audit Committee Meetings for consideration of accounts; and</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20140401__subrule_1__subcl_v">
+            <num>(v)</num>
+            <content>
+              <p>the approval of the matter relating to amalgamation, merger, demerger, acquisition and takeover.</p>
+            </content>
+          </subclause>
+        </subrule>
+      </rule>
+      <rule eId="rule_4__ver_20140814" wId="rule_4" period="#tg_15">
+        <num>4.</num>
+        <heading>Matters not to be dealt with in a meeting through video conferencing or other audio visual means</heading>
+        <subrule eId="rule_4__ver_20140814__subrule_1">
+          <intro>
+            <p>The following matters shall not be dealt with in any meeting held through video conferencing or other audio visual means.-</p>
+          </intro>
+          <subclause eId="rule_4__ver_20140814__subrule_1__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>the approval of the annual financial statements;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20140814__subrule_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>the approval of the Board’s report;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20140814__subrule_1__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>the approval of the prospectus;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20140814__subrule_1__subcl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>the Audit Committee Meetings for consideration of financial statement including consolidated financial statement, if any, to be approved by the Board under <ref href="/akn/in/act/2013/18/~sec_134__subsec_1">sub-section (1) of section 134 of the Act</ref>; and</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20140814__subrule_1__subcl_v">
+            <num>(v)</num>
+            <content>
+              <p>the approval of the matter relating to amalgamation, merger, demerger, acquisition and takeover.</p>
+            </content>
+          </subclause>
+        </subrule>
+      </rule>
+      <rule eId="rule_4__ver_20180507" wId="rule_4" period="#tg_16">
+        <num>4.</num>
+        <heading>Matters not to be dealt with in a meeting through video conferencing or other audio visual means</heading>
+        <subrule eId="rule_4__ver_20180507__subrule_1">
+          <intro>
+            <p>The following matters shall not be dealt with in any meeting held through video conferencing or other audio visual means.-</p>
+          </intro>
+          <subclause eId="rule_4__ver_20180507__subrule_1__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>the approval of the annual financial statements;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20180507__subrule_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>the approval of the Board’s report;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20180507__subrule_1__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>the approval of the prospectus;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20180507__subrule_1__subcl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>the Audit Committee Meetings for consideration of financial statement including consolidated financial statement, if any, to be approved by the Board under <ref href="/akn/in/act/2013/18/~sec_134__subsec_1">sub-section (1) of section 134 of the Act</ref>; and</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20180507__subrule_1__subcl_v">
+            <num>(v)</num>
+            <content>
+              <p>the approval of the matter relating to amalgamation, merger, demerger, acquisition and takeover.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <proviso eId="rule_4__ver_20180507__proviso_1">
+          <content>
+            <p>Provided that where there is quorum in a meeting through physical presence of directors, any other director may participate through video conferencing or other audio visual means.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_4__ver_20200319" wId="rule_4" period="#tg_17">
+        <num>4.</num>
+        <heading>Matters not to be dealt with in a meeting through video conferencing or other audio visual means</heading>
+        <subrule eId="rule_4__ver_20200319__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The following matters shall not be dealt with in any meeting held through video conferencing or other audio visual means.-</p>
+          </intro>
+          <subclause eId="rule_4__ver_20200319__subrule_1__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>the approval of the annual financial statements;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20200319__subrule_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>the approval of the Board’s report;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20200319__subrule_1__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>the approval of the prospectus;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20200319__subrule_1__subcl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>the Audit Committee Meetings for consideration of financial statement including consolidated financial statement, if any, to be approved by the Board under <ref href="/akn/in/act/2013/18/~sec_134__subsec_1">sub-section (1) of section 134 of the Act</ref>; and</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20200319__subrule_1__subcl_v">
+            <num>(v)</num>
+            <content>
+              <p>the approval of the matter relating to amalgamation, merger, demerger, acquisition and takeover.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <proviso eId="rule_4__ver_20200319__proviso_1">
+          <content>
+            <p>Provided that where there is quorum in a meeting through physical presence of directors, any other director may participate through video conferencing or other audio visual means.</p>
+          </content>
+        </proviso>
+        <subrule eId="rule_4__ver_20200319__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>For the period beginning from the commencement of the Companies (Meetings of Board and its Powers) Amendment Rules, 2020 and ending on the 30th June, 2020, the meetings on matters referred to in <ref href="#rule_4__ver_20200319__subrule_1">sub-rule (1)</ref> may be held through video conferencing or other audio visual means in accordance with <ref href="#rule_3">rule 3</ref>.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4__ver_20200623" wId="rule_4" period="#tg_18">
+        <num>4.</num>
+        <heading>Matters not to be dealt with in a meeting through video conferencing or other audio visual means</heading>
+        <subrule eId="rule_4__ver_20200623__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The following matters shall not be dealt with in any meeting held through video conferencing or other audio visual means.-</p>
+          </intro>
+          <subclause eId="rule_4__ver_20200623__subrule_1__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>the approval of the annual financial statements;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20200623__subrule_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>the approval of the Board’s report;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20200623__subrule_1__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>the approval of the prospectus;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20200623__subrule_1__subcl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>the Audit Committee Meetings for consideration of financial statement including consolidated financial statement, if any, to be approved by the Board under <ref href="/akn/in/act/2013/18/~sec_134__subsec_1">sub-section (1) of section 134 of the Act</ref>; and</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20200623__subrule_1__subcl_v">
+            <num>(v)</num>
+            <content>
+              <p>the approval of the matter relating to amalgamation, merger, demerger, acquisition and takeover.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <proviso eId="rule_4__ver_20200623__proviso_1">
+          <content>
+            <p>Provided that where there is quorum in a meeting through physical presence of directors, any other director may participate through video conferencing or other audio visual means.</p>
+          </content>
+        </proviso>
+        <subrule eId="rule_4__ver_20200623__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>For the period beginning from the commencement of the Companies (Meetings of Board and its Powers) Amendment Rules, 2020 and ending on the 30th September, 2020, the meetings on matters referred to in <ref href="#rule_4__ver_20200623__subrule_1">sub-rule (1)</ref> may be held through video conferencing or other audio visual means in accordance with <ref href="#rule_3">rule 3</ref>.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4__ver_20200928" wId="rule_4" period="#tg_19">
+        <num>4.</num>
+        <heading>Matters not to be dealt with in a meeting through video conferencing or other audio visual means</heading>
+        <subrule eId="rule_4__ver_20200928__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The following matters shall not be dealt with in any meeting held through video conferencing or other audio visual means.-</p>
+          </intro>
+          <subclause eId="rule_4__ver_20200928__subrule_1__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>the approval of the annual financial statements;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20200928__subrule_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>the approval of the Board’s report;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20200928__subrule_1__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>the approval of the prospectus;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20200928__subrule_1__subcl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>the Audit Committee Meetings for consideration of financial statement including consolidated financial statement, if any, to be approved by the Board under <ref href="/akn/in/act/2013/18/~sec_134__subsec_1">sub-section (1) of section 134 of the Act</ref>; and</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20200928__subrule_1__subcl_v">
+            <num>(v)</num>
+            <content>
+              <p>the approval of the matter relating to amalgamation, merger, demerger, acquisition and takeover.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <proviso eId="rule_4__ver_20200928__proviso_1">
+          <content>
+            <p>Provided that where there is quorum in a meeting through physical presence of directors, any other director may participate through video conferencing or other audio visual means.</p>
+          </content>
+        </proviso>
+        <subrule eId="rule_4__ver_20200928__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>For the period beginning from the commencement of the Companies (Meetings of Board and its Powers) Amendment Rules, 2020 and ending on the 31st December, 2020, the meetings on matters referred to in <ref href="#rule_4__ver_20200928__subrule_1">sub-rule (1)</ref> may be held through video conferencing or other audio visual means in accordance with <ref href="#rule_3">rule 3</ref>.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4__ver_20201230" wId="rule_4" period="#tg_20">
+        <num>4.</num>
+        <heading>Matters not to be dealt with in a meeting through video conferencing or other audio visual means</heading>
+        <subrule eId="rule_4__ver_20201230__subrule_1" period="#tg_6">
+          <num>(1)</num>
+          <intro>
+            <p>The following matters shall not be dealt with in any meeting held through video conferencing or other audio visual means.-</p>
+          </intro>
+          <subclause eId="rule_4__ver_20201230__subrule_1__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>the approval of the annual financial statements;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20201230__subrule_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>the approval of the Board’s report;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20201230__subrule_1__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>the approval of the prospectus;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20201230__subrule_1__subcl_iv" period="#tg_6">
+            <num>(iv)</num>
+            <content>
+              <p>the Audit Committee Meetings for consideration of financial statement including consolidated financial statement, if any, to be approved by the Board under <ref href="/akn/in/act/2013/18/~sec_134__subsec_1">sub-section (1) of section 134 of the Act</ref>; and</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__ver_20201230__subrule_1__subcl_v">
+            <num>(v)</num>
+            <content>
+              <p>the approval of the matter relating to amalgamation, merger, demerger, acquisition and takeover.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <proviso eId="rule_4__ver_20201230__proviso_1" period="#tg_3">
+          <content>
+            <p>Provided that where there is quorum in a meeting through physical presence of directors, any other director may participate through video conferencing or other audio visual means.</p>
+          </content>
+        </proviso>
+        <subrule eId="rule_4__ver_20201230__subrule_2" period="#tg_11">
+          <num>(2)</num>
+          <content>
+            <p>For the period beginning from the commencement of the Companies (Meetings of Board and its Powers) Amendment Rules, 2020 and ending on the 30th June, 2021, the meetings on matters referred to in <ref href="#rule_4__ver_20201230__subrule_1">sub-rule (1)</ref> may be held through video conferencing or other audio visual means in accordance with <ref href="#rule_3">rule 3</ref>.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" wId="rule_4" period="#tg_2" status="removed">
+        <num>4.</num>
+        <heading>Matters not to be dealt with in a meeting through video conferencing or other audio visual means</heading>
+        <content>
+          <p />
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Passing of resolution by circulation</heading>
+        <content>
+          <p>A resolution in draft form may be circulated to the directors together with the necessary papers for seeking their approval, by electronic means which may include E-mail or fax.</p>
+        </content>
+      </rule>
+      <rule eId="rule_6__ver_20140401" wId="rule_6" period="#tg_21">
+        <num>6.</num>
+        <heading>Committees of the Board</heading>
+        <intro>
+          <p>The Board of directors of every listed companies and the following classes of companies shall constitute an Audit Committee and a Nomination and Remuneration Committee of the Board-</p>
+        </intro>
+        <subclause eId="rule_6__ver_20140401__subcl_i">
+          <num>(i)</num>
+          <content>
+            <p>all public companies with a paid up capital of ten crore rupees or more;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_6__ver_20140401__subcl_ii">
+          <num>(ii)</num>
+          <content>
+            <p>all public companies having turnover of one hundred crore rupees or more;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_6__ver_20140401__subcl_iii">
+          <num>(iii)</num>
+          <content>
+            <p>all public companies, having in aggregate, outstanding loans or borrowings or debentures or deposits exceeding fifty crore rupees or more.</p>
+          </content>
+        </subclause>
+        <hcontainer eId="rule_6__ver_20140401__hcontainer_1" name="explanation">
+          <num>Explanation.-</num>
+          <content>
+            <p>The paid up share capital or turnover or outstanding loans, or borrowings or debentures or deposits, as the case may be, as existing on the date of last audited Financial Statements shall be taken into account for the purposes of this rule.</p>
+          </content>
+        </hcontainer>
+      </rule>
+      <rule eId="rule_6__ver_20140612" wId="rule_6" period="#tg_22">
+        <num>6.</num>
+        <heading>Committees of the Board</heading>
+        <intro>
+          <p>The Board of directors of every listed companies and the following classes of companies shall constitute an Audit Committee and a Nomination and Remuneration Committee of the Board-</p>
+        </intro>
+        <subclause eId="rule_6__ver_20140612__subcl_i">
+          <num>(i)</num>
+          <content>
+            <p>all public companies with a paid up capital of ten crore rupees or more;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_6__ver_20140612__subcl_ii">
+          <num>(ii)</num>
+          <content>
+            <p>all public companies having turnover of one hundred crore rupees or more;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_6__ver_20140612__subcl_iii">
+          <num>(iii)</num>
+          <content>
+            <p>all public companies, having in aggregate, outstanding loans or borrowings or debentures or deposits exceeding fifty crore rupees or more.</p>
+          </content>
+        </subclause>
+        <hcontainer eId="rule_6__ver_20140612__hcontainer_1" name="explanation">
+          <num>Explanation.-</num>
+          <content>
+            <p>The paid up share capital or turnover or outstanding loans, or borrowings or debentures or deposits, as the case may be, as existing on the date of last audited Financial Statements shall be taken into account for the purposes of this rule.</p>
+          </content>
+        </hcontainer>
+        <proviso eId="rule_6__ver_20140612__proviso_1" period="#tg_5">
+          <content>
+            <p>Provided that public companies covered under this rule which were not required to constitute Audit Committee under section 292A of the Companies Act, 1956 (1 of 1956) shall constitute their Audit Committee within one year from the commencement of these rules or appointment of independent directors by them, whichever is earlier :</p>
+          </content>
+        </proviso>
+        <proviso eId="rule_6__ver_20140612__proviso_2" period="#tg_5">
+          <content>
+            <p>Provided further that public companies covered under this rule shall constitute their Nomination and Remuneration Committee within one year from the commencement of these rules or appointment of independent directors by them, whichever is earlier.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_6__ver_20170714" wId="rule_6" period="#tg_23">
+        <num>6.</num>
+        <heading>Committees of the Board</heading>
+        <content>
+          <p>The Board of directors of every listed company and a company covered under rule 4 of the Companies (Appointment and Qualification of Directors) Rules, 2014 shall constitute an ‘Audit Committee’ and a ‘Nomination and Remuneration Committee of the Board’.</p>
+        </content>
+      </rule>
+      <rule eId="rule_6" wId="rule_6" period="#tg_3">
+        <num>6.</num>
+        <heading>Committees of the Board</heading>
+        <content>
+          <p>The Board of directors of every listed public company and a company covered under rule 4 of the Companies (Appointment and Qualification of Directors) Rules, 2014 shall constitute an ‘Audit Committee’ and a ‘Nomination and Remuneration Committee of the Board’.</p>
+        </content>
+      </rule>
+      <rule eId="rule_6A" period="#tg_4">
+        <num>6A.</num>
+        <heading>Omnibus approval for related party transactions on annual basis</heading>
+        <intro>
+          <p>All related party transactions shall require approval of the Audit Committee and the Audit Committee may make omnibus approval for related party transactions proposed to be entered into by the company subject to the following conditions, namely:-</p>
+        </intro>
+        <subrule eId="rule_6A__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The Audit Committee shall, after obtaining approval of the Board of Directors, specify the criteria for making the omnibus approval which shall include the following, namely:-</p>
+          </intro>
+          <clause eId="rule_6A__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>maximum value of the transactions, in aggregate, which can be allowed under the omnibus route in a year;</p>
+            </content>
+          </clause>
+          <clause eId="rule_6A__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the maximum value per transaction which can be allowed;</p>
+            </content>
+          </clause>
+          <clause eId="rule_6A__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>extent and manner of disclosures to be made to the Audit Committee at the time of seeking omnibus approval;</p>
+            </content>
+          </clause>
+          <clause eId="rule_6A__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>review, at such intervals as the Audit Committee may deem fit, related party transaction entered into by the company pursuant to each of the omnibus approval made;</p>
+            </content>
+          </clause>
+          <clause eId="rule_6A__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>transactions which cannot be subject to the omnibus approval by the Audit Committee.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_6A__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The Audit Committee shall consider the following factors while specifying the criteria for making omnibus approval, namely: -</p>
+          </intro>
+          <clause eId="rule_6A__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>repetitiveness of the transactions (in past or in future);</p>
+            </content>
+          </clause>
+          <clause eId="rule_6A__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>justification for the need of omnibus approval.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_6A__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Audit Committee shall satisfy itself on the need for omnibus approval for transactions of repetitive nature and that such approval is in the interest of the company.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6A__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>The omnibus approval shall contain or indicate the following: -</p>
+          </intro>
+          <clause eId="rule_6A__subrule_4__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>name of the related parties;</p>
+            </content>
+          </clause>
+          <clause eId="rule_6A__subrule_4__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>nature and duration of the transaction;</p>
+            </content>
+          </clause>
+          <clause eId="rule_6A__subrule_4__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>maximum amount of transaction that can be entered into;</p>
+            </content>
+          </clause>
+          <clause eId="rule_6A__subrule_4__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>the indicative base price or current contracted price and the formula for variation in the price, if any; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_6A__subrule_4__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>any other information relevant or important for the Audit Committee to take a decision on the proposed transaction:</p>
+            </content>
+          </clause>
+          <proviso eId="rule_6A__subrule_4__proviso_1">
+            <content>
+              <p>Provided that where the need for related party transaction cannot be foreseen and aforesaid details are not available, audit committee may make omnibus approval for such transactions subject to their value not exceeding rupees one crore per transaction.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_6A__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>Omnibus approval shall be valid for a period not exceeding one financial year and shall require fresh approval after the expiry of such financial year.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6A__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>Omnibus approval shall not be made for transactions in respect of selling or disposing of the undertaking of the company.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6A__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>Any other conditions as the Audit Committee may deem fit.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Establishment of vigil mechanism</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Every listed company and the companies belonging to the following class or classes shall establish a vigil mechanism for their directors and employees to report their genuine concerns or grievances-</p>
+          </intro>
+          <clause eId="rule_7__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the Companies which accept deposits from the public;</p>
+            </content>
+          </clause>
+          <clause eId="rule_7__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the Companies which have borrowed money from banks and public financial institutions in excess of fifty crore rupees.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The companies which are required to constitute an audit committee shall oversee the vigil mechanism through the committee and if any of the members of the committee have a conflict of interest in a given case, they should recuse themselves and the others on the committee would deal with the matter on hand.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>In case of other companies, the Board of directors shall nominate a director to play the role of audit committee for the purpose of vigil mechanism to whom other directors and employees may report their concerns.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The vigil mechanism shall provide for adequate safeguards against victimisation of employees and directors who avail of the vigil mechanism and also provide for direct access to the Chairperson of the Audit Committee or the director nominated to play the role of Audit Committee, as the case may be, in exceptional cases.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>In case of repeated frivolous complaints being filed by a director or an employee, the audit committee or the director nominated to play the role of audit committee may take suitable action against the concerned director or employee including reprimand.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Powers of Board</heading>
+        <intro>
+          <p>In addition to the powers specified under <ref href="/akn/in/act/2013/18/~sec_179__subsec_3">sub-section (3) of section 179 of the Act</ref>, the following powers shall also be exercised by the Board of Directors only by means of resolutions passed at meetings of the Board.-</p>
+        </intro>
+        <subrule eId="rule_8__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>to make political contributions;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>to appoint or remove key managerial personnel (KMP);</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_3__ver_20140401" wId="rule_8__subrule_3" period="#tg_24">
+          <num>(3)</num>
+          <content>
+            <p>to take note of appointment(s) or removal(s) of one level below the Key Management Personnel;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_3" wId="rule_8__subrule_3" period="#tg_7" status="removed">
+          <num>(3)</num>
+          <content>
+            <p />
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>to appoint internal auditors and secretarial auditor;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_5__ver_20140401" wId="rule_8__subrule_5" period="#tg_24">
+          <num>(5)</num>
+          <content>
+            <p>to take note of the disclosure of director’s interest and shareholding;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_5" wId="rule_8__subrule_5" period="#tg_7" status="removed">
+          <num>(5)</num>
+          <content>
+            <p />
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_6__ver_20140401" wId="rule_8__subrule_6" period="#tg_24">
+          <num>(6)</num>
+          <content>
+            <p>to buy, sell investments held by the company (other than trade investments), constituting five percent or more of the paid up share capital and free reserves of the investee company;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_6" wId="rule_8__subrule_6" period="#tg_7" status="removed">
+          <num>(6)</num>
+          <content>
+            <p />
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_7__ver_20140401" wId="rule_8__subrule_7" period="#tg_24">
+          <num>(7)</num>
+          <content>
+            <p>to invite or accept or renew public deposits and related matters;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_7" wId="rule_8__subrule_7" period="#tg_7" status="removed">
+          <num>(7)</num>
+          <content>
+            <p />
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_8__ver_20140401" wId="rule_8__subrule_8" period="#tg_24">
+          <num>(8)</num>
+          <content>
+            <p>to review or change the terms and conditions of public deposit;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_8" wId="rule_8__subrule_8" period="#tg_7" status="removed">
+          <num>(8)</num>
+          <content>
+            <p />
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_9__ver_20140401" wId="rule_8__subrule_9" period="#tg_24">
+          <num>(9)</num>
+          <content>
+            <p>to approve quarterly, half yearly and annual financial statements or financial results as the case may be.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_9" wId="rule_8__subrule_9" period="#tg_7" status="removed">
+          <num>(9)</num>
+          <content>
+            <p />
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Disclosures by a director of his interest</heading>
+        <subrule eId="rule_9__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Every director shall disclose his concern or interest in any company or companies or bodies corporate (including shareholding interest), firms or other association of individuals, by giving a notice in writing in Form MBP 1.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_9__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>It shall be the duty of the director giving notice of interest to cause it to be disclosed at the meeting held immediately after the date of the notice.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_9__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>All notices shall be kept at the registered office and such notices shall be preserved for a period of eight years from the end of the financial year to which it relates and shall be kept in the custody of the company secretary of the company or any other person authorised by the Board for the purpose.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_10__ver_20140401" wId="rule_10" period="#tg_24">
+        <num>10.</num>
+        <heading>Loans to Director etc. under <ref href="/akn/in/act/2013/18/~sec_185">section 185</ref>
+        </heading>
+        <subrule eId="rule_10__ver_20140401__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Any loan made by a holding company to its wholly owned subsidiary company or any guarantee given or security provided by a holding company in respect of any loan made to its wholly owned subsidiary company is exempted from the requirements under this section; and</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__ver_20140401__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Any guarantee given or security provided by a holding company in respect of loan made by any bank or financial institution to its subsidiary company is exempted from the requirements under this section:</p>
+          </content>
+        </subrule>
+        <proviso eId="rule_10__ver_20140401__proviso_1">
+          <content>
+            <p>Provided that such loans made under sub-rule <ref href="#rule_10__ver_20140401__subrule_1">(1)</ref> and <ref href="#rule_10__ver_20140401__subrule_2">(2)</ref> are utilised by the subsidiary company for its</p>
+            <p>principle business activities.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_10__ver_20150319" wId="rule_10" period="#tg_25">
+        <num>10.</num>
+        <heading>Loans to Director etc. under <ref href="/akn/in/act/2013/18/~sec_185">section 185</ref>
+        </heading>
+        <subrule eId="rule_10__ver_20150319__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Any loan made by a holding company to its wholly owned subsidiary company or any guarantee given or security provided by a holding company in respect of any loan made to its wholly owned subsidiary company is exempted from the requirements under this section; and</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__ver_20150319__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Any guarantee given or security provided by a holding company in respect of loan made by any bank or financial institution to its subsidiary company is exempted from the requirements under this section:</p>
+          </content>
+        </subrule>
+        <proviso eId="rule_10__ver_20150319__proviso_1" period="#tg_7">
+          <content>
+            <p>Provided that such loans made under sub-rule <ref href="#rule_10__ver_20150319__subrule_1">(1)</ref> and <ref href="#rule_10__ver_20150319__subrule_2">(2)</ref> are utilised by the subsidiary company for its</p>
+            <p>principal business activities.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_10" wId="rule_10" period="#tg_4" status="removed">
+        <num>10.</num>
+        <heading>Loans to Director etc. under <ref href="/akn/in/act/2013/18/~sec_185">section 185</ref>
+        </heading>
+        <content>
+          <p />
+        </content>
+      </rule>
+      <rule eId="rule_11" period="#tg_1">
+        <num>11.</num>
+        <heading>Loan and investment by a company under <ref href="/akn/in/act/2013/18/~sec_186">section 186 of the Act</ref>
+        </heading>
+        <subrule eId="rule_11__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Where a loan or guarantee is given or where a security has been provided by a company to its wholly owned subsidiary company or a joint venture company, or acquisition is made by a holding company, by way of subscription, purchase or otherwise of, the securities of its wholly owned subsidiary company, the requirement of <ref href="/akn/in/act/2013/18/~sec_186__subsec_3">sub-section (3) of section 186</ref> shall not apply:</p>
+          </intro>
+          <proviso eId="rule_11__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the company shall disclose the details of such loans or guarantee or security or acquisition in the financial statement as provided under <ref href="/akn/in/act/2013/18/~sec_186__subsec_4">sub-section (4) of section 186</ref>.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_11__subrule_2__ver_20140401" wId="rule_11__subrule_2" period="#tg_26">
+          <num>(2)</num>
+          <content>
+            <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_186__subsec_11__cl_a">clause (a) of sub-section (11) of section 186</ref>, the expression “business of financing of companies” shall include, with regard to a Non-Banking Financial Company registered with the Reserve Bank of India, “business of giving of any loan to a person or providing any guaranty or security for due repayment of any loan availed by any person in the ordinary course of its business”.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_2__ver_20191011" wId="rule_11__subrule_2" period="#tg_10">
+          <num>(2)</num>
+          <content>
+            <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_186__subsec_11__cl_a">clause (a) of sub-section (11) of section 186</ref>, the expression “business of financing industrial enterprises” shall include, with regard to a Non-Banking Financial Company registered with the Reserve Bank of India, “business of giving of any loan to a person or providing any guaranty or security for due repayment of any loan availed by any person in the ordinary course of its business”.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_2" wId="rule_11__subrule_2" period="#tg_12">
+          <num>(2)</num>
+          <intro>
+            <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_186__subsec_11__cl_a">clause (a) of sub-section (11) of section 186 of the Act</ref>, the expression “business of financing industrial enterprises” shall include –</p>
+          </intro>
+          <subclause eId="rule_11__subrule_2__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>with regard to a Non-Banking Financial Company registered with the Reserve Bank of India, “business of giving of any loan to a person or providing any guaranty or security for due repayment of any loan availed by any person in the ordinary course of its business”; and</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_11__subrule_2__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>with regard to a Finance Company registered with the International Financial Services Centres Authority, “activities as provided in sub-clause (a), or sub-clause (e) of clause (ii) of sub-regulation (1) of regulation 5 of the International Financial Services Centres Authority (Finance Company) Regulations, 2021 in the ordinary course of its business".</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_11__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>No company registered under section 12 of the Securities and Exchange Board of India Act, 1992 and also covered under such class or classes of companies which may be notified by the Central Government in consultation with the Securities and Exchange Board, shall take any inter-corporate loan or deposits, in excess of the limits specified under the regulations applicable to such company, pursuant to which it has obtained certificate of registration from the Securities and Exchange Board of India.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_12" period="#tg_1">
+        <num>12.</num>
+        <heading>Register</heading>
+        <subrule eId="rule_12__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Every company giving loan or giving guarantee or providing security or making an acquisition of securities shall, from the date of its incorporation, maintain a register in Form MBP 2 and enter therein separately, the particulars of loans and guarantees given, securities provided and acquisitions made as aforesaid.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The entries in the register shall be made chronologically in respect of each such transaction within seven days of making such loan or giving guarantee or providing security or making acquisition.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The register shall be kept at the registered office of the company and the register shall be preserved permanently and shall be kept in the custody of the company secretary of the company or any other person authorised by the Board for the purpose.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The entries in the register (either manual or electronic) shall be authenticated by the company secretary of the company or by any other person authorised by the Board for the purpose.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>For the purpose of <ref href="#rule_12__subrule_4">sub-rule (4)</ref>, the register can be maintained either manually or in electronic mode.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>The extracts from the register maintained under <ref href="/akn/in/act/2013/18/~sec_186__subsec_9">sub-section (9) of section 186</ref> may be furnished to any member of the company on payment of such fee as may be prescribed in the Articles of the company which shall not exceed ten rupees for each page.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_13__ver_20140401" wId="rule_13" period="#tg_27">
+        <num>13.</num>
+        <heading>Special Resolution</heading>
+        <subrule eId="rule_13__ver_20140401__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Where the aggregate of the loans and investment so far made, the amount for which guarantee or security so far provided to or in all other bodies corporate along with the investment, loan, guarantee or security proposed to be made or given by the Board, exceed the limits specified under <ref href="/akn/in/act/2013/18/~sec_186">section 186</ref>, no investment or loan shall be made or guarantee shall be given or security shall be provided unless previously authorised by a special resolution passed in a general meeting.</p>
+          </intro>
+          <hcontainer eId="rule_13__ver_20140401__subrule_1__hcontainer_1" name="explanation">
+            <num>Explanation.-</num>
+            <content>
+              <p>For the purpose of this sub-rule, it is clarified that it would sufficient compliance if such special resolution is passed within one year from the date of notification of this section.</p>
+            </content>
+          </hcontainer>
+        </subrule>
+        <subrule eId="rule_13__ver_20140401__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>A resolution passed at a general meeting in terms of <ref href="/akn/in/act/2013/18/~sec_186__subsec_3">sub-section (3) of section 186</ref> to give any loan or guarantee or investment or providing any security or the acquisition under <ref href="/akn/in/act/2013/18/~sec_186__subsec_2">sub section (2) of section 186</ref> shall specify the total amount up to which the Board of Directors are authorised to give such loan or guarantee, to provide such security or make such acquisition:</p>
+          </intro>
+          <proviso eId="rule_13__ver_20140401__subrule_2__proviso_1">
+            <content>
+              <p>Provided, that the company shall disclose to the members in the financial statement the full particulars in accordance with the provision of <ref href="/akn/in/act/2013/18/~sec_186__subsec_4">sub-section (4) of section 186</ref>.</p>
+            </content>
+          </proviso>
+        </subrule>
+      </rule>
+      <rule eId="rule_13" wId="rule_13" period="#tg_3">
+        <num>13.</num>
+        <heading>Special Resolution</heading>
+        <intro>
+          <p>A resolution passed at a general meeting in terms of <ref href="/akn/in/act/2013/18/~sec_186__subsec_3">sub-section (3) of section 186</ref> to give any loan or guarantee or investment or providing any security or the acquisition under <ref href="/akn/in/act/2013/18/~sec_186__subsec_2">sub-section (2) of section 186</ref> shall specify the total amount up to which the Board of Directors are authorised to give such loan or guarantee, to provide such security or make such acquisition:</p>
+        </intro>
+        <proviso eId="rule_13__proviso_1">
+          <content>
+            <p>Provided that the company shall disclose to the members in the financial statement the full particulars in accordance with the provisions of <ref href="/akn/in/act/2013/18/~sec_186__subsec_4">sub-section (4) of section 186</ref>.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_14" period="#tg_1">
+        <num>14.</num>
+        <heading>Investments of company to be held in its own name</heading>
+        <subrule eId="rule_14__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Every company shall, from the date of its registration, maintain a register in Form MBP3 and enter therein, chronologically, the particulars of investments in shares or other securities beneficially held by the company but which are not held in its own name and the company shall also record the reasons for not holding the investments in its own name and the relationship or contract under which the investment is held in the name of any other person.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_14__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The company shall also record whether such investments are held in a third party’s name for the time being or otherwise.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_14__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The register shall be maintained at the registered office of the company. The register shall be preserved permanently and shall be kept in the custody of the company secretary of the company or if there is no company secretary, any director or any other officer authorised by the Board for the purpose.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_14__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The entries in the register shall be authenticated by the company secretary of the company or by any other person authorised by the Board for the purpose.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_15" period="#tg_1">
+        <num>15.</num>
+        <heading>Contract or arrangement with a related party</heading>
+        <intro>
+          <p>A company shall enter into any contract or arrangement with a related party subject to the following conditions, namely:-</p>
+        </intro>
+        <subrule eId="rule_15__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The agenda of the Board meeting at which the resolution is proposed to be moved shall disclose-</p>
+          </intro>
+          <clause eId="rule_15__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the name of the related party and nature of relationship;</p>
+            </content>
+          </clause>
+          <clause eId="rule_15__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the nature, duration of the contract and particulars of the contract or arrangement;</p>
+            </content>
+          </clause>
+          <clause eId="rule_15__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>the material terms of the contract or arrangement including the value, if any;</p>
+            </content>
+          </clause>
+          <clause eId="rule_15__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>any advance paid or received for the contract or arrangement, if any;</p>
+            </content>
+          </clause>
+          <clause eId="rule_15__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>the manner of determining the pricing and other commercial terms, both included as part of contract and not considered as part of the contract;</p>
+            </content>
+          </clause>
+          <clause eId="rule_15__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>whether all factors relevant to the contract have been considered, if not, the details of factors not considered with the rationale for not considering those factors; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_15__subrule_1__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>any other information relevant or important for the Board to take a decision on the proposed transaction.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_15__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Where any director is interested in any contract or arrangement with a related party, such director shall not be present at the meeting during discussions on the subject matter of the resolution relating to such contract or arrangement-</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_15__subrule_3__ver_20140401" wId="rule_15__subrule_3" period="#tg_14">
+          <num>(3)</num>
+          <intro>
+            <p>For the purposes of first proviso to <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>, except with the prior approval of the company by a special resolution-</p>
+          </intro>
+          <subclause eId="rule_15__subrule_3__ver_20140401__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>a company having a paid-up share capital of ten crore rupees or more shall not enter into a contract or arrangement with any related party; or</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_15__subrule_3__ver_20140401__subcl_ii">
+            <num>(ii)</num>
+            <intro>
+              <p>a company shall not enter into a transaction or transactions, where the transaction or transactions to be entered into—</p>
+            </intro>
+            <clause eId="rule_15__subrule_3__ver_20140401__subcl_ii__cl_a">
+              <num>(a)</num>
+              <intro>
+                <p>as contracts or arrangements with respect to clauses <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_a">(a)</ref> to <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e">(e)</ref> of sub-section (1) of section 188 with criteria, as mentioned below—</p>
+              </intro>
+              <subclause eId="rule_15__subrule_3__ver_20140401__subcl_ii__cl_a__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>sale, purchase or supply of any goods or materials directly or through appointment of agents exceeding twenty five percent. of the annual turnover as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_a" bnl:basis="inferred">clause (a)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e" bnl:basis="inferred">clause (e)</ref> respectively of <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_15__subrule_3__ver_20140401__subcl_ii__cl_a__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>selling or otherwise disposing of, or buying, property of any kind directly or through appointment of agents exceeding ten percent of net worth as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_b" bnl:basis="inferred">clause (b)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e" bnl:basis="inferred">clause (e)</ref> respectively of <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_15__subrule_3__ver_20140401__subcl_ii__cl_a__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>leasing of property of any kind exceeding ten percent of the net worth or exceeding ten percent of turnover as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_c">clause (c) of sub-section (1) of section 188</ref>;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_15__subrule_3__ver_20140401__subcl_ii__cl_a__subcl_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>availing or rendering of any services directly or through appointment of agents exceeding ten percent of the net worth as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_d" bnl:basis="inferred">clause (d)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e">clause (e) of sub-section (1) of section 188</ref>;</p>
+                </content>
+              </subclause>
+            </clause>
+            <clause eId="rule_15__subrule_3__ver_20140401__subcl_ii__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>appointment to any office or place of profit in the company, its subsidiary company or associate company at a monthly remuneration exceeding two and half lakh rupees as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_f">clause (f) of sub-section (1) of section 188</ref>; or</p>
+              </content>
+            </clause>
+            <clause eId="rule_15__subrule_3__ver_20140401__subcl_ii__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>remuneration for underwriting the subscription of any securities or derivatives thereof of the company exceeding one percent of the net worth as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_g">clause (g) of sub-section (1) of section 188</ref>.</p>
+              </content>
+            </clause>
+          </subclause>
+          <hcontainer eId="rule_15__subrule_3__ver_20140401__hcontainer_1" name="explanation">
+            <num>Explanation.-</num>
+            <subrule eId="rule_15__subrule_3__ver_20140401__hcontainer_1__subrule_1">
+              <num>(1)</num>
+              <content>
+                <p>The Turnover or Net Worth referred in the above sub-rules shall be on the basis of the Audited Financial Statement of the preceding Financial year.</p>
+              </content>
+            </subrule>
+            <subrule eId="rule_15__subrule_3__ver_20140401__hcontainer_1__subrule_2">
+              <num>(2)</num>
+              <content>
+                <p>In case of wholly owned subsidiary, the special resolution passed by the holding company shall be sufficient for the purpose of entering into the transactions between wholly owned subsidiary and holding company.</p>
+              </content>
+            </subrule>
+            <subrule eId="rule_15__subrule_3__ver_20140401__hcontainer_1__subrule_3">
+              <num>(3)</num>
+              <intro>
+                <p>The explanatory statement to be annexed to the notice of a general meeting convened pursuant to <ref href="/akn/in/act/2013/18/~sec_101">section 101</ref> shall contain the following particulars namely:-</p>
+              </intro>
+              <clause eId="rule_15__subrule_3__ver_20140401__hcontainer_1__subrule_3__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>name of the related party ;</p>
+                </content>
+              </clause>
+              <clause eId="rule_15__subrule_3__ver_20140401__hcontainer_1__subrule_3__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>name of the director or key managerial personnel who is related, if any;</p>
+                </content>
+              </clause>
+              <clause eId="rule_15__subrule_3__ver_20140401__hcontainer_1__subrule_3__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>nature of relationship;</p>
+                </content>
+              </clause>
+              <clause eId="rule_15__subrule_3__ver_20140401__hcontainer_1__subrule_3__cl_d">
+                <num>(d)</num>
+                <content>
+                  <p>nature, material terms, monetary value and particulars of the contract or arrangement;</p>
+                </content>
+              </clause>
+              <clause eId="rule_15__subrule_3__ver_20140401__hcontainer_1__subrule_3__cl_e">
+                <num>(e)</num>
+                <content>
+                  <p>any other information relevant or important for the members to take a decision on the proposed resolution.</p>
+                </content>
+              </clause>
+            </subrule>
+          </hcontainer>
+        </subrule>
+        <subrule eId="rule_15__subrule_3__ver_20140814" wId="rule_15__subrule_3" period="#tg_28">
+          <num>(3)</num>
+          <intro>
+            <p>For the purposes of first proviso to <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>, except with the prior approval of the company by a special resolution, a company shall not enter into a transaction or transactions, where the transaction or transactions to be entered into,—</p>
+          </intro>
+          <clause eId="rule_15__subrule_3__ver_20140814__cl_a">
+            <num>(a)</num>
+            <intro>
+              <p>as contracts or arrangements with respect to clauses <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_a">(a)</ref> to <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e">(e)</ref> of sub-section (1) of section 188, with criteria as mentioned below -</p>
+            </intro>
+            <subclause eId="rule_15__subrule_3__ver_20140814__cl_a__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>sale, purchase or supply of any goods or materials, directly or through appointment of agent, exceeding ten per cent. of the turnover of the company or rupees one hundred crore, whichever is lower, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_a" bnl:basis="inferred">clause (a)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e" bnl:basis="inferred">clause (e)</ref> respectively of <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_15__subrule_3__ver_20140814__cl_a__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>selling or otherwise disposing of or buying property of any kind, directly or through appointment of agent, exceeding ten per cent. of net worth of the company or rupees one hundred crore, whichever is lower, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_b" bnl:basis="inferred">clause (b)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e" bnl:basis="inferred">clause (e)</ref> respectively of <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_15__subrule_3__ver_20140814__cl_a__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>leasing of property of any kind exceeding ten per cent. of the net worth of the company or ten per cent. of turnover of the company or rupees one hundred crore, whichever is lower, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_c">clause (c) of sub-section (1) of section 188</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_15__subrule_3__ver_20140814__cl_a__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>availing or rendering of any services, directly or through appointment of agent, exceeding ten per cent. of the turnover of the company or rupees fifty crore, whichever is lower, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_d" bnl:basis="inferred">clause (d)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e" bnl:basis="inferred">clause (e)</ref> respectively of <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>:</p>
+              </content>
+            </subclause>
+            <hcontainer eId="rule_15__subrule_3__ver_20140814__cl_a__hcontainer_1" name="explanation">
+              <num>Explanation.—</num>
+              <content>
+                <p>It is hereby clarified that the limits specified in sub-clauses <ref href="#rule_15__subrule_3__ver_20140814__cl_a__subcl_i">(i)</ref> to <ref href="#rule_15__subrule_3__ver_20140814__cl_a__subcl_iv">(iv)</ref> shall apply for transaction or transactions to be entered into either individually or taken together with the previous transactions during a financial year.</p>
+              </content>
+            </hcontainer>
+          </clause>
+          <clause eId="rule_15__subrule_3__ver_20140814__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>is for appointment to any office or place of profit in the company, its subsidiary company or associate company at a monthly remuneration exceeding two and half lakh rupees as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_f">clause (f) of sub-section (1) of section 188</ref>; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_15__subrule_3__ver_20140814__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>is for remuneration for underwriting the subscription of any securities or derivatives thereof, of the company exceeding one per cent. of the net worth as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_g">clause (g) of sub-section (1) of section 188</ref>.</p>
+            </content>
+          </clause>
+          <hcontainer eId="rule_15__subrule_3__ver_20140814__hcontainer_1" name="explanation">
+            <num>Explanation.-</num>
+            <subrule eId="rule_15__subrule_3__ver_20140814__hcontainer_1__subrule_1">
+              <num>(1)</num>
+              <content>
+                <p>The Turnover or Net Worth referred in the above sub-rules shall be computed on the basis of the Audited Financial Statement of the preceding Financial year.</p>
+              </content>
+            </subrule>
+            <subrule eId="rule_15__subrule_3__ver_20140814__hcontainer_1__subrule_2">
+              <num>(2)</num>
+              <content>
+                <p>In case of a wholly owned subsidiary, the special resolution passed by the holding company shall be sufficient for the purpose of entering into the transactions between the wholly owned subsidiary and the holding company.</p>
+              </content>
+            </subrule>
+            <subrule eId="rule_15__subrule_3__ver_20140814__hcontainer_1__subrule_3">
+              <num>(3)</num>
+              <intro>
+                <p>The explanatory statement to be annexed to the notice of a general meeting convened pursuant to <ref href="/akn/in/act/2013/18/~sec_101">section 101</ref> shall contain the following particulars, namely:—</p>
+              </intro>
+              <clause eId="rule_15__subrule_3__ver_20140814__hcontainer_1__subrule_3__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>name of the related party ;</p>
+                </content>
+              </clause>
+              <clause eId="rule_15__subrule_3__ver_20140814__hcontainer_1__subrule_3__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>name of the director or key managerial personnel who is related, if any;</p>
+                </content>
+              </clause>
+              <clause eId="rule_15__subrule_3__ver_20140814__hcontainer_1__subrule_3__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>nature of relationship;</p>
+                </content>
+              </clause>
+              <clause eId="rule_15__subrule_3__ver_20140814__hcontainer_1__subrule_3__cl_d">
+                <num>(d)</num>
+                <content>
+                  <p>nature, material terms, monetary value and particulars of the contract or arrangement;</p>
+                </content>
+              </clause>
+              <clause eId="rule_15__subrule_3__ver_20140814__hcontainer_1__subrule_3__cl_e">
+                <num>(e)</num>
+                <content>
+                  <p>any other information relevant or important for the members to take a decision on the proposed resolution.</p>
+                </content>
+              </clause>
+            </subrule>
+          </hcontainer>
+        </subrule>
+        <subrule eId="rule_15__subrule_3" wId="rule_15__subrule_3" period="#tg_4">
+          <num>(3)</num>
+          <intro>
+            <p>For the purposes of first proviso to <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>, except with the prior approval of the company by a resolution, a company shall not enter into a transaction or transactions, where the transaction or transactions to be entered into,—</p>
+          </intro>
+          <clause eId="rule_15__subrule_3__cl_a">
+            <num>(a)</num>
+            <intro>
+              <p>as contracts or arrangements with respect to clauses <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_a">(a)</ref> to <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e">(e)</ref> of sub-section (1) of section 188, with criteria as mentioned below -</p>
+            </intro>
+            <subclause eId="rule_15__subrule_3__cl_a__subcl_i__ver_20140814" wId="rule_15__subrule_3__cl_a__subcl_i" period="#tg_29">
+              <num>(i)</num>
+              <content>
+                <p>sale, purchase or supply of any goods or materials, directly or through appointment of agent, exceeding ten per cent. of the turnover of the company or rupees one hundred crore, whichever is lower, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_a" bnl:basis="inferred">clause (a)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e" bnl:basis="inferred">clause (e)</ref> respectively of <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_15__subrule_3__cl_a__subcl_i__ver_20170330" wId="rule_15__subrule_3__cl_a__subcl_i" period="#tg_30">
+              <num>(i)</num>
+              <content>
+                <p>sale, purchase or supply of any goods or materials, directly or through appointment of agent, amounting to ten per cent. or more of the turnover of the company or rupees one hundred crore, whichever is lower, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_a" bnl:basis="inferred">clause (a)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e" bnl:basis="inferred">clause (e)</ref> respectively of <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_15__subrule_3__cl_a__subcl_i" wId="rule_15__subrule_3__cl_a__subcl_i" period="#tg_8">
+              <num>(i)</num>
+              <content>
+                <p>sale, purchase or supply of any goods or materials, directly or through appointment of agent, amounting to ten per cent. or more of the turnover of the company, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_a" bnl:basis="inferred">clause (a)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e" bnl:basis="inferred">clause (e)</ref> respectively of <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_15__subrule_3__cl_a__subcl_ii__ver_20140814" wId="rule_15__subrule_3__cl_a__subcl_ii" period="#tg_29">
+              <num>(ii)</num>
+              <content>
+                <p>selling or otherwise disposing of or buying property of any kind, directly or through appointment of agent, exceeding ten per cent. of net worth of the company or rupees one hundred crore, whichever is lower, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_b" bnl:basis="inferred">clause (b)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e" bnl:basis="inferred">clause (e)</ref> respectively of <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_15__subrule_3__cl_a__subcl_ii__ver_20170330" wId="rule_15__subrule_3__cl_a__subcl_ii" period="#tg_30">
+              <num>(ii)</num>
+              <content>
+                <p>selling or otherwise disposing of or buying property of any kind, directly or through appointment of agent, amounting to ten per cent. or more of net worth of the company or rupees one hundred crore, whichever is lower, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_b" bnl:basis="inferred">clause (b)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e" bnl:basis="inferred">clause (e)</ref> respectively of <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_15__subrule_3__cl_a__subcl_ii" wId="rule_15__subrule_3__cl_a__subcl_ii" period="#tg_8">
+              <num>(ii)</num>
+              <content>
+                <p>selling or otherwise disposing of or buying property of any kind, directly or through appointment of agent, amounting to ten per cent. or more of net worth of the company, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_b" bnl:basis="inferred">clause (b)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e" bnl:basis="inferred">clause (e)</ref> respectively of <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_15__subrule_3__cl_a__subcl_iii__ver_20140814" wId="rule_15__subrule_3__cl_a__subcl_iii" period="#tg_29">
+              <num>(iii)</num>
+              <content>
+                <p>leasing of property of any kind exceeding ten per cent. of the net worth of the company or ten per cent. of turnover of the company or rupees one hundred crore, whichever is lower, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_c">clause (c) of sub-section (1) of section 188</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_15__subrule_3__cl_a__subcl_iii__ver_20170330" wId="rule_15__subrule_3__cl_a__subcl_iii" period="#tg_30">
+              <num>(iii)</num>
+              <content>
+                <p>leasing of property of any kind amounting to ten per cent. or more of the net worth of the company or ten per cent. or more of turnover of the company or rupees one hundred crore, whichever is lower, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_c">clause (c) of sub-section (1) of section 188</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_15__subrule_3__cl_a__subcl_iii" wId="rule_15__subrule_3__cl_a__subcl_iii" period="#tg_8">
+              <num>(iii)</num>
+              <content>
+                <p>leasing of property of any kind amounting to ten per cent or more of the turnover of the company, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_c">clause (c) of sub-section (1) of section 188</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_15__subrule_3__cl_a__subcl_iv__ver_20140814" wId="rule_15__subrule_3__cl_a__subcl_iv" period="#tg_29">
+              <num>(iv)</num>
+              <content>
+                <p>availing or rendering of any services, directly or through appointment of agent, exceeding ten per cent. of the turnover of the company or rupees fifty crore, whichever is lower, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_d" bnl:basis="inferred">clause (d)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e" bnl:basis="inferred">clause (e)</ref> respectively of <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>:</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_15__subrule_3__cl_a__subcl_iv__ver_20170330" wId="rule_15__subrule_3__cl_a__subcl_iv" period="#tg_30">
+              <num>(iv)</num>
+              <content>
+                <p>availing or rendering of any services, directly or through appointment of agent, amounting to ten per cent. or more of the turnover of the company or rupees fifty crore, whichever is lower, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_d" bnl:basis="inferred">clause (d)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e" bnl:basis="inferred">clause (e)</ref> respectively of <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>:</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_15__subrule_3__cl_a__subcl_iv" wId="rule_15__subrule_3__cl_a__subcl_iv" period="#tg_8">
+              <num>(iv)</num>
+              <content>
+                <p>availing or rendering of any services, directly or through appointment of agent, amounting to ten per cent. or more of the turnover of the company, as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_d" bnl:basis="inferred">clause (d)</ref> and <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_e" bnl:basis="inferred">clause (e)</ref> respectively of <ref href="/akn/in/act/2013/18/~sec_188__subsec_1">sub-section (1) of section 188</ref>:</p>
+              </content>
+            </subclause>
+            <hcontainer eId="rule_15__subrule_3__cl_a__hcontainer_1" name="explanation">
+              <num>Explanation.—</num>
+              <content>
+                <p>It is hereby clarified that the limits specified in sub-clauses <ref href="#rule_15__subrule_3__cl_a__subcl_i">(i)</ref> to <ref href="#rule_15__subrule_3__cl_a__subcl_iv">(iv)</ref> shall apply for transaction or transactions to be entered into either individually or taken together with the previous transactions during a financial year.</p>
+              </content>
+            </hcontainer>
+          </clause>
+          <clause eId="rule_15__subrule_3__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>is for appointment to any office or place of profit in the company, its subsidiary company or associate company at a monthly remuneration exceeding two and half lakh rupees as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_f">clause (f) of sub-section (1) of section 188</ref>; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_15__subrule_3__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>is for remuneration for underwriting the subscription of any securities or derivatives thereof, of the company exceeding one per cent. of the net worth as mentioned in <ref href="/akn/in/act/2013/18/~sec_188__subsec_1__cl_g">clause (g) of sub-section (1) of section 188</ref>.</p>
+            </content>
+          </clause>
+          <hcontainer eId="rule_15__subrule_3__hcontainer_1" name="explanation">
+            <num>Explanation.-</num>
+            <subrule eId="rule_15__subrule_3__hcontainer_1__subrule_1">
+              <num>(1)</num>
+              <content>
+                <p>The Turnover or Net Worth referred in the above sub-rules shall be computed on the basis of the Audited Financial Statement of the preceding Financial year.</p>
+              </content>
+            </subrule>
+            <subrule eId="rule_15__subrule_3__hcontainer_1__subrule_2__ver_20140814" wId="rule_15__subrule_3__hcontainer_1__subrule_2" period="#tg_28">
+              <num>(2)</num>
+              <content>
+                <p>In case of a wholly owned subsidiary, the special resolution passed by the holding company shall be sufficient for the purpose of entering into the transactions between the wholly owned subsidiary and the holding company.</p>
+              </content>
+            </subrule>
+            <subrule eId="rule_15__subrule_3__hcontainer_1__subrule_2" wId="rule_15__subrule_3__hcontainer_1__subrule_2" period="#tg_4">
+              <num>(2)</num>
+              <content>
+                <p>In case of a wholly owned subsidiary, the resolution passed by the holding company shall be sufficient for the purpose of entering into the transactions between the wholly owned subsidiary and the holding company.</p>
+              </content>
+            </subrule>
+            <subrule eId="rule_15__subrule_3__hcontainer_1__subrule_3">
+              <num>(3)</num>
+              <intro>
+                <p>The explanatory statement to be annexed to the notice of a general meeting convened pursuant to <ref href="/akn/in/act/2013/18/~sec_101">section 101</ref> shall contain the following particulars, namely:—</p>
+              </intro>
+              <clause eId="rule_15__subrule_3__hcontainer_1__subrule_3__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>name of the related party ;</p>
+                </content>
+              </clause>
+              <clause eId="rule_15__subrule_3__hcontainer_1__subrule_3__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>name of the director or key managerial personnel who is related, if any;</p>
+                </content>
+              </clause>
+              <clause eId="rule_15__subrule_3__hcontainer_1__subrule_3__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>nature of relationship;</p>
+                </content>
+              </clause>
+              <clause eId="rule_15__subrule_3__hcontainer_1__subrule_3__cl_d">
+                <num>(d)</num>
+                <content>
+                  <p>nature, material terms, monetary value and particulars of the contract or arrangement;</p>
+                </content>
+              </clause>
+              <clause eId="rule_15__subrule_3__hcontainer_1__subrule_3__cl_e">
+                <num>(e)</num>
+                <content>
+                  <p>any other information relevant or important for the members to take a decision on the proposed resolution.</p>
+                </content>
+              </clause>
+            </subrule>
+          </hcontainer>
+        </subrule>
+      </rule>
+      <rule eId="rule_16" period="#tg_1">
+        <num>16.</num>
+        <heading>Register of contracts or arrangements in which directors are interested</heading>
+        <subrule eId="rule_16__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Every company shall maintain one or more registers in Form MBP 4, and shall enter therein the particulars of—</p>
+          </intro>
+          <clause eId="rule_16__subrule_1__cl_a">
+            <num>(a)</num>
+            <intro>
+              <p>company or companies or bodies corporate, firms or other association of individuals, in which any director has any concern or interest, as mentioned under <ref href="/akn/in/act/2013/18/~sec_184__subsec_1">sub-section (1) of section 184</ref>:</p>
+            </intro>
+            <proviso eId="rule_16__subrule_1__cl_a__proviso_1">
+              <content>
+                <p>Provided that the particulars of the company or companies or bodies corporate in which a director himself together with any other director holds two percent or less of the paid-up share capital would not be required to be entered in the register;</p>
+              </content>
+            </proviso>
+          </clause>
+          <clause eId="rule_16__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>contracts or arrangements with a body corporate or firm or other entity as mentioned under <ref href="/akn/in/act/2013/18/~sec_184__subsec_2">sub-section (2) of section 184</ref>, in which any director is, directly or indirectly, concerned or interested; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_16__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>contracts or arrangements with a related party with respect to transactions to which <ref href="/akn/in/act/2013/18/~sec_188">section 188</ref> applies.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_16__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The entries in the register shall be made at once, whenever there is a cause to make entry, in chronological order and shall be authenticated by the company secretary of the company or by any other person authorised by the Board for the purpose.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_16__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The register shall be kept at the registered office of the company and the register shall be preserved permanently and shall be kept in the custody of the company secretary of the company or any other person authorised by the Board for the purpose.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_16__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The company shall provide extracts from such register to a member of the company on his request, within seven days from the date on which such request is made upon the payment of such fee as may be specified in the articles of the company but not exceeding ten rupees per page.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_17" period="#tg_1">
+        <num>17.</num>
+        <heading>Payment to director for loss of office, etc. in connection with transfer of undertaking, property or shares</heading>
+        <subrule eId="rule_17__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>No director of a company shall receive any payment by way of compensation in connection with any event mentioned in <ref href="/akn/in/act/2013/18/~sec_191__subsec_1">sub-section (1) of section 191</ref> unless the following particulars are disclosed to the members of the company and they pass a resolution at a general meeting approving the payment of such amount —</p>
+          </intro>
+          <clause eId="rule_17__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>name of the director;</p>
+            </content>
+          </clause>
+          <clause eId="rule_17__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>amount proposed to be paid;</p>
+            </content>
+          </clause>
+          <clause eId="rule_17__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>event due to which compensation become payable;</p>
+            </content>
+          </clause>
+          <clause eId="rule_17__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>date of Board meeting recommending such payment;</p>
+            </content>
+          </clause>
+          <clause eId="rule_17__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>basis for the amount determined;</p>
+            </content>
+          </clause>
+          <clause eId="rule_17__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>reason or justification for the payment;</p>
+            </content>
+          </clause>
+          <clause eId="rule_17__subrule_1__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>manner of payment - whether payable in cash or otherwise and how;</p>
+            </content>
+          </clause>
+          <clause eId="rule_17__subrule_1__cl_h">
+            <num>(h)</num>
+            <content>
+              <p>sources of payment; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_17__subrule_1__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>any other relevant particulars as the Board may think fit.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_17__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Any payment made by a company by way of compensation for the loss of office or as a consideration for retirement from office or in connection with such loss or retirement, to a managing director or whole time director or manager of the company shall not exceed the limit as set out under <ref href="/akn/in/act/2013/18/~sec_202">section 202</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_17__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>No payment shall be made to the managing director or whole time director or manager of the company by way of compensation for the loss of office or as consideration for retirement from office (other than notice pay and statutory payments in accordance with the terms of appointment of such director or manager, as applicable) or in connection with such loss or retirement if —</p>
+          </intro>
+          <clause eId="rule_17__subrule_3__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the company is in default in repayment of public deposits or payment of interest thereon;</p>
+            </content>
+          </clause>
+          <clause eId="rule_17__subrule_3__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the company is in default in redemption of debentures or payment of interest thereon;</p>
+            </content>
+          </clause>
+          <clause eId="rule_17__subrule_3__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>the company is in default in repayment of any liability, secured or unsecured, payable to any bank, public financial institution or any other financial institution;</p>
+            </content>
+          </clause>
+          <clause eId="rule_17__subrule_3__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>the company is in default in payment of any dues towards income tax, VAT, excise duty, service tax or any other tax or duty, by whatever name called, payable to the Central Government or any State Government, statutory authority or local authority (other than in cases where the company has disputed the liability to pay such dues);</p>
+            </content>
+          </clause>
+          <clause eId="rule_17__subrule_3__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>there are outstanding statutory dues to the employees or workmen of the company which have not been paid by the company (other than in cases where the company has disputed the liability to pay such dues); and</p>
+            </content>
+          </clause>
+          <clause eId="rule_17__subrule_3__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>the company has not paid dividend on preference shares or not redeemed preference shares on due date.</p>
+            </content>
+          </clause>
+        </subrule>
+        <hcontainer eId="rule_17__hcontainer_1" name="explanation">
+          <num>Explanation :</num>
+          <content>
+            <p>Pending notification of <ref href="/akn/in/act/2013/18/~sec_247__subsec_1">sub-section (1) of section 247 of the Act</ref> and finalisation of qualifications and experience of valuers, valuation of stocks, shares, debentures, securities etc. will be conducted by an independent merchant banker who is registered with the Securities and Exchange Board of India or an independent chartered accountant in practice having a minimum experience of ten years.</p>
+          </content>
+        </hcontainer>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/240E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2014/240E" />
+                <FRBRalias value="The Companies (Meetings of Board and its Powers) Rules, 2014: FORM MBP - 1" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="240E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/240E/eng@2025-11-03/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2014/240E/eng@2025-11-03" />
+                <FRBRdate date="2025-11-03" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/240E/eng@2025-11-03/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/240E/eng@2025-11-03.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM MBP - 1</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1__wrap_1" name="printedText">
+              <content>
+                <p>Notice of interest by director</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_184">section 184</ref> (1) and <ref href="#rule_9__subrule_1">rule 9(1)</ref>]</p>
+                <p>To</p>
+                <p>The Board of Directors</p>
+                <p>………………..Limited</p>
+                <p>Dear Sir(s)</p>
+                <p>I, .............., son/daughter/spouse of ……………., resident of ………….., being a director in the company hereby</p>
+                <p>give notice of my interest or concern in the following company or companies, bodies corporate, firms or other</p>
+                <p>association of individuals:-</p>
+                <p>I.</p>
+                <p>Sl. No. Names of the Nature of Shareholding Date on which</p>
+                <p>Companies/bodies interest or interest or</p>
+                <p>corporate/ firms/ concern / concern arose /</p>
+                <p>association of Change in changed</p>
+                <p>individuals interest or</p>
+                <p>concern</p>
+                <p>Signature:</p>
+                <p>MD/Director/Secretary/Whole time Director</p>
+                <p>Place:</p>
+                <p>Date:</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/240E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2014/240E" />
+                <FRBRalias value="The Companies (Meetings of Board and its Powers) Rules, 2014: Form MBP - 2" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="240E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/240E/eng@2025-11-03/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2014/240E/eng@2025-11-03" />
+                <FRBRdate date="2025-11-03" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/240E/eng@2025-11-03/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/240E/eng@2025-11-03.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form MBP - 2</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_2__wrap_1" name="printedText">
+              <content>
+                <p>Register of loans, guarantee, security and acquisition made by the company</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_186__subsec_9">section 186(9)</ref> &amp; <ref href="#rule_12__subrule_1">rule 12(1)</ref>]</p>
+                <p>Nature of Date of making Name and address of Amount of loan/ Time period for which it is</p>
+                <p>transaction loan/acquisition / the person or body security/acquisition/ made/ given</p>
+                <p>(whether loan/ giving guarantee/ corporate to whom it is guarantee</p>
+                <p>guarantee/ providing made or given or</p>
+                <p>security/acquisition) security whose securities have</p>
+                <p>been acquired</p>
+                <p>(Listed/Unlisted</p>
+                <p>entities)</p>
+                <p>(1) (2) (3) (4) (5)</p>
+                <p>Purpose of % of loan/acquisition/ Date of passing Board Date of For loans</p>
+                <p>loan/acquisition/ exposure on guarantee/ resolution passing</p>
+                <p>guarantee/ security provided to the special</p>
+                <p>security paid up capital, free resolution, if</p>
+                <p>reserves and securities required</p>
+                <p>premium account and %</p>
+                <p>of free reserves and</p>
+                <p>securities premium</p>
+                <p>Rate of Date of</p>
+                <p>interest maturity</p>
+                <p>(6) (7) (8) (9) (10) (11)</p>
+                <p>For acquisitions</p>
+                <p>Number and kind of Nominal Cost of Date of selling Selling price Signatures and Remarks</p>
+                <p>securities value acquisition (in of investment (how the</p>
+                <p>and paid case of price was</p>
+                <p>up value securities how arrived at)</p>
+                <p>the purchased</p>
+                <p>price was</p>
+                <p>arrived at)</p>
+                <p>(12) (13) (14) (15) (16) (17)</p>
+                <p>Signature:</p>
+                <p>MD/Director/Secretary/Whole time Director</p>
+                <p>Place:</p>
+                <p>Date:</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/240E/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2014/240E" />
+                <FRBRalias value="The Companies (Meetings of Board and its Powers) Rules, 2014: Form MBP - 3" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="240E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/240E/eng@2025-11-03/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2014/240E/eng@2025-11-03" />
+                <FRBRdate date="2025-11-03" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/240E/eng@2025-11-03/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/240E/eng@2025-11-03.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form MBP - 3</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_3__wrap_1" name="printedText">
+              <content>
+                <p>Register of investments not held in its own name by the company</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_187__subsec_3">section 187(3)</ref> and <ref href="#rule_14__subrule_1">rule 14(1)</ref>]</p>
+                <p>S. No. Date of the board Date of investment Name of the Address and E-mail Purpose of</p>
+                <p>resolution person/ depository id of person / investment</p>
+                <p>authorising such in whose name depository</p>
+                <p>investment investment is held in whose name</p>
+                <p>investment is</p>
+                <p>held</p>
+                <p>(1) (2) (3) (4) (5) (6)</p>
+                <p>Name of the Class of Number of Client ID / Face value of Paid up value of</p>
+                <p>company or body securities securities DP No. securities securities</p>
+                <p>corporate in</p>
+                <p>which investment</p>
+                <p>is made</p>
+                <p>(7) (8) (9) (10) (11) (12)</p>
+                <p>Cost of Date of Number of Sale consideration Balance Remarks, if any</p>
+                <p>acquisition disposal securities securities left, if</p>
+                <p>disposed off any</p>
+                <p>(13) (14) (15) (16) (17) (18)</p>
+                <p>Signature:</p>
+                <p>MD/Director/Secretary/Whole time Director</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/240E/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2014/240E" />
+                <FRBRalias value="The Companies (Meetings of Board and its Powers) Rules, 2014: Form MBP - 4" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="240E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/240E/eng@2025-11-03/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2014/240E/eng@2025-11-03" />
+                <FRBRdate date="2025-11-03" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/240E/eng@2025-11-03/!schedule_4.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/240E/eng@2025-11-03.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form MBP - 4</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_4__wrap_1" name="printedText">
+              <content>
+                <p>Register of contracts with related party and contracts and</p>
+                <p>Bodies etc. in which directors are interested</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_189__subsec_1">section 189(1)</ref> and <ref href="#rule_16__subrule_1">rule 16(1)</ref>]</p>
+                <p>A. Contracts or agreements with any related party under <ref href="/akn/in/act/2013/18/~sec_188">section 188</ref> or in which any director is</p>
+                <p>concerned or interested under <ref href="/akn/in/act/2013/18/~sec_184__subsec_2">sub- section (2) of section 184</ref>
+                </p>
+                <p>Date of contract / Name of the Name of the Relation with Principal terms Whether the</p>
+                <p>arrangement party with which interested director director/ and conditions transaction is at</p>
+                <p>contract is company/ arm’s length basis</p>
+                <p>entered into Nature of</p>
+                <p>concern or</p>
+                <p>interest</p>
+                <p>(1) (2) (3) (4) (5) (6)</p>
+                <p>Date of approval at the Details of voting on such resolution Date of the next</p>
+                <p>meeting of the Board No. of Directors Directors voting in Directors voting Directors meeting at which</p>
+                <p>present in the favour against remaining neutral register was</p>
+                <p>meeting placed for</p>
+                <p>signature</p>
+                <p>(7) (8) (9) (10) (11) (12)</p>
+                <p>Reference of specific Amount of Date of share Signature Remarks, if any</p>
+                <p>items – (a) to (g) under contract or holders approval if</p>
+                <p>sub-section (1) of section arrangement. any</p>
+                <p>188</p>
+                <p>(13) (14) (15) (16) (17)</p>
+                <p>.</p>
+                <p>B. Name of the bodies corporate, firms or other association of individuals as mentioned under sub-section (1) of</p>
+                <p>
+                  <ref href="/akn/in/act/2013/18/~sec_184">section 184</ref>, in which any director is having any concern or interest</p>
+                <p>Names of the Name of the Nature of interest Shareholding Date on which</p>
+                <p>Companies /bodies interested director or concern / (if any) interest or concern</p>
+                <p>corporate/ firms/ Change in interest arose / changed</p>
+                <p>association of or concern</p>
+                <p>individuals</p>
+                <p>Signature:</p>
+                <p>MD/Director/Secretary/Whole time Director</p>
+                <p>Place :</p>
+                <p>Date :</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

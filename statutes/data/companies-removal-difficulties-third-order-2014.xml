@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="so" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/so/2014/1429E/!main" />
+          <FRBRuri value="/akn/in/act/so/2014/1429E" />
+          <FRBRalias value="The Companies (Removal of Difficulties) Third Order, 2014" name="title" />
+          <FRBRdate date="2014-06-03" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="so" />
+          <FRBRnumber value="1429E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/so/2014/1429E/eng@2016-06-01/!main" />
+          <FRBRuri value="/akn/in/act/so/2014/1429E/eng@2016-06-01" />
+          <FRBRdate date="2016-06-01" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/so/2014/1429E/eng@2016-06-01/!main.xml" />
+          <FRBRuri value="/akn/in/act/so/2014/1429E/eng@2016-06-01.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2014-06-03" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii)" showAs="Gazette of India" number="1183" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2014-06-03" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20140603_1" date="2014-06-03" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_omission_20160601_2" date="2016-06-01" source="#so_2016_1932E" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="repeal" eId="mod_1" bnl:basis="inferred">
+            <source href="#so_2016_1932E" />
+            <destination href="#para_1" />
+            <destination href="#para_2" />
+            <force period="#tg_2" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_470__subsec_1" />
+            <destination href="/akn/in/act/so/2014/1429E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20140603_1" end="#e_omission_20160601_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_omission_20160601_2" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/so/2014/1429E/eng@2014-06-03" showAs="The Companies (Removal of Difficulties) Third Order, 2014" />
+        <passiveRef eId="so_2016_1932E" href="/akn/in/act/so/2016/1932E" showAs="S.O. 1932(E), 1 June 2016, under s.408: the National Company Law Tribunal constituted with effect from 1 June 2016 (Gazette of India, Extraordinary, No. 1339)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docAuthority">MINISTRY OF CORPORATE AFFAIRS</p>
+      <p class="docType">ORDER</p>
+      <p>
+        <docDate date="2014-06-02">New Delhi, the 2nd June, 2014</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>S.O. 1429(E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_470__subsec_1" bnl:basis="inferred">sub-section (I) of Section 470 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following Order, namely:-</p>
+    </preamble>
+    <body>
+      <paragraph eId="para_1" period="#tg_1">
+        <num>1.</num>
+        <subparagraph eId="para_1__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>This Order may be called the Companies (Removal of Difficulties) Third Order, 2014.</p>
+          </content>
+        </subparagraph>
+        <subparagraph eId="para_1__subpara_2">
+          <num>(2)</num>
+          <content>
+            <p>It shall come into force at once.</p>
+          </content>
+        </subparagraph>
+      </paragraph>
+      <paragraph eId="para_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Jurisdiction, powers, authority and functions of Company Law Board</heading>
+        <content>
+          <p>Until the National Company Law Tribunal is constituted under <ref href="/akn/in/act/2013/18/~sec_408">section 408 of the Companies Act, 2013</ref> (18 of 2013), the Board of Company Law Administration constituted in pursuance of sub-section (1) of Section 10E of the Companies Act, 1956 ( 1 of 1956) shall exercise the jurisdiction, powers, authority and functions under the first proviso to <ref href="/akn/in/act/2013/18/~sec_2__cl_41">clause (41) of Section 2 of the Companies Act, 2013</ref> (18 of 2013).</p>
+        </content>
+      </paragraph>
+    </body>
+  </act>
+</akomaNtoso>

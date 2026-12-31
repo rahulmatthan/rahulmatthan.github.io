@@ -1,0 +1,2433 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2018/561E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2018/561E" />
+          <FRBRalias value="The Companies (Significant Beneficial Owners) Rules, 2018" name="title" />
+          <FRBRdate date="2018-06-14" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="561E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15" />
+          <FRBRdate date="2024-07-15" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2018-06-14" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="406" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2018-06-14" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20180614_1" date="2018-06-14" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20190208_2" date="2019-02-08" source="#gsr_2019_100E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20190208_7" date="2019-02-08" source="#gsr_2019_100E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20190701_4" date="2019-07-01" source="#gsr_2019_466E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20190701_5" date="2019-07-01" source="#gsr_2019_466E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20240715_3" date="2024-07-15" source="#gsr_2024_404E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20240715_6" date="2024-07-15" source="#gsr_2024_404E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2019_100E" />
+            <destination href="#rule_2__subrule_1__cl_b" />
+            <destination href="#rule_2__subrule_1__cl_c" />
+            <destination href="#rule_2__subrule_1__cl_d" />
+            <destination href="#rule_2__subrule_1__cl_e" />
+            <destination href="#rule_2__subrule_1__cl_f" />
+            <destination href="#rule_2__subrule_1__cl_g" />
+            <destination href="#rule_2__subrule_1__cl_h" />
+            <destination href="#rule_2__subrule_1__cl_i" />
+            <force period="#tg_7" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2019_100E" />
+            <destination href="#rule_2A" />
+            <destination href="#rule_3" />
+            <destination href="#rule_4" />
+            <force period="#tg_7" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2019_100E" />
+            <destination href="#rule_7" />
+            <destination href="#rule_8" />
+            <force period="#tg_7" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2019_100E" />
+            <destination href="#sched_1" />
+            <force period="#tg_7" />
+            <old href="#sched_1__ver_20180614" />
+            <new href="#sched_1" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2019_100E" />
+            <destination href="#sched_2__ver_20190208" />
+            <force period="#tg_7" />
+            <old href="#sched_2__ver_20180614" />
+            <new href="#sched_2__ver_20190208" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2019_100E" />
+            <destination href="#sched_3" />
+            <force period="#tg_7" />
+            <old href="#sched_3__ver_20180614" />
+            <new href="#sched_3" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_7" bnl:basis="stated">
+            <source href="#gsr_2019_100E" />
+            <destination href="#sched_4" />
+            <force period="#tg_7" />
+            <old href="#sched_4__ver_20180614" />
+            <new href="#sched_4" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_8" bnl:basis="stated">
+            <source href="#gsr_2019_466E" />
+            <destination href="#sched_2__ver_20190701" />
+            <force period="#tg_8" />
+            <old href="#sched_2__ver_20190208" />
+            <new href="#sched_2__ver_20190701" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_9" bnl:basis="stated">
+            <source href="#gsr_2024_404E" />
+            <destination href="#sched_2" />
+            <force period="#tg_9" />
+            <old href="#sched_2__ver_20190701" />
+            <new href="#sched_2" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_90" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_1" />
+            <destination href="/akn/in/act/gsr/2018/561E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20180614_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20190208_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20240715_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20190208_2" end="#e_amendment_20190701_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20190701_5" end="#e_amendment_20240715_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20180614_1" end="#e_amendment_20190208_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_amendment_20190208_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_amendment_20190701_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_amendment_20240715_6" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2018/561E/eng@2018-06-14" showAs="The Companies (Significant Beneficial Owners) Rules, 2018" />
+        <passiveRef eId="gsr_2019_100E" href="/akn/in/act/gsr/2019/100E" showAs="The Companies (Significant Beneficial Owners) Amendment Rules, 2019 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the notification and the Gazette issue (Extraordinary No. 85) are both dated 8 February 2019)" />
+        <passiveRef eId="gsr_2019_466E" href="/akn/in/act/gsr/2019/466E" showAs="The Companies (Significant Beneficial Owners) second Amendment Rules, 2019 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the notification and the Gazette issue (Extraordinary No. 389) are both dated 1 July 2019)" />
+        <passiveRef eId="gsr_2024_404E" href="/akn/in/act/gsr/2024/404E" showAs="The Companies (Significant Beneficial Owners) Amendment Rules, 2024 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the notification and the Gazette issue (Extraordinary No. 367) are both dated 15 July 2024)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2018-06-13">New Delhi, the 13th June, 2018</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 561(E).— In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref> read with <ref href="/akn/in/act/2013/18/~sec_469__subsec_1">sub-section (1) of section 469 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following rules, namely :-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Significant Beneficial Owners) Rules, 2018.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b__ver_20180614_1" wId="rule_2__subrule_1__cl_b" period="#tg_6">
+            <num>(b)</num>
+            <content>
+              <p>"form" means the form specified in Annexure to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c__ver_20180614" wId="rule_2__subrule_1__cl_c" period="#tg_6">
+            <num>(c)</num>
+            <content>
+              <p>“registered owner” means a person whose name is entered in the register of members of a company as the holder of shares in that company but who does not hold beneficial interest in such shares;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d__ver_20180614" wId="rule_2__subrule_1__cl_d" period="#tg_6">
+            <num>(d)</num>
+            <content>
+              <p>“section” means a section of the Act</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e__ver_20180614" wId="rule_2__subrule_1__cl_e" period="#tg_6">
+            <num>(e)</num>
+            <intro>
+              <p>“significant beneficial owner” means an individual referred to in <ref href="/akn/in/act/2013/18/~sec_90__subsec_1">sub-section (1) of section 90</ref> (holding ultimate beneficial interest of not less than ten per cent.) read with <ref href="/akn/in/act/2013/18/~sec_89__subsec_10">sub-section (10) of section 89</ref>, but whose name is not entered in the register of members of a company as the holder of such shares, and the term ‘significant beneficial ownership’ shall be construed accordingly;</p>
+            </intro>
+            <hcontainer eId="rule_2__subrule_1__cl_e__ver_20180614__hcontainer_1" name="explanation">
+              <num>Explanation I. -</num>
+              <intro>
+                <p>For the purpose of this clause, the significant beneficial ownership, in case of persons other than</p>
+                <p>individuals or natural persons, shall be determined as under–</p>
+              </intro>
+              <subclause eId="rule_2__subrule_1__cl_e__ver_20180614__hcontainer_1__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>where the member is a company, the significant beneficial owner is the natural person, who, whether acting alone or together with other natural persons, or through one or more other persons or trusts, holds not less than ten per cent. share capital of the company or who exercises significant influence or control in the company through other means;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_2__subrule_1__cl_e__ver_20180614__hcontainer_1__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>where the member is a partnership firm, the significant beneficial owner is the natural person, who, whether acting alone or together with other natural persons, or through one or more other persons or trusts, holds not less than ten per cent. of capital or has entitlement of not less than ten per cent. of profits of the partnership;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_2__subrule_1__cl_e__ver_20180614__hcontainer_1__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>where no natural person is identified under (i) or (ii), the significant beneficial owner is the relevant natural person who holds the position of senior managing official;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_2__subrule_1__cl_e__ver_20180614__hcontainer_1__subcl_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>where the member is a trust (through trustee), the identification of beneficial owner(s) shall include identification of the author of the trust, the trustee, the beneficiaries with not less than ten per cent. interest in the trust and any other natural person exercising ultimate effective control over the trust through a chain of control or ownership;</p>
+                </content>
+              </subclause>
+            </hcontainer>
+            <hcontainer eId="rule_2__subrule_1__cl_e__ver_20180614__hcontainer_2" name="explanation">
+              <num>Explanation II.—</num>
+              <content>
+                <p>It is hereby clarified that instruments in the form of global depository receipts, compulsorily convertible preference shares or compulsorily convertible debentures shall be treated as ‘shares’ for the purpose of this clause;</p>
+              </content>
+            </hcontainer>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b" wId="rule_2__subrule_1__cl_b" period="#tg_2">
+            <num>(b)</num>
+            <content>
+              <p>“control” means control as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_27">clause (27) of section 2 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c" period="#tg_2">
+            <num>(c)</num>
+            <content>
+              <p>"form" means the form specified in Annexure to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d" period="#tg_2">
+            <num>(d)</num>
+            <intro>
+              <p>“majority stake” means;-</p>
+            </intro>
+            <subclause eId="rule_2__subrule_1__cl_d__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>holding more than one-half of the equity share capital in the body corporate; or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_d__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>holding more than one-half of the voting rights in the body corporate; or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_d__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>having the right to receive or participate in more than one-half of the distributable dividend or any other distribution by the body corporate;</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e" period="#tg_2">
+            <num>(e)</num>
+            <content>
+              <p>“partnership entity” means a partnership firm registered under the Indian Partnership Act, 1932 (9 of 1932) or a limited liability partnership registered under the Limited Liability Partnership Act, 2008 (6 of 2009);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f" period="#tg_2">
+            <num>(f)</num>
+            <content>
+              <p>“reporting company” means a company as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_20">clause (20) of section 2 of the Act</ref>, required to comply with the requirements of <ref href="/akn/in/act/2013/18/~sec_90">section 90 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_g" period="#tg_2">
+            <num>(g)</num>
+            <content>
+              <p>“section” means a section of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_h" period="#tg_2">
+            <num>(h)</num>
+            <intro>
+              <p>“significant beneficial owner” in relation to a reporting company means an individual referred to in <ref href="/akn/in/act/2013/18/~sec_90__subsec_1">sub-section (1) of section 90</ref>, who acting alone or together, or through one or more persons or trust, possesses one or more of the following rights or entitlements in such reporting company, namely:-</p>
+            </intro>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>holds indirectly, or together with any direct holdings, not less than ten per cent. of the shares;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>holds indirectly, or together with any direct holdings, not less than ten per cent. of the voting rights in the shares;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>has right to receive or participate in not less than ten per cent. of the total distributable dividend, or any other distribution, in a financial year through indirect holdings alone, or together with any direct holdings;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>has right to exercise, or actually exercises, significant influence or control, in any manner other than through direct holdings alone:</p>
+              </content>
+            </subclause>
+            <hcontainer eId="rule_2__subrule_1__cl_h__hcontainer_1" name="explanation">
+              <num>Explanation I. –</num>
+              <content>
+                <p>For the purpose of this clause, if an individual does not hold any right or entitlement indirectly under sub-clauses <ref href="#rule_2__subrule_1__cl_h__subcl_i">(i)</ref>, <ref href="#rule_2__subrule_1__cl_h__subcl_ii">(ii)</ref> or <ref href="#rule_2__subrule_1__cl_h__subcl_iii">(iii)</ref>, he shall not be considered to be a significant beneficial owner.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="rule_2__subrule_1__cl_h__hcontainer_2" name="explanation">
+              <num>Explanation II. –</num>
+              <intro>
+                <p>For the purpose of this clause, an individual shall be considered to hold a right or entitlement directly in the reporting company, if he satisfies any of the following criteria, namely.</p>
+              </intro>
+              <subclause eId="rule_2__subrule_1__cl_h__hcontainer_2__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>the shares in the reporting company representing such right or entitlement are held in the name of the individual;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_2__subrule_1__cl_h__hcontainer_2__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>the individual holds or acquires a beneficial interest in the share of the reporting company under <ref href="/akn/in/act/2013/18/~sec_89__subsec_2">sub-section (2) of section 89</ref>, and has made a declaration in this regard to the reporting company.</p>
+                </content>
+              </subclause>
+            </hcontainer>
+            <hcontainer eId="rule_2__subrule_1__cl_h__hcontainer_3" name="explanation">
+              <num>Explanation III. –</num>
+              <intro>
+                <p>For the purpose of this clause, an individual shall be considered to hold a right or entitlement indirectly in the reporting company, if he satisfies any of the following criteria, in respect of a member of the reporting company, namely:-</p>
+              </intro>
+              <subclause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_i">
+                <num>(i)</num>
+                <intro>
+                  <p>where the member of the reporting company is a body corporate (whether incorporated or registered in India or abroad), other than a limited liability partnership, and the individual,</p>
+                </intro>
+                <clause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_i__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>holds majority stake in that member; or</p>
+                  </content>
+                </clause>
+                <clause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_i__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>holds majority stake in the ultimate holding company (whether incorporated or registered in India or abroad) of that member;</p>
+                  </content>
+                </clause>
+              </subclause>
+              <subclause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>where the member of the reporting company is a Hindu Undivided Family (HUF) (through karta), and the individual is the karta of the HUF;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_iii">
+                <num>(iii)</num>
+                <intro>
+                  <p>where the member of the reporting company is a partnership entity (through itself or a partner), and the individual,-</p>
+                </intro>
+                <clause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_iii__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>is a partner; or</p>
+                  </content>
+                </clause>
+                <clause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_iii__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>holds majority stake in the body corporate which is a partner of the partnership entity; or</p>
+                  </content>
+                </clause>
+                <clause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_iii__cl_c">
+                  <num>(c)</num>
+                  <content>
+                    <p>holds majority stake in the ultimate holding company of the body corporate which is a partner of the partnership entity.</p>
+                  </content>
+                </clause>
+              </subclause>
+              <subclause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_iv">
+                <num>(iv)</num>
+                <intro>
+                  <p>where the member of the reporting company is a trust (through trustee), and the individual,-</p>
+                </intro>
+                <clause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_iv__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>is a trustee in case of a discretionary trust or a charitable trust;</p>
+                  </content>
+                </clause>
+                <clause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_iv__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>is a beneficiary in case of a specific trust;</p>
+                  </content>
+                </clause>
+                <clause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_iv__cl_c">
+                  <num>(c)</num>
+                  <content>
+                    <p>is the author or settlor in case of a revocable trust.</p>
+                  </content>
+                </clause>
+              </subclause>
+              <subclause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_v">
+                <num>(v)</num>
+                <intro>
+                  <p>where the member of the reporting company is,-</p>
+                </intro>
+                <clause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_v__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>a pooled investment vehicle; or</p>
+                  </content>
+                </clause>
+                <clause eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_v__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>an entity controlled by the pooled investment vehicle,</p>
+                  </content>
+                </clause>
+                <hcontainer name="continuation" eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_v__wrap_1">
+                  <content>
+                    <p>based in member State of the Financial Action Task Force on Money Laundering and the regulator of the securities market in such member State is a member of the International Organization of Securities Commissions, and the individual in relation to the pooled investment vehicle,-</p>
+                  </content>
+                </hcontainer>
+                <point eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_v__point_A">
+                  <num>(A)</num>
+                  <content>
+                    <p>is a general partner; or</p>
+                  </content>
+                </point>
+                <point eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_v__point_B">
+                  <num>(B)</num>
+                  <content>
+                    <p>is an investment manager; or</p>
+                  </content>
+                </point>
+                <point eId="rule_2__subrule_1__cl_h__hcontainer_3__subcl_v__point_C">
+                  <num>(C)</num>
+                  <content>
+                    <p>is a Chief Executive Officer where the investment manager of such pooled vehicle is a body corporate or a partnership entity.</p>
+                  </content>
+                </point>
+              </subclause>
+            </hcontainer>
+            <hcontainer eId="rule_2__subrule_1__cl_h__hcontainer_4" name="explanation">
+              <num>Explanation IV.</num>
+              <intro>
+                <p>Where the member of a reporting company is,</p>
+              </intro>
+              <subclause eId="rule_2__subrule_1__cl_h__hcontainer_4__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>a pooled investment vehicle; or</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_2__subrule_1__cl_h__hcontainer_4__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>an entity controlled by the pooled investment vehicle,</p>
+                </content>
+              </subclause>
+              <wrapUp>
+                <p>based in a jurisdiction which does not fulfil the requirements referred to in clause (v) of Explanation III, the provisions of <ref href="#rule_2__subrule_1__cl_h__hcontainer_4__subcl_i">clause (i)</ref> or <ref href="#rule_2__subrule_1__cl_h__hcontainer_4__subcl_ii">clause (ii)</ref> or <ref href="#rule_2__subrule_1__cl_h__subcl_iii">clause (iii)</ref> or clause (iv) of Explanation III, as the case may be, shall apply.</p>
+              </wrapUp>
+            </hcontainer>
+            <hcontainer eId="rule_2__subrule_1__cl_h__hcontainer_5" name="explanation">
+              <num>Explanation V. –</num>
+              <content>
+                <p>For the purpose of this clause, if any individual, or individuals acting through any person or trust, act with a common intent or purpose of exercising any rights or entitlements, or exercising control or significant influence, over a reporting company, pursuant to an agreement or understanding, formal or informal, such individual, or individuals, acting through any person or trust, as the case may be, shall be deemed to be ‘acting together’.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="rule_2__subrule_1__cl_h__hcontainer_6" name="explanation">
+              <num>Explanation VI. –</num>
+              <content>
+                <p>For the purposes of this clause, the instruments in the form of global depository receipts, compulsorily convertible preference shares or compulsorily convertible debentures shall be treated as ‘shares’.</p>
+              </content>
+            </hcontainer>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_i" period="#tg_2">
+            <num>(i)</num>
+            <content>
+              <p>“significant influence” means the power to participate, directly or indirectly, in the financial and operating policy decisions of the reporting company but is not control or joint control of those policies</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used in these rules but not defined and defined in the Act or in Companies (Specification of Definitions Details) Rules, 2014 shall have the meanings respectively assigned to them in the Act and the said Rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2A" wId="rule_2A" period="#tg_2">
+        <num>2A.</num>
+        <heading>Duty of the reporting company</heading>
+        <subrule eId="rule_2A__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Every reporting company shall take necessary steps to find out if there is any individual who is a significant beneficial owner, as defined in <ref href="#rule_2__subrule_1__cl_h">clause (h) of rule 2</ref>, in relation to that reporting company, and if so, identify him and cause such individual to make a declaration in Form No. BEN-1.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_2A__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>Without prejudice to the generality of the steps stated in <ref href="#rule_2A__subrule_1">sub-rule (1)</ref>, every reporting company shall in all cases where its member (other than an individual), holds not less than ten per cent. of its;-</p>
+          </intro>
+          <clause eId="rule_2A__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>shares, or</p>
+            </content>
+          </clause>
+          <clause eId="rule_2A__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>voting rights, or</p>
+            </content>
+          </clause>
+          <clause eId="rule_2A__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>right to receive or participate in the dividend or any other distribution payable in a financial year,</p>
+            </content>
+          </clause>
+          <wrapUp>
+            <p>give notice to such member, seeking information in accordance with <ref href="/akn/in/act/2013/18/~sec_90__subsec_5">sub-section (5) of section 90</ref>, in Form No. BEN-4.</p>
+          </wrapUp>
+        </subrule>
+      </rule>
+      <rule eId="rule_3__ver_20180614" wId="rule_3" period="#tg_6">
+        <num>3.</num>
+        <heading>Declaration of significant beneficial ownership in shares under <ref href="/akn/in/act/2013/18/~sec_90">section 90</ref>
+        </heading>
+        <subrule eId="rule_3__ver_20180614__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Every significant beneficial owner shall file a declaration in Form No. BEN-1 to the company in which he holds the significant beneficial ownership on the date of commencement of these rules within ninety days from such commencement and within thirty days in case of any change in his significant beneficial ownership.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__ver_20180614__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Every individual, who, after the commencement of these rules, acquires significant beneficial ownership in a company, shall file a declaration in Form No. BEN-1 to the company, within thirty days of acquiring such significant beneficial ownership or in case of any change in such ownership.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" wId="rule_3" period="#tg_2">
+        <num>3.</num>
+        <heading>Declaration of significant beneficial ownership under <ref href="/akn/in/act/2013/18/~sec_90">section 90</ref>
+        </heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>On the date of commencement of the Companies (Significant Beneficial Owners) Amendment Rules, 2019, every individual who is a significant beneficial owner in a reporting company, shall file a declaration in Form No. BEN-1 to the reporting company within ninety days from such commencement.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>Every individual, who subsequently becomes a significant beneficial owner, or where his significant beneficial ownership undergoes any change shall file a declaration in Form No. BEN-1 to the reporting company, within thirty days of acquiring such significant beneficial ownership or any change therein.</p>
+          </intro>
+          <hcontainer eId="rule_3__subrule_2__hcontainer_1" name="explanation">
+            <num>Explanation.-</num>
+            <content>
+              <p>Where an individual becomes a significant beneficial owner, or where his significant beneficial ownership undergoes any change, within ninety days of the commencement of the Companies (Significant Beneficial Owners) Amendment Rules, 2019, it shall be deemed that such individual became the significant beneficial owner or any change therein happened on the date of expiry of ninety days from the date of commencement of said rules, and the period of thirty days for filing will be reckoned accordingly.</p>
+            </content>
+          </hcontainer>
+        </subrule>
+      </rule>
+      <rule eId="rule_4__ver_20180614" wId="rule_4" period="#tg_6">
+        <num>4.</num>
+        <heading>Return of significant beneficial owners in shares</heading>
+        <content>
+          <p>Where any declaration under <ref href="#rule_3">rule 3</ref> is received by the company, it shall file a return in Form No. BEN-2 with the Registrar in respect of such declaration, within a period of thirty days from the date of receipt of declaration by it, along with the fees as prescribed in Companies (Registration offices and fees) Rules, 2014.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" wId="rule_4" period="#tg_2">
+        <num>4.</num>
+        <heading>Return of significant beneficial owners in shares</heading>
+        <content>
+          <p>Upon receipt of declaration under <ref href="#rule_3">rule 3</ref>, the reporting company shall file a return in Form No. BEN-2 with the Registrar in respect of such declaration, within a period of thirty days from the date of receipt of such declaration by it, along with the fees as prescribed in Companies (Registration offices and fees) Rules, 2014.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Register of significant beneficial owners</heading>
+        <subrule eId="rule_5__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The company shall maintain a register of significant beneficial owners in Form No. BEN-3.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The register shall be open for inspection during business hours, at such reasonable time of not less than two hours, on every working day as the board may decide, by any member of the company on payment of such fee as may be specified by the company but not exceeding fifty rupees for each inspection.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Notice seeking information about significant beneficial owners</heading>
+        <content>
+          <p>A company shall give notice seeking information in accordance with under <ref href="/akn/in/act/2013/18/~sec_90__subsec_5">sub-section (5) of section 90</ref>, in Form No.</p>
+          <p>BEN-4.</p>
+        </content>
+      </rule>
+      <rule eId="rule_7__ver_20180614" wId="rule_7" period="#tg_6">
+        <num>7.</num>
+        <heading>Application to the Tribunal</heading>
+        <intro>
+          <p>The company may apply to the Tribunal in accordance with <ref href="/akn/in/act/2013/18/~sec_90__subsec_7">sub-section (7) of section 90</ref>, for order directing that the</p>
+          <p>shares in question be subject to restrictions, including –</p>
+        </intro>
+        <clause eId="rule_7__ver_20180614__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>restrictions on the transfer of interest attached to the shares in question;</p>
+          </content>
+        </clause>
+        <clause eId="rule_7__ver_20180614__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>suspension of the right to receive dividend in relation to the shares in question;</p>
+          </content>
+        </clause>
+        <clause eId="rule_7__ver_20180614__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>suspension of voting rights in relation to the shares in question;</p>
+          </content>
+        </clause>
+        <clause eId="rule_7__ver_20180614__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>any other restriction on all or any of the rights attached with the shares in question.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_7" wId="rule_7" period="#tg_2">
+        <num>7.</num>
+        <heading>Application to the Tribunal</heading>
+        <intro>
+          <p>The reporting company shall apply to the Tribunal, -</p>
+        </intro>
+        <subclause eId="rule_7__subcl_i">
+          <num>(i)</num>
+          <content>
+            <p>where any person fails to give the information required by the notice in Form No. BEN-4, within the time specified therein; or</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_7__subcl_ii">
+          <num>(ii)</num>
+          <content>
+            <p>where the information given is not satisfactory,</p>
+          </content>
+        </subclause>
+        <hcontainer name="continuation" eId="rule_7__wrap_1">
+          <content>
+            <p>in accordance with <ref href="/akn/in/act/2013/18/~sec_90__subsec_7">sub-section (7) of section 90</ref>, for order directing that the shares in question be subject to restrictions, including –</p>
+          </content>
+        </hcontainer>
+        <clause eId="rule_7__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>restrictions on the transfer of interest attached to the shares in question;</p>
+          </content>
+        </clause>
+        <clause eId="rule_7__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>suspension of the right to receive dividend or any other distribution in relation to the shares in question;</p>
+          </content>
+        </clause>
+        <clause eId="rule_7__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>suspension of voting rights in relation to the shares in question;</p>
+          </content>
+        </clause>
+        <clause eId="rule_7__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>any other restriction on all or any of the rights attached with the shares in question.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_8__ver_20180614" wId="rule_8" period="#tg_6">
+        <num>8.</num>
+        <heading>Non-Applicability</heading>
+        <content>
+          <p>These rules are not made applicable to the holding of shares of companies/body corporates, in case of pooled</p>
+          <p>investment vehicles/investment funds such as Mutual Funds, Alterative Investment Funds (AIFs), Real Estate</p>
+          <p>Investment Trusts(REITs) and Infrastructure Investment Trusts (InvITs) regulated under SEBI Act.</p>
+        </content>
+      </rule>
+      <rule eId="rule_8" wId="rule_8" period="#tg_2">
+        <num>8.</num>
+        <heading>Non-Applicability</heading>
+        <intro>
+          <p>These rules shall not be made applicable to the extent the share of the reporting company is held by,-</p>
+        </intro>
+        <clause eId="rule_8__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>the authority constituted under <ref href="/akn/in/act/2013/18/~sec_125__subsec_5">sub-section (5) of section 125 of the Act</ref>;</p>
+          </content>
+        </clause>
+        <clause eId="rule_8__cl_b">
+          <num>(b)</num>
+          <intro>
+            <p>its holding reporting company:</p>
+          </intro>
+          <proviso eId="rule_8__cl_b__proviso_1">
+            <content>
+              <p>Provided that the details of such holding reporting company shall be reported in Form No. BEN-2.</p>
+            </content>
+          </proviso>
+        </clause>
+        <clause eId="rule_8__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>the Central Government, State Government or any local Authority;</p>
+          </content>
+        </clause>
+        <clause eId="rule_8__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>(i) a reporting company, or</p>
+            <p>(ii) a body corporate, or</p>
+            <p>(iii) an entity, controlled by the Central Government or by any State Government or Governments, or partly by the Central Government and partly by one or more State Governments;</p>
+          </content>
+        </clause>
+        <clause eId="rule_8__cl_e">
+          <num>(e)</num>
+          <content>
+            <p>Securities and Exchange Board of India registered Investment Vehicles such as mutual funds, alternative investment funds (AIF), Real Estate Investment Trusts (REITs), Infrastructure Investment Trust (InVITs) regulated by the Securities and Exchange Board of India,</p>
+          </content>
+        </clause>
+        <clause eId="rule_8__cl_f">
+          <num>(f)</num>
+          <content>
+            <p>Investment Vehicles regulated by Reserve Bank of India, or Insurance Regulatory and Development Authority of India, or Pension Fund Regulatory and Development Authority.</p>
+          </content>
+        </clause>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1__ver_20180614" wId="sched_1" period="#tg_6">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/!schedule_1_20180614" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E" />
+                <FRBRalias value="The Companies (Significant Beneficial Owners) Rules, 2018: Form No. BEN-1" name="title" />
+                <FRBRdate date="2018-06-14" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="561E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_1_20180614" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15" />
+                <FRBRdate date="2024-07-15" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_1_20180614.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. BEN-1</p>
+            <p class="heading">Declaration by the beneficial owner who holds or acquires significant beneficial ownership in shares</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="table" eId="sched_1__ver_20180614__table_1">
+              <content>
+                <table eId="sched_1__ver_20180614__table_1__table_1">
+                  <tr>
+                    <th>
+                      <p>To- Name of the Registered 1. Particulars i) Class ii) Number iii) Shares/ Certificate Folio iv) Shares/ DP No. of Any v) Nominal vi) Paid 2. Particulars PAN * Sl. No.</p>
+                    </th>
+                    <th>
+                      <p>[Pursuant to company: office address: of the shares in which of shares: and percentage of securities in physical Distinctive numbers: From.......... No.: No. securities in Demat ID/ Client ID : shares: other: value of shares: up value of shares: of the holder of the Name of Beneficial</p>
+                    </th>
+                    <th>
+                      <p>section 90(1) of the significant beneficial shares: form To........... form significant beneficial interest the Address Owner mail id</p>
+                    </th>
+                    <th>
+                      <p>Companies Act, 2013 and interest is held by the and E- Date of Birth/</p>
+                    </th>
+                    <th>
+                      <p>rule 3(1)/3(2)] person making declaration: Age Father’s/ Mother’s/ Spouse’s name</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <th>
+                      <p>(1)</p>
+                    </th>
+                    <th>
+                      <p>(2)</p>
+                    </th>
+                    <th>
+                      <p>(3)</p>
+                    </th>
+                    <th>
+                      <p>(4)</p>
+                    </th>
+                    <th>
+                      <p>(5)</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>Occupation</p>
+                      <p>(6) 3. Declaration In pursuance that I hold / registered in 4. Particulars PAN * Sl. No.</p>
+                      <p>(1) Occupation</p>
+                      <p>(6) 5. Details of i) Date ii) Mode iii) Nature iv) Reasons v) vi) Direct/ 6. Particulars i) Name ii) Whether (If not, such iii) Date: Place: Signature of CERTIFICATE I hereby certify ................ Signature of Date: Place: Enclosures:</p>
+                    </td>
+                    <td>
+                      <p>Nationality</p>
+                      <p>(7) of sub-section (1) of have acquired a significant the name of the person of the registered owner Name of registered owner</p>
+                      <p>(2) Nationality</p>
+                      <p>(7) the significant beneficial of creation / acquisition of acquisition of of the significant for not registering Particulars of the Indirect percentage of the person from whom of the transferor of shares were registered whether any declaration declaration) Particulars of the instrument/ the holder of the significant that the significant the person who has</p>
+                      <p>(a) Proof of identity of</p>
+                      <p>(b) Instrument/document</p>
+                    </td>
+                    <td>
+                      <p>CIN (in company)</p>
+                      <p>(8) <ref href="/akn/in/act/2013/18/~sec_90">section 90</ref> of the beneficial interest whose particulars are the Address and</p>
+                      <p>(3) PAN/UIN/CIN case of company)</p>
+                      <p>(8) interest: of significant beneficial significant beneficial interest: beneficial interest: shares in my name: instrument/document, if any, of voting rights: the significant significant beneficial interest: in his name: under sub-section (2) document, if any, beneficial interest beneficial interest in transferred the significant the registered owner and under which the</p>
+                    </td>
+                    <td>
+                      <p>case of Passport case of national)</p>
+                      <p>(9) Companies Act 2013, I in the above mentioned furnished below: E-mail id Date of Age</p>
+                      <p>(4) (in Passport case of national)</p>
+                      <p>(9) interest: Allotment /Transfer showing the creation of beneficial interest is acquired, of <ref href="/akn/in/act/2013/18/~sec_89">section 89</ref> was filed showing the transfer of the shares mentioned beneficial interest in holder of the significant significant beneficial interest</p>
+                    </td>
+                    <td>
+                      <p>No. (in foreign ..........................................hereby declare shares of the company which are Birth/ Father’s/ Spouse’s name</p>
+                      <p>(5) No. (in foreign / others, specify such significant beneficial interest: if applicable: by him to the company. If so, date of such significant beneficial interest: above has been transferred by me on the shares beneficial interest is created/ transferred/changed.</p>
+                    </td>
+                  </tr>
+                </table>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E" />
+                <FRBRalias value="The Companies (Significant Beneficial Owners) Rules, 2018: Form No. BEN-1" name="title" />
+                <FRBRdate date="2018-06-14" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="561E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15" />
+                <FRBRdate date="2024-07-15" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. BEN-1</p>
+            <p class="heading">Declaration by the beneficial owner who holds or acquires significant beneficial ownership in shares</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_90__subsec_1">section 90(1) of the Companies Act, 2013</ref> and rule <ref href="#rule_2A">2A</ref>, <ref href="#rule_3">3</ref>]</p>
+                <p>To</p>
+                <p>Name of the company:</p>
+                <p>Registered office address:</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__para_1">
+              <num>1.</num>
+              <content>
+                <p>Purpose of filing the form (choose any one)</p>
+                <p>For declaration of Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref>
+                </p>
+                <p>For Change in Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref> ID of the Significant Beneficial Owner</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_2">
+              <num>2.</num>
+              <intro>
+                <p>Particulars of the holder of the significant beneficial interest: Name of the Significant Beneficial Owner (Given name and last Name) Address and Email id Date of Birth/Age Father’s/ Mother’s/Spouse’s name Occupation Nationality Passport No. (in case of foreign national)</p>
+                <p>3A. Nature of indirect holding or exercise of right in the reporting company through member of the reporting company (where more than one repeat this para of the Form)</p>
+              </intro>
+              <clause eId="sched_1__para_2__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Type of Member (Company/ LLP/Any other Body Corporate/HUF/ Partnership Firm/Discretionary Trust/Charitable trust/Specific Trust/Revocable Trust /Pooled Investment vehicle (PIV) / Entity controlled by PIV)</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__para_2__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Corporate Identity number(CIN) or Limited Liability Partnership Identification number(LLPIN) or any other registration number allotted by the regulator established under the Act</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__para_2__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>Name of the Member</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__para_2__cl_d">
+                <num>(d)</num>
+                <intro>
+                  <p>Address</p>
+                  <p>Line I Line II</p>
+                  <p>City State</p>
+                  <p>Country Pin Code (e) Nature of indirect holding or exercise of right in the reporting company:</p>
+                  <p>By virtue of shares % By virtue of voting rights in shares % By virtue of rights on distributable dividend or any other distribution % By virtue of exercise of control (attach copy of agreement) By virtue of exercise of significant influence (attach copy of agreement)</p>
+                  <p>(f) Status of significant beneficial owner in the member of the reporting company (choose any one)</p>
+                  <p>Individual in case of company or any other body corporate Partner in case of partnership firm or LLP Karta in case of HUF Trustee in case of a discretionary trust or charitable trust Beneficiary in case of a specific trust Author or settlor in case of a revocable trust General Partner, Investment Manager or CEO in case of pooled investment vehicle or entity controlled by pooled investment vehicle</p>
+                  <p>(g) In case the member is a partnership firm or LLP, specify whether significant beneficial owner: is a partner holds majority stake in the body corporate partner holds majority stake in the ultimate holding company of the body corporate partner</p>
+                  <p>(h) In case the member is a company or any other body corporate, specify whether significant beneficial owner holds: majority stake in such company or body corporate majority stake in the ultimate holding company of such company or body corporate</p>
+                </intro>
+                <subclause eId="sched_1__para_2__cl_d__subcl_i">
+                  <num>(i)</num>
+                  <content>
+                    <p>Whether Significant Beneficial Owner has any direct holding or right in the reporting company Yes No If yes, enter details below:</p>
+                    <p>By virtue of shares % By virtue of voting rights in shares % By virtue of rights on distributable dividend or any other distribution % By virtue of exercise of control (attach copy of agreement) By virtue of exercise of significant influence (attach copy of agreement)</p>
+                  </content>
+                </subclause>
+                <wrapUp>
+                  <p>Date: Place: Signature of the holder of the significant beneficial interest Attachments:</p>
+                </wrapUp>
+              </clause>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2__ver_20180614" wId="sched_2" period="#tg_6">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/!schedule_2_20180614" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E" />
+                <FRBRalias value="The Companies (Significant Beneficial Owners) Rules, 2018: Form No. BEN-2" name="title" />
+                <FRBRdate date="2018-06-14" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="561E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_2_20180614" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15" />
+                <FRBRdate date="2024-07-15" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_2_20180614.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. BEN-2</p>
+            <p class="heading">Return to the Registrar in respect of declaration under section 90 received by the company</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="table" eId="sched_2__ver_20180614__table_1">
+              <content>
+                <table eId="sched_2__ver_20180614__table_1__table_1">
+                  <tr>
+                    <th>
+                      <p>O For Total 1. (a) (b) GLN: 2. (a) (b) (c) 3. Particulars PAN * S. No.</p>
+                    </th>
+                    <th>
+                      <p>Significant beneficial percentage CIN: Name of the company: Registered office E-mail id: of significant Prefill Date declarations under section (1) section 90</p>
+                    </th>
+                    <th>
+                      <p>[Pursuant to section ownership O O Date O SRN Total address: beneficial interest: of Date of of the sub- declarations of the company</p>
+                    </th>
+                    <th>
+                      <p>90(4) of the For Change in Significant of Change . of BEN-2 latest(last) Ownership percentage receipt Particulars said created by Class of shares</p>
+                    </th>
+                    <th>
+                      <p>Companies Act, 2013 and beneficial ownership filed for significant of shares in respect of No. of shares</p>
+                    </th>
+                    <th>
+                      <p>rule 4] beneficial which beneficial interest is Distinctive Nos. of shares/ DP and Client ID of shares</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <th>
+                      <p>(1)</p>
+                    </th>
+                    <th>
+                      <p>(2)</p>
+                    </th>
+                    <th>
+                      <p>(3)</p>
+                    </th>
+                    <th>
+                      <p>(4)</p>
+                    </th>
+                    <th>
+                      <p>(5)</p>
+                    </th>
+                    <th>
+                      <p>(6)</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>Particulars beneficial Face value</p>
+                      <p>(7) Particulars Nationality</p>
+                      <p>(14) Father’s/</p>
+                      <p>(19) Date: Place: Attachments:1.</p>
+                    </td>
+                    <td>
+                      <p>of shares interest is created of shares of registered PAN/UIN/CIN (in case company)</p>
+                      <p>(15) Spouse’s Name Declaration</p>
+                    </td>
+                    <td>
+                      <p>in respect of Paid up value of</p>
+                      <p>(8) owner Passport of (in case foreign national)</p>
+                      <p>(16) under <ref href="/akn/in/act/2013/18/~sec_90">section 90</ref>
+                      </p>
+                    </td>
+                    <td>
+                      <p>which Particulars of shares Name of registered owner</p>
+                      <p>(9) Particulars of Name &amp; No. of</p>
+                      <p>(17) Date and interest</p>
+                      <p>(20)</p>
+                      <p>(1); 2. Optional</p>
+                    </td>
+                    <td>
+                      <p>registered owner the Address Date and e- Birth/ mail id</p>
+                      <p>(10) (11) beneficial owner Nationality Nature of beneficial attachments, if any.</p>
+                    </td>
+                    <td>
+                      <p>of Father’s/ Occupation Age Spouse’s name</p>
+                      <p>(12) (13) Address and e-mail id</p>
+                      <p>(18) Remarks</p>
+                      <p>(21)</p>
+                    </td>
+                  </tr>
+                </table>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2__ver_20190208" wId="sched_2" period="#tg_4">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/!schedule_2_20190208" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E" />
+                <FRBRalias value="The Companies (Significant Beneficial Owners) Rules, 2018: FORM NO. BEN-2 Return to the Registrar in respect of" name="title" />
+                <FRBRdate date="2018-06-14" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="561E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_2_20190208" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15" />
+                <FRBRdate date="2024-07-15" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_2_20190208.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. BEN-2 Return to the Registrar in respect of</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__ver_20190208__intro">
+              <content>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_90__subsec_4">section 90(4)</ref> of The Companies declaration under <ref href="/akn/in/act/2013/18/~sec_90">section 90</ref> Act, 2013 and rule <ref href="#rule_4">4</ref> and <ref href="#rule_8">8</ref> of The Companies (Significant Beneficial Owners) Rules, 2018]</p>
+                <p>Form language o English o Hindi</p>
+                <p>Refer the instruction kit for filing the form.</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_2__ver_20190208__para_1">
+              <num>1.</num>
+              <clause eId="sched_2__ver_20190208__para_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Corporate Identity Number (CIN) of company Pre-fill</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20190208__para_2">
+              <num>2.</num>
+              <clause eId="sched_2__ver_20190208__para_2__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Name of the company</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__ver_20190208__para_2__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Registered Office Address</p>
+                </content>
+              </clause>
+              <clause eId="sched_2__ver_20190208__para_2__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>*email Id</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20190208__para_3">
+              <num>3.</num>
+              <content>
+                <p>* Purpose of filing the form</p>
+                <p>For declaration of Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref>
+                </p>
+                <p>Number of Significant Beneficial Owners for whom the form is being filed</p>
+                <p>For Change in Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref>
+                </p>
+                <p>ID of the Significant Beneficial Owner</p>
+                <p>For declaration of holding reporting company CIN of the holding reporting company</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20190208__para_4">
+              <num>4.</num>
+              <point eId="sched_2__ver_20190208__para_4__point_A">
+                <num>(A)</num>
+                <content>
+                  <p>Number of Members through whom indirect holding or right in reporting company is being exercised</p>
+                </content>
+              </point>
+              <point eId="sched_2__ver_20190208__para_4__point_B">
+                <num>(B)</num>
+                <intro>
+                  <p>Details of the Member I. * Manner in which significant beneficial interest is being held or exercised either indirectly or together with any direct holding or right (select one or more as may be applicable)</p>
+                  <p>By virtue of shares % By virtue of voting rights in shares % By virtue of rights on distributable dividend or any other distribution % By virtue of exercise of control (attach copy of agreement) By virtue of exercise of significant influence (attach copy of agreement)</p>
+                  <p>Particulars of the Member</p>
+                </intro>
+                <clause eId="sched_2__ver_20190208__para_4__point_B__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>Type of Member</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_B__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>Corporate Identity number(CIN) or Foreign Company Registration Pre-fill Number (FCRN) or Limited liability partnership Identification number(LLPIN) or any other registration number</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_B__cl_c">
+                  <num>(c)</num>
+                  <content>
+                    <p>Name of the Member</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_B__cl_d">
+                  <num>(d)</num>
+                  <content>
+                    <p>Address</p>
+                    <p>Line I</p>
+                    <p>Line II</p>
+                    <p>City State</p>
+                    <p>Country Pin Code</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_B__cl_e">
+                  <num>(e)</num>
+                  <content>
+                    <p>Email ID of the Member</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_B__cl_f">
+                  <num>(f)</num>
+                  <content>
+                    <p>Date of entry of name in register u/s 88 (DD/MM/YYYY)</p>
+                  </content>
+                </clause>
+              </point>
+              <point eId="sched_2__ver_20190208__para_4__point_C">
+                <num>(C)</num>
+                <intro>
+                  <p>Status of the SBO (D) Whether individual (SBO) has majority stake in the Member of the Reporting Company Ultimate Holding Company of the member of the reporting company</p>
+                  <p>Corporate Identity number (CIN) or FCRN or any other registration number Pre-fill</p>
+                  <p>Name of the ultimate holding company</p>
+                  <p>(E) Whether the individual (SBO): is a Partner of the member holds majority stake in the body corporate partner holds majority stake in the ultimate holding company of the body corporate partner</p>
+                  <p>Pre-fill Corporate Identity number(CIN) or FCRN or any other registration number</p>
+                  <p>Name of the body corporate partner/ ultimate holding company</p>
+                  <p>(F) Particulars of the Significant Beneficial Owner</p>
+                </intro>
+                <clause eId="sched_2__ver_20190208__para_4__point_C__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>Name First name Last name Middle name</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_C__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>Father’s Name (Even married women must give father’s name) First name Last name Middle name</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_C__cl_c">
+                  <num>(c)</num>
+                  <content>
+                    <p>Date of birth (DD/MM/YYYY)</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_C__cl_d">
+                  <num>(d)</num>
+                  <content>
+                    <p>Nationality</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_C__cl_e">
+                  <num>(e)</num>
+                  <content>
+                    <p>Whether a citizen of India O Yes O No</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_C__cl_f">
+                  <num>(f)</num>
+                  <content>
+                    <p>Income Tax PAN Verify Income-tax PAN Details</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_C__cl_g">
+                  <num>(g)</num>
+                  <content>
+                    <p>Passport Number</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_C__cl_h">
+                  <num>(h)</num>
+                  <content>
+                    <p>Address Line I</p>
+                    <p>Line II</p>
+                    <p>City State</p>
+                    <p>Country Pin Code</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_C__cl_i">
+                  <num>(i)</num>
+                  <content>
+                    <p>Email ID of the Significant Beneficial Owner</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_C__cl_j">
+                  <num>(j)</num>
+                  <content>
+                    <p>Date of acquiring Significant Beneficial Interest (DD/MM/YYYY)</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_C__cl_k">
+                  <num>(k)</num>
+                  <content>
+                    <p>Date of declarations under <ref href="/akn/in/act/2013/18/~sec_90__subsec_1">sub-section (1) of section 90</ref> (DD/MM/YYYY)</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_C__cl_l">
+                  <num>(l)</num>
+                  <content>
+                    <p>Date of receipt of the declaration by the company (DD/MM/YYYY)</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190208__para_4__point_C__cl_m">
+                  <num>(m)</num>
+                  <content>
+                    <p>Whether Significant Beneficial Owner has any direct holding or right in the reporting company</p>
+                    <p>O Yes O No</p>
+                    <p>If yes, enter details below: By virtue of shares % By virtue of voting rights in shares % By virtue of rights on distributable dividend or any other distribution % By virtue of exercising control (attach copy of agreement) By virtue of exercising significant influence (attach copy of agreement)</p>
+                  </content>
+                </clause>
+                <wrapUp>
+                  <p>Attachments:</p>
+                  <p>List of</p>
+                  <p>1. *Declaration under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref>
+                  </p>
+                  <p>2. Optional attachments, if any</p>
+                  <p>Remove attachment</p>
+                  <p>Declaration</p>
+                  <p>To the best of my knowledge and belief, the information given in this form and attachments is correct and complete. I have been authorized by board of directors’ resolution dated* (DD/MM/YYYY) to sign and submit this form.</p>
+                  <p>*To be digitally signed by DSC BOX</p>
+                  <p>*Designation</p>
+                  <p>*Director identification number of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of company secretary.</p>
+                  <p>Certificate by Practicing Professional</p>
+                  <p>It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder for the subject matter of this form and matters incidental thereto and I have verified the above particulars (including attachment(s)) from the original records maintained by the Company which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed. O Chartered Accountant (in whole-time practice) or O Cost Accountant (in whole-time practice) or O Company Secretary (in whole-time practice) DSC BOX Whether Associate or Fellow O Associate O Fellow Membership Number Certificate of Practice Number</p>
+                  <p>Modify Check form Prescrutiny Submit</p>
+                </wrapUp>
+              </point>
+            </paragraph>
+            <hcontainer eId="sched_2__ver_20190208__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is also drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> which provide for punishment for false statement and punishment for false evidence respectively.</p>
+                <p>This e-Form has been taken on file maintained by the register of companies through electronic mode and on the basis of statement of correctness given by the Director and professional.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2__ver_20190701" wId="sched_2" period="#tg_5">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/!schedule_2_20190701" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E" />
+                <FRBRalias value="The Companies (Significant Beneficial Owners) Rules, 2018: FORM NO. BEN-2 Return to the Registrar in respect of" name="title" />
+                <FRBRdate date="2018-06-14" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="561E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_2_20190701" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15" />
+                <FRBRdate date="2024-07-15" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_2_20190701.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. BEN-2 Return to the Registrar in respect of</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__ver_20190701__intro">
+              <content>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_90__subsec_4">section 90(4)</ref> of The Companies declaration under <ref href="/akn/in/act/2013/18/~sec_90">section 90</ref> Act, 2013 and <ref href="#rule_4">rule 4</ref> and <ref href="#rule_8">rule 8 of the Companies (Significant Beneficial Owners) Rules, 2018</ref>]</p>
+                <p>Form language o English o Hindi</p>
+                <p>Refer the instruction kit for filing the form.</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_2__ver_20190701__para_1">
+              <num>1.</num>
+              <clause eId="sched_2__ver_20190701__para_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Corporate Identity Number (CIN) of company Pre-fill</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20190701__para_2">
+              <num>2.</num>
+              <clause eId="sched_2__ver_20190701__para_2__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Name of the company (b) Registered Office Address</p>
+                  <p>(c) *email Id</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_2__ver_20190701__para_3">
+              <num>3.</num>
+              <intro>
+                <p>* Purpose of filing the form</p>
+                <p>For declaration of holding reporting company CIN of the holding reporting company</p>
+                <p>For declaration of Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref>
+                </p>
+                <p>Number of Significant Beneficial Owners for whom the form is being filed</p>
+                <p>For Change in Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref>
+                </p>
+                <p>Significant Beneficial Owner Number of Members through whom indirect holding or</p>
+                <p>right in reporting company is being exercised SBO1 SBO2 SBO3 SBO4 SBO5 SBO6 SBO7 SBO8 SBO9</p>
+                <p>SBO1 I.</p>
+              </intro>
+              <point eId="sched_2__ver_20190701__para_3__point_A">
+                <num>(A)</num>
+                <intro>
+                  <p>Details of the Member * Manner in which significant beneficial interest is being held or exercised either indirectly or together with any direct holding or right (select one or more as may be applicable)</p>
+                  <p>By virtue of shares % By virtue of voting rights in shares % By virtue of rights on distributable dividend or any other distribution % By virtue of exercise of control (attach copy of agreement) By virtue of exercise of significant influence (attach copy of agreement)</p>
+                  <p>Particulars of the Member</p>
+                </intro>
+                <clause eId="sched_2__ver_20190701__para_3__point_A__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>Type of Member</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190701__para_3__point_A__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>Corporate Identity number(CIN) or Foreign Company Registration Pre-fill Number (FCRN) or Limited liability partnership Identification number(LLPIN) or any other registration number</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190701__para_3__point_A__cl_c">
+                  <num>(c)</num>
+                  <content>
+                    <p>Name of the Member</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190701__para_3__point_A__cl_d">
+                  <num>(d)</num>
+                  <content>
+                    <p>Address</p>
+                    <p>Line I</p>
+                    <p>Line II</p>
+                    <p>City State</p>
+                    <p>Country Pin Code (e) Email ID of the Member</p>
+                    <p>(f) Date of entry of name in register u/s 88 (DD/MM/YYYY)</p>
+                  </content>
+                </clause>
+              </point>
+              <point eId="sched_2__ver_20190701__para_3__point_B">
+                <num>(B)</num>
+                <content>
+                  <p>Status of the SBO</p>
+                </content>
+              </point>
+              <point eId="sched_2__ver_20190701__para_3__point_C">
+                <num>(C)</num>
+                <content>
+                  <p>Whether individual (SBO) has majority stake in the Member of the Reporting Company Ultimate Holding Company of the member of the reporting company</p>
+                  <p>Corporate Identity number (CIN) or FCRN or any other registration number Pre-fill</p>
+                  <p>Name of the ultimate holding company</p>
+                </content>
+              </point>
+              <point eId="sched_2__ver_20190701__para_3__point_D">
+                <num>(D)</num>
+                <content>
+                  <p>Whether the individual (SBO): is a Partner of the member holds majority stake in the body corporate partner holds majority stake in the ultimate holding company of the body corporate partner</p>
+                  <p>Corporate Identity number(CIN) or FCRN or any other registration number Pre-fill</p>
+                  <p>Name of the body corporate partner/ ultimate holding company</p>
+                </content>
+              </point>
+              <point eId="sched_2__ver_20190701__para_3__point_E">
+                <num>(E)</num>
+                <intro>
+                  <p>Particulars of the Significant Beneficial Owner</p>
+                  <p>ID of the Significant Beneficial Owner Pre-fill</p>
+                </intro>
+                <clause eId="sched_2__ver_20190701__para_3__point_E__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>Name First name Last name Middle name</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190701__para_3__point_E__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>Father’s Name (Even married women must give father’s name) First name Last name Middle name</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190701__para_3__point_E__cl_c">
+                  <num>(c)</num>
+                  <content>
+                    <p>Date of birth (DD/MM/YYYY)</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190701__para_3__point_E__cl_d">
+                  <num>(d)</num>
+                  <content>
+                    <p>Nationality</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190701__para_3__point_E__cl_e">
+                  <num>(e)</num>
+                  <content>
+                    <p>Whether a citizen of India O Yes O No</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190701__para_3__point_E__cl_f">
+                  <num>(f)</num>
+                  <content>
+                    <p>Income Tax PAN Verify Income-tax PAN Details</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190701__para_3__point_E__cl_g">
+                  <num>(g)</num>
+                  <content>
+                    <p>Passport Number</p>
+                  </content>
+                </clause>
+                <clause eId="sched_2__ver_20190701__para_3__point_E__cl_h">
+                  <num>(h)</num>
+                  <content>
+                    <p>Address Line I</p>
+                    <p>Line II</p>
+                    <p>City State</p>
+                    <p>Country Pin Code (i) Email ID of the Significant Beneficial Owner</p>
+                    <p>(j) Date of acquiring Significant Beneficial Interest (DD/MM/YYYY)</p>
+                    <p>(k) Date of declarations under <ref href="/akn/in/act/2013/18/~sec_90__subsec_1">sub-section (1) of section 90</ref> (DD/MM/YYYY)</p>
+                    <p>(l) Date of receipt of the declaration by the company (DD/MM/YYYY)</p>
+                    <p>(m) Whether Significant Beneficial Owner has any direct holding or right in the reporting company</p>
+                    <p>O Yes O No</p>
+                    <p>If yes, enter details below: By virtue of shares % By virtue of voting rights in shares % By virtue of rights on distributable dividend or any other distribution % By virtue of exercise of control (attach copy of agreement) By virtue of exercise of significant influence (attach copy of agreement)</p>
+                    <p>List of</p>
+                  </content>
+                </clause>
+                <wrapUp>
+                  <p>Attachments: AAA5Attachmen</p>
+                  <p>1. *Declaration under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref>
+                  </p>
+                  <p>2. Optional attachments, if any</p>
+                  <p>Remove attachment</p>
+                  <p>Declaration</p>
+                  <p>To the best of my knowledge and belief, the information given in this form and attachments is correct and complete. I</p>
+                  <p>have been authorized by board of directors’ resolution dated* (DD/MM/YYYY) to sign and</p>
+                  <p>submit this form.</p>
+                  <p>*To be digitally signed by DSC BOX</p>
+                  <p>*Designation</p>
+                  <p>*Director identification number of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of company secretary.</p>
+                  <p>Certificate by Practicing Professional</p>
+                  <p>It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder for the</p>
+                  <p>subject matter of this form and matters incidental thereto and I have verified the above particulars (including</p>
+                  <p>attachment(s)) from the original records maintained by the Company which is subject matter of this form and found them</p>
+                  <p>to be true, correct and complete and no information material to this form has been suppressed. O Chartered Accountant (in whole-time practice) or O Cost Accountant (in whole-time practice) or O Company Secretary (in whole-time practice) DSC BOX Whether Associate or Fellow O Associate O Fellow Membership Number Certificate of Practice Number</p>
+                  <p>Modify Check form Prescrutiny Submit</p>
+                  <p>Note : Attention is also drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> which provide for punishment for false statement</p>
+                  <p>and punishment for false evidence respectively.</p>
+                  <p>This e-Form has been taken on file maintained by the register of companies through electronic mode and on the</p>
+                  <p>basis of statement of correctness given by the Director and professional.</p>
+                </wrapUp>
+              </point>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" wId="sched_2" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E" />
+                <FRBRalias value="The Companies (Significant Beneficial Owners) Rules, 2018: Form No. BEN-2" name="title" />
+                <FRBRdate date="2018-06-14" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="561E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15" />
+                <FRBRdate date="2024-07-15" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. BEN-2</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>Return to the Registrar in respect of declaration under <ref href="/akn/in/act/2013/18/~sec_90">section 90</ref> [Pursuant to <ref href="/akn/in/act/2013/18/~sec_90__subsec_4">section 90(4) of the Companies Act, 2013</ref> and <ref href="#rule_4">rule 4</ref> and <ref href="#rule_8">rule 8 of the Companies (Significant Beneficial Owners) Rules, 2018</ref>]</p>
+                <p>Refer instruction kit for filing the form All fields marked in * are mandatory</p>
+                <p>Company Information</p>
+                <p>1 *Corporate Identity Number (CIN)</p>
+                <p>2(a) *Name of the Company (b) *Registered office address (c) *email id</p>
+                <p>3 *Purpose of filing the form</p>
+                <p>For declaration of holding reporting company For declaration of Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref>
+                </p>
+                <p>For change in particulars of existing Significant Beneficial For change of existing Significant Beneficial</p>
+                <p>Ownership under Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref>
+                  <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref>
+                </p>
+                <p>Change of the existing holding reporting company</p>
+                <p>4 For declaration of holding reporting company (applicable in case ‘For declaration of holding reporting company’ is selected in data field 3)</p>
+                <p>(e) Email ID of the Member</p>
+                <p>(f) Date of entry of name in register u/s 88 (DD/MM/YYYY)</p>
+                <p>(c) Corporate Identity number (CIN) or Foreign Company Registration Number (FCRN) or any other registration number</p>
+                <p>(d) Name of the ultimate holding company (e) Whether the individual (SBO):</p>
+                <p>(f) Corporate Identity number (CIN) or Foreign Company Registration Number (FCRN) or any other registration number</p>
+                <p>(g) Name of the body corporate partner / ultimate holding company</p>
+                <p>(ii) Passport Number (b) Name of the Significant Beneficial Owner (b)(i) First Name (ii) Middle Name (iii) Last Name (c) Father’s Name (Even married women must give father’s name) (c)(i) First Name (ii) Middle Name (iii) Last Name (d) Date of Birth (DD/MM/YYYY) (e) Nationality (f) Whether a citizen of India Yes No (g) Address of Significant Beneficial Owner (g)(i) Address Line 1 (ii) Address Line 2 (iii) Country (iv) Pin Code/Zip code (v) Area/Locality (vi) City (vii) District (viii) State/UT (ix) Email ID of the Significant Beneficial Owner (h)(i) Date of acquiring Significant Beneficial Interest (DD/MM/YYYY)</p>
+                <p>(ii) Date of declarations under <ref href="/akn/in/act/2013/18/~sec_90__subsec_1">sub-section (1) of section 90</ref> (DD/MM/YYYY)</p>
+                <p>(iii) Date of receipt of the declaration by the company (DD/MM/YYYY)</p>
+                <p>(c) CIN of the holding reporting company</p>
+                <p>(d) Name of the holding reporting company</p>
+                <p>(c) *Declaration under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref> Max 2 MB Choose Remove Download</p>
+                <p>(d) Optional attachment, if any. Max 2 MB Choose Remove Download</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>CIN of the holding reporting company</p>
+              </content>
+            </clause>
+            <clause eId="sched_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>Name of the holding reporting company</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_2__wrap_1" name="wrap">
+              <content>
+                <p>5 (a) For declaration of Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref> (applicable in case ‘For declaration of Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref>’ is selected in data field 3)</p>
+              </content>
+            </hcontainer>
+            <subclause eId="sched_2__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>Number of Significant Beneficial Owners for whom the form is being filed</p>
+              </content>
+            </subclause>
+            <hcontainer eId="sched_2__wrap_2" name="wrap">
+              <content>
+                <p>Significant Beneficial Number of Members through whom indirect holding or right in reporting company is Owner being exercised SBO1</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_3" name="wrap">
+              <content>
+                <p>SBO2…</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_4" name="wrap">
+              <content>
+                <p>Add row Delete row Download excel Template Import from Excel</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_5" name="wrap">
+              <content>
+                <p>5 (b) For change in particulars of Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref> (applicable in case ‘For change in particulars of Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref>’ is selected in data</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_6" name="wrap">
+              <content>
+                <p>field 3)</p>
+              </content>
+            </hcontainer>
+            <subclause eId="sched_2__subcl_i_dup">
+              <num>(i)</num>
+              <content>
+                <p>Number of Significant Beneficial Owners for whom particulars are to be changed</p>
+                <p>Significant Beneficial Number of Members through whom indirect holding or right in reporting company is Owner being exercised SBO1</p>
+                <p>SBO2…</p>
+                <p>Add row Delete row Download excel Template Import from Excel</p>
+                <p>5 (c) For change of existing Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref> (applicable in case ‘For change (leading to removal) of existing Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90</ref>’ is</p>
+                <p>selected in data field 3)</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_i_dup_dup">
+              <num>(i)</num>
+              <content>
+                <p>Number of Significant Beneficial Owner to be changed</p>
+                <p>Download excel Template Import from Excel</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>ID of the Significant Beneficial Owner to be changed</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>Name of Significant Beneficial Owner to be changed</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>Date of change of Significant Beneficial Interest (DD/MM/YYYY)</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_v">
+              <num>(v)</num>
+              <content>
+                <p>Date of declarations under <ref href="/akn/in/act/2013/18/~sec_90__subsec_1">sub-section (1) of section 90</ref> (DD/MM/YYYY)</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_vi">
+              <num>(vi)</num>
+              <content>
+                <p>Date of receipt of the declaration by the company (DD/MM/YYYY)</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_vii">
+              <num>(vii)</num>
+              <content>
+                <p>Whether control or significant influence has ceased Yes No</p>
+                <p>If yes, provide copy of relevant document Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_viii">
+              <num>(viii)</num>
+              <content>
+                <p>Details of direct or indirect control by the SBO after such cessation/change (select all that apply)</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_i_dup_dup_dup">
+              <num>(i)</num>
+              <content>
+                <p>By virtue of shares %</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_ii_dup">
+              <num>(ii)</num>
+              <content>
+                <p>By virtue of voting rights in shares %</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_iii_dup">
+              <num>(iii)</num>
+              <content>
+                <p>By virtue of rights on distributable dividend or any other distribution %</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_iv_dup">
+              <num>(iv)</num>
+              <content>
+                <p>By virtue of exercise of control (attach copy of agreement)</p>
+                <p>Copy of Agreement Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_v_dup">
+              <num>(v)</num>
+              <content>
+                <p>By virtue of exercise of significant influence (attach copy of agreement)</p>
+                <p>Copy of Agreement Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+              </content>
+            </subclause>
+            <hcontainer eId="sched_2__wrap_7" name="wrap">
+              <content>
+                <p>6 Details and particulars of Members 6A Manner in which significant beneficial interest is being held or exercised either indirectly or together with any direct holding or right (select one or more as may be applicable) By virtue of shares % By virtue of voting rights in shares % By virtue of rights on distributable dividend or any other distribution % By virtue of exercise of control (attach copy of agreement) Copy of Agreement Max 2 MB Choose Remove Download</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_8" name="wrap">
+              <content>
+                <p>File</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_9" name="wrap">
+              <content>
+                <p>By virtue of exercise of significant influence (attach copy of agreement) Copy of Agreement Max 2 MB Choose Remove Download</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_10" name="wrap">
+              <content>
+                <p>File</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_11" name="wrap">
+              <content>
+                <p>6B Particulars of the Members (a) Type of Member (b) CIN/FCRN/LLPIN or any other registration number (c) Name of the Member (d) Address of the Member (d)(i) Address Line 1 (ii) Address Line 2 (iii) Country (iv) Pin Code/Zip code (v) Area/Locality (vi) City (vii) District (viii) State/UT</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_12" name="wrap">
+              <content>
+                <p>6C Other details of the members (a) Status of the SBO (b) Whether individual (SBO) has majority stake in the</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_13" name="wrap">
+              <content>
+                <p>6D Particulars of the SBO to be added SBO1 (a) ID of the Significant Beneficial Owner (a)(i) Income Tax PAN Verify Income tax</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_14" name="wrap">
+              <content>
+                <p>PAN</p>
+              </content>
+            </hcontainer>
+            <subclause eId="sched_2__subcl_i_dup_dup_dup_dup">
+              <num>(i)</num>
+              <content>
+                <p>Whether Significant Beneficial Owner has any direct holding or right in the Yes No reporting company</p>
+                <p>(j) If yes, enter details below:</p>
+                <p>(j)(i) By virtue of shares %</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_ii_dup_dup">
+              <num>(ii)</num>
+              <content>
+                <p>By virtue of voting rights in shares %</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_iii_dup_dup">
+              <num>(iii)</num>
+              <content>
+                <p>By virtue of rights on distributable dividend or any other distribution %</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_iv_dup_dup">
+              <num>(iv)</num>
+              <content>
+                <p>By virtue of exercise of control (attach copy of agreement)</p>
+                <p>Copy of Agreement Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_2__subcl_v_dup_dup">
+              <num>(v)</num>
+              <content>
+                <p>By virtue of exercise of significant influence (attach copy of agreement)</p>
+                <p>Copy of Agreement Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+              </content>
+            </subclause>
+            <hcontainer eId="sched_2__wrap_15" name="wrap">
+              <content>
+                <p>7 Change of the exiting holding reporting company (applicable in case ‘Change (leading to removal) of the existing holding reporting company’ is selected in data field 3)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_16" name="wrap">
+              <content>
+                <p>(c ) Effective date of change of holding reporting company (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_17" name="wrap">
+              <content>
+                <p>Attachments</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_18" name="wrap">
+              <content>
+                <p>File</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_19" name="wrap">
+              <content>
+                <p>File</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_20" name="wrap">
+              <content>
+                <p>Declaration</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_21" name="wrap">
+              <content>
+                <p>To the best of my knowledge and belief, the information given in this form and attachments is correct and complete. I have been authorised by board of directors’ resolution number dated * (DD/MM/YYYY) to sign and submit this form.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_22" name="wrap">
+              <content>
+                <p>*To be digitally signed by DSC BOX</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_23" name="wrap">
+              <content>
+                <p>*Designation (Director/Manager/CFO/ CEO/ Company Secretory/Managing Director) *Director identification number of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of the Company secretary Certificate by Practicing Professional</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_24" name="wrap">
+              <content>
+                <p>It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder for the subject matter of this form and matters incidental thereto and I have verified the above particulars (including attachment(s)) from the original records maintained by the Company which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_25" name="wrap">
+              <content>
+                <p>Category:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_26" name="wrap">
+              <content>
+                <p>Chartered accountant (in whole-time practice) or</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_27" name="wrap">
+              <content>
+                <p>Cost accountant (in whole-time practice) or</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_28" name="wrap">
+              <content>
+                <p>Company secretary (in whole-time practice)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_29" name="wrap">
+              <content>
+                <p>*To be digitally signed by DSC BOX</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_30" name="wrap">
+              <content>
+                <p>*Whether associate or fellow:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_31" name="wrap">
+              <content>
+                <p>Associate Fellow</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_32" name="wrap">
+              <content>
+                <p>*Membership number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_33" name="wrap">
+              <content>
+                <p>Certificate of practice number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_34" name="wrap">
+              <content>
+                <p>Save Submit</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> of the Companies Act, 2013 which provide for punishment for false statement / certificate and punishment for false evidence respectively.</p>
+                <p>This eForm has been taken on file maintained by the register of companies through electronic mode and on the basis of statement of correctness given by the Director and professional.</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3__ver_20180614" wId="sched_3" period="#tg_6">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/!schedule_3_20180614" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E" />
+                <FRBRalias value="The Companies (Significant Beneficial Owners) Rules, 2018: Form no. BEN-3" name="title" />
+                <FRBRdate date="2018-06-14" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="561E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_3_20180614" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15" />
+                <FRBRdate date="2024-07-15" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_3_20180614.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form no. BEN-3</p>
+            <p class="heading">Register of beneficial owners holding significant beneficial interest</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="table" eId="sched_3__ver_20180614__table_1">
+              <content>
+                <table eId="sched_3__ver_20180614__table_1__table_1">
+                  <tr>
+                    <th>
+                      <p>Name of the Registered 1. PAN * Sl. No.</p>
+                    </th>
+                    <th>
+                      <p>[Pursuant company: office address: Particulars of the beneficial Prefill Name of Beneficial</p>
+                    </th>
+                    <th>
+                      <p>to section 90(2) of the owner holding significant the Address and Owner</p>
+                    </th>
+                    <th>
+                      <p>Companies Act, 2013 and beneficial interest E-mail id Date of Birth/</p>
+                    </th>
+                    <th>
+                      <p>rule 5(1)] Age Father’s/ Mother’s/ Spouse’s name</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <th>
+                      <p>(1)</p>
+                    </th>
+                    <th>
+                      <p>(2)</p>
+                    </th>
+                    <th>
+                      <p>(3)</p>
+                    </th>
+                    <th>
+                      <p>(4)</p>
+                    </th>
+                    <th>
+                      <p>(5)</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>Occupation</p>
+                      <p>(6) Date of under section</p>
+                      <p>(11) Any other if any 2. Particulars i) Class ii) Number iii) Shares/ Folio iv) Shares/ DP No. Any v) Nominal vi) Paid</p>
+                    </td>
+                    <td>
+                      <p>Nationality</p>
+                      <p>(7) declaration Date of cessation 90</p>
+                      <p>(12) interest, Instructions, given by member wt of the shares in which of shares: of shares: securities in physical Distinctive numbers: From.......... Certificate No.: No. securities in Demat ID/ Client ID : of shares: other: value of shares: up value of shares:</p>
+                    </td>
+                    <td>
+                      <p>PAN/UIN/CIN case of company)</p>
+                      <p>(8) Date of Register if any, the significant beneficial form To........... form</p>
+                    </td>
+                    <td>
+                      <p>(in Passport case of national)</p>
+                      <p>(9) entry in Date of BEN-2(SRN interest is held by the</p>
+                    </td>
+                    <td>
+                      <p>No. (in Status foreign</p>
+                      <p>(10) filing of Amount of wise) guarantee, if any beneficial owner:</p>
+                    </td>
+                  </tr>
+                </table>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" wId="sched_3" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E" />
+                <FRBRalias value="The Companies (Significant Beneficial Owners) Rules, 2018: Form no. BEN-3" name="title" />
+                <FRBRdate date="2018-06-14" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="561E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15" />
+                <FRBRdate date="2024-07-15" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form no. BEN-3</p>
+            <p class="heading">Register of beneficial owners holding significant beneficial interest</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="table" eId="sched_3__table_1">
+              <content>
+                <table eId="sched_3__table_1__table_1">
+                  <tr>
+                    <th>
+                      <p>Name of the company: Registered office address: Sl. No.</p>
+                    </th>
+                    <th>
+                      <p>[Pursuant to section Name of the Beneficial Owner</p>
+                    </th>
+                    <th>
+                      <p>90(2) of the Address and</p>
+                    </th>
+                    <th>
+                      <p>Companies Act, 2013 and rule 5(1)] E-mail id Date of Birth/ Age</p>
+                    </th>
+                    <th>
+                      <p>Father’s/ Mother’s/ Spouse’s name</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <th>
+                      <p>(1)</p>
+                    </th>
+                    <th>
+                      <p>(2)</p>
+                    </th>
+                    <th>
+                      <p>(3)</p>
+                    </th>
+                    <th>
+                      <p>(4)</p>
+                    </th>
+                    <th>
+                      <p>(5)</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>Occupation</p>
+                      <p>(6) Date of declaration under <ref href="/akn/in/act/2013/18/~sec_90">section 90</ref>
+                      </p>
+                      <p>(11) Instructions, if any, given by the member</p>
+                    </td>
+                    <td>
+                      <p>Nationality</p>
+                      <p>(7) Date of cessation</p>
+                    </td>
+                    <td>
+                      <p>PAN/UIN</p>
+                      <p>(8) Date of Register</p>
+                    </td>
+                    <td>
+                      <p>Passport No. (in case of foreign national)</p>
+                      <p>(9) entry in Date of filing of BEN-2(SRN wise)</p>
+                    </td>
+                    <td>
+                      <p>Status</p>
+                      <p>(10) Any other interest, if any</p>
+                    </td>
+                  </tr>
+                </table>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4__ver_20180614" wId="sched_4" period="#tg_6">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/!schedule_4_20180614" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E" />
+                <FRBRalias value="The Companies (Significant Beneficial Owners) Rules, 2018: Form no. BEN-4" name="title" />
+                <FRBRdate date="2018-06-14" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="561E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_4_20180614" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15" />
+                <FRBRdate date="2024-07-15" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_4_20180614.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form no. BEN-4</p>
+            <p class="heading">[Pursuant to section 90(5) of the Companies Act, 2013 and rule 6]</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_4__ver_20180614__intro">
+              <content>
+                <p>[&lt;&lt;Insert Company Name&gt;&gt;] (the “Company”)</p>
+                <p>&lt;&lt;Insert Date&gt;&gt;</p>
+                <p>[By post/email]</p>
+                <p>To:</p>
+                <p>Name and address of SBO/any other person</p>
+                <p>Date:</p>
+                <p>Subject: Notice under <ref href="/akn/in/act/2013/18/~sec_90__subsec_5">sub-section (5) of Section 90 of the Companies Act, 2013</ref> and rules made there under</p>
+                <p>The Company has reasonable cause to believe that* :</p>
+                <p>you are a significant beneficial owner of the company;</p>
+                <p>have knowledge of the identity of significant beneficial owner of ………………..likely to have such knowledge;</p>
+                <p>have been a significant beneficial owner of the company during the three years immediately preceding the date of this notice, and</p>
+                <p>in respect of the above significant beneficial ownership the return prescribed under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Act</ref> has not been</p>
+                <p>filed in compliance with the Act.</p>
+                <p>You are accordingly advised to give the following information within 30 days of the date of this notice in accordance</p>
+                <p>with the <ref href="/akn/in/act/2013/18/~sec_90">section 90 of the Companies Act, 2013</ref> :</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_4__ver_20180614__para_1">
+              <num>1.</num>
+              <content>
+                <p>Name and Address of the Beneficial Owner (B.O) (i.e. yourself or the significant BO if you are not the significant BO)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_4__ver_20180614__para_2">
+              <num>2.</num>
+              <content>
+                <p>PAN of the B.O</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_4__ver_20180614__para_3">
+              <num>3.</num>
+              <content>
+                <p>Name of the person/entity/trust/body etc in whose name the shares/rights are registered/held</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_4__ver_20180614__para_4">
+              <num>4.</num>
+              <content>
+                <p>Folio number/DP and Client ID of the shares/securities</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_4__ver_20180614__para_5">
+              <num>5.</num>
+              <content>
+                <p>Nominal value of the shares/securities</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_4__ver_20180614__para_6">
+              <num>6.</num>
+              <content>
+                <p>Date of acquiring beneficial interest</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_4__ver_20180614__para_7">
+              <num>7.</num>
+              <content>
+                <p>Documents, terms and conditions or any other particulars regarding the BO ownership</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_4__ver_20180614__para_8">
+              <num>8.</num>
+              <content>
+                <p>Reason for not filing declaration in Form No. BEN-4.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_4__ver_20180614__para_9">
+              <num>9.</num>
+              <content>
+                <p>Any other information incidental to or relevant or in your possession or knowledge to enable the company to evaluate this matter</p>
+              </content>
+            </paragraph>
+            <hcontainer eId="sched_4__ver_20180614__wrap_1" name="wrap">
+              <content>
+                <p>The abovementioned particulars should be submitted in writing to the registered address of the company not later than</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__ver_20180614__wrap_2" name="wrap">
+              <content>
+                <p>30 days of the date of this notice failing which the company shall proceed in the matter without further notice as per the</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__ver_20180614__wrap_3" name="wrap">
+              <content>
+                <p>provisions of the Act.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__ver_20180614__wrap_4" name="wrap">
+              <content>
+                <p>Name &amp; signature</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__ver_20180614__wrap_5" name="wrap">
+              <content>
+                <p>(Person authorized to issue notice)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__ver_20180614__wrap_6" name="wrap">
+              <content>
+                <p>*Delete whichever is not applicable</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4" wId="sched_4" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E" />
+                <FRBRalias value="The Companies (Significant Beneficial Owners) Rules, 2018: Form no. BEN-4" name="title" />
+                <FRBRdate date="2018-06-14" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="561E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15" />
+                <FRBRdate date="2024-07-15" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/561E/eng@2024-07-15/!schedule_4.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/561E/eng@2024-07-15.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form no. BEN-4</p>
+            <p class="heading">[Pursuant to section 90(5) of the Companies Act, 2013, rule 2A, 6 and rule 7]</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_4__intro">
+              <content>
+                <p>[&lt;&lt;Insert Company Name&gt;&gt;] (the “Company”)</p>
+                <p>&lt;&lt;Insert Date&gt;&gt; [By post/email]</p>
+                <p>To: Name and address of significant beneficial owner/any other person Date: Subject: Notice under <ref href="/akn/in/act/2013/18/~sec_90__subsec_5">sub-section (5) of Section 90 of the Companies Act, 2013</ref> and rules made thereunder</p>
+                <p>The Company has reasonable cause to believe that* :</p>
+                <p>you are a significant beneficial owner of the company; have knowledge of the identity of significant beneficial owner/another person ………………..likely to have such knowledge; being a member hold not less than 10% of the shares/voting rights/rights on dividend or any other distribution in the company have been a significant beneficial owner of the company during the three years immediately preceding the date of this notice, and</p>
+                <p>in respect of the above significant beneficial ownership, the return prescribed under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Act</ref> has not been filed in compliance with the Act.</p>
+                <p>You are accordingly advised to give the following information within 30 days of the date of this notice in accordance with the <ref href="/akn/in/act/2013/18/~sec_90">section 90 of the Companies Act, 2013</ref>:</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_4__para_1">
+              <num>1.</num>
+              <content>
+                <p>Name and Address of the Beneficial Owner 2. PAN of the B.O 3. Name of the person/entity/trust/body etc in whose name the shares/rights are registered/held</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_4__para_4">
+              <num>4.</num>
+              <content>
+                <p>Date of acquiring beneficial interest 5. Documents, terms and conditions or any other particulars regarding the BO ownership 6. Reason for not filing declaration in Form No. BEN-1.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_4__para_7">
+              <num>7.</num>
+              <content>
+                <p>Any other information incidental to or relevant or in your possession or knowledge to enable the company to evaluate this matter.</p>
+              </content>
+            </paragraph>
+            <hcontainer eId="sched_4__wrap_1" name="wrap">
+              <content>
+                <p>* A copy of Form No. BEN-1 is attached for compliance.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_2" name="wrap">
+              <content>
+                <p>The abovementioned particulars should be submitted in writing to the registered address of the company not later than 30 days of the date of this notice failing which the company shall proceed in the matter without further notice as per the provisions of the Act.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_3" name="wrap">
+              <content>
+                <p>Name &amp; signature (Person authorized to issue notice)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_4" name="wrap">
+              <content>
+                <p>*Delete whichever is not applicable</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

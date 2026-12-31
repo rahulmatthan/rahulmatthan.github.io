@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2021/139E/eng@2026-02-20/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2021/139E/eng@2026-02-20.akn" />
-          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRdate date="2026-12-31" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -31,14 +31,14 @@
       <lifecycle source="#lex-kernel">
         <eventRef eId="e_original" date="2021-02-25" source="#original" type="generation" />
         <eventRef eId="e_commencement_20210225_1" date="2021-02-25" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_stay_20210814_9" date="2021-08-14" source="#jdg_bom_agij" type="amendment" refersTo="#stay" />
         <eventRef eId="e_commencement_20221028_2" date="2022-10-28" source="#gsr_2022_794E" type="generation" refersTo="#commencement" />
-        <eventRef eId="e_commencement_20230406_3" date="2023-04-06" source="#gsr_2023_275E" type="generation" refersTo="#commencement" />
-        <eventRef eId="e_commencement_20260220_4" date="2026-02-20" source="#gsr_2026_120E" type="generation" refersTo="#commencement" />
         <eventRef eId="e_amendment_20221028_5" date="2022-10-28" source="#gsr_2022_794E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20230406_3" date="2023-04-06" source="#gsr_2023_275E" type="generation" refersTo="#commencement" />
         <eventRef eId="e_amendment_20230406_6" date="2023-04-06" source="#gsr_2023_275E" type="amendment" refersTo="#amendment" />
         <eventRef eId="e_amendment_20251115_7" date="2025-11-15" source="#gsr_2025_775E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20260220_4" date="2026-02-20" source="#gsr_2026_120E" type="generation" refersTo="#commencement" />
         <eventRef eId="e_amendment_20260220_8" date="2026-02-20" source="#gsr_2026_120E" type="amendment" refersTo="#amendment" />
-        <eventRef eId="e_stay_20210814_9" date="2021-08-14" source="#jdg_bom_agij" type="amendment" refersTo="#stay" />
       </lifecycle>
       <analysis source="#lex-kernel">
         <passiveModifications>
@@ -512,7 +512,7 @@
       </p>
     </preface>
     <preamble>
-      <p>G.S.R. 139(E).—In exercise of the powers conferred by sub-section (1), clauses (z) and (zg) of sub-section (2) of section 87 of the Information Technology Act, 2000 (21 of 2000), and in supersession of the Information Technology (Intermediaries Guidelines) Rules, 2011, except as respect things done or omitted to be done before such supersession, the Central Government hereby makes the following rules, namely:—</p>
+      <p>G.S.R. 139(E).—In exercise of the powers conferred by sub-section (1), clauses <ref href="/akn/in/act/2000/21/~sec_87__subsec_2__cl_z">(z)</ref> and <ref href="/akn/in/act/2000/21/~sec_87__subsec_2__cl_zg">(zg)</ref> of sub-section (2) of section 87 of the Information Technology Act, 2000 (21 of 2000), and in supersession of the Information Technology (Intermediaries Guidelines) Rules, 2011, except as respect things done or omitted to be done before such supersession, the Central Government hereby makes the following rules, namely:—</p>
     </preamble>
     <body>
       <part eId="part_I">
@@ -1191,9 +1191,15 @@
               <subclause eId="rule_3__subrule_3__cl_a__subcl_ii">
                 <num>(ii)</num>
                 <content>
-                  <p>every such information not covered under <ref href="#rule_3__subrule_3__cl_a__subcl_i">sub-clause (i) of clause (a)</ref> is prominently labelled in a manner that ensures prominent visibility in the visual display that is easily noticeable and adequately perceivable, or, in the case of audio content, through a prominently prefixed audio disclosure, that can be used to immediately identify that such information is synthetically generated information which has been created, generated, modified or altered using a computer resource and such information shall be embedded with a permanent metadata or other appropriate technical provenance mechanisms, to the extent technically feasible, including a unique identifier, to identify the computer resource of the intermediary used to create, generate, modify or alter such information; (b) the intermediary shall not enable the modification, suppression or removal of the label, permanent metadata, including the unique identifier, displayed or embedded in accordance with <ref href="#rule_3__subrule_3__cl_a__subcl_ii">sub-clause (ii) of clause (a)</ref>.</p>
+                  <p>every such information not covered under <ref href="#rule_3__subrule_3__cl_a__subcl_i">sub-clause (i) of clause (a)</ref> is prominently labelled in a manner that ensures prominent visibility in the visual display that is easily noticeable and adequately perceivable, or, in the case of audio content, through a prominently prefixed audio disclosure, that can be used to immediately identify that such information is synthetically generated information which has been created, generated, modified or altered using a computer resource and such information shall be embedded with a permanent metadata or other appropriate technical provenance mechanisms, to the extent technically feasible, including a unique identifier, to identify the computer resource of the intermediary used to create, generate, modify or alter such information;</p>
                 </content>
               </subclause>
+            </clause>
+            <clause eId="rule_3__subrule_3__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the intermediary shall not enable the modification, suppression or removal of the label, permanent metadata, including the unique identifier, displayed or embedded in accordance with <ref href="#rule_3__subrule_3__cl_a__subcl_ii">sub-clause (ii) of clause (a)</ref>.</p>
+              </content>
             </clause>
           </subrule>
         </rule>
@@ -2330,7 +2336,7 @@
             <subrule eId="rule_14__subrule_2">
               <num>(2)</num>
               <intro>
-                <p>The Committee shall meet periodically and hear the following complaints regarding violation or contravention of the Code of Ethics by the entities referred to in Rule 8–</p>
+                <p>The Committee shall meet periodically and hear the following complaints regarding violation or contravention of the Code of Ethics by the entities referred to in <ref href="#rule_8">Rule 8</ref>–</p>
               </intro>
               <clause eId="rule_14__subrule_2__cl_a">
                 <num>(a)</num>
@@ -2354,7 +2360,7 @@
             <subrule eId="rule_14__subrule_4">
               <num>(4)</num>
               <content>
-                <p>The Ministry shall make all reasonable efforts to identify the entity referred to in Rule 8 which has created, published or hosted the content or part thereof, and where it is able to identify such entity, it shall issue a duly signed notice to such entity to appear and submit their reply and clarifications, if any, before the Committee.</p>
+                <p>The Ministry shall make all reasonable efforts to identify the entity referred to in <ref href="#rule_8">Rule 8</ref> which has created, published or hosted the content or part thereof, and where it is able to identify such entity, it shall issue a duly signed notice to such entity to appear and submit their reply and clarifications, if any, before the Committee.</p>
               </content>
             </subrule>
             <subrule eId="rule_14__subrule_5">
@@ -2596,7 +2602,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2021/139E/eng@2026-02-20/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2021/139E/eng@2026-02-20.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="so" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/so/2018/768E/!main" />
+          <FRBRuri value="/akn/in/act/so/2018/768E" />
+          <FRBRalias value="The Companies (Removal of Difficulties) Order, 2018" name="title" />
+          <FRBRdate date="2018-02-22" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="so" />
+          <FRBRnumber value="768E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/so/2018/768E/eng@2018-02-22/!main" />
+          <FRBRuri value="/akn/in/act/so/2018/768E/eng@2018-02-22" />
+          <FRBRdate date="2018-02-22" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/so/2018/768E/eng@2018-02-22/!main.xml" />
+          <FRBRuri value="/akn/in/act/so/2018/768E/eng@2018-02-22.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2018-02-22" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii)" showAs="Gazette of India" number="676" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2018-02-22" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20180222_1" date="2018-02-22" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_470__subsec_1" />
+            <destination href="/akn/in/act/so/2018/768E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20180222_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/so/2018/768E/eng@2018-02-22" showAs="The Companies (Removal of Difficulties) Order, 2018" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docAuthority">MINISTRY OF CORPORATE AFFAIRS</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2018-02-21">New Delhi, the 21st February, 2018</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>S.O. 768(E).- Whereas, <ref href="/akn/in/act/2013/18/~sec_152__subsec_2">sub-section (2) of Section 152 of the Companies Act, 2013</ref> (18 of 2013) (hereinafter referred to as the said Act) provides that every director (including an independent director) shall be appointed by the company in general meeting;</p>
+      <p>And whereas, <ref href="/akn/in/act/2013/18/~sec_149__subsec_10">sub-section (10) of Section 149 of the said Act</ref> provides that subject to the provisions of <ref href="/akn/in/act/2013/18/~sec_152">section 152</ref>, an independent director shall hold office for a term up to five consecutive years on the Board of a company, but shall be eligible for re-appointment on passing of a special resolution by the company and disclosure of such appointment in the Board's report;</p>
+      <p>And whereas, <ref href="/akn/in/act/2013/18/~sec_169__subsec_1">sub-section (1) of Section 169 of the said Act</ref> provides that a company may, by ordinary resolution, remove a director, not being a director appointed by the Tribunal under <ref href="/akn/in/act/2013/18/~sec_242">section 242</ref>, before the expiry of the period of his office after giving him a reasonable opportunity of being heard;</p>
+      <p>And whereas, the following difficulties have arisen in giving effect to the above provisions of the said Act regarding appointment and removal of independent directors from the boards of companies, namely :-</p>
+      <p>(i) various stakeholders have suggested difficulties regarding proper monitoring and implementation of corporate governance requirements in companies and in order to strengthen corporate governance process, such stakeholders have suggested for reviewing <ref href="/akn/in/act/2013/18/~sec_169">section 169 of the said Act</ref>, which, inter-alia, deals with the removal of independent directors;</p>
+      <p>(ii) in view of the fact that presently an independent director is re-appointed for second term under <ref href="/akn/in/act/2013/18/~sec_149__subsec_10">sub-section (10) of section 149 of the said Act</ref>, only by way of a special resolution, such independent director can be removed by an ordinary resolution and not by a special resolution;</p>
+      <p>And whereas, in order to remove above said difficulty, and to ensure better corporate governance in companies, and balancing of powers of the board of the company, it is felt that there is a need for an amendment in <ref href="/akn/in/act/2013/18/~sec_169">section 169 of the Companies Act, 2013</ref> to provide for removal of such re-appointed independent director by way of a special resolution;</p>
+      <p>Now, therefore, in exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_470__subsec_1">sub-section (1) of Section 470 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following Order to remove the aforesaid difficulty, namely:-</p>
+    </preamble>
+    <body>
+      <paragraph eId="para_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subparagraph eId="para_1__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>This Order may be called the Companies (Removal of Difficulties) Order, 2018.</p>
+          </content>
+        </subparagraph>
+        <subparagraph eId="para_1__subpara_2">
+          <num>(2)</num>
+          <content>
+            <p>It shall come into force from the date of its publication in the Official Gazette.</p>
+          </content>
+        </subparagraph>
+      </paragraph>
+      <paragraph eId="para_2" period="#tg_1">
+        <num>2.</num>
+        <intro>
+          <p>In the Companies Act, 2013, in <ref href="/akn/in/act/2013/18/~sec_169">section 169</ref>, in sub-section (1), −</p>
+        </intro>
+        <clause eId="para_2__cl_i">
+          <num>(i)</num>
+          <content>
+            <p>before the proviso, the following proviso shall be inserted, namely :-</p>
+            <p>“Provided that an independent director re-appointed for second term under <ref href="/akn/in/act/2013/18/~sec_149__subsec_10">sub-section (10) of section 149</ref> shall be removed by the company only by passing a special resolution and after giving him a reasonable opportunity of being heard:”;</p>
+          </content>
+        </clause>
+        <clause eId="para_2__cl_ii">
+          <num>(ii)</num>
+          <content>
+            <p>in the existing proviso, for the words “Provided that”, the words “Provided further that” shall be substituted.</p>
+          </content>
+        </clause>
+      </paragraph>
+    </body>
+    <conclusions>
+      <p>[F. No. 7/8/2016-CL.I]</p>
+      <p>K.V.R. MURTY, Jt. Secy.</p>
+    </conclusions>
+  </act>
+</akomaNtoso>

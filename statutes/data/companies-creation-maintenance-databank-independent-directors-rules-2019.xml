@@ -1,0 +1,566 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2019/805E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2019/805E" />
+          <FRBRalias value="The Companies (Creation and Maintenance of databank of Independent Directors) Rules, 2019" name="title" />
+          <FRBRdate date="2019-10-22" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="805E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2019/805E/eng@2021-08-19/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2019/805E/eng@2021-08-19" />
+          <FRBRdate date="2021-08-19" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2019/805E/eng@2021-08-19/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2019/805E/eng@2021-08-19.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2019-10-22" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="630" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2019-10-22" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20191022_2" date="2019-10-22" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20191201_1" date="2019-12-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20210618_4" date="2021-06-18" source="#gsr_2021_418E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20210618_5" date="2021-06-18" source="#gsr_2021_418E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20210819_3" date="2021-08-19" source="#gsr_2021_580E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20210819_6" date="2021-08-19" source="#gsr_2021_580E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2021_418E" />
+            <destination href="#rule_3__subrule_7__cl_a" />
+            <force period="#tg_6" />
+            <old href="#rule_3__subrule_7__cl_a__ver_20191201">
+              <h:p>for inclusion</h:p>
+            </old>
+            <new href="#rule_3__subrule_7__cl_a">
+              <h:p>for inclusion or renewal</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2021_580E" />
+            <destination href="#rule_6" />
+            <force period="#tg_7" />
+            <new>
+              <h:p>6. Annual report on the capacity building of independent directors:- The institute shall within sixty days from the end of every financial year send an annual report to every individual whose name is included in the data bank and also to every company in which such individual is appointed as an independent director in format provided in the Schedule to these Rules.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2021_418E" />
+            <destination href="#rule_3__subrule_8" />
+            <force period="#tg_6" />
+            <new>
+              <h:p>In case of delay on the part of an individual in applying to the institute under sub-rule (7) for inclusion of his name in the data bank or in case of delay in filing an application for renewal thereof, the institute shall allow such inclusion or renewal, as the case may be, under rule 6 of the Companies (Appointment and Qualification of Directors) Rules, 2014 after charging a further fees of one thousand rupees on account of such delay.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2021_580E" />
+            <destination href="#sched_1" />
+            <force period="#tg_7" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_150" />
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <destination href="/akn/in/act/gsr/2019/805E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20191201_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20191022_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20210819_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20210618_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20191201_1" end="#e_amendment_20210618_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_amendment_20210618_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_amendment_20210819_6" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2019/805E/eng@2019-12-01" showAs="The Companies (Creation and Maintenance of databank of Independent Directors) Rules, 2019" />
+        <passiveRef eId="gsr_2021_418E" href="/akn/in/act/gsr/2021/418E" showAs="The Companies (Creation and Maintenance of databank of Independent Directors) Amendment Rules, 2021 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary No. 334) is dated 18 June 2021, as is the notification; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2021_580E" href="/akn/in/act/gsr/2021/580E" showAs="The Companies (Creation and Maintenance of databank of Independent Directors) Second Amendment Rules, 2021 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary No. 468) is dated 19 August 2021, as is the notification; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2019-10-22">New Delhi, the 22nd October, 2019</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 805(E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_150">section 150</ref> read with <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following rules, namely:—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short Title and Commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Creation and Maintenance of databank of Independent Directors) Rules, 2019.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The provisions of these rules, other than rule <ref href="#rule_2">2</ref> and <ref href="#rule_5">5</ref>, shall come into force with effect from the 1st day of December, 2019.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The provisions of rule <ref href="#rule_2">2</ref> and <ref href="#rule_5">5</ref> shall come into force on the date of publication of this notification in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_2">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires, —</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“institute” means the ‘Indian Institute of Corporate Affairs’ notified under <ref href="/akn/in/act/2013/18/~sec_150__subsec_1">sub-section (1) of section 150 of the Companies Act, 2013</ref>.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used and not defined in these rules but defined in the Act shall have the same meanings as respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Creation and maintenance of data bank</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The institute shall create and maintain a databank of persons willing and eligible to be appointed as independent directors, and such databank shall be an online databank which shall be placed on the website of the institute.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The data bank referred to in <ref href="#rule_3__subrule_1">sub-rule (1)</ref> shall contain the following details in respect of each person included in the data bank to be eligible and willing to be appointed as independent director—</p>
+          </intro>
+          <clause eId="rule_3__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>DIN (Director Identification Number), if applicable;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>Income Tax PAN;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>the name and surname in full;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>the father’s name;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>the date of Birth;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>gender;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>the nationality;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_h">
+            <num>(h)</num>
+            <content>
+              <p>the occupation;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>full Address with PIN Code (present and permanent);</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_j">
+            <num>(j)</num>
+            <content>
+              <p>phone number;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_k">
+            <num>(k)</num>
+            <content>
+              <p>e-mail id;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_l">
+            <num>(l)</num>
+            <content>
+              <p>the educational and professional qualifications;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_m">
+            <num>(m)</num>
+            <content>
+              <p>experience or expertise, if any;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_n">
+            <num>(n)</num>
+            <content>
+              <p>any pending criminal proceedings as specified in <ref href="/akn/in/act/2013/18/~sec_164__subsec_1__cl_d">clause (d) of sub-section (1) of section 164</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_o">
+            <num>(o)</num>
+            <intro>
+              <p>the list of limited liability partnerships in which he is or was a designated partner along with—</p>
+            </intro>
+            <subclause eId="rule_3__subrule_2__cl_o__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>the name of the limited liability partnership;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_o__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>the nature of industry; and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_o__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>the duration- with dates;</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_p">
+            <num>(p)</num>
+            <intro>
+              <p>the list of companies in which he is or was director along with—</p>
+            </intro>
+            <subclause eId="rule_3__subrule_2__cl_p__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>the name of the company;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_p__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>the nature of industry;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_p__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>the nature of directorship—Executive or Non-executive or Managing Director or Independent Director or Nominee Director; and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__cl_p__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>duration – with dates.</p>
+              </content>
+            </subclause>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The information available in the data bank shall be provided only to companies required to appoint independent director after paying a reasonable fees to the institute.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>A person whose name is included in the data bank, may restrict his personal information to the institute, to be disclosed in the data bank.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>Any individual whose name appears in the data bank, shall make changes in his particulars within thirty days of such change through web based framework made available by the institute for this purpose.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>A disclaimer shall be conspicuously displayed on the website hosting the data bank that a company must carry out its own due diligence before appointment of any person as an independent director.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_7">
+          <num>(7)</num>
+          <intro>
+            <p>The institute, shall with the prior approval of the Central Government, fix a reasonable fee to be charged from :—</p>
+          </intro>
+          <clause eId="rule_3__subrule_7__cl_a__ver_20191201" wId="rule_3__subrule_7__cl_a" period="#tg_5">
+            <num>(a)</num>
+            <content>
+              <p>individuals for inclusion of their names in the data bank of independent directors; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_7__cl_a" wId="rule_3__subrule_7__cl_a" period="#tg_4">
+            <num>(a)</num>
+            <content>
+              <p>individuals for inclusion or renewal of their names in the data bank of independent directors; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_7__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>companies for providing the information on independent directors available on the data bank.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_8" period="#tg_4">
+          <num>(8)</num>
+          <content>
+            <p>In case of delay on the part of an individual in applying to the institute under <ref href="#rule_3__subrule_7">sub-rule (7)</ref> for inclusion of his name in the data bank or in case of delay in filing an application for renewal thereof, the institute shall allow such inclusion or renewal, as the case may be, under rule 6 of the Companies (Appointment and Qualification of Directors) Rules, 2014 after charging a further fees of one thousand rupees on account of such delay.</p>
+          </content>
+        </subrule>
+        <wrapUp>
+          <p>Explanation:- For the purpose of this rule, the expression “persons willing and eligible to be appointed as independent director” shall include individuals already serving as independent directors on the Board of companies.</p>
+        </wrapUp>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Duties of the institute</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The institute shall comply with the following, in respect of individuals referred to in sub-rule (1) of rule 6 of the Companies (Appointment and Qualification of Directors) Rules, 2014 , namely:—</p>
+          </intro>
+          <clause eId="rule_4__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>conduct an online proficiency self-assessment test covering companies law, securities law, basic accountancy, and such other areas relevant to the functioning of an individual acting as an</p>
+              <p>independent director;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>prepare a basic study material, online lessons, including audio-visuals for easy reference of individuals taking the online proficiency self-assessment test;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_c">
+            <num>(c)</num>
+            <intro>
+              <p>provide an option for individuals to take advanced tests in the areas specified in <ref href="#rule_4__subrule_1__cl_a">clause (a)</ref> and prepare the necessary advanced study material in this respect:</p>
+            </intro>
+            <proviso eId="rule_4__subrule_1__cl_c__proviso_1">
+              <content>
+                <p>Provided that no separate fees shall be charged by the institute in respect of clauses <ref href="#rule_4__subrule_1__cl_a">(a)</ref>, <ref href="#rule_4__subrule_1__cl_b">(b)</ref> and <ref href="#rule_4__subrule_1__cl_c">(c)</ref>.</p>
+              </content>
+            </proviso>
+          </clause>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The institute shall daily, share with the Central Government, a cumulative list of all individuals—</p>
+          </intro>
+          <clause eId="rule_4__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>whose names have been included in the data bank along with the date of inclusion and their Income Tax PAN or Passport number in case of foreign director (not required to have Income-Tax PAN);</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>whose applications for inclusion in the data bank have been rejected along with grounds and the dates of such rejection; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>whose names have been removed from the data bank along with grounds and the dates of such removal.</p>
+            </content>
+          </clause>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_2">
+        <num>5.</num>
+        <heading>Panel</heading>
+        <subrule eId="rule_5__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>There shall be a panel of not more than ten members nominated by the Central Government, for the purpose of approving the outline of the courses and study material prepared by the institute.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>Panel referred to in <ref href="#rule_5__subrule_1">sub-rule (1)</ref> shall consist of:—</p>
+          </intro>
+          <clause eId="rule_5__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>Secretary, Ministry of Corporate Affairs or his nominee;</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>Director General and Chief Executive Officer of the institute or his nominee;</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>one member nominated by the Department of Economic Affairs;</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>one member nominated by the Department of Public Enterprises;</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>one member nominated by the Securities and Exchange Board of India;</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>at-least one representative from the stock exchange nominated by the Central Government;</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>at-least one representative from the industry nominated by the Central Government; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_h">
+            <num>(h)</num>
+            <content>
+              <p>at-least one representative from the academia nominated by the Central Government.</p>
+            </content>
+          </clause>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_3">
+        <num>6.</num>
+        <content>
+          <p>Annual report on the capacity building of independent directors:- The institute shall within sixty days from the end of every financial year send an annual report to every individual whose name is included in the data bank and also to every company in which such individual is appointed as an independent director in format provided in <ref href="#sched_1">the Schedule</ref> to these Rules.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2019/805E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2019/805E" />
+                <FRBRalias value="The Companies (Creation and Maintenance of databank of Independent Directors) Rules, 2019: SCHEDULE" name="title" />
+                <FRBRdate date="2019-10-22" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="805E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2019/805E/eng@2021-08-19/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2019/805E/eng@2021-08-19" />
+                <FRBRdate date="2021-08-19" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2019/805E/eng@2021-08-19/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2019/805E/eng@2021-08-19.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE</p>
+            <p class="heading">Annual Report on Capacity Building of Independent Director (To be submitted by the institute)</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>Director’s Name: DIN Number: IDDB Registration Number: Subscription (1 yr/5 yr/Lifetime): Membership Validity: Online Self-Assessment Proficiency Test Status (N.A if exempted): A. Participation during the Financial Year _______</p>
+                <p>E-Learning Modules Other Training Programs/ Colloquium / Workshops /</p>
+                <p>Courses Events of IDDB No. of modules No. of modules No. of courses No. of courses No. of events No. of events released by the completed by the organized by attended by the organized by attended by institute during the reportee the institute reportee the institute the reportee FY during the FY during the FY</p>
+                <p>B. Total Participation</p>
+                <p>E-Learning Modules Other Training Programs/ Colloquium / Workshops /</p>
+                <p>Courses Events of IDDB No. of modules No. of modules No. of courses No. of courses No. of events No. of events released by the completed by the organized by attended by the organized by attended by institute till date reportee the institute till reportee the institute till the reportee date date</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

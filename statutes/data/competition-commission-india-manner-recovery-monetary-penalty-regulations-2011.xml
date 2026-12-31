@@ -1,0 +1,901 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="regulation" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/cci/2011/1/!main" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2011/1" />
+          <FRBRalias value="The Competition Commission of India (Manner of Recovery of Monetary Penalty) Regulations, 2011" name="title" />
+          <FRBRalias value="R-40007/Reg-Recovery/Noti/04-CCI" name="notificationNumber" />
+          <FRBRdate date="2011-02-19" name="publication" />
+          <FRBRauthor href="#cci" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="1" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27/!main" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27" />
+          <FRBRdate date="2025-02-27" name="version" />
+          <FRBRauthor href="#cci" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2011-02-19" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="34" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2011-02-19" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20110219_1" date="2011-02-19" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20210217_3" date="2021-02-17" source="#cci_2021_1" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20210217_4" date="2021-02-17" source="#cci_2021_1" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20250227_2" date="2025-02-27" source="#cci_2025_1" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#cci_2021_1" />
+            <destination href="#rule_3__subrule_3" />
+            <force period="#tg_4" />
+            <old href="#rule_3__subrule_3__ver_20110219">
+              <h:p>Sub-Head-05</h:p>
+            </old>
+            <new href="#rule_3__subrule_3">
+              <h:p>Sub-Head-00</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_2" bnl:basis="stated">
+            <source href="#cci_2025_1" />
+            <destination href="#rule_1" />
+            <destination href="#rule_2" />
+            <destination href="#rule_3" />
+            <destination href="#rule_4" />
+            <destination href="#rule_5" />
+            <destination href="#rule_6" />
+            <destination href="#rule_7" />
+            <destination href="#rule_8" />
+            <destination href="#rule_9" />
+            <destination href="#rule_10" />
+            <destination href="#rule_11" />
+            <destination href="#rule_12" />
+            <destination href="#rule_13" />
+            <destination href="#rule_14" />
+            <destination href="#rule_15" />
+            <destination href="#rule_16" />
+            <destination href="#sched_1" />
+            <destination href="#sched_2" />
+            <destination href="#sched_3" />
+            <destination href="#sched_4" />
+            <destination href="#sched_5" />
+            <force period="#tg_5" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_64__subsec_2__cl_g" />
+            <source href="/akn/in/act/2003/12/~sec_36" />
+            <source href="/akn/in/act/2003/12/~sec_39__subsec_1" />
+            <destination href="/akn/in/act/regulation/cci/2011/1" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20110219_1" end="#e_omission_20250227_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20210217_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20110219_1" end="#e_amendment_20210217_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_amendment_20210217_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_omission_20250227_2" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/cci/2011/1/eng@2011-02-19" showAs="The Competition Commission of India (Manner of Recovery of Monetary Penalty) Regulations, 2011" />
+        <passiveRef eId="cci_2021_1" href="/akn/in/act/regulation/cci/2021/1" showAs="Competition Commission of India (Manner of Recovery of Monetary Penalty) Amendment Regulations, 2021 (regulation 1(2): “They shall come into force on the date of their publication in the official Gazette”; the Gazette issue (Extraordinary No. 79) is dated Wednesday 17 February 2021, the notification 16 February 2021; publication = the date of the Gazette issue (corpus rule))" />
+        <passiveRef eId="cci_2025_1" href="/akn/in/act/regulation/cci/2025/1" showAs="The Competition Commission of India (Manner of Recovery of Monetary Penalty) Regulations, 2025 (No. 1 of 2025), regulation 17(1): the 2011 Regulations “stand repealed from the date on which these regulations come into force”; in force on publication, Gazette of 27 February 2025; regulation 17(2) saves what was done under them" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="cci" href="/ontology/organization/in/cci" showAs="Competition Commission of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docProponent">THE COMPETITION COMMISSION OF INDIA</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2011-02-08">New Delhi, the 8th February, 2011</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>The Competition Commission of India (Manner of Recovery of Monetary Penalty) Regulations, 2011</p>
+      <p>(No. 1 of 2011)</p>
+      <p>No. R-40007/Reg-Recovery/Noti/04-CCI.—In exercise of the powers conferred by clause (g) of sub-section (2) of Section 64 read with Section 36 and sub-section (1) of Section 39 of the Competition Act, 2002 (12 of 2003), the Competition Commission of India hereby makes the following regulations to specify manner of recovery and monetary penalty, namely</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These regulations may be called the Competition Commission of India (Manner of Recovery of Monetary Penalty) Regulations, 2011.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these regulations, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Commission” means the Competition Commission of India established under sub-section (1) of section 7 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“demand notice” means a notice issued by the Commission to an enterprise from whom any penalty is recoverable under the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“enterprise” means enterprise as defined in clause (h) of section 2 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“enterprise in default” means an enterprise which has not paid the penalty imposed on it within the stipulated time despite the demand notice duly served upon;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“Income-tax authority” means an authority as defined in section 116 of the Income-tax Act, 1961 (43 of 1961);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>“penalty” means a monetary penalty or fine or any other sum imposed by the Commission and realisable under the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_h">
+            <num>(h)</num>
+            <content>
+              <p>“penalty recovery register” means the register as set out in Form IV appended to these regulations containing all the details of the penalties imposed by the Commission;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>“recovery certificate” means a certificate issued by the Commission and to be executed by the recovery officer in terms of the Commission’s orders;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_j">
+            <num>(j)</num>
+            <content>
+              <p>“recovery officer” means an officer authorised by the Commission to recover the penalty from the enterprise or the 'enterprise in default' as the case may be, as defined under these regulations;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_k">
+            <num>(k)</num>
+            <content>
+              <p>“Secretary” means the Secretary appointed under sub-section (1) of section 17 of the Act and includes an officer of the Commission authorised by it to function as Secretary;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_l">
+            <num>(l)</num>
+            <content>
+              <p>“Tax Recovery Officer” means the Tax Recovery Officer as referred to in Explanation 2 to section 39 of the Act and defined in clause (44) of section 2 of the Income-tax Act, 1961 (43 of 1961);</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used but not defined in these regulations shall have the same meanings respectively assigned to them in the Act or in the Companies Act, 1956 (1 of 1956) or in the Income-tax Act, 1961 (43 of 1961), as the case may be.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Issuance of demand notice</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Where a penalty has been imposed on an enterprise by the Commission, the Secretary shall issue a demand notice as set out in Form I appended to these regulations and shall serve it through the recovery officer, to the enterprise concerned after expiry of the period specified for the purpose in the order of imposition of penalty by the Commission at its last address known to the Commission and in the case of a joint account to all the joint holders of such account at their last addresses known to the Commission.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>A demand notice issued under <ref href="#rule_3__subrule_1">sub-regulation (1)</ref> shall provide a time of thirty days from the date of service of the demand notice to the enterprise concerned to deposit the penalty in the manner specified in the said notice:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_2__proviso_1">
+            <content>
+              <p>Provided that where the Commission has any reason to believe that it will be detrimental if the full period of thirty days aforesaid is allowed, it may direct the enterprise concerned that the sum specified in the demand notice shall be paid within such period being a period less than the period of thirty days aforesaid, as may be specified by the Commission in the demand notice.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_3__ver_20110219" wId="rule_3__subrule_3" period="#tg_3">
+          <num>(3)</num>
+          <content>
+            <p>Upon receipt of demand notice the enterprise shall pay the penalty, through challan as set out in Form II appended to these regulations, in favour of Pay &amp; Accounts Officer (PAO), Ministry of Corporate Affairs, Head No.1475.00.105.05, Sub-Head-05 - ‘Penalties imposed by Competition Commission of India'.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3" wId="rule_3__subrule_3" period="#tg_2">
+          <num>(3)</num>
+          <content>
+            <p>Upon receipt of demand notice the enterprise shall pay the penalty, through challan as set out in Form II appended to these regulations, in favour of Pay &amp; Accounts Officer (PAO), Ministry of Corporate Affairs, Head No.1475.00.105.05, Sub-Head-00 - ‘Penalties imposed by Competition Commission of India'.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>One copy of the challan shall be submitted by the enterprise to the recovery officer immediately but not later than seven days of the payment and the recovery officer shall make an entry in the penalty recovery register to the same effect.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The Commission may, at any time, rectify any clerical or arithmetical mistake made in the demand notice.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Extension of time and grant of installments</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>On an application made by the enterprise concerned, before the expiry of the due date of the payment specified in the demand notice, the Commission may extend the time for payment or allow payment by instalments, subject to such conditions as the Commission may think fit to impose in the circumstances of the case.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>In a case where an extension has been granted and the enterprise concerned fails to make the payment within the time so extended, the enterprise concerned shall be deemed to be an enterprise in default.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>In a case where payment by instalments has been allowed and the enterprise concerned commits default in paying any one of the instalments within the time fixed, the enterprise concerned shall be deemed to be enterprise in default as to the whole of the penalty then outstanding, and the other instalment or instalments shall also be deemed to have been due on the same date as the instalment actually in default.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Interest on penalty</heading>
+        <intro>
+          <p>If the amount specified in any demand notice is not paid within the period specified by the Commission, the enterprise concerned shall be liable to pay simple interest at one and one half per cent. for every month or part of a month comprised in the period commencing from the day immediately after the expiry of the period mentioned in demand notice and ending with the day on which the penalty is paid:</p>
+        </intro>
+        <proviso eId="rule_5__proviso_1">
+          <content>
+            <p>Provided that the Commission may reduce or waive the amount of interest payable by the enterprise concerned if it is satisfied that default in the payment of such amount was due to circumstances beyond the control of the enterprise concerned:</p>
+          </content>
+        </proviso>
+        <proviso eId="rule_5__proviso_2">
+          <content>
+            <p>Provided further that where as a result of an order of the Competition Appellate Tribunal or the High Court or the Supreme Court of India, as the case may be the amount of penalty payable has been reduced, the interest shall be reduced accordingly and the excess interest paid, if any, shall be refunded in accordance with <ref href="#rule_14">regulation 14</ref>.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Issuance of recovery certificate</heading>
+        <subrule eId="rule_6__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Where an enterprise is an enterprise in default or deemed to be an enterprise in default as per <ref href="#rule_4__subrule_2" bnl:basis="inferred">sub-regulations (2)</ref> and/ or (3) of <ref href="#rule_4">regulation 4</ref>, the Commission shall issue recovery certificate through the Secretary to be executed by the recovery officer, as set out in Form III appended to these regulations mentioning the amount of penalty and interest thereon along with modes of recovery therein, giving fifteen days time to deposit the penalty.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Commission may, at any time rectify any clerical or arithmetical mistake made in the recovery certificate issued or extend the time for making any payment in pursuance of such recovery certificate.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Functions of Recovery Officer</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Commission may from time to time authorise any of its officers to function as recovery officer for the purposes of these regulations, to recover the penalties in the manner specified under these regulations.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The recovery officer shall ensure that the demand notice is duly served on the enterprise concerned. In the case of non-service of the demand notice, the recovery officer shall immediately inform the Secretary.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>When the payment of penalty is made by the enterprise concerned, recovery officer shall bring it to the notice of the Secretary. In the case of default by the enterprise concerned he shall intimate to the Secretary and ensure thereafter issuance of recovery certificate to such an enterprise in default.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The recovery officer shall execute the recovery certificate to realise the amount of penalty imposed upon the enterprise in default in the manner specified in these regulations.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The recovery officer shall after issuance of recovery certificate proceed in accordance with the modes specified under these regulations for recovery of the penalty imposed.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Maintenance of Penalty Recovery Register</heading>
+        <content>
+          <p>The recovery officer shall maintain the penalty recovery register as set out in Form IV appended to these regulations and update the penalty recovery register regularly.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Modes of Recovery</heading>
+        <intro>
+          <p>Where the enterprise in default fails to pay the penalty within the stipulated time as mentioned in the recovery certificate, the recovery officer shall proceed to recover the penalty in the following manner,-</p>
+        </intro>
+        <clause eId="rule_9__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>the recovery officer shall at any time after issuance of recovery certificate require any enterprise in default from whom penalty is due or may become due or any other enterprise who holds or may subsequently hold money for or on account of the enterprise in default, to pay to the Commission either forthwith upon the penalty becoming due or within the time specified in the recovery certificate so much of the money as is sufficient to pay the penalty due to the enterprise in default. If such other enterprise fails to pay the said amount in lieu of the penalty then such enterprise shall also be treated in the same manner as an enterprise in default;</p>
+          </content>
+        </clause>
+        <clause eId="rule_9__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>a recovery certificate may be issued to any enterprise who holds or may subsequently hold any money for or on account of the enterprise in default jointly with any other enterprise and for the purposes of this regulation, the shares of the joint holders in such account shall be presumed, until the contrary is proved, to be equal;</p>
+          </content>
+        </clause>
+        <clause eId="rule_9__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>every enterprise to whom a recovery certificate is issued shall be bound to comply with such certificate, and, in particular, where any such notice is issued to a post office, banking company or an insurer, it shall not be necessary to produce any pass book, deposit receipt, policy, or any other document for the purpose of any entry, endorsement or the like being made before payment is made, notwithstanding any rule, practice or requirement to the contrary;</p>
+          </content>
+        </clause>
+        <clause eId="rule_9__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>any claim respecting any property, in relation to which a recovery certificate has been issued, arising after the date of the demand notice shall be void as against any demand contained in the recovery certificate;</p>
+          </content>
+        </clause>
+        <clause eId="rule_9__cl_e">
+          <num>(e)</num>
+          <intro>
+            <p>where an enterprise to whom a recovery certificate has been issued objects to it by a statement on oath that the sum demanded or any part thereof is not due to the enterprise in default or that it does not hold any money for or on account of the enterprise in default, then, nothing contained in these regulations shall be deemed to require such enterprise to pay any such sum or part thereof, as the case may be:</p>
+          </intro>
+          <proviso eId="rule_9__cl_e__proviso_1">
+            <content>
+              <p>Provided that such assertion of the enterprise is to be brought to the notice of the Commission for its consideration;</p>
+            </content>
+          </proviso>
+        </clause>
+        <clause eId="rule_9__cl_f">
+          <num>(f)</num>
+          <content>
+            <p>the recovery officer may apply, for payment of the amount sufficient to discharge the penalty due to enterprise in default, to the court in whose custody there is money belonging to such enterprise;</p>
+          </content>
+        </clause>
+        <clause eId="rule_9__cl_g">
+          <num>(g)</num>
+          <content>
+            <p>where an enterprise in default has property in a country outside India (being a country with which the Central Government has entered into an agreement for the recovery of penalty under the Act and the corresponding law in force in that country), the Commission may propose to that country to take such action thereon as the Commission may deem appropriate having regard to the terms of the said agreement with such country and to remit any sum so recovered to the Commission, and thereafter the Secretary shall take appropriate steps to deposit the same in the account earmarked for the purpose;</p>
+          </content>
+        </clause>
+        <clause eId="rule_9__cl_h">
+          <num>(h)</num>
+          <intro>
+            <p>where during the pendency of any proceeding or after the decision under the Act but before the service of the notice under <ref href="#rule_3">regulation 3</ref>, any enterprise in default creates a charge or parts with the possession by way of sale, mortgage, gift, exchange or any other mode of transfer whatsoever of any of its assets in favour of any other person or enterprise, such charge or transfer shall be void as against any claim in respect of any penalty payable by such enterprise in default as a result of the decision of the said proceeding or otherwise:</p>
+          </intro>
+          <proviso eId="rule_9__cl_h__proviso_1">
+            <intro>
+              <p>Provided that such charge or transfer shall not be void if it is made,-</p>
+            </intro>
+            <subclause eId="rule_9__cl_h__proviso_1__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>for adequate consideration and without notice of the pendency of such proceeding; or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_9__cl_h__proviso_1__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>with the previous permission of the Commission.</p>
+              </content>
+            </subclause>
+          </proviso>
+        </clause>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Other modes of Recovery</heading>
+        <intro>
+          <p>After issuance of recovery certificate the recovery officer may also proceed to recover the amount of penalty through the modes mentioned below, in accordance with the rules laid down in the Second Schedule of Income-tax Act, 1961(43 of 1961), namely:-</p>
+        </intro>
+        <clause eId="rule_10__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>by attachment and sale of movable property of the enterprise; and</p>
+          </content>
+        </clause>
+        <clause eId="rule_10__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>by attachment and sale of immovable property of the enterprise.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_11" period="#tg_1">
+        <num>11.</num>
+        <heading>Reference by the Commission to the Income-tax authority</heading>
+        <content>
+          <p>Where the Commission is of the opinion, for reasons to be recorded in writing, that it would be expedient to recover the penalty imposed under the Act in accordance with the provisions of the Income-tax Act, 1961 (43 of 1961), it shall make reference under sub-section (2) of section 39 of the Act to the concerned Income-tax authority as set out in the Form V appended to these regulations for recovery of the penalty as 'tax due' under the Income-tax Act, 1961 (43 of 1961).</p>
+        </content>
+      </rule>
+      <rule eId="rule_12" period="#tg_1">
+        <num>12.</num>
+        <heading>Intimation of recovery by Income-tax authority</heading>
+        <subrule eId="rule_12__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Where an intimation of recovery of penalty has been received by the Secretary from the Tax Recovery Officer, he shall ensure that recovery officer records it in the penalty recovery register immediately but not later than five days from the date of having received such intimation.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Secretary shall review and obtain a progress report, at least once in three months, from the Tax Recovery Officer, of the progress made in the recovery of demands referred to the Tax Recovery Officer and shall place the progress of recovery of penalty before the Commission every month.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_13" period="#tg_1">
+        <num>13.</num>
+        <heading>Monitoring and supervision in proceedings of recovery of penalty</heading>
+        <content>
+          <p>The Secretary shall place before the Commission all the cases where the recovery of penalty has not been made, along with details of action taken in each case including the details of references made under sub-section (2) of section 39 of the Act, at least once in a month.</p>
+        </content>
+      </rule>
+      <rule eId="rule_14" period="#tg_1">
+        <num>14.</num>
+        <heading>Refund of excess penalty</heading>
+        <subrule eId="rule_14__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Where by any order of the Competition Appellate Tribunal or the High Court or the Supreme Court of India, as the case may be, it has been held,-</p>
+            <p>that the enterprise is not liable to pay any penalty or liable to pay penalty less than the amount mentioned in any order or notice, the demand notice or the recovery certificate shall be withdrawn or modified and the amount of penalty, if paid, shall be refunded.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_14__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>In case of a refund, the Secretary shall issue a refund order for such amount, under his signature and seal.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_15" period="#tg_1">
+        <num>15.</num>
+        <heading>Power to determine procedure in certain circumstances</heading>
+        <content>
+          <p>In a situation not provided for in these regulations or the <ref href="/akn/in/act/regulation/cci/2009/2" bnl:deemed="/akn/in/act/regulation/cci/2024/8" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">Competition Commission of India (General) Regulations, 2009</ref>, the Commission may determine the procedure, for specific matters, if so required.</p>
+        </content>
+      </rule>
+      <rule eId="rule_16" period="#tg_1">
+        <num>16.</num>
+        <heading>Removal of difficulties</heading>
+        <content>
+          <p>In the matter of implementation of these regulations, if any doubt or difficulty arises, the same shall be placed before the Commission and the decision of the Commission thereon shall be binding.</p>
+        </content>
+      </rule>
+    </body>
+    <conclusions>
+      <p>S.L. BUNKER, Secy.</p>
+      <p>[ADVT. III/4/187-M/10/Exty.]</p>
+    </conclusions>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1" />
+                <FRBRalias value="The Competition Commission of India (Manner of Recovery of Monetary Penalty) Regulations, 2011: FORM I" name="title" />
+                <FRBRdate date="2011-02-19" name="publication" />
+                <FRBRauthor href="#cci" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="1" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27" />
+                <FRBRdate date="2025-02-27" name="version" />
+                <FRBRauthor href="#cci" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM I</p>
+            <p class="reference">(See regulation 3)</p>
+            <p class="heading">THE COMPETITION COMMISSION OF INDIA</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>DEMAND NOTICE</p>
+                <p>[Under The Competition Act, 2002 (12 of 2003)]</p>
+                <p>To</p>
+                <p>Subject: Notice of demand for the recovery of penalty imposed u/s .. of the Competition Act, 2002</p>
+                <p>( 12 of 2003) – regarding.</p>
+                <p>Whereas vide order dated___ in the matter of</p>
+                <p>_ (case No__) the Competition Commission of India</p>
+                <p>(the Commission) has imposed a penalty of Rs. ___ (Rupees___ __) on___</p>
+                <p>(Name of the concerned enterprise) having its office at</p>
+                <p>(address ) and having PAN number under section (s) _ __ of the Competition Act, 2002 (12</p>
+                <p>Of 2003) (the Act); and</p>
+                <p>Whereas a copy of the said order was duly served upon you on _ (date); and in terms of the</p>
+                <p>above mentioned order, the penalty of Rs._ __ (Rupees_ __) was payable</p>
+                <p>on_ __ (date); and</p>
+                <p>Whereas you have not paid the said penalty within the time so specified;</p>
+                <p>Now, therefore, you are required to deposit a sum of Rs __ (Rupees___ __) within</p>
+                <p>thirty days from the date of receipt of this notice through Challan. The payment of penalty shall be made in</p>
+                <p>favour of 'Pay and Accounts Officer- Ministry of Corporate Affairs, New Delhi' in the account head</p>
+                <p>1475.00.105.05, sub-head-05 'Penalties imposed by Competition Commission of India';</p>
+                <p>In case you fail to deposit the entire demand imposed by the Commission within the aforesaid period, the</p>
+                <p>Commission shall take any action as it deems necessary in accordance with law.</p>
+                <p>Place: ..</p>
+                <p>Date:.</p>
+                <p>Signature:.</p>
+                <p>Name:.</p>
+                <p>Designation: Secretary</p>
+                <p>Competition Commission of India</p>
+                <p>Seal</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/!schedule_2" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1" />
+                <FRBRalias value="The Competition Commission of India (Manner of Recovery of Monetary Penalty) Regulations, 2011: FORM II" name="title" />
+                <FRBRdate date="2011-02-19" name="publication" />
+                <FRBRauthor href="#cci" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="1" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27/!schedule_2" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27" />
+                <FRBRdate date="2025-02-27" name="version" />
+                <FRBRauthor href="#cci" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM II</p>
+            <p class="reference">(See regulation 3(4))</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>Challan to be filled in quadruplicate for Bank/PAO/CCI/Depositor</p>
+                <p>(OBVERSE)</p>
+                <p>G.A.R.-7</p>
+                <p>[See Rule 26 (1) of Central Government Account (Receipts and Payments) Rules, 1983]</p>
+                <p>Competition Commission of India</p>
+                <p>Case No. _</p>
+                <p>Penalty (ies) imposed under section _ of the Competition Act, 2002</p>
+                <p>Challan of Money paid into Treasury/ Sub Treasury or State/ Reserve Bank of India at</p>
+                <p>Please indicate Whether</p>
+                <p>Civil</p>
+                <p>Defence</p>
+                <p>Railway</p>
+                <p>Post and Telegraph</p>
+                <p>To be filled by the remitter</p>
+                <p>To be filled by the departmental Officer or the Treasury</p>
+                <p>By whom Tendered</p>
+                <p>Name (or designation and address of the enterprise/ person on whose behalf money is paid)</p>
+                <p>Full Particulars of the remittance and or authority (if any)</p>
+                <p>Amount</p>
+                <p>Head of Account</p>
+                <p>Account Officer by whom adjustable</p>
+                <p>Order to the Bank</p>
+                <p>Name</p>
+                <p>Competition Commission of India, New Delhi.</p>
+                <p>Rs P.</p>
+                <p>Head 1475.00.105.05 Sub Head-05- ‘Penalties Imposed by Competition Commission of India’</p>
+                <p>Pay and Accounts Officer (PAO), Ministry of Corporate Affairs</p>
+                <p>Date Correct: Receive and grant receipt. (Signature and full designation of the officer ordering the money to be paid in)</p>
+                <p>Signature Total*</p>
+                <p>*(in words) Rupees</p>
+                <p>Received payment (in words) Rupees</p>
+                <p>To be used only in the case of remittances to the Bank through Departmental Officer of the Treasury Officer</p>
+                <p>Treasurer Accountant Date Treasury Officer</p>
+                <p>Agent or Manager</p>
+                <p>(REVERSE)</p>
+                <p>Particulars to be filled by the remitter</p>
+                <p>Amount</p>
+                <p>Rs P</p>
+                <p>Cash</p>
+                <p>Bank Draft/ Pay order(With</p>
+                <p>details)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/!schedule_3" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1" />
+                <FRBRalias value="The Competition Commission of India (Manner of Recovery of Monetary Penalty) Regulations, 2011: FORM III" name="title" />
+                <FRBRdate date="2011-02-19" name="publication" />
+                <FRBRauthor href="#cci" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="1" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27/!schedule_3" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27" />
+                <FRBRdate date="2025-02-27" name="version" />
+                <FRBRauthor href="#cci" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM III</p>
+            <p class="reference">(See regulation 6)</p>
+            <p class="heading">THE COMPETITION COMMISSION OF INDIA</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__intro">
+              <content>
+                <p>RECOVERY CERTIFICATE</p>
+                <p>[Under The Competition Act, 2002 (12of 2003)]</p>
+                <p>To</p>
+                <p>Ref: Case No.</p>
+                <p>Subject: Recovery Certificate for the recovery of penalty imposed u/s .of the Competition Act,</p>
+                <p>2002 (12 of 2003)- regarding.</p>
+                <p>Whereas vide order dated_ in the matter of</p>
+                <p>__ (case No___) the Competition Commission of India</p>
+                <p>(the Commission) has imposed a penalty of Rs. ___ (Rupees___ ___) on __</p>
+                <p>(Name of the concerned enterprise) having its office at</p>
+                <p>(address ) and having __PAN number under section (s) _ __ of the Competition Act, 2002 (12</p>
+                <p>Of 2003) (the Act); and</p>
+                <p>Whereas the Commission, in its demand notice dated _to the enterprise had given time up</p>
+                <p>to_ __; and</p>
+                <p>Whereas you have failed to pay the said penalty despite the demand notice being served on you on</p>
+                <p>___ within ___days as specified therein.</p>
+                <p>Upon your failure to make payments within the aforesaid time, you are hereby deemed to be an enterprise in</p>
+                <p>default;</p>
+                <p>Now, therefore, the Commission shall proceed to recover the amount due by adopting all or any of the</p>
+                <p>modes specified under <ref href="#rule_9">regulation 9</ref> of the Competition Commission of India (Manner of Recovery of</p>
+                <p>Monetary Penalty) Regulations, 2010 (the Regulations) including the following measures specified under</p>
+                <p>regulation 10 of the Regulations, namely:-</p>
+                <p>(a) Attachment and sale of any movable property of the enterprise; and/or</p>
+                <p>(b) Attachment and sale of any immovable property of the enterprise.</p>
+                <p>Place:.</p>
+                <p>Date:.</p>
+                <p>Signature:.</p>
+                <p>Name:.</p>
+                <p>Designation:.</p>
+                <p>(Recovery Officer)</p>
+                <p>Seal</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/!schedule_4" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1" />
+                <FRBRalias value="The Competition Commission of India (Manner of Recovery of Monetary Penalty) Regulations, 2011: FORM IV" name="title" />
+                <FRBRdate date="2011-02-19" name="publication" />
+                <FRBRauthor href="#cci" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="1" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27/!schedule_4" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27" />
+                <FRBRdate date="2025-02-27" name="version" />
+                <FRBRauthor href="#cci" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27/!schedule_4.xml" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM IV</p>
+            <p class="reference">(See regulation 8)</p>
+            <p class="heading">THE COMPETITION COMMISSION OF INDIA</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_4__intro">
+              <content>
+                <p>PENALTY RECOVERY REGISTER</p>
+                <p>[Under The Competition Act, 2002 (12of 2003)]</p>
+                <p>Serial No. _</p>
+                <p>Case No._</p>
+                <p>S.No. Entry Name Details</p>
+                <p>1 Name and address of the enterprise</p>
+                <p>2 Date of the Order by the Commission</p>
+                <p>3 Section under which such Order was passed</p>
+                <p>4 Details of Penalty (Amount +Interest)</p>
+                <p>5 Whether an extension of time has been granted under <ref href="#rule_4">regulation 4</ref>. If so – details.</p>
+                <p>6 Whether payment in installments has been allowed under <ref href="#rule_4">regulation 4</ref>. If so, details.</p>
+                <p>7 Whether payment of penalty stayed by any authority/court; if so, (a)name of the authority/ court (b)date of the order</p>
+                <p>8 Whether penalty reduced/ waived stayed by any authority/court; if so, (a)name of the authority/ court (b)date of the order</p>
+                <p>9 Whether the Commission has modified the penalty order</p>
+                <p>10 Date of issuance of demand notice</p>
+                <p>11 Date of issuance of recovery certificate</p>
+                <p>12 Date of reference to the Income-Tax Authority, if any</p>
+                <p>13 Whether the provision of <ref href="#rule_9">regulation 9</ref> (g), is attracted, if so, details thereof</p>
+                <p>14 Date of the part payment, if any</p>
+                <p>15 Date of full payment</p>
+                <p>16 Date of credit by the bank</p>
+                <p>17 Whether any refund order has been issued by the Secretary; If so, the date of the order</p>
+                <p>18 Remarks, if any</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_5" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/!schedule_5" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1" />
+                <FRBRalias value="The Competition Commission of India (Manner of Recovery of Monetary Penalty) Regulations, 2011: FORM V" name="title" />
+                <FRBRdate date="2011-02-19" name="publication" />
+                <FRBRauthor href="#cci" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="1" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27/!schedule_5" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27" />
+                <FRBRdate date="2025-02-27" name="version" />
+                <FRBRauthor href="#cci" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27/!schedule_5.xml" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2011/1/eng@2025-02-27.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM V</p>
+            <p class="reference">(See regulation 11)</p>
+            <p class="heading">THE COMPETITION COMMISSION OF INDIA</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_5__intro">
+              <content>
+                <p>REFERENCE TO THE INCOME-TAX AUTHORITY</p>
+                <p>[Under The Competition Act, 2002 (12of 2003)]</p>
+                <p>Case No.___</p>
+                <p>To</p>
+                <p>Tax Recovery Officer</p>
+                <p>Subject: Recovery of penalty as tax due under the Income-tax Act, 1961(43 of 1961) - reference under</p>
+                <p>section 39(2) of the Competition Act, 2002.</p>
+                <p>Whereas vide order dated in the matter of</p>
+                <p>__ (case No___) the Competition Commission of India</p>
+                <p>(the Commission) has imposed a penalty of Rs. __ (Rupees___ ) on</p>
+                <p>(Name of the concerned enterprise) having its office at</p>
+                <p>(address ) and having PAN number under section (s) _ __ of the Competition Act, 2002 (12</p>
+                <p>Of 2003) (the Act); and</p>
+                <p>Whereas the Commission, in terms of section 39(2) of the Act, is empowered to make a reference to the</p>
+                <p>concerned Income-tax authority, for recovery of the penalty as ‘tax due' under the Income-tax Act,1961 (43</p>
+                <p>of 1961) (the Income-tax Act); and</p>
+                <p>Whereas, in terms of section 39(2) of the Act, the provisions contained in sections 221 to 227, 228A, 229,</p>
+                <p>231 and 232 of the Income-tax Act and the Second Schedule to Income-tax Act and any Rules made</p>
+                <p>thereunder, are to apply as if these were part of the Act; and</p>
+                <p>Whereas the Commission, in terms of section 39(2), is of the opinion that it would be expedient to recover</p>
+                <p>the penalty imposed under the Act as 'tax due' under the Income-tax Act;</p>
+                <p>You are hereby required to recover the penalty from the enterprise treating the enterprise as an 'assessee in</p>
+                <p>default' under Income-tax Act and inform the Commission about the recovery made.</p>
+                <p>Place:.</p>
+                <p>Date:.</p>
+                <p>Signature:.</p>
+                <p>Name:.</p>
+                <p>Designation: Secretary</p>
+                <p>Competition Commission of India</p>
+                <p>Seal</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

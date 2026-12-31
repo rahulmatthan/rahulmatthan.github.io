@@ -1,0 +1,1929 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="regulation" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050" />
+          <FRBRalias value="The Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019" name="title" />
+          <FRBRalias value="IBBI/2019-20/GN/REG050" name="notificationNumber" />
+          <FRBRdate date="2019-11-20" name="publication" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="REG050" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02" />
+          <FRBRdate date="2026-06-02" name="version" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2019-11-20" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="413" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2019-11-20" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20191201_1" date="2019-12-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20240131_3" date="2024-01-31" source="#ibbi_pg_resolution_a24" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20240131_6" date="2024-01-31" source="#ibbi_pg_resolution_a24" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20240131_8" date="2024-01-31" source="#ibbi_pg_resolution_a24" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20250519_7" date="2025-05-19" source="#ibbi_pg_resolution_a25" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20250519_9" date="2025-05-19" source="#ibbi_pg_resolution_a25" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20251121_4" date="2025-11-21" source="#ibbi_pg_resolution_a25b" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20251121_10" date="2025-11-21" source="#ibbi_pg_resolution_a25b" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20260602_2" date="2026-06-02" source="#ibbi_pg_resolution_a26" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20260602_5" date="2026-06-02" source="#ibbi_pg_resolution_a26" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20260602_11" date="2026-06-02" source="#ibbi_pg_resolution_a26" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a24" />
+            <destination href="#rule_4__subrule_1__hcontainer_1__subcl_i__cl_a" />
+            <force period="#tg_8" />
+            <old href="#rule_4__subrule_1__hcontainer_1__subcl_i__cl_a__ver_20191201">
+              <h:p>is not an associate of the guarantor;</h:p>
+            </old>
+            <new href="#rule_4__subrule_1__hcontainer_1__subcl_i__cl_a">
+              <h:p>is not an associate of the guarantor; and</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a24" />
+            <destination href="#rule_4__subrule_1__hcontainer_1__subcl_i__cl_b" />
+            <force period="#tg_8" />
+            <old href="#rule_4__subrule_1__hcontainer_1__subcl_i__cl_b__ver_20191201">
+              <h:p>is not a related party of the corporate debtor; and</h:p>
+            </old>
+            <new href="#rule_4__subrule_1__hcontainer_1__subcl_i__cl_b">
+              <h:p>is not a related party of the corporate debtor.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_3" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a24" />
+            <destination href="#rule_4__subrule_1__hcontainer_1__subcl_i__cl_c" />
+            <force period="#tg_9" />
+            <old href="#rule_4__subrule_1__hcontainer_1__subcl_i__cl_c__ver_20191201">
+              <h:p>has not acted or is not acting as interim resolution professional, resolution professional or liquidator in respect of the corporate debtor;</h:p>
+            </old>
+            <new href="#rule_4__subrule_1__hcontainer_1__subcl_i__cl_c" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_4" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a24" />
+            <destination href="#rule_17A" />
+            <force period="#tg_8" />
+            <new>
+              <h:p>Meeting of the creditors The resolution professional shall place the repayment plan as mentioned under section 105 in a meeting of the creditors for its consideration. Provided that where no repayment plan has been received within such period as stipulated under section 106, the resolution professional shall notify the same in a meeting of creditors.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_5" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a25" />
+            <destination href="#rule_17B" />
+            <force period="#tg_10" />
+            <new>
+              <h:p>Non-submission of repayment plan Where no repayment plan has been prepared by the debtor under section 105 of the Code, the resolution professional shall file an application, with the approval of creditors, before the Adjudicating Authority intimating the non-submission of a repayment plan and seek appropriate directions.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_6" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a25b" />
+            <destination href="#rule_23" />
+            <force period="#tg_11" />
+            <new>
+              <h:p>Filing of Forms (1) The resolution professional shall file the Forms, along with enclosures thereto, as notified by the Board through circular, as per the timelines stipulated against each Form. (2) The Board shall make available the Forms referred to in sub-regulation (1) on the electronic platform and may modify them from time to time. (3) The resolution professional shall ensure that the Forms and its enclosures filed under this regulation are accurate and complete. (4) The filing of a Form under this regulation after the due date of submission, whether by correction, updation or otherwise, shall be accompanied by a fee of five hundred rupees per Form for each calendar month of delay after the date notified by the Board. (5) The resolution professional shall be liable to any action which the Board may take as deemed fit under the Code or any regulation made thereunder, including refusal to issue or renew Authorisation for Assignment, for - (i) failure to file a Form along with requisite information and records; (ii) inaccurate or incomplete information or records filed in or along with a Form; or (iii) delay in filing the Form.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_7" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a26" />
+            <destination href="#rule_3__cl_e" />
+            <force period="#tg_12" />
+            <old href="#rule_3__cl_e__ver_20191201">
+              <h:p>“form” means a form appended to these regulations;</h:p>
+            </old>
+            <new href="#rule_3__cl_e" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_8" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a26" />
+            <destination href="#rule_4__subrule_2" />
+            <force period="#tg_13" />
+            <old href="#rule_4__subrule_2__ver_20191201">
+              <h:p>An insolvency professional, other than who has filed an application under section 94 or 95 on behalf of a guarantor or a creditor, as the case may be, shall provide a written consent in Form A to the Adjudicating Authority before his appointment as resolution professional in a resolution process.</h:p>
+            </old>
+            <new href="#rule_4__subrule_2">
+              <h:p>An insolvency professional, other than who has filed an application under section 94 or 95 on behalf of a guarantor or a creditor, as the case may be, shall provide a written consent in such form as notified by the Board through circular to the Adjudicating Authority before his appointment as resolution professional in a resolution process.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_9" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a26" />
+            <destination href="#rule_6A" />
+            <force period="#tg_13" />
+            <new>
+              <h:p>Statement of assets (1) For the purposes of sections 94 and 95, along with the application for initiating the insolvency resolution process to be submitted to the Adjudicating Authority, a complete and true statement of all assets including the following, with supporting evidence, shall also be submitted: (a) Cash and Bank Deposits - Cash in hand; balances in savings or current accounts; fixed deposits; recurring deposits; post office savings instruments; and balances held in digital wallets or similar instruments. (b) Business Interests and Commercial Assets - Any ownership, whether sole or joint, in a proprietorship, partnership, limited liability partnership, or company, including all associated assets such as inventory, plant and machinery, tools of trade, professional equipment, and goodwill. (c) Investments (Domestic and Overseas) - Investments in shares, debentures, bonds, mutual funds, government securities, and any other financial instruments, including investments made outside India such as foreign bank accounts, securities, and immovable properties. (d) Immovable Property - All rights, title, or interest in immovable property, including residential, commercial, or industrial property, agricultural land, and leasehold or freehold interests. (e) Retirement and Provident Fund Assets - Balances or entitlements in provident funds, pension funds, gratuity, superannuation funds, and any other retirement benefit schemes. (f) Digital Assets - Cryptocurrencies, virtual digital assets, non-fungible tokens, digital tokens, and domain names or other digital properties having commercial value. (g) Intellectual Property and Intangible Assets - Patents, trademarks, copyrights, licences, franchises, brand value, goodwill, royalty rights, and any other intangible assets. (h) Valuable Movable Assets - Jewellery, precious metals and stones, works of art, antiques, collectibles, watches, and high-value electronic or personal assets. (i) Agricultural Assets and Livestock - Agricultural produce, livestock, and related agricultural equipment. (j) Receivables and Advances - Trade receivables, loans and advances given, tax refunds due, security deposits, salary arrears, and any other sums receivable. (k) Claims and Contingent Assets - Claims under litigation or arbitration, insurance claims, expected inheritances, and beneficial interests under trusts or similar arrangements. (l) ESOPs and Beneficial Ownership Interests - Employee stock options (ESOPs) (whether vested or unvested), securities or assets held through nominees, and any beneficial interest in any entity, trust, or arrangement. Provided that for the purposes of an application under section 95, the creditor shall file information relating to the assets of the individual to the extent available with the creditor. (2) The statement of assets shall mandatorily include: (a) assets owned directly or indirectly, whether in the name of the individual or otherwise; (b) assets held individually or jointly with any other person; (c) assets held in a fiduciary capacity, including as trustee, guardian, executor, or partner; (d) assets held through beneficial ownership structures, including through nominees, trusts, partnerships, companies, Hindu Undivided Families, or any other arrangement conferring beneficial interest or control; and (e) any asset over which the individual exercises control, influence, or derives economic benefit, irrespective of legal title.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_10" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a26" />
+            <destination href="#rule_7__subrule_1" />
+            <force period="#tg_13" />
+            <old href="#rule_7__subrule_1__ver_20191201">
+              <h:p>A creditor shall submit its claim along with proof to the resolution professional in Form B, on or before the last date mentioned in the public notice issued under sub-section (1) of section 102.</h:p>
+            </old>
+            <new href="#rule_7__subrule_1">
+              <h:p>A creditor shall submit its claim along with proof to the resolution professional in such form as notified by the Board through circular, on or before the last date mentioned in the public notice issued under sub-section (1) of section 102.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_11" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a26" />
+            <destination href="#rule_11__subrule_3" />
+            <force period="#tg_13" />
+            <old href="#rule_11__subrule_3__ver_20191201">
+              <h:p>The resolution professional shall convene the first meeting of creditors in accordance with sub-section (1) of section 107 and shall convene the meeting, by giving such notice to the other participants as decided by the creditors, which shall not less than forty-eight hours.</h:p>
+            </old>
+            <new href="#rule_11__subrule_3">
+              <h:p>The resolution professional shall convene the first meeting of creditors in accordance with sub-section (3A) of section 106 and sub-section (1) of section 107 and shall convene the meeting, by giving such notice to the other participants as decided by the creditors, which shall not less than forty-eight hours.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_12" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a26" />
+            <destination href="#rule_11A" />
+            <force period="#tg_13" />
+            <new>
+              <h:p>Facilitation of transfer of assets (1) Where the debtor is a personal guarantor who is undergoing an insolvency resolution process, the resolution professional of such debtor who has given the personal guarantee shall coordinate with the resolution professional of the corporate debtor in respect of whom such guarantee has been given, regarding transfer of assets in the corporate insolvency resolution process of the corporate debtor in respect of whom such guarantee has been given for the purposes of section 28A. (2) For the purposes of section 28A, the resolution professional shall obtain approval from the meeting of creditors of the debtor who has given the personal guarantee for transfer of assets in the corporate insolvency resolution process of the corporate debtor in respect of whom such guarantee has been given. (3) Where approval is granted by the meeting of creditors permitting the transfer, the resolution professional of the debtor shall ensure that the proposed transfer is appropriately disclosed in the report under section 106 and section 112.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_13" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a26" />
+            <destination href="#rule_16__subrule_2" />
+            <force period="#tg_13" />
+            <old href="#rule_16__subrule_2__ver_20191201">
+              <h:p>For the purpose of sub-regulation (1), a creditor shall deliver Form C, duly completed to the resolution professional at least twenty-four hours prior to the meeting of creditors.</h:p>
+            </old>
+            <new href="#rule_16__subrule_2">
+              <h:p>For the purpose of sub-regulation (1), a creditor shall deliver such form as notified by the Board through circular, duly completed to the resolution professional at least twenty-four hours prior to the meeting of creditors.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_14" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a26" />
+            <destination href="#rule_17B" />
+            <force period="#tg_13" />
+            <old href="#rule_17B__ver_20250519">
+              <h:p>Where no repayment plan has been prepared by the debtor under section 105 of the Code, the resolution professional shall file an application, with the approval of creditors, before the Adjudicating Authority intimating the non-submission of a repayment plan and seek appropriate directions.</h:p>
+            </old>
+            <new href="#rule_17B">
+              <h:p>Where no repayment plan has been prepared by the debtor under section 105 of the Code, the resolution professional shall file an application, with the approval of creditors, before the Adjudicating Authority in accordance with sub-section (1A) of section 106.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_15" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a26" />
+            <destination href="#sched_1" />
+            <force period="#tg_12" />
+            <old href="#sched_1__ver_20191201">
+              <h:p>WRITTEN CONSENT TO ACT AS RESOLUTION PROFESSIONAL (Under regulation 4(2) of the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019) [Date] To The Adjudicating Authority [Name of Bench] From [Name of the Insolvency Professional] [Registration number of the Insolvency Professional] [Address of the Insolvency Professional registered with the Board] Subject: Written consent to act as resolution professional in the matter of [name of guarantor]. 1. I, [name], an insolvency professional enrolled with [name of insolvency professional agency] and registered with the Board, note that I have been proposed to be appointed as resolution professional for the resolution process of [name of the guarantor]. 2. In accordance with regulation 4(2) of the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019, I hereby give consent to the proposed appointment for the resolution process of [name of the guarantor] 3. I declare and affirm as under: - (a) I am registered with the Board as an insolvency professional. (b) I am not subject to any disciplinary proceedings initiated by the Board or the insolvency professional agency. (c) I do not suffer from any disability to act as a resolution professional. (d) I am eligible to be appointed as resolution professional of the guarantor under regulation 3 of the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019 and other applicable provisions of the Code and regulations. (e) I shall make the disclosures in accordance with the code of conduct for insolvency professionals as set out in the Insolvency and Bankruptcy Board of India (Insolvency Professionals) Regulations, 2016. (f) I am having the following processes in hand: Sl. Role as No. of processes on the date of No. consent 1 Interim Resolution Professional 2 Resolution Professional of: a. Corporate debtors b.Personal guarantors, individuals or partnership firms 3 Liquidator of: a. Liquidation Process b. Voluntary Liquidation Process 4 Bankruptcy Trustee 5 Authorised Representative 6 Any other (please state) Date: Place: (Signature of Insolvency Professional) Registration No.…..</h:p>
+            </old>
+            <new href="#sched_1" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_16" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a26" />
+            <destination href="#sched_2" />
+            <force period="#tg_12" />
+            <old href="#sched_2__ver_20191201">
+              <h:p>CLAIM WITH PROOF BY A CREDITOR (Under regulation 7(1) of the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019) [Date] To [Name of the Resolution Professional] [Address as set out in public announcement] From [Name and address of the creditor] Subject: Submission of claim with proof in the matter of [name of guarantor]. Madam/Sir, [Name of the creditor], hereby submits the claim with proof in respect of the resolution process of [name of guarantor]. The details for the same are set out below: 1. Title and full name of creditor 2. Identification number of creditor Aadhaar PAN CIN GSTIN Number 3. Address Present Permanent Business 4. Email 5. Total amount of claim (Including any interest as on the resolution process commencement date) 6. Details of documents by reference to which the debt is substantiated 7. Details of any dispute, as well as the record of such dispute with respect to claim (if any) 8. Details of how debt was incurred and the date when such debt was incurred 9. Details of any mutual credit, mutual debts, or other mutual dealings between the guarantor and the creditor, which may be set-off against the claim 10. Details of any retention of title arrangements in respect of goods or properties to which the claim refers 11. Details of the bank account to which the amount of the claim or any part thereof can be transferred pursuant to a repayment plan (Account Number, IFS Code, Branch and Bank) 12. Details of any security held (including value and date when it was given) 13. If you are a secured creditor, tick the applicable box □ I agree to forfeit my right to enforce my in the right column relating to forfeiture of right to security [insert description] during the period enforce security during the period of the repayment of the repayment plan. plan, which will determine the voting share as per □ I do not agree to forfeit my right to enforce my section 110 of the Code security [insert description] during the period of the repayment plan. 14. (i) Amount claimed by me in the corporate insolvency resolution process / liquidation process of the corporate debtor (ii) The amount admitted by the resolution professional / liquidator of said process (iii) Amount realised by me in the said process, if any 15. Following information regarding the guarantor (to the extent known)- Assets of the guarantor Business of the guarantor Firms in which guarantor is a partner Bank account details of the guarantor Name, age and address of spouse, children, parents and siblings of the guarantor Signature of creditor or person authorised to act on his behalf [Please enclose the authorisation document if this form is being submitted on behalf of a creditor] Name in block letters Address of person signing DECLARATION I, [name of creditor], currently residing at [insert address], hereby declare and state as follows:- 1. [Name of guarantor], the guarantor was, at the resolution process commencement date, being the [date] of [year], indebted to me to the sum of Rs. [insert amount of claim]. 2. In respect of my claim of the said sum or any part thereof, I have relied on the following documents: (a) (b) (c) (d) . . . 3. The aforesaid documents are true, valid and genuine to the best of my knowledge, information and belief. 4. In respect of the said sum or any part thereof, I have not, nor has any person by my order, to my knowledge or belief, for my use, had or received any manner of satisfaction or security whatsoever, save and except the following- [Please state details of any mutual credit, mutual debts, or other mutual dealings between the guarantor and the creditor which may be set-off against the claim.] Date: Place: (Signature of the creditor) VERIFICATION I, [Name of creditor] the creditor hereinabove, do hereby verify that the contents of this proof of claim are true and correct to the best of my knowledge and belief and that no material facts have been concealed therefrom. Verified at ______ on this _____ day of ____ 20__ (Signature of the creditor)</h:p>
+            </old>
+            <new href="#sched_2" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_17" bnl:basis="stated">
+            <source href="#ibbi_pg_resolution_a26" />
+            <destination href="#sched_3" />
+            <force period="#tg_12" />
+            <old href="#sched_3__ver_20191201">
+              <h:p>PROXY FORM (Under regulation 16(2) of the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019) Full name of the guarantor - [Insert matter name / application number for the resolution process] Full name of creditor Address Present Permanent Business Identification Number Aadhaar PAN CIN GSTIN Number E-mail I being [insert name of creditor] holding [insert % of voting share] in the debt of the guarantor, hereby appoint- 1. Full name Address Present Permanent Business Identification Number Aadhaar PAN CIN GSTIN Number E-mail Signature or failing him; 2. Full name Address Present Permanent Business Identification Number Aadhaar PAN CIN GSTIN Number E-mail Signature as my proxy to attend and vote for me and on my behalf at the meeting of creditors to be held on [insert date and time of meeting] at [insert venue of the meeting], and at any adjournment thereof in respect of the matters indicated in the notice of the meeting [provide details of the notice], as listed below- [insert matters as listed in the agenda] Signed this [insert date] day of [insert month] [insert year] Signature of creditor Signature of proxy: .</h:p>
+            </old>
+            <new href="#sched_3" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_196" />
+            <source href="/akn/in/act/2016/31/~sec_240" />
+            <source href="/akn/in/act/2016/31/~sec_2" />
+            <source href="/akn/in/act/2016/31/~sec_60" />
+            <destination href="/akn/in/act/regulation/ibbi/2019/REG050" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20191201_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20260602_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20240131_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20251121_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20191201_1" end="#e_amendment_20260602_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20191201_1" end="#e_amendment_20240131_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20250519_7" end="#e_amendment_20260602_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_amendment_20240131_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_omission_20240131_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_amendment_20250519_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_amendment_20251121_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_omission_20260602_11" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_amendment_20260602_5" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/ibbi/2019/REG050/eng@2019-12-01" showAs="The Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019" />
+        <passiveRef eId="ibbi_pg_resolution_a24" href="/akn/in/act/regulation/ibbi/2024/REG107" showAs="Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) (Amendment) Regulations, 2024 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 71) is dated Wednesday 31 January 2024 (the notification is dated 31 January 2024); publication = the date of the Gazette issue (corpus rule))" />
+        <passiveRef eId="ibbi_pg_resolution_a25" href="/akn/in/act/regulation/ibbi/2025/REG125" showAs="Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) (Amendment) Regulations, 2025 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 374) is dated Monday 19 May 2025 (the notification is dated 19 May 2025); publication = the date of the Gazette issue (corpus rule))" />
+        <passiveRef eId="ibbi_pg_resolution_a25b" href="/akn/in/act/regulation/ibbi/2025/REG131" showAs="Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) (Second Amendment) Regulations, 2025 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 752) is dated Friday 21 November 2025 (the notification is dated 20 November 2025); publication = the date of the Gazette issue (corpus rule))" />
+        <passiveRef eId="ibbi_pg_resolution_a26" href="/akn/in/act/regulation/ibbi/2026/REG149" showAs="Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) (Amendment) Regulations, 2026 (regulation 1(2): “They shall come into force on the date of publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 368) is dated Tuesday 2 June 2026 (the notification is dated 1 June 2026); publication = the date of the Gazette issue (corpus rule))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="ibbi" href="/ontology/organization/in/ibbi" showAs="Insolvency and Bankruptcy Board of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docProponent">INSOLVENCY AND BANKRUPTCY BOARD OF INDIA</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2019-11-20">New Delhi, the 20th November, 2019</docDate>
+      </p>
+      <p>
+        <shortTitle>INSOLVENCY AND BANKRUPTCY BOARD OF INDIA (INSOLVENCY RESOLUTION PROCESS FOR PERSONAL GUARANTORS TO CORPORATE DEBTORS) REGULATIONS, 2019</shortTitle>
+      </p>
+    </preface>
+    <preamble>
+      <p>No. IBBI/2019-20/GN/REG050.—In exercise of the powers conferred by clause (t) of sub-section (1) of section 196, sub-section (1) and clauses (zn), (zo), (zp) and (zq) of sub-section (2) of section 240 read with clause (e) of section 2 and section 60 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016), the Insolvency and Bankruptcy Board of India hereby makes the following regulations, namely: -</p>
+    </preamble>
+    <body>
+      <chapter eId="chp_I">
+        <num>CHAPTER I</num>
+        <heading>PRELIMINARY</heading>
+        <rule eId="rule_1" period="#tg_1">
+          <num>1.</num>
+          <heading>Short title and commencement</heading>
+          <subrule eId="rule_1__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>These regulations may be called the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_1__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>They shall come into force from the 1st day of December, 2019.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_2" period="#tg_1">
+          <num>2.</num>
+          <heading>Application</heading>
+          <content>
+            <p>These regulations shall apply to insolvency resolution process for personal guarantors to corporate debtors.</p>
+          </content>
+        </rule>
+        <rule eId="rule_3" period="#tg_1">
+          <num>3.</num>
+          <heading>Definitions</heading>
+          <intro>
+            <p>In these regulations, unless the context otherwise requires, -</p>
+          </intro>
+          <clause eId="rule_3__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“associate” in relation to a creditor, a resolution professional or professionals engaged by resolution professional, as the case may be, shall have the same meaning as assigned to it in relation to a debtor in sub-section (2) of section 79;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Code” means the Insolvency and Bankruptcy Code, 2016 (31 of 2016);</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“corporate debtor” means a corporate person for whom the guarantor has given a personal guarantee;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“electronic means” means an authorised and secured computer programme which is capable of producing confirmation of sending communication to the participant entitled to receive such communication at the last electronic mail address provided by such participant and keeping record of such communication.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__cl_e__ver_20191201" wId="rule_3__cl_e" period="#tg_5">
+            <num>(e)</num>
+            <content>
+              <p>“form” means a form appended to these regulations;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__cl_e" wId="rule_3__cl_e" period="#tg_2" status="removed">
+            <num>(e)</num>
+            <content>
+              <p />
+            </content>
+          </clause>
+          <clause eId="rule_3__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“participant” means a person entitled to attend a meeting of creditors and includes a creditor, the guarantor, the resolution professional, and any other person authorised through a resolution by creditors to attend such meeting;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>“resolution process” means the insolvency resolution process of a guarantor;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__cl_h">
+            <num>(h)</num>
+            <content>
+              <p>“resolution process commencement date” means the date of admission of an application under section 100;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__cl_i">
+            <num>(i)</num>
+            <intro>
+              <p>“resolution process costs” shall mean-</p>
+            </intro>
+            <subclause eId="rule_3__cl_i__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>fees payable to the resolution professional;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__cl_i__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>expenses incurred on and by the resolution professional for carrying out the resolution process, including the fee of professionals engaged, if any;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__cl_i__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>finances raised for the resolution process, and costs incurred in raising such finances; and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__cl_i__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>such other costs directly relatable to the resolution process,</p>
+              </content>
+            </subclause>
+            <wrapUp>
+              <p>to the extent approved or ratified by the creditors;</p>
+            </wrapUp>
+          </clause>
+          <clause eId="rule_3__cl_j">
+            <num>(j)</num>
+            <content>
+              <p>“section” means section of the Code;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__cl_k">
+            <num>(k)</num>
+            <content>
+              <p>words and expressions used and not defined in these regulations but defined in the Code and the <ref href="/akn/in/act/gsr/2019/854E">Insolvency and Bankruptcy (Application to Adjudicating Authority for Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Rules, 2019</ref> shall have the respective meanings assigned to them in the Code and the said rules.</p>
+            </content>
+          </clause>
+        </rule>
+      </chapter>
+      <chapter eId="chp_II">
+        <num>CHAPTER II</num>
+        <heading>GENERAL</heading>
+        <rule eId="rule_4" period="#tg_1">
+          <num>4.</num>
+          <heading>Eligibility of resolution professional</heading>
+          <subrule eId="rule_4__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>An insolvency professional shall be eligible to be appointed as a resolution professional for a resolution process, if-</p>
+            </intro>
+            <clause eId="rule_4__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>he, the insolvency professional entity of which he is a partner or a director, and all the partners and directors of the said insolvency professional entity are independent of the guarantor;</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>he is not subject to any ongoing disciplinary proceeding or a restraint order of the Board or of the insolvency professional agency of which he is a professional member; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>the insolvency professional entity of which he is a partner or a director, or any other partner or director of such insolvency professional entity does not represent any party in the resolution process.</p>
+              </content>
+            </clause>
+            <hcontainer eId="rule_4__subrule_1__hcontainer_1" name="explanation">
+              <num>Explanation.-</num>
+              <intro>
+                <p>For the purposes of this sub-regulation, -</p>
+              </intro>
+              <subclause eId="rule_4__subrule_1__hcontainer_1__subcl_i">
+                <num>(i)</num>
+                <intro>
+                  <p>a person shall be considered independent of the guarantor, if he-</p>
+                </intro>
+                <clause eId="rule_4__subrule_1__hcontainer_1__subcl_i__cl_a__ver_20191201" wId="rule_4__subrule_1__hcontainer_1__subcl_i__cl_a" period="#tg_6">
+                  <num>(a)</num>
+                  <content>
+                    <p>is not an associate of the guarantor;</p>
+                  </content>
+                </clause>
+                <clause eId="rule_4__subrule_1__hcontainer_1__subcl_i__cl_a" wId="rule_4__subrule_1__hcontainer_1__subcl_i__cl_a" period="#tg_3">
+                  <num>(a)</num>
+                  <content>
+                    <p>is not an associate of the guarantor; and</p>
+                  </content>
+                </clause>
+                <clause eId="rule_4__subrule_1__hcontainer_1__subcl_i__cl_b__ver_20191201" wId="rule_4__subrule_1__hcontainer_1__subcl_i__cl_b" period="#tg_6">
+                  <num>(b)</num>
+                  <content>
+                    <p>is not a related party of the corporate debtor; and</p>
+                  </content>
+                </clause>
+                <clause eId="rule_4__subrule_1__hcontainer_1__subcl_i__cl_b" wId="rule_4__subrule_1__hcontainer_1__subcl_i__cl_b" period="#tg_3">
+                  <num>(b)</num>
+                  <content>
+                    <p>is not a related party of the corporate debtor.</p>
+                  </content>
+                </clause>
+                <clause eId="rule_4__subrule_1__hcontainer_1__subcl_i__cl_c__ver_20191201" wId="rule_4__subrule_1__hcontainer_1__subcl_i__cl_c" period="#tg_6">
+                  <num>(c)</num>
+                  <content>
+                    <p>has not acted or is not acting as interim resolution professional, resolution professional or liquidator in respect of the corporate debtor;</p>
+                  </content>
+                </clause>
+                <clause eId="rule_4__subrule_1__hcontainer_1__subcl_i__cl_c" wId="rule_4__subrule_1__hcontainer_1__subcl_i__cl_c" period="#tg_3" status="removed">
+                  <num>(c)</num>
+                  <content>
+                    <p />
+                  </content>
+                </clause>
+              </subclause>
+              <subclause eId="rule_4__subrule_1__hcontainer_1__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>the expression “related party” shall have the meaning assigned to it in sub-section (24) of section 5.</p>
+                </content>
+              </subclause>
+            </hcontainer>
+          </subrule>
+          <subrule eId="rule_4__subrule_2__ver_20191201" wId="rule_4__subrule_2" period="#tg_5">
+            <num>(2)</num>
+            <content>
+              <p>An insolvency professional, other than who has filed an application under section 94 or 95 on behalf of a guarantor or a creditor, as the case may be, shall provide a written consent in Form A to the Adjudicating Authority before his appointment as resolution professional in a resolution process.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_2" wId="rule_4__subrule_2" period="#tg_2">
+            <num>(2)</num>
+            <content>
+              <p>An insolvency professional, other than who has filed an application under section 94 or 95 on behalf of a guarantor or a creditor, as the case may be, shall provide a written consent in such form as notified by the Board through circular to the Adjudicating Authority before his appointment as resolution professional in a resolution process.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_5" period="#tg_1">
+          <num>5.</num>
+          <heading>Preservation of records</heading>
+          <content>
+            <p>The resolution professional shall preserve a physical as well as an electronic copy of the records relating to resolution process of the guarantor as per the record retention schedule, as may be communicated by the Board in consultation with insolvency professional agencies.</p>
+          </content>
+        </rule>
+        <rule eId="rule_6" period="#tg_1">
+          <num>6.</num>
+          <heading>Debt counselling</heading>
+          <content>
+            <p>Debt counselling in relation to resolution process may be provided to a guarantor by such person as may be recognised by the Board or the Central Government, as the case may be.</p>
+          </content>
+        </rule>
+        <rule eId="rule_6A" period="#tg_2">
+          <num>6A.</num>
+          <heading>Statement of assets</heading>
+          <subrule eId="rule_6A__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>For the purposes of sections 94 and 95, along with the application for initiating the insolvency resolution process to be submitted to the Adjudicating Authority, a complete and true statement of all assets including the following, with supporting evidence, shall also be submitted:</p>
+            </intro>
+            <clause eId="rule_6A__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>Cash and Bank Deposits - Cash in hand; balances in savings or current accounts; fixed deposits; recurring deposits; post office savings instruments; and balances held in digital wallets or similar instruments.</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>Business Interests and Commercial Assets - Any ownership, whether sole or joint, in a proprietorship, partnership, limited liability partnership, or company, including all associated assets such as inventory, plant and machinery, tools of trade, professional equipment, and goodwill.</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>Investments (Domestic and Overseas) - Investments in shares, debentures, bonds, mutual funds, government securities, and any other financial instruments, including investments made outside India such as foreign bank accounts, securities, and immovable properties.</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>Immovable Property - All rights, title, or interest in immovable property, including residential, commercial, or industrial property, agricultural land, and leasehold or freehold interests.</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_1__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>Retirement and Provident Fund Assets - Balances or entitlements in provident funds, pension funds, gratuity, superannuation funds, and any other retirement benefit schemes.</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_1__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>Digital Assets - Cryptocurrencies, virtual digital assets, non-fungible tokens, digital tokens, and domain names or other digital properties having commercial value.</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_1__cl_g">
+              <num>(g)</num>
+              <content>
+                <p>Intellectual Property and Intangible Assets - Patents, trademarks, copyrights, licences, franchises, brand value, goodwill, royalty rights, and any other intangible assets.</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_1__cl_h">
+              <num>(h)</num>
+              <content>
+                <p>Valuable Movable Assets - Jewellery, precious metals and stones, works of art, antiques, collectibles, watches, and high-value electronic or personal assets.</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_1__cl_i">
+              <num>(i)</num>
+              <content>
+                <p>Agricultural Assets and Livestock - Agricultural produce, livestock, and related agricultural equipment.</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_1__cl_j">
+              <num>(j)</num>
+              <content>
+                <p>Receivables and Advances - Trade receivables, loans and advances given, tax refunds due, security deposits, salary arrears, and any other sums receivable.</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_1__cl_k">
+              <num>(k)</num>
+              <content>
+                <p>Claims and Contingent Assets - Claims under litigation or arbitration, insurance claims, expected inheritances, and beneficial interests under trusts or similar arrangements.</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_1__cl_l">
+              <num>(l)</num>
+              <content>
+                <p>ESOPs and Beneficial Ownership Interests - Employee stock options (ESOPs) (whether vested or unvested), securities or assets held through nominees, and any beneficial interest in any entity, trust, or arrangement.</p>
+              </content>
+            </clause>
+            <proviso eId="rule_6A__subrule_1__proviso_1">
+              <content>
+                <p>Provided that for the purposes of an application under section 95, the creditor shall file information relating to the assets of the individual to the extent available with the creditor.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_6A__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>The statement of assets shall mandatorily include:</p>
+            </intro>
+            <clause eId="rule_6A__subrule_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>assets owned directly or indirectly, whether in the name of the individual or otherwise;</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>assets held individually or jointly with any other person;</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_2__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>assets held in a fiduciary capacity, including as trustee, guardian, executor, or partner;</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_2__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>assets held through beneficial ownership structures, including through nominees, trusts, partnerships, companies, Hindu Undivided Families, or any other arrangement conferring beneficial interest or control; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_6A__subrule_2__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>any asset over which the individual exercises control, influence, or derives economic benefit, irrespective of legal title.</p>
+              </content>
+            </clause>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_III">
+        <num>CHAPTER III</num>
+        <heading>REGISTRATION OF CLAIMS</heading>
+        <rule eId="rule_7" period="#tg_1">
+          <num>7.</num>
+          <heading>Submission and verification of claim</heading>
+          <subrule eId="rule_7__subrule_1__ver_20191201" wId="rule_7__subrule_1" period="#tg_5">
+            <num>(1)</num>
+            <content>
+              <p>A creditor shall submit its claim along with proof to the resolution professional in Form B, on or before the last date mentioned in the public notice issued under sub-section (1) of section 102.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_1" wId="rule_7__subrule_1" period="#tg_2">
+            <num>(1)</num>
+            <content>
+              <p>A creditor shall submit its claim along with proof to the resolution professional in such form as notified by the Board through circular, on or before the last date mentioned in the public notice issued under sub-section (1) of section 102.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The creditor shall bear the costs relating to submission of the claim, including proof, under these regulations.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_3">
+            <num>(3)</num>
+            <intro>
+              <p>A creditor may prove its claim on the basis of-</p>
+            </intro>
+            <clause eId="rule_7__subrule_3__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>records available in an information utility, or</p>
+              </content>
+            </clause>
+            <clause eId="rule_7__subrule_3__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>any other documentary evidence which substantiates the existence of claim.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_7__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The resolution professional may call for such other evidence or clarification as he deems fit from a creditor for substantiating the whole or part of its claim.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The resolution professional shall verify each claim as soon as it is received and prepare a list of creditors under sub-section (1) of section 104 within thirty days from the date of public notice.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_6">
+            <num>(6)</num>
+            <content>
+              <p>Where the amount claimed by a creditor is not precise due to any reason, the resolution professional shall make the best estimate of the amount of the claim based on the information available with him.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_7">
+            <num>(7)</num>
+            <content>
+              <p>The resolution professional shall modify the amounts of claims admitted, including the estimates of claims made under <ref href="#rule_7__subrule_6">sub-regulation (6)</ref>, as soon as may be practicable, after he comes across additional information warranting such revision, till the approval of a repayment plan by the creditors.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_8">
+            <num>(8)</num>
+            <intro>
+              <p>The claims denominated in foreign currency shall be valued in Indian currency at the official exchange rate as on the resolution process commencement date.</p>
+            </intro>
+            <hcontainer eId="rule_7__subrule_8__hcontainer_1" name="explanation">
+              <num>Explanation.–</num>
+              <content>
+                <p>For the purposes of this sub-regulation, “official exchange rate” means the reference rate published by the Reserve Bank of India or derived from such reference rate.</p>
+              </content>
+            </hcontainer>
+          </subrule>
+        </rule>
+        <rule eId="rule_8" period="#tg_1">
+          <num>8.</num>
+          <heading>Transfer of debt due to creditors</heading>
+          <subrule eId="rule_8__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Where a creditor assigns or transfers the debt to any person during the resolution process period, both parties shall provide the resolution professional the terms of such assignment or transfer, and the identity and details of the assignee or transferee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The resolution professional shall notify each creditor and the Adjudicating Authority of any resultant change in the list of creditors within two days of such change.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_9" period="#tg_1">
+          <num>9.</num>
+          <heading>List of creditors</heading>
+          <subrule eId="rule_9__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The list of creditors under sub-section (1) of section 104 shall contain the names of creditors, amount claimed, amount admitted and security interest, if any, in respect of such claims.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_9__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>The resolution professional shall -</p>
+            </intro>
+            <clause eId="rule_9__subrule_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>make the list of creditors available for inspection by the persons who submitted claims with proof;</p>
+              </content>
+            </clause>
+            <clause eId="rule_9__subrule_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>serve a copy of the list of creditors to the guarantor;</p>
+              </content>
+            </clause>
+            <clause eId="rule_9__subrule_2__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>make available the list of creditors on the website, if any, of the guarantor;</p>
+              </content>
+            </clause>
+            <clause eId="rule_9__subrule_2__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>present the list of creditors at the meeting of creditors; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_9__subrule_2__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>file a certified copy of the list of creditors with the Adjudicating Authority along with the repayment plan.</p>
+              </content>
+            </clause>
+          </subrule>
+        </rule>
+        <rule eId="rule_10" period="#tg_1">
+          <num>10.</num>
+          <heading>Statement of affairs</heading>
+          <subrule eId="rule_10__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The resolution professional shall prepare a statement of affairs of the guarantor for the purposes of clause (b) of sub-section (3) of section 107.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_10__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>The statement of affairs shall include the following information of the guarantor -</p>
+            </intro>
+            <clause eId="rule_10__subrule_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>assets and liabilities for the preceding three financial years and the current financial year;</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>details of the excluded assets and excluded debts;</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_2__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>income statement for the preceding three financial years and the current financial year;</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_2__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>income-tax returns filed by the guarantor, if any, for the preceding three financial years;</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_2__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>creditor wise amount due, broken up into secured and unsecured debts for the preceding three financial years;</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_2__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>details of debt owed by guarantor to his associates for the preceding three financial years;</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_2__cl_g">
+              <num>(g)</num>
+              <content>
+                <p>guarantees given in relation to any of his debts, and whether any of the guarantors is an associate of the guarantor; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_10__subrule_2__cl_h">
+              <num>(h)</num>
+              <content>
+                <p>details of the financial statements for the business owned by the guarantor, or of the firm in which he is a partner, as the case may be, for the preceding three financial years, if applicable.</p>
+              </content>
+            </clause>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_IV">
+        <num>CHAPTER IV</num>
+        <heading>MEETINGS OF CREDITORS AND VOTING</heading>
+        <rule eId="rule_11" period="#tg_1">
+          <num>11.</num>
+          <heading>Meeting of creditors</heading>
+          <subrule eId="rule_11__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>A creditor, who is included in the list of creditors, shall be entitled to participate in the meetings of creditors.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_11__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The voting share of each creditor shall be in proportion to the debt owed to such creditor.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_11__subrule_3__ver_20191201" wId="rule_11__subrule_3" period="#tg_5">
+            <num>(3)</num>
+            <content>
+              <p>The resolution professional shall convene the first meeting of creditors in accordance with sub-section (1) of section 107 and shall convene the meeting, by giving such notice to the other participants as decided by the creditors, which shall not less than forty-eight hours.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_11__subrule_3" wId="rule_11__subrule_3" period="#tg_2">
+            <num>(3)</num>
+            <content>
+              <p>The resolution professional shall convene the first meeting of creditors in accordance with sub-section (3A) of section 106 and sub-section (1) of section 107 and shall convene the meeting, by giving such notice to the other participants as decided by the creditors, which shall not less than forty-eight hours.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_11__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The resolution professional shall convene a meeting of creditors on a request by creditors having thirty-three percent of voting share of creditors.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_11__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The notice under this regulation shall be served on every participant at the address provided to the resolution professional in accordance with <ref href="#rule_12">regulation 12</ref>.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_11__subrule_6">
+            <num>(6)</num>
+            <content>
+              <p>Unless otherwise provided in the Code, any decision of the creditors shall require approval of more than fifty percent of voting share of the creditors who voted.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_11A" period="#tg_2">
+          <num>11A.</num>
+          <heading>Facilitation of transfer of assets</heading>
+          <subrule eId="rule_11A__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Where the debtor is a personal guarantor who is undergoing an insolvency resolution process, the resolution professional of such debtor who has given the personal guarantee shall coordinate with the resolution professional of the corporate debtor in respect of whom such guarantee has been given, regarding transfer of assets in the corporate insolvency resolution process of the corporate debtor in respect of whom such guarantee has been given for the purposes of section 28A.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_11A__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>For the purposes of section 28A, the resolution professional shall obtain approval from the meeting of creditors of the debtor who has given the personal guarantee for transfer of assets in the corporate insolvency resolution process of the corporate debtor in respect of whom such guarantee has been given.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_11A__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>Where approval is granted by the meeting of creditors permitting the transfer, the resolution professional of the debtor shall ensure that the proposed transfer is appropriately disclosed in the report under section 106 and section 112.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_12" period="#tg_1">
+          <num>12.</num>
+          <heading>Contents of the notice for a meeting</heading>
+          <subrule eId="rule_12__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>The notice convening the meeting of creditors shall inform the participants of the venue, the time, the date of the meeting and of the options available to -</p>
+            </intro>
+            <subclause eId="rule_12__subrule_1__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>participants to attend the meeting either in person, through video conferencing, or through a proxy; and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_12__subrule_1__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>creditors to cast vote in person, through a proxy, by electronic means, or by electronic proxy, as the case may be.</p>
+              </content>
+            </subclause>
+          </subrule>
+          <subrule eId="rule_12__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>The notice of the meeting shall carry the agenda, which shall include the following-</p>
+            </intro>
+            <clause eId="rule_12__subrule_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>list of matters to be discussed;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>list of issues to be voted upon;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_2__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>relevant documents in relation to the matters to be discussed and issues to be voted upon.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_12__subrule_3">
+            <num>(3)</num>
+            <intro>
+              <p>If an option to attend the meeting through video conferencing is made available to the participants, the notice of the meeting shall -</p>
+            </intro>
+            <clause eId="rule_12__subrule_3__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>state the process and the manner for attending the meeting;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_3__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>provide the login ID and the details of a facility for generating password for access to the meeting in a secure manner; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_3__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>provide contact details of the person who shall address the queries connected with the video conferencing.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_12__subrule_4">
+            <num>(4)</num>
+            <intro>
+              <p>If an option to cast vote by electronic means is made available to the creditors, the notice of the meeting shall -</p>
+            </intro>
+            <clause eId="rule_12__subrule_4__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>state the process and the manner of casting vote by such means;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_4__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>provide the login ID and the details of a facility for generating password for access to the electronic means for casting vote in a secure manner; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_4__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>provide contact details of the person who shall address the queries connected with the electronic means.</p>
+              </content>
+            </clause>
+          </subrule>
+        </rule>
+        <rule eId="rule_13" period="#tg_1">
+          <num>13.</num>
+          <heading>Quorum</heading>
+          <subrule eId="rule_13__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>A meeting of creditors shall be quorate if creditors representing at least thirty-three percent of voting share are present in person, by proxy or through video conferencing:</p>
+            </intro>
+            <proviso eId="rule_13__subrule_1__proviso_1">
+              <content>
+                <p>Provided that the creditors in a meeting may modify the percentage of voting share required for quorum in respect of any future meetings of the creditors.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_13__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Where a meeting of creditors could not be held for want of quorum, unless the creditors have previously decided otherwise, the meeting shall automatically stand adjourned to the same time and place on the next day and on that day, no quorum shall be required.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_14" period="#tg_1">
+          <num>14.</num>
+          <heading>Conduct of meeting</heading>
+          <subrule eId="rule_14__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The resolution professional shall preside over the meeting of creditors.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_14__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>At the commencement of a meeting, the resolution professional shall take a roll call, when every participant, including those attending by proxy or through video conferencing, shall state, for the record, the following -</p>
+            </intro>
+            <clause eId="rule_14__subrule_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>his name;</p>
+              </content>
+            </clause>
+            <clause eId="rule_14__subrule_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the capacity in which he is attending;</p>
+              </content>
+            </clause>
+            <clause eId="rule_14__subrule_2__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>the creditor he is representing, if applicable; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_14__subrule_2__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>that he has received the agenda and all the relevant material for the meeting.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_14__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>After the roll call, the resolution professional shall inform the participants of the names of all persons who are present for the meeting and confirm if the required quorum is complete.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_14__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The resolution professional shall ensure that the required quorum is present throughout the meeting.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_14__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>From the commencement of the meeting till its conclusion, no person, other than the participants and any other person whose presence is required by the resolution professional, shall be allowed access to the meeting, without the permission of the resolution professional.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_15" period="#tg_1">
+          <num>15.</num>
+          <heading>Voting by creditors</heading>
+          <subrule eId="rule_15__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The resolution professional shall take a vote of the creditors present in the meeting on any item listed for voting after discussion on the same.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_15__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>At the conclusion of the meeting, the resolution professional shall prepare minutes of the meeting, including the names of creditors, who voted for, against or abstained from voting on the items put to vote in the meeting.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_15__subrule_3">
+            <num>(3)</num>
+            <intro>
+              <p>The resolution professional shall-</p>
+            </intro>
+            <clause eId="rule_15__subrule_3__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>circulate the minutes of the meeting by electronic means to all participants of the meeting within forty-eight hours of the conclusion of the meeting, and</p>
+              </content>
+            </clause>
+            <clause eId="rule_15__subrule_3__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>seek a vote on the items listed for voting in the meeting from the creditors who were not present in the meeting or did not vote at the meeting, by electronic means, where the voting shall be kept open for at least twenty-four hours from the circulation of the minutes as per <ref href="#rule_15__subrule_3__cl_a">clause (a)</ref>.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_15__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>At the end of the voting period, the resolution professional shall record the decision arrived at on the items along with the names of creditors who voted for, against or abstained from voting on the items, after considering the voting at the meeting and through the electronic means.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_15__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The resolution professional shall circulate a copy of the record made under <ref href="#rule_15__subrule_4">sub-regulation (4)</ref> to all participants within twenty-four hours of the conclusion of the voting.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_16" period="#tg_1">
+          <num>16.</num>
+          <heading>Voting by proxy</heading>
+          <subrule eId="rule_16__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>A creditor, who is entitled to vote at a meeting of creditors, shall be entitled to appoint an individual, who shall not be an associate of the guarantor, as a proxy to attend and vote on its behalf.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_16__subrule_2__ver_20191201" wId="rule_16__subrule_2" period="#tg_5">
+            <num>(2)</num>
+            <content>
+              <p>For the purpose of <ref href="#rule_16__subrule_1">sub-regulation (1)</ref>, a creditor shall deliver Form C, duly completed to the resolution professional at least twenty-four hours prior to the meeting of creditors.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_16__subrule_2" wId="rule_16__subrule_2" period="#tg_2">
+            <num>(2)</num>
+            <content>
+              <p>For the purpose of <ref href="#rule_16__subrule_1">sub-regulation (1)</ref>, a creditor shall deliver such form as notified by the Board through circular, duly completed to the resolution professional at least twenty-four hours prior to the meeting of creditors.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_16__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>A proxy may vote by electronic means on behalf of the creditor.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_V">
+        <num>CHAPTER V</num>
+        <heading>REPAYMENT PLAN</heading>
+        <rule eId="rule_17" period="#tg_1">
+          <num>17.</num>
+          <heading>Contents of repayment plan</heading>
+          <subrule eId="rule_17__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>The repayment plan shall provide the following -</p>
+            </intro>
+            <clause eId="rule_17__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the term of the repayment plan and its implementation schedule, including the amounts to be repaid and dates of repayment to creditors;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the source of funds that will be used to pay resolution process costs and that such payment shall be made in priority over any creditor;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>a minimum budget for the duration of the repayment plan, to cover the reasonable expenses of the guarantor and members of his immediate family to the extent they are dependent on him, provided that at least ten percent of the realisable income of the guarantor shall be utilised for repayment of debts;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>financing required for implementation of the repayment plan;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_1__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>if the guarantor has any business, the manner in which it is proposed to be conducted during the course of the repayment plan, and the role of the resolution professional;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_1__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>the manner in which funds held for the purposes of the repayment plan, invested or otherwise dealt with, pending repayment to creditors;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_1__cl_g">
+              <num>(g)</num>
+              <content>
+                <p>the functions which are to be undertaken by the resolution professional, including supervision and implementation of the repayment plan;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_1__cl_h">
+              <num>(h)</num>
+              <content>
+                <p>variation of onerous terms of a contract or transaction involving the guarantor;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_1__cl_i">
+              <num>(i)</num>
+              <content>
+                <p>the details of excluded assets and excluded debts of the guarantor; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_1__cl_j">
+              <num>(j)</num>
+              <content>
+                <p>terms and conditions for the discharge of the guarantor.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_17__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>The repayment plan may provide for the following-</p>
+            </intro>
+            <clause eId="rule_17__subrule_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>transfer or sale of all or part of the assets of the guarantor along with the mode and manner of such sale;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>administration or disposal of any funds of the guarantor;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_2__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>satisfaction or modification of any security interest;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_2__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>reduction in the amount payable to creditors;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_2__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>curing or waiving of any breach of a debt due from the guarantor;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_2__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>modification in the terms of repayment of any debt due from the guarantor;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_2__cl_g">
+              <num>(g)</num>
+              <content>
+                <p>part of the income of the guarantor to be used for the repayment of the debt, and the manner of calculating the income of the guarantor;</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_2__cl_h">
+              <num>(h)</num>
+              <content>
+                <p>the manner in which funds held for the purpose of repayment to creditors, and not so repaid at the end of the repayment plan, are to be dealt with; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_17__subrule_2__cl_i">
+              <num>(i)</num>
+              <content>
+                <p>such other matters as may be required by the creditors.</p>
+              </content>
+            </clause>
+          </subrule>
+        </rule>
+        <rule eId="rule_17A" period="#tg_3">
+          <num>17A.</num>
+          <heading>Meeting of the creditors</heading>
+          <intro>
+            <p>The resolution professional shall place the repayment plan as mentioned under section 105 in a meeting of the creditors for its consideration.</p>
+          </intro>
+          <proviso eId="rule_17A__proviso_1">
+            <content>
+              <p>Provided that where no repayment plan has been received within such period as stipulated under section 106, the resolution professional shall notify the same in a meeting of creditors.</p>
+            </content>
+          </proviso>
+        </rule>
+        <rule eId="rule_17B__ver_20250519" wId="rule_17B" period="#tg_7">
+          <num>17B.</num>
+          <heading>Non-submission of repayment plan</heading>
+          <content>
+            <p>Where no repayment plan has been prepared by the debtor under section 105 of the Code, the resolution professional shall file an application, with the approval of creditors, before the Adjudicating Authority intimating the non-submission of a repayment plan and seek appropriate directions.</p>
+          </content>
+        </rule>
+        <rule eId="rule_17B" wId="rule_17B" period="#tg_2">
+          <num>17B.</num>
+          <heading>Non-submission of repayment plan</heading>
+          <content>
+            <p>Where no repayment plan has been prepared by the debtor under section 105 of the Code, the resolution professional shall file an application, with the approval of creditors, before the Adjudicating Authority in accordance with sub-section (1A) of section 106.</p>
+          </content>
+        </rule>
+        <rule eId="rule_18" period="#tg_1">
+          <num>18.</num>
+          <heading>Purchase of assets by certain persons</heading>
+          <subrule eId="rule_18__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>The following persons shall not purchase or acquire any interest in the property of guarantor, directly or indirectly, without permission of the Adjudicating Authority –</p>
+            </intro>
+            <clause eId="rule_18__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the resolution professional or any partner or director of the insolvency professional entity of which the resolution professional is a partner or director;</p>
+              </content>
+            </clause>
+            <clause eId="rule_18__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>any professional appointed by the resolution professional for the resolution process;</p>
+              </content>
+            </clause>
+            <clause eId="rule_18__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>any creditor;</p>
+              </content>
+            </clause>
+            <clause eId="rule_18__subrule_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>any company where the guarantor or a creditor is a promoter or director;</p>
+              </content>
+            </clause>
+            <clause eId="rule_18__subrule_1__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>any associate of the guarantor, creditor or resolution professional.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_18__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Adjudication Authority may set aside purchase or acquisition made contrary to the provisions of this regulation and may make such order as it may deem fit.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_19" period="#tg_1">
+          <num>19.</num>
+          <heading>Filing with the Adjudicating Authority</heading>
+          <subrule eId="rule_19__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The resolution professional shall file the repayment plan, as approved by the creditors, along with the report mentioned in sections 106 or 112, as the case may be, with the Adjudicating Authority on or before completion of one hundred and twenty days from the resolution process commencement date.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_19__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The resolution professional shall provide the copies of the documents filed with the Adjudicating Authority under <ref href="#rule_19__subrule_1">sub-regulation (1)</ref> to the guarantor and the creditors, within three days from the date of such filing.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_20" period="#tg_1">
+          <num>20.</num>
+          <heading>Breach of repayment plan by the guarantor</heading>
+          <subrule eId="rule_20__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>If in the opinion of the resolution professional, the guarantor has failed in implementation of the repayment plan, the resolution professional shall, within three days of knowledge of such failure, issue a notice to the guarantor identifying the failure and requiring him, within fifteen days of receipt of the notice, to-</p>
+            </intro>
+            <clause eId="rule_20__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>address such failure if it can be addressed, or</p>
+              </content>
+            </clause>
+            <clause eId="rule_20__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>provide an explanation for the failure.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_20__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>If the guarantor, within the period specified under <ref href="#rule_20__subrule_1">sub-regulation (1)</ref>, -</p>
+            </intro>
+            <clause eId="rule_20__subrule_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>addresses the failure in implementation of the repayment plan; or</p>
+              </content>
+            </clause>
+            <clause eId="rule_20__subrule_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>provides a satisfactory explanation for such failure,</p>
+              </content>
+            </clause>
+            <wrapUp>
+              <p>the resolution professional shall report the failure to creditors within seven days of the date of failure addressed or explanation provided for such failure.</p>
+            </wrapUp>
+          </subrule>
+          <subrule eId="rule_20__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>In cases not covered under <ref href="#rule_20__subrule_2">sub-regulation (2)</ref>, the resolution professional may apply to the Adjudicating Authority under sub-section (2) of section 116 for directions, if he is of the opinion that the failure will affect the implementation of the repayment plan.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_21" period="#tg_1">
+          <num>21.</num>
+          <heading>Application for discharge order</heading>
+          <subrule eId="rule_21__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The resolution professional shall, for the purpose of discharge order, file an application along with copies of the notice and report under section 117 to the Adjudicating Authority under section 119.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_21__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>On consideration of the notice and the report under sub-section (1) of section 117, the Adjudicating Authority may pass the discharge order.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_22" period="#tg_1">
+          <num>22.</num>
+          <heading>Non-cooperation by guarantor</heading>
+          <content>
+            <p>In the event of non-cooperation of the guarantor at any time during the resolution process period or during the implementation of the repayment plan, the resolution professional shall prepare a statement to this effect and file the same with the Adjudicating Authority for appropriate directions.</p>
+          </content>
+        </rule>
+        <rule eId="rule_23" period="#tg_4">
+          <num>23.</num>
+          <heading>Filing of Forms</heading>
+          <subrule eId="rule_23__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The resolution professional shall file the Forms, along with enclosures thereto, as notified by the Board through circular, as per the timelines stipulated against each Form.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_23__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Board shall make available the Forms referred to in <ref href="#rule_23__subrule_1">sub-regulation (1)</ref> on the electronic platform and may modify them from time to time.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_23__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The resolution professional shall ensure that the Forms and its enclosures filed under this regulation are accurate and complete.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_23__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The filing of a Form under this regulation after the due date of submission, whether by correction, updation or otherwise, shall be accompanied by a fee of five hundred rupees per Form for each calendar month of delay after the date notified by the Board.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_23__subrule_5">
+            <num>(5)</num>
+            <intro>
+              <p>The resolution professional shall be liable to any action which the Board may take as deemed fit under the Code or any regulation made thereunder, including refusal to issue or renew Authorisation for Assignment, for -</p>
+            </intro>
+            <subclause eId="rule_23__subrule_5__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>failure to file a Form along with requisite information and records;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_23__subrule_5__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>inaccurate or incomplete information or records filed in or along with a Form; or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_23__subrule_5__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>delay in filing the Form.</p>
+              </content>
+            </subclause>
+          </subrule>
+        </rule>
+      </chapter>
+    </body>
+    <conclusions>
+      <p>Dr. M. S. SAHOO, Chairperson</p>
+      <p>[ADVT.-III/4/Exty./300/19]</p>
+    </conclusions>
+    <attachments>
+      <attachment eId="sched_1__ver_20191201" wId="sched_1" period="#tg_5">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/!schedule_1_20191201" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050" />
+                <FRBRalias value="The Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019: FORM A" name="title" />
+                <FRBRdate date="2019-11-20" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG050" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02/!schedule_1_20191201" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02" />
+                <FRBRdate date="2026-06-02" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02/!schedule_1_20191201.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM A</p>
+            <p class="reference">(Under regulation 4(2) of the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019)</p>
+            <p class="heading">WRITTEN CONSENT TO ACT AS RESOLUTION PROFESSIONAL</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__ver_20191201__intro">
+              <content>
+                <p>[Date]</p>
+                <p>To</p>
+                <p>The Adjudicating Authority</p>
+                <p>[Name of Bench]</p>
+                <p>From</p>
+                <p>[Name of the Insolvency Professional]</p>
+                <p>[Registration number of the Insolvency Professional]</p>
+                <p>[Address of the Insolvency Professional registered with the Board]</p>
+                <p>Subject: Written consent to act as resolution professional in the matter of [name of guarantor].</p>
+                <p>1. I, [name], an insolvency professional enrolled with [name of insolvency professional agency] and registered with the Board, note that I have been proposed to be appointed as resolution professional for the resolution process of [name of the guarantor].</p>
+                <p>2. In accordance with <ref href="#rule_4__subrule_2">regulation 4(2) of the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019</ref>, I hereby give consent to the proposed appointment for the resolution process of [name of the guarantor]</p>
+                <p>3. I declare and affirm as under: -</p>
+                <p>(a) I am registered with the Board as an insolvency professional.</p>
+                <p>(b) I am not subject to any disciplinary proceedings initiated by the Board or the insolvency professional agency.</p>
+                <p>(c) I do not suffer from any disability to act as a resolution professional.</p>
+                <p>(d) I am eligible to be appointed as resolution professional of the guarantor under <ref href="#rule_4" bnl:basis="inferred">regulation 3 of the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019</ref> and other applicable provisions of the Code and regulations.</p>
+                <p>(e) I shall make the disclosures in accordance with the code of conduct for insolvency professionals as set out in the <ref href="/akn/in/act/regulation/ibbi/2016/REG003">Insolvency and Bankruptcy Board of India (Insolvency Professionals) Regulations, 2016</ref>.</p>
+                <p>(f) I am having the following processes in hand:</p>
+                <p>Sl. Role as No. of processes on the date of</p>
+                <p>No. consent</p>
+                <p>1 Interim Resolution Professional</p>
+                <p>2 Resolution Professional of:</p>
+                <p>a. Corporate debtors</p>
+                <p>b.Personal guarantors, individuals or partnership firms</p>
+                <p>3 Liquidator of:</p>
+                <p>a. Liquidation Process</p>
+                <p>b. Voluntary Liquidation Process</p>
+                <p>4 Bankruptcy Trustee</p>
+                <p>5 Authorised Representative</p>
+                <p>6 Any other (please state)</p>
+                <p>Date:</p>
+                <p>Place:</p>
+                <p>(Signature of Insolvency Professional)</p>
+                <p>Registration No.…..</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_2" status="removed">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050" />
+                <FRBRalias value="The Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019: FORM A" name="title" />
+                <FRBRdate date="2019-11-20" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG050" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02" />
+                <FRBRdate date="2026-06-02" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM A</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p />
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2__ver_20191201" wId="sched_2" period="#tg_5">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/!schedule_2_20191201" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050" />
+                <FRBRalias value="The Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019: FORM B" name="title" />
+                <FRBRdate date="2019-11-20" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG050" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02/!schedule_2_20191201" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02" />
+                <FRBRdate date="2026-06-02" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02/!schedule_2_20191201.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM B</p>
+            <p class="reference">(Under regulation 7(1) of the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019)</p>
+            <p class="heading">CLAIM WITH PROOF BY A CREDITOR</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__ver_20191201__intro">
+              <content>
+                <p>[Date]</p>
+                <p>To</p>
+                <p>[Name of the Resolution Professional]</p>
+                <p>[Address as set out in public announcement]</p>
+                <p>From</p>
+                <p>[Name and address of the creditor]</p>
+                <p>Subject: Submission of claim with proof in the matter of [name of guarantor].</p>
+                <p>Madam/Sir,</p>
+                <p>[Name of the creditor], hereby submits the claim with proof in respect of the resolution process of [name of guarantor]. The details for the same are set out below:</p>
+                <p>1. Title and full name of creditor</p>
+                <p>2. Identification number of creditor Aadhaar PAN CIN GSTIN</p>
+                <p>Number</p>
+                <p>3. Address Present Permanent Business</p>
+                <p>4. Email</p>
+                <p>5. Total amount of claim</p>
+                <p>(Including any interest as on the resolution process</p>
+                <p>commencement date)</p>
+                <p>6. Details of documents by reference to which the debt</p>
+                <p>is substantiated</p>
+                <p>7. Details of any dispute, as well as the record of such</p>
+                <p>dispute with respect to claim (if any)</p>
+                <p>8. Details of how debt was incurred and the date when</p>
+                <p>such debt was incurred</p>
+                <p>9. Details of any mutual credit, mutual debts, or other</p>
+                <p>mutual dealings between the guarantor and the</p>
+                <p>creditor, which may be set-off against the claim</p>
+                <p>10. Details of any retention of title arrangements in</p>
+                <p>respect of goods or properties to which the claim</p>
+                <p>refers</p>
+                <p>11. Details of the bank account to which the amount of</p>
+                <p>the claim or any part thereof can be transferred</p>
+                <p>pursuant to a repayment plan (Account Number,</p>
+                <p>IFS Code, Branch and Bank)</p>
+                <p>12. Details of any security held (including value and</p>
+                <p>date when it was given)</p>
+                <p>13. If you are a secured creditor, tick the applicable box □ I agree to forfeit my right to enforce my</p>
+                <p>in the right column relating to forfeiture of right to security [insert description] during the period</p>
+                <p>enforce security during the period of the repayment of the repayment plan.</p>
+                <p>plan, which will determine the voting share as per</p>
+                <p>□ I do not agree to forfeit my right to enforce my</p>
+                <p>section 110 of the Code</p>
+                <p>security [insert description] during the period</p>
+                <p>of the repayment plan.</p>
+                <p>14. (i) Amount claimed by me in the corporate</p>
+                <p>insolvency resolution process / liquidation process</p>
+                <p>of the corporate debtor</p>
+                <p>(ii) The amount admitted by the resolution</p>
+                <p>professional / liquidator of said process</p>
+                <p>(iii) Amount realised by me in the said process, if</p>
+                <p>any</p>
+                <p>15. Following information regarding the guarantor (to</p>
+                <p>the extent known)-</p>
+                <p>Assets of the guarantor</p>
+                <p>Business of the guarantor</p>
+                <p>Firms in which guarantor is a partner</p>
+                <p>Bank account details of the guarantor</p>
+                <p>Name, age and address of spouse, children, parents</p>
+                <p>and siblings of the guarantor</p>
+                <p>Signature of creditor or person authorised to act on his behalf</p>
+                <p>[Please enclose the authorisation document if this form is being submitted on behalf of a creditor]</p>
+                <p>Name in block letters</p>
+                <p>Address of person signing</p>
+                <p>DECLARATION</p>
+                <p>I, [name of creditor], currently residing at [insert address], hereby declare and state as follows:-</p>
+                <p>1. [Name of guarantor], the guarantor was, at the resolution process commencement date, being the [date] of [year], indebted to me to the sum of Rs. [insert amount of claim].</p>
+                <p>2. In respect of my claim of the said sum or any part thereof, I have relied on the following documents:</p>
+                <p>(a)</p>
+                <p>(b)</p>
+                <p>(c)</p>
+                <p>(d)</p>
+                <p>.</p>
+                <p>.</p>
+                <p>.</p>
+                <p>3. The aforesaid documents are true, valid and genuine to the best of my knowledge, information and belief.</p>
+                <p>4. In respect of the said sum or any part thereof, I have not, nor has any person by my order, to my knowledge or belief, for my use, had or received any manner of satisfaction or security whatsoever, save and except the following-</p>
+                <p>[Please state details of any mutual credit, mutual debts, or other mutual dealings between the guarantor and the creditor which may be set-off against the claim.]</p>
+                <p>Date:</p>
+                <p>Place:</p>
+                <p>(Signature of the creditor)</p>
+                <p>VERIFICATION</p>
+                <p>I, [Name of creditor] the creditor hereinabove, do hereby verify that the contents of this proof of claim are true and correct to the best of my knowledge and belief and that no material facts have been concealed therefrom.</p>
+                <p>Verified at ______ on this _____ day of ____ 20__</p>
+                <p>(Signature of the creditor)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" wId="sched_2" period="#tg_2" status="removed">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/!schedule_2" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050" />
+                <FRBRalias value="The Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019: FORM B" name="title" />
+                <FRBRdate date="2019-11-20" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG050" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02/!schedule_2" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02" />
+                <FRBRdate date="2026-06-02" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM B</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p />
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3__ver_20191201" wId="sched_3" period="#tg_5">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/!schedule_3_20191201" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050" />
+                <FRBRalias value="The Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019: FORM C" name="title" />
+                <FRBRdate date="2019-11-20" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG050" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02/!schedule_3_20191201" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02" />
+                <FRBRdate date="2026-06-02" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02/!schedule_3_20191201.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM C</p>
+            <p class="reference">(Under regulation 16(2) of the Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019)</p>
+            <p class="heading">PROXY FORM</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__ver_20191201__intro">
+              <content>
+                <p>Full name of the guarantor -</p>
+                <p>[Insert matter name / application number for the resolution process]</p>
+                <p>Full name of creditor</p>
+                <p>Address Present Permanent Business</p>
+                <p>Identification Number Aadhaar PAN CIN GSTIN</p>
+                <p>Number</p>
+                <p>E-mail</p>
+                <p>I being [insert name of creditor] holding [insert % of voting share] in the debt of the guarantor, hereby appoint-</p>
+                <p>1. Full name</p>
+                <p>Address Present Permanent Business</p>
+                <p>Identification Number Aadhaar PAN CIN GSTIN</p>
+                <p>Number</p>
+                <p>E-mail</p>
+                <p>Signature</p>
+                <p>or failing him;</p>
+                <p>2. Full name</p>
+                <p>Address Present Permanent Business</p>
+                <p>Identification Number Aadhaar PAN CIN GSTIN</p>
+                <p>Number</p>
+                <p>E-mail</p>
+                <p>Signature</p>
+                <p>as my proxy to attend and vote for me and on my behalf at the meeting of creditors to be held on [insert date and time of meeting] at [insert venue of the meeting], and at any adjournment thereof in respect of the matters indicated in the notice of the meeting [provide details of the notice], as listed below-</p>
+                <p>[insert matters as listed in the agenda]</p>
+                <p>Signed this [insert date] day of [insert month] [insert year]</p>
+                <p>Signature of creditor</p>
+                <p>Signature of proxy: .</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" wId="sched_3" period="#tg_2" status="removed">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/!schedule_3" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050" />
+                <FRBRalias value="The Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019: FORM C" name="title" />
+                <FRBRdate date="2019-11-20" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG050" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02/!schedule_3" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02" />
+                <FRBRdate date="2026-06-02" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2019/REG050/eng@2026-06-02.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM C</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__intro">
+              <content>
+                <p />
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

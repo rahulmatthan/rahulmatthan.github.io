@@ -1,0 +1,2046 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2020/42E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2020/42E" />
+          <FRBRalias value="National Company Law Appellate Tribunal (Recruitment, Salary and other Terms and Conditions of Service of Officers and other Employees) Rules, 2020" name="title" />
+          <FRBRdate date="2020-01-21" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="42E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2020/42E/eng@2020-01-21/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2020/42E/eng@2020-01-21" />
+          <FRBRdate date="2020-01-21" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2020/42E/eng@2020-01-21/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2020/42E/eng@2020-01-21.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2020-01-21" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="39" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2020-01-21" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20200121_1" date="2020-01-21" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_418__subsec_3" />
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <source href="/akn/in/act/2013/18/~sec_466" />
+            <destination href="/akn/in/act/gsr/2020/42E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20200121_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2020/42E/eng@2020-01-21" showAs="National Company Law Appellate Tribunal (Recruitment, Salary and other Terms and Conditions of Service of Officers and other Employees) Rules, 2020" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2020-01-21">New Delhi, the 21st January, 2020</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 42(E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_418__subsec_3">sub-section (3) of section 418</ref> and <ref href="/akn/in/act/2013/18/~sec_469">section 469</ref> read with <ref href="/akn/in/act/2013/18/~sec_466">section 466 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following rules, namely:-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the National Company Law Appellate Tribunal (Recruitment, Salary and other Terms and Conditions of Service of Officers and other Employees) Rules, 2020.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>In these rules, unless the context otherwise requires, - a) "Act" means the Companies Act, 2013 (18 of 2013); b) ―Appointing Authority‖ means the Central Government or the Authority to whom the powers are delegated by the Central Government for making appointments of officers and employees in the Appellate Tribunal by a notification; c) " Appellate Tribunal" means the National Company Law Appellate Tribunal constituted under <ref href="/akn/in/act/2013/18/~sec_410">section 410</ref>; d) ―Chairperson‖ means the Chairperson of the Appellate Tribunal. e) ―Schedule‖ means the Schedules annexed to these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>All the words and expressions used and not defined in these rules, but defined in the Act shall have the same meanings respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Application</heading>
+        <content>
+          <p>These rules shall apply to the posts specified in column (1) of <ref href="#sched_1">Schedule-I</ref> annexed to these rules.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Initial Constitution</heading>
+        <content>
+          <p>The incumbent of the post shown in the column 1 of the said <ref href="#sched_1">Schedule-I</ref>, who is holding such post on regular basis by becoming employee/officer of the Appellate Tribunal on and from dissolution of Company Law Board /Competition Appellate Tribunal shall deemed to have been duly appointed under the Provisions of these rules and service rendered by him/her in said post before the said commencement shall be taken into account for the purpose of rights and privileges as to pension, gratuity and other like benefits.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Number of post, classification and level in pay matrix</heading>
+        <content>
+          <p>The number of post of officers and employees, their classification and level in pay matrix attached thereto shall be as specified in columns (2) to (4) of <ref href="#sched_1">Schedule-I</ref>.</p>
+        </content>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Method of recruitment, age-limit, qualifications, etc</heading>
+        <content>
+          <p>The method of recruitment, age limit, qualifications and other matters relating thereto shall be as specified in columns (5) to (13) of <ref href="#sched_1">Schedule-I</ref>.</p>
+        </content>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Appointment</heading>
+        <content>
+          <p>Appointment of Officers and other employees of Appellate Tribunal shall be made by Appointing Authority, provided that the appointments to the posts in Level 11 or above in Pay Matrix of Seventh Central Pay Commission shall be made with the approval of Central Government.</p>
+        </content>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Procedure for appointment by direct recruitment</heading>
+        <content>
+          <p>Appellate Tribunal shall invite applications by advertisement on all India basis, for the posts of officers and employees in the Appellate Tribunal and shall process for making appointments by the Appointing Authority, through a recognized professional agency having adequate experience in making recruitment in Central Government, Public Sector Undertakings, Tribunals and the like as decided by the Appellate Tribunal.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Procedure for appointment on deputation basis</heading>
+        <content>
+          <p>The Appellate Tribunal shall invite applications for the posts through wide advertisement including publishing invariably in Employment News. Selection shall be made on the basis of recommendation of the Selection Committee prescribed in <ref href="#sched_1">Schedule-I</ref> for the respective posts.</p>
+        </content>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Absorption of employees on appointment on deputation</heading>
+        <subrule eId="rule_10__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Notwithstanding anything contained in the provisions of these rules, the persons appointed on deputation basis, who fulfill the qualifications and experience laid down in these rules and who are considered suitable by Departmental Promotion Committee, shall be eligible for absorption, in respective grade subject to the condition that such persons exercise their option for the absorption.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Such absorption shall also be subject to the condition that their parent departments or cadre controlling authorities do not have any objection to their being absorbed in the Appellate Tribunal.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Seniority of officer or employees mentioned in <ref href="#rule_10__subrule_1">sub rule (1)</ref> shall be determined with reference to the date of their absorption to the post concerned.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_11" period="#tg_1">
+        <num>11.</num>
+        <heading>Conditions of service</heading>
+        <subrule eId="rule_11__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The conditions of service of the officers and employees of the Appellate Tribunal in matters of pay, allowances, leave and other conditions of service shall be regulated in accordance with such rules and regulations as are for the time being applicable to officers and employees of the corresponding scale of pay of the Central Government.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>In matters relating to Provident Fund Scheme, Group Insurance or any other Insurance Scheme, age of superannuation, pension and retirement benefits, the officers and employees of the Tribunal working on deputation basis shall continue to be governed by the relevant rules as applicable to them in their parent Ministry or department or organisation.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Appellate Tribunal shall recover contributions toward such schemes from their salary and remit the amount immediately to the lending Ministry or department or organisation and any loss of interest on account of late remittance shall be borne by the Appellate Tribunal.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The officers and employees of the Tribunal shall have the option to avail medical facilities as per their entitlement in the parent organisation or as specified in <ref href="#sched_2">Schedule-II</ref> annexed to these rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_12" period="#tg_1">
+        <num>12.</num>
+        <heading>Accommodation</heading>
+        <intro>
+          <p>The officers and employees of the Appellate Tribunal shall have the option of claiming House Rent Allowance in accordance with the rate prescribed by the Central Government as applicable to officers and employees of the corresponding scales of pay of the Central Government.</p>
+        </intro>
+        <proviso eId="rule_12__proviso_1">
+          <content>
+            <p>Provided that they shall not be eligible for House Rent Allowance in case they are declared eligible for general pool residential accommodation and occupies such a Government accommodation allotted to them.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_13" period="#tg_1">
+        <num>13.</num>
+        <heading>Disciplinary Proceedings</heading>
+        <content>
+          <p>The officers and employees of the Appellate Tribunal shall be subject to disciplinary proceedings as per rules and regulations applicable to officers and employees of the corresponding level in pay matrix of the Central Government.</p>
+        </content>
+      </rule>
+      <rule eId="rule_14" period="#tg_1">
+        <num>14.</num>
+        <heading>Disqualification</heading>
+        <intro>
+          <p>No person,-</p>
+        </intro>
+        <subclause eId="rule_14__subcl_i">
+          <num>(i)</num>
+          <content>
+            <p>who has entered into or contracted a marriage with a person, having a spouse living; or</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_14__subcl_ii">
+          <num>(ii)</num>
+          <intro>
+            <p>who, having a spouse living, has entered into or contracted a marriage with any person, shall be eligible for appointment to any post in the Appellate Tribunal:</p>
+          </intro>
+          <proviso eId="rule_14__subcl_ii__proviso_1">
+            <content>
+              <p>Provided that the Central Government may, if satisfied that such marriage is permissible under the personal law applicable to such person and the other party to the marriage and that there are other grounds for so doing, exempt any person from the operation of this rule.</p>
+            </content>
+          </proviso>
+        </subclause>
+      </rule>
+      <rule eId="rule_15" period="#tg_1">
+        <num>15.</num>
+        <heading>Other conditions of service</heading>
+        <content>
+          <p>Other conditions of service of the officers and other employees of the Appellate Tribunal, for which no specific provision or insufficient provision has been provided in these rules, shall be regulated in accordance with such rules and orders, as are, from time to time, applicable to officers and employees of the corresponding level in pay matrix of pay of the Central Government stationed at those places.</p>
+        </content>
+      </rule>
+      <rule eId="rule_16" period="#tg_1">
+        <num>16.</num>
+        <heading>Power to relax</heading>
+        <content>
+          <p>Where the Central Government is of the opinion that it is necessary or expedient so to do, it may, in consultation with the Chairperson of the Appellate Tribunal by order and for reasons to be recorded in writing, relax any of the provisions of these rules with respect to any class or category of persons.</p>
+        </content>
+      </rule>
+      <rule eId="rule_17" period="#tg_1">
+        <num>17.</num>
+        <heading>Saving</heading>
+        <content>
+          <p>Nothing in these rules shall affect reservation, relaxation of age-limit and other concessions required to be provided for the Scheduled Castes, the Scheduled Tribes, the Other Backward Classes, economically weaker section, ex-servicemen and other special categories of persons in accordance with the rules and orders issued by the Central Government from time to time in this regard.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2020/42E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2020/42E" />
+                <FRBRalias value="National Company Law Appellate Tribunal (Recruitment, Salary and other Terms and Conditions of Service of Officers and other Employees) Rules, 2020: Schedule-I" name="title" />
+                <FRBRdate date="2020-01-21" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="42E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2020/42E/eng@2020-01-21/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2020/42E/eng@2020-01-21" />
+                <FRBRdate date="2020-01-21" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2020/42E/eng@2020-01-21/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2020/42E/eng@2020-01-21.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Schedule-I</p>
+            <p class="reference">[see Rules 4, 5, and 6]</p>
+          </preface>
+          <mainBody>
+            <paragraph eId="sched_1__para_1">
+              <num>(1)</num>
+              <content>
+                <p>Name of Number of post Classification Level in Pay Whether Age limit Educational</p>
+                <p>post Matrix selection for direct and other</p>
+                <p>post or recruits qualifications</p>
+                <p>non- required for</p>
+                <p>selection direct</p>
+                <p>post recruits</p>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>1. *01 (2020) Not Level-14 Not Not Not</p>
+                <p>Registrar applicable (Rs. 144200 – applicable applicable applicable</p>
+                <p>*Subject to</p>
+                <p>218200)</p>
+                <p>variation dependent</p>
+                <p>on workload</p>
+                <p>Whether age and educational qualifications Period of probation, if any Method of recruitment whether by</p>
+                <p>prescribed for direct recruits will apply in direct recruitment or by promotion</p>
+                <p>the case of promotees or by deputation/ absorption and</p>
+                <p>percentage of vacancies to be</p>
+                <p>filled by various methods</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable Not applicable By deputation</p>
+                <p>In case of recruitment by promotion or by If a Departmental Promotion Committee Circumstances in</p>
+                <p>deputation or absorption, grade from which exists, what is its composition which Union</p>
+                <p>promotion or deputation or absorption to be Public Service</p>
+                <p>made Commission is to</p>
+                <p>be consulted in</p>
+                <p>making</p>
+                <p>recruitment</p>
+                <p>(11) (12) (13)</p>
+                <p>Deputation : Selection Committee (for considering Not applicable.</p>
+                <p>deputation) consisting of:</p>
+                <p>Officers of the Central Government or State</p>
+                <p>Governments or Union Territories or Courts 1. Chairperson, National Company Law</p>
+                <p>or Tribunals or statutory organisations or Appellate Tribunal -Chairperson;</p>
+                <p>State/Higher Judicial Service :-</p>
+                <p>2. A Member National Company Law</p>
+                <p>(a)(i) holding analogous post on regular Appellate Tribunal (to be nominated by</p>
+                <p>basis in the parent cadre or department; or the Chairperson, NCLAT)- Member; and</p>
+                <p>(ii) a post in level-13A in pay matrix of 3. Nominee of the Secretary, Ministry of</p>
+                <p>Seventh Central Pay Commission or Corporate Affairs (not below the rank of</p>
+                <p>equivalent with two years regular service in Additional Secretary) -Member.</p>
+                <p>the grade; or</p>
+                <p>(iii) a post in level-13 in pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with three years regular service in</p>
+                <p>the grade; and</p>
+                <p>(b) possessing the following essential</p>
+                <p>educational qualification and experience:-</p>
+                <p>(i) degree in law from a recognised</p>
+                <p>University; and</p>
+                <p>(ii) experience in personnel and</p>
+                <p>administrative matters.</p>
+                <p>Note 1: The period of deputation including</p>
+                <p>the period of deputation in another ex-cadre</p>
+                <p>post held immediately preceding this</p>
+                <p>appointment in the same or some other</p>
+                <p>organisation or department of the Central</p>
+                <p>Government shall ordinarily not to exceed</p>
+                <p>five years.</p>
+                <p>Note 2: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty eight years as on the closing</p>
+                <p>date of receipt of applications.</p>
+                <p>Note 3: For purposes of appointment on</p>
+                <p>deputation basis, the service rendered on a</p>
+                <p>regular basis by an officer prior to</p>
+                <p>01st January, 2016 or the date from which the</p>
+                <p>revised pay structure based on the Seventh</p>
+                <p>Central Pay Commission recommendations</p>
+                <p>has been extended, shall be deemed to be</p>
+                <p>service rendered in the corresponding level</p>
+                <p>in the Pay Matrix of the Seventh Central Pay</p>
+                <p>Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_2">
+              <num>(2)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>2. Joint 01* (2020) Not applicable Level-13 Selection Not Not</p>
+                <p>Registrar (123100 – applicable applicable</p>
+                <p>*Subject to</p>
+                <p>215900)</p>
+                <p>variation</p>
+                <p>dependent on</p>
+                <p>workload</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable Not applicable Promotion on the basis of seniority</p>
+                <p>cum merit failing which by</p>
+                <p>deputation</p>
+                <p>(11) (12) (13)</p>
+                <p>Promotion: Departmental Promotion Committee (for Not</p>
+                <p>Deputy Registrar with five years regular promotion) and Selection Committee (for applicable.</p>
+                <p>service in level-12 in Pay Matrix of deputation) consisting of:</p>
+                <p>Seventh Central Pay Commission.</p>
+                <p>1. Chairperson, National Company Law</p>
+                <p>Note 1: Where juniors who have Appellate Tribunal - Chairperson</p>
+                <p>completed their qualifying or eligibility 2. A Member National Company Law Appellate</p>
+                <p>service are being considered for promotion, Tribunal (to be nominated by the Chairperson,</p>
+                <p>their senior would also be considered NCLAT) - Member</p>
+                <p>provided they are not short of the requisite 3. Nominee of the Secretary, Ministry of</p>
+                <p>qualifying or eligibility service by more Corporate Affairs (not below the rank of Joint</p>
+                <p>than half of such qualifying or eligibility Secretary) -Member.</p>
+                <p>service or two years, whichever is less, and</p>
+                <p>have successfully completed probation</p>
+                <p>period for promotion to the next higher</p>
+                <p>grade along with their juniors who have</p>
+                <p>already completed such qualifying or</p>
+                <p>eligibility service.</p>
+                <p>Note 2: For the purpose of computing</p>
+                <p>minimum qualifying service for promotion,</p>
+                <p>the service rendered on a regular basis by</p>
+                <p>an officer prior to 1st January, 2016 or the</p>
+                <p>date from which the revised pay structure</p>
+                <p>based on the Seventh Central Pay</p>
+                <p>Commission recommendations has been</p>
+                <p>extended, shall be deemed to be service</p>
+                <p>rendered in the corresponding level in the</p>
+                <p>pay matrix of Seventh Central Pay</p>
+                <p>Commission.</p>
+                <p>Deputation:-</p>
+                <p>Officers of the Central Government or</p>
+                <p>State Governments or Union Territories or</p>
+                <p>Courts or Tribunals or statutory</p>
+                <p>organisations or State/Higher Judicial</p>
+                <p>Service:</p>
+                <p>(a) (i) holding analogous post on regular</p>
+                <p>basis in the parent cadre or department; or</p>
+                <p>(ii) a post in level-12 in pay matrix of</p>
+                <p>Seventh Central Pay Commission with five</p>
+                <p>years regular service, or</p>
+                <p>(iii) a post in level-11 in pay matrix of</p>
+                <p>Seventh Central Pay Commission with ten</p>
+                <p>years regular service.</p>
+                <p>(b) (i) degree in law from a recognised</p>
+                <p>University; and</p>
+                <p>(ii) experience in personnel and</p>
+                <p>administrative matters.</p>
+                <p>Note 1: The departmental officers in the</p>
+                <p>feeder grade who are in direct line of</p>
+                <p>promotion shall not be eligible for</p>
+                <p>consideration for appointment on</p>
+                <p>deputation. Similarly, deputationists shall</p>
+                <p>not be eligible for consideration for</p>
+                <p>appointment by promotion.</p>
+                <p>Note 2: The period of deputation</p>
+                <p>including the period of deputation in</p>
+                <p>another ex-cadre post held immediately</p>
+                <p>preceding this appointment shall ordinarily</p>
+                <p>not exceed five years.</p>
+                <p>Note 3: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty six years as on the closing</p>
+                <p>date of receipt of applications.</p>
+                <p>Note 4: For purposes of appointment on</p>
+                <p>deputation basis, the service rendered on a</p>
+                <p>regular basis by an officer prior to 01st</p>
+                <p>January, 2016 or the date from which the</p>
+                <p>revised pay structure based on the Seventh</p>
+                <p>Central Pay Commission recommendations</p>
+                <p>has been extended, shall be deemed to be</p>
+                <p>service rendered in the corresponding level</p>
+                <p>in the pay matrix of the Seventh Central</p>
+                <p>Pay Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_3">
+              <num>(3)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>3. Financial 01* (2020) Not Level-13 Not applicable Not Not</p>
+                <p>Adviser applicable applicable applicable</p>
+                <p>*subject to (Rs. 123100 –</p>
+                <p>variation dependent 215900)</p>
+                <p>on workload</p>
+                <p>(8) (9) (10) (11) (12) (13)</p>
+                <p>Not Not Central Staffing Not applicable Not applicable Not applicable</p>
+                <p>applicable applicable. Scheme</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_4">
+              <num>(4)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>4. Deputy 01* (2020) Not Level 12 (Rs. 78800 – Selection Not Not</p>
+                <p>Registrar applicable 209200) applicable applicable</p>
+                <p>*Subject to</p>
+                <p>variation</p>
+                <p>dependent on</p>
+                <p>workload</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable Not applicable By promotion on the basis of seniority-cum-merit failing which</p>
+                <p>by deputation/ absorption</p>
+                <p>(11) (12) (13)</p>
+                <p>Promotion: Departmental Promotion Committee (for Not applicable.</p>
+                <p>promotion) and Selection Committee (for</p>
+                <p>(i) Assistant Registrar with five years</p>
+                <p>deputation) consisting of:</p>
+                <p>regular service in the level-11 in Pay</p>
+                <p>Matrix of Seventh Central Pay (1) Chairperson of the Appellate Tribunal (or</p>
+                <p>Commission. a Member of the Appellate Tribunal as his</p>
+                <p>nominee) – Chairperson;</p>
+                <p>(ii) Principal Private Secretary with five</p>
+                <p>years regular service in the level-11 in Pay (2) Nominee of the Secretary, Ministry of</p>
+                <p>Matrix of Seventh Central Pay Corporate Affairs (not below the rank of Joint</p>
+                <p>Commission. Secretary) - Member;</p>
+                <p>In the ratio of 67:33. The first vacancy (3) Registrar of the Appellate</p>
+                <p>shall be filled from the category of ribunal – Member.</p>
+                <p>Assistant Registrar.</p>
+                <p>Provided that if therein be no officer</p>
+                <p>available or found fit for promotion out of</p>
+                <p>the officers falling in consideration zone in</p>
+                <p>any one of the above said categories, the</p>
+                <p>vacancy may be filled from the other</p>
+                <p>category by rotation as above subject to</p>
+                <p>adjustment at the future</p>
+                <p>selection/selections but without prejudice</p>
+                <p>to the seniority of the person(s) already</p>
+                <p>appointed.</p>
+                <p>Note 1: Where juniors who have</p>
+                <p>completed their qualifying or eligibility</p>
+                <p>service are being considered for promotion,</p>
+                <p>their senior would also be considered</p>
+                <p>provided they are not short of the requisite</p>
+                <p>qualifying or eligibility service by more</p>
+                <p>than half of such qualifying or eligibility</p>
+                <p>service or two years, whichever is less, and</p>
+                <p>have successfully completed probation</p>
+                <p>period for promotion to the next higher</p>
+                <p>grade along with their juniors who have</p>
+                <p>already completed such qualifying or</p>
+                <p>eligibility service.</p>
+                <p>Note 2: For the purpose of computing</p>
+                <p>minimum qualifying service for promotion,</p>
+                <p>the service rendered on a regular basis by</p>
+                <p>an officer prior to 1st January, 2016 or the</p>
+                <p>date from which the revised pay structure</p>
+                <p>based on the Seventh Central Pay</p>
+                <p>Commission recommendations has been</p>
+                <p>extended, shall be deemed to be service</p>
+                <p>rendered in the corresponding Level in the</p>
+                <p>pay matrix of Seventh Central Pay</p>
+                <p>Commission.</p>
+                <p>Deputation/Absorption:</p>
+                <p>Officers working under Central</p>
+                <p>Government or State Governments or</p>
+                <p>Union Territories or Courts or Tribunals or</p>
+                <p>statutory organisations a degree in law</p>
+                <p>from a recognised University:</p>
+                <p>(a) (i) holding analogous post on regular</p>
+                <p>basis; or</p>
+                <p>(ii) a post in level -11 as per pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with five years’ regular service</p>
+                <p>in the grade,</p>
+                <p>(b) having experience in administrative or</p>
+                <p>establishment or court matters.</p>
+                <p>Note 1: The departmental officers in the</p>
+                <p>feeder grade who are in direct line of</p>
+                <p>promotion shall not be eligible for</p>
+                <p>consideration for appointment on</p>
+                <p>deputation. Similarly, deputationists shall</p>
+                <p>not be eligible for consideration for</p>
+                <p>appointment by promotion.</p>
+                <p>Note 2: The period of deputation</p>
+                <p>including the period of deputation in</p>
+                <p>another ex-cadre post held immediately</p>
+                <p>preceding this appointment shall ordinarily</p>
+                <p>not exceed four years.</p>
+                <p>Note 3: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty six years as on the closing</p>
+                <p>date of receipt of applications.</p>
+                <p>Note 4: For purposes of appointment on</p>
+                <p>deputation/absorption basis, the service</p>
+                <p>rendered on a regular basis by an officer</p>
+                <p>prior to 01st January, 2016 or the date from</p>
+                <p>which the revised pay structure based on</p>
+                <p>the Seventh Central Pay Commission</p>
+                <p>recommendations has been extended, shall</p>
+                <p>be deemed to be service rendered in the</p>
+                <p>corresponding level in the Pay Matrix of</p>
+                <p>the Seventh Central Pay Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_5">
+              <num>(5)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>5. 2* (2020) Not applicable Level 11 (Rs. Selection Not Not</p>
+                <p>Assistant 67700 – 208700) applicable applicable</p>
+                <p>*Subject to</p>
+                <p>Registrar</p>
+                <p>variation dependent</p>
+                <p>on workload</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable Two years in case of promotion By promotion on the basis of seniority-cum-merit</p>
+                <p>failing which by deputation/ absorption</p>
+                <p>(11) (12) (13)</p>
+                <p>Promotion: Departmental Promotion Committee (for Not</p>
+                <p>promotion) and Selection Committee (for applicable</p>
+                <p>(i) Court Officer with six years regular</p>
+                <p>confirmation and deputation) consisting of:</p>
+                <p>service in the level-8 in pay matrix of</p>
+                <p>Seventh Central Pay Commission. (1) Chairperson of the Appellate Tribunal</p>
+                <p>(or a Member of the Appellate Tribunal as</p>
+                <p>(ii) Administrative Officer with degree in</p>
+                <p>his nominee) – Chairperson;</p>
+                <p>law and six years regular service in level-8</p>
+                <p>in pay matrix of Seventh Central Pay (2) Nominee of the Secretary, Ministry</p>
+                <p>Commission, of Corporate Affairs (not below the rank</p>
+                <p>of Joint Secretary) - Member;</p>
+                <p>In the ratio of 60:40. The first vacancy</p>
+                <p>and</p>
+                <p>shall be filled from the category of Court</p>
+                <p>Officer. (3) Registrar of the Appellate</p>
+                <p>Tribunal – Member.</p>
+                <p>Provided that if therein be no officer</p>
+                <p>available or found fit for promotion out of</p>
+                <p>the officers falling in consideration zone in</p>
+                <p>any one of the above said categories, the</p>
+                <p>vacancy may be filled from the other</p>
+                <p>category by rotation as above subject to</p>
+                <p>adjustment at the future selection/selections</p>
+                <p>but without prejudice to the seniority of the</p>
+                <p>person(s) already appointed.</p>
+                <p>Note 1: Where juniors who have completed</p>
+                <p>their qualifying or eligibility service are</p>
+                <p>being considered for promotion, their</p>
+                <p>seniors would also be considered provided</p>
+                <p>they are not short of the requisite qualifying</p>
+                <p>or eligibility service by more than half of</p>
+                <p>such qualifying or eligibility service or two</p>
+                <p>years, whichever is less, and have</p>
+                <p>successfully completed probation period for</p>
+                <p>promotion to the next higher grade along</p>
+                <p>with their juniors who have already</p>
+                <p>completed such qualifying or eligibility</p>
+                <p>service.</p>
+                <p>Note 2: For the purpose of computing</p>
+                <p>minimum qualifying service for promotion,</p>
+                <p>the service rendered on a regular basis by an</p>
+                <p>officer prior to 1st January, 2016 or the date</p>
+                <p>from which the revised pay structure based</p>
+                <p>on the Seventh Central Pay Commission</p>
+                <p>recommendations has been extended, shall</p>
+                <p>be deemed to be service rendered in the</p>
+                <p>corresponding Level in the pay matrix of</p>
+                <p>Seventh Central Pay Commission.</p>
+                <p>Deputation/Absorption:</p>
+                <p>Officers working under Central Government</p>
+                <p>or State Governments or Union Territories</p>
+                <p>or Courts or Tribunals possessing degree in</p>
+                <p>law from a recognised University:</p>
+                <p>(a) (i) holding analogous post on regular</p>
+                <p>basis; or</p>
+                <p>(ii) a post in level-9 and 10 as per pay matrix</p>
+                <p>of Seventh Central Pay Commission or</p>
+                <p>equivalent with five years’ regular service in</p>
+                <p>the Grade, or</p>
+                <p>(iii) a post in level-8 as per pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with six years` regular service in</p>
+                <p>the Grade,</p>
+                <p>(iv) a post in level-7 in pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with seven years` regular service</p>
+                <p>in the Grade,</p>
+                <p>(b) having experience in administrative or</p>
+                <p>establishment or Court matters.</p>
+                <p>Note 1: The departmental officers in the</p>
+                <p>feeder grade who are in direct line of</p>
+                <p>promotion shall not be eligible for</p>
+                <p>consideration for appointment on deputation.</p>
+                <p>Similarly, deputationists shall not be eligible</p>
+                <p>for consideration for appointment by</p>
+                <p>promotion.</p>
+                <p>Note 2: The period of deputation including</p>
+                <p>the period of deputation in another ex-cadre</p>
+                <p>post held immediately preceding this</p>
+                <p>appointment shall ordinarily not exceed four</p>
+                <p>years.</p>
+                <p>Note 3: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty-six years as on the closing</p>
+                <p>date of receipt of applications.</p>
+                <p>Note 4: For purposes of appointment on</p>
+                <p>deputation/absorption basis, the service</p>
+                <p>rendered on a regular basis by an officer</p>
+                <p>prior to 01st January, 2016 or the date from</p>
+                <p>which the revised pay structure based on the</p>
+                <p>Seventh Central Pay Commission</p>
+                <p>recommendations has been extended, shall</p>
+                <p>be deemed to be service rendered in the</p>
+                <p>corresponding level in the pay matrix of the</p>
+                <p>Seventh Central Pay Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_6">
+              <num>(6)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>6. 01* Not applicable. Level-11 (Rs. Selection. Not Not</p>
+                <p>Principal 67700 – 208700). applicable. applicable.</p>
+                <p>*subject to</p>
+                <p>Private</p>
+                <p>variation</p>
+                <p>Secretary.</p>
+                <p>dependent on</p>
+                <p>workload</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable. Two years in case of promotion. By promotion failing which by</p>
+                <p>deputation.</p>
+                <p>(11) (12) (13)</p>
+                <p>Promotion: Departmental Promotion Committee (for Not</p>
+                <p>Private Secretary in level-8 in pay matrix of promotion) and Selection Committee (for applicable.</p>
+                <p>Seventh Central Pay Commission with six deputation and confirmation) consisting of:</p>
+                <p>years regular service in the grade. (1) Chairperson of the Appellate Tribunal (or a</p>
+                <p>Note 1: Where juniors who have completed Member of the Appellate Tribunal as his</p>
+                <p>their qualifying or eligibility service are nominee) – Chairperson;</p>
+                <p>being considered for promotion, their seniors (2) Nominee of the Secretary, Ministry of</p>
+                <p>would also be considered provided they are Corporate Affairs (not below the rank of Deputy</p>
+                <p>not short of the requisite qualifying or Secretary /Director) - Member;</p>
+                <p>eligibility service by more than half of such (3) Registrar of the Appellate Tribunal</p>
+                <p>qualifying or eligibility service or two years, – Member.</p>
+                <p>whichever is less, and have successfully</p>
+                <p>completed their probation period for</p>
+                <p>promotion to the next higher grade along</p>
+                <p>with their juniors who have already</p>
+                <p>completed such qualifying or eligibility</p>
+                <p>service.</p>
+                <p>Note 2: For the purpose of computing</p>
+                <p>minimum qualifying service for promotion,</p>
+                <p>the service rendered on a regular basis by an</p>
+                <p>officer prior to 1st January, 2016 or the date</p>
+                <p>from which the revised pay structure based</p>
+                <p>on the Seventh Central Pay Commission</p>
+                <p>recommendations has been extended, shall</p>
+                <p>be deemed to be service rendered in the</p>
+                <p>corresponding Level in the pay matrix of</p>
+                <p>Seventh Central Pay Commission.</p>
+                <p>Deputation:</p>
+                <p>Officers working under Central Government</p>
+                <p>or State Governments or Union Territories</p>
+                <p>or Courts or Tribunals possessing preferably</p>
+                <p>a degree in law from a recognised</p>
+                <p>university:</p>
+                <p>(a) (i) holding analogous post on regular</p>
+                <p>basis; or</p>
+                <p>(ii) a post in level-9 and 10 as per pay matrix</p>
+                <p>of Seventh Central Pay Commission or</p>
+                <p>equivalent with five years’ regular service in</p>
+                <p>the grade; or</p>
+                <p>(iii) a post in level-8 in pay matrix of</p>
+                <p>Seventh Central Pay Commission with six</p>
+                <p>years’ service in that grade; or</p>
+                <p>(iv) a post in level-7 in pay matrix of</p>
+                <p>Seventh Central Pay Commission with seven</p>
+                <p>years` regular service in the grade,</p>
+                <p>(iv) a post in level-6 in pay matrix of</p>
+                <p>Seventh Central Pay Commission with ten</p>
+                <p>years regular service in the grade</p>
+                <p>(b) Having experience in administrative or</p>
+                <p>establishment or court matters.</p>
+                <p>Note 1: The departmental officers in the</p>
+                <p>feeder grade who are in direct line of</p>
+                <p>promotion shall not be eligible for</p>
+                <p>consideration for appointment on deputation.</p>
+                <p>Similarly, deputationists shall not be eligible</p>
+                <p>for consideration for appointment by</p>
+                <p>promotion.</p>
+                <p>Note 2: The period of deputation including</p>
+                <p>the period of deputation in another ex-cadre</p>
+                <p>post held immediately preceding this</p>
+                <p>appointment shall ordinarily not exceed five</p>
+                <p>years.</p>
+                <p>Note 3: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty six years as on the closing</p>
+                <p>date of receipt of applications.</p>
+                <p>Note 4: For purposes of appointment on</p>
+                <p>deputation/ absorption basis, the service</p>
+                <p>rendered on a regular basis by an officer</p>
+                <p>prior to 01st January, 2016 or the date from</p>
+                <p>which the revised pay structure based on the</p>
+                <p>Seventh Central Pay Commission</p>
+                <p>recommendations has been extended, shall</p>
+                <p>be deemed to be service rendered in the</p>
+                <p>corresponding level in the Pay matrix of the</p>
+                <p>Seventh Central Pay Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_7">
+              <num>(7)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>7. 01* (2020) Not Level-9 (Rs. Non-Selection. Not Not</p>
+                <p>Programmer applicable. 53100 - Applicable. Applicable.</p>
+                <p>*Subject to</p>
+                <p>167800).</p>
+                <p>variation</p>
+                <p>dependent on</p>
+                <p>workload.</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable. Not applicable. By promotion on the basis of seniority-cum-merit failing</p>
+                <p>which by deputation.</p>
+                <p>(11) (12) (13)</p>
+                <p>Promotion: Departmental Promotion Committee (for promotion) Not</p>
+                <p>and Selection Committee (for deputation) consisting applicable.</p>
+                <p>Assistant Programmer with three years’</p>
+                <p>of:</p>
+                <p>regular service in the grade.</p>
+                <p>(1) Chairperson of the Appellate Tribunal (or a</p>
+                <p>Note 1: Where juniors who have</p>
+                <p>Member of the</p>
+                <p>completed their qualifying or eligibility</p>
+                <p>Appellate Tribunal as his nominee)– Chairperson;</p>
+                <p>service are being considered for</p>
+                <p>promotion, their seniors would also be (2) Nominee of the Secretary, Ministry of Corporate</p>
+                <p>considered provided they are not short Affairs (not below the rank of Director/Deputy</p>
+                <p>of the requisite qualifying or eligibility Secretary) - Member; and</p>
+                <p>service by more than half of such</p>
+                <p>(3) Registrar of the Appellate Tribunal – Member.</p>
+                <p>qualifying or eligibility service or two</p>
+                <p>years, whichever is less, and have</p>
+                <p>successfully completed probation period</p>
+                <p>for promotion to the next higher grade</p>
+                <p>along with their juniors who have</p>
+                <p>already completed such qualifying or</p>
+                <p>eligibility service.</p>
+                <p>Note 2: For the purpose of computing</p>
+                <p>minimum qualifying service for</p>
+                <p>promotion, the service rendered on a</p>
+                <p>regular basis by an officer prior to 1st</p>
+                <p>January, 2016 or the date from which</p>
+                <p>the revised pay structure based on the</p>
+                <p>Seventh Central Pay Commission</p>
+                <p>recommendations has been extended,</p>
+                <p>shall be deemed to be service rendered</p>
+                <p>in the corresponding grade pay or pay</p>
+                <p>scale extended based on the</p>
+                <p>recommendations of the Commission.</p>
+                <p>Deputation/Absorption:</p>
+                <p>Officers working under Central</p>
+                <p>Government or State Governments or</p>
+                <p>Union Territories or Courts or Tribunals</p>
+                <p>or statutory organisations possessing</p>
+                <p>degree in Bachelor of Engineering or</p>
+                <p>Bachelor of technology in Computer</p>
+                <p>Science or Information Technology or</p>
+                <p>Master of Computer Applications or</p>
+                <p>equivalent degree from a recognised</p>
+                <p>institute:</p>
+                <p>(i) holding analogous post on regular</p>
+                <p>basis; or</p>
+                <p>(ii) a post in level-8 in the pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with two years’ regular</p>
+                <p>service in the grade.</p>
+                <p>(iii) a post in level-7 in the pay matrix</p>
+                <p>of Seventh Central Pay Commission or</p>
+                <p>equivalent with three years’ regular</p>
+                <p>service in the grade.</p>
+                <p>Note 1: The departmental officers in</p>
+                <p>the feeder grade who are in direct line</p>
+                <p>of promotion shall not be eligible for</p>
+                <p>consideration for appointment on</p>
+                <p>deputation. Similarly, deputationists</p>
+                <p>shall not be eligible for consideration</p>
+                <p>for appointment by promotion.</p>
+                <p>Note 2: The period of deputation</p>
+                <p>including the period of deputation in</p>
+                <p>another ex-cadre post held immediately</p>
+                <p>preceding this appointment shall</p>
+                <p>ordinarily not exceed three years.</p>
+                <p>Note 3: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty-six years as on the</p>
+                <p>closing date of receipt of applications.</p>
+                <p>Note 4: For purposes of appointment</p>
+                <p>on deputation/ absorption basis, the</p>
+                <p>service rendered on a regular basis by</p>
+                <p>an officer prior to 01st January, 2016 or</p>
+                <p>the date from which the revised pay</p>
+                <p>structure based on the Seventh Central</p>
+                <p>Pay Commission recommendations has</p>
+                <p>been extended, shall be deemed to be</p>
+                <p>service rendered in the corresponding</p>
+                <p>level in the Pay matrix of the Seventh</p>
+                <p>Central Pay Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_8">
+              <num>(8)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>8. 01* (2020) Not Level-10 (Rs. Not Not Not</p>
+                <p>Accounts applicable. 56100 – applicable. applicable. applicable.</p>
+                <p>*subject to variation</p>
+                <p>Officer. 177500).</p>
+                <p>dependent on</p>
+                <p>workload.</p>
+                <p>(8) (9) (10) (11) (12) (13)</p>
+                <p>Not Not From Civil Accounts Not applicable. Not applicable. Not applicable.</p>
+                <p>applicable. applicable. Service.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_9">
+              <num>(9)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>9. Court 03* (2020) Not Level-8 (Rs. Not Not applicable. Not</p>
+                <p>Officer. applicable. 47600 – applicable. applicable.</p>
+                <p>* subject to</p>
+                <p>151100).</p>
+                <p>variation</p>
+                <p>dependent on</p>
+                <p>workload.</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable. Not applicable. 66.66% by promotion failing which by deputation.</p>
+                <p>33.33% by deputation.</p>
+                <p>(11) (12) (13)</p>
+                <p>Promotion: Departmental Promotion Committee (for Not</p>
+                <p>promotion) and Selection Committee (for applicable.</p>
+                <p>Senior Legal Assistant with two years regular</p>
+                <p>deputation) consisting of:</p>
+                <p>service in level-7 in pay matrix of Seventh</p>
+                <p>Central Pay Commission. (1) Chairperson of the Appellate Tribunal (or a</p>
+                <p>Member of the Appellate Tribunal as his</p>
+                <p>Note 1: Where juniors who have completed</p>
+                <p>nominee)– Chairperson;</p>
+                <p>their qualifying or eligibility service are being</p>
+                <p>considered for promotion, their seniors would (2) Nominee of the Secretary, Ministry of</p>
+                <p>also be considered provided they are not short Corporate Affairs (not below the rank of</p>
+                <p>of the requisite qualifying or eligibility Deputy Secretary/Director)- Member;</p>
+                <p>service by more than half of such qualifying</p>
+                <p>or eligibility service or two years, whichever</p>
+                <p>is less, and have successfully completed their (3) Registrar of the Appellate Tribunal –</p>
+                <p>probation period for promotion to the next Member.</p>
+                <p>higher grade along with their juniors who</p>
+                <p>have already completed such qualifying or</p>
+                <p>eligibility service.</p>
+                <p>Note 2: For the purpose of computing</p>
+                <p>minimum qualifying service for promotion,</p>
+                <p>the service rendered on a regular basis by an</p>
+                <p>officer prior to 1st January, 2016 or the date</p>
+                <p>from which the revised pay structure based on</p>
+                <p>the Seventh Central Pay Commission</p>
+                <p>recommendations has been extended, shall be</p>
+                <p>deemed to be service rendered in the</p>
+                <p>corresponding Level in the pay matrix of</p>
+                <p>Seventh Central Pay Commission.</p>
+                <p>Deputation/Absorption:</p>
+                <p>Officers working under Central or State</p>
+                <p>Governments or Courts or Tribunals</p>
+                <p>possessing preferably a degree in law from a</p>
+                <p>recognised university:</p>
+                <p>(a)(i) holding analogous post on regular basis;</p>
+                <p>or</p>
+                <p>(ii) a post in level-7 in pay matrix of Seventh</p>
+                <p>Central Pay Commission or equivalent with</p>
+                <p>two years’ regular service in the grade, or</p>
+                <p>(iii) a post in level-6 in pay matrix of Seventh</p>
+                <p>Central Pay Commission or equivalent with</p>
+                <p>six years` regular service in the grade,</p>
+                <p>(b) having experience in administrative or</p>
+                <p>establishment or court matters.</p>
+                <p>Note 1: The departmental officers in the</p>
+                <p>feeder grade who are in direct line of</p>
+                <p>promotion shall not be eligible for</p>
+                <p>consideration for appointment on deputation.</p>
+                <p>Similarly, deputationists shall not be eligible</p>
+                <p>for consideration for appointment by</p>
+                <p>promotion.</p>
+                <p>Note 2: The period of deputation including</p>
+                <p>the period of deputation in another ex-cadre</p>
+                <p>post held immediately preceding this</p>
+                <p>appointment shall ordinarily not exceed five</p>
+                <p>years.</p>
+                <p>Note 3: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty six years as on the closing</p>
+                <p>date of receipt of applications.</p>
+                <p>Note 4: For purposes of appointment on</p>
+                <p>deputation/ absorption basis, the service</p>
+                <p>rendered on a regular basis by an officer prior</p>
+                <p>to 01st January, 2016 or the date from which</p>
+                <p>the revised pay structure based on the Seventh</p>
+                <p>Central Pay Commission recommendations</p>
+                <p>has been extended, shall be deemed to be</p>
+                <p>service rendered in the corresponding level in</p>
+                <p>the pay matrix of the Seventh Central Pay</p>
+                <p>Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_10">
+              <num>(10)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>10. 02* (2020) Not Level-8 (Rs. Non Not Not</p>
+                <p>Administrative applicable. 47600 – 151100). Selection. Applicable. Applicable.</p>
+                <p>* subject to</p>
+                <p>Officer.</p>
+                <p>variation</p>
+                <p>dependent on</p>
+                <p>workload.</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable. Not applicable. By promotion failing which by deputation/ absorption.</p>
+                <p>(11) (12) (13)</p>
+                <p>Promotion: Departmental Promotion Committee (for promotion) Not</p>
+                <p>Assistant with six years regular service and Selection Committee (for deputation) consisting applicable.</p>
+                <p>in level-6 in pay matrix of Seventh of:</p>
+                <p>Central Pay Commission. (1) Chairperson of the Appellate Tribunal (or a</p>
+                <p>Note 1: Where juniors who have Member of the Appellate Tribunal as his nominee)–</p>
+                <p>completed their qualifying or Chairperson;</p>
+                <p>eligibility service are being considered (2) Nominee of the Secretary, Ministry of Corporate</p>
+                <p>for promotion, their seniors would also Affairs (not below the rank of Deputy</p>
+                <p>be considered provided they are not Secretary/Director)- Member; and</p>
+                <p>short of the requisite qualifying or (3) Registrar of the Appellate Tribunal – Member.</p>
+                <p>eligibility service by more than half of</p>
+                <p>such qualifying or eligibility service or</p>
+                <p>two years, whichever is less, and have</p>
+                <p>successfully completed their probation</p>
+                <p>period for promotion to the next</p>
+                <p>higher grade along with their juniors</p>
+                <p>who have already completed such</p>
+                <p>qualifying or eligibility service.</p>
+                <p>Note 2: For the purpose of computing</p>
+                <p>minimum qualifying service for</p>
+                <p>promotion, the service rendered on a</p>
+                <p>regular basis by an officer prior to 1st</p>
+                <p>January, 2016 or the date from which</p>
+                <p>the revised pay structure based on the</p>
+                <p>Seventh Central Pay Commission</p>
+                <p>recommendations has been extended,</p>
+                <p>shall be deemed to be service rendered</p>
+                <p>in the corresponding Level in the pay</p>
+                <p>matrix of Seventh Central Pay</p>
+                <p>Commission.</p>
+                <p>Deputation/Absorption:</p>
+                <p>Officers working under Central</p>
+                <p>Government or State Governments or</p>
+                <p>Courts or Tribunals possessing</p>
+                <p>preferably a degree in Law from a</p>
+                <p>recognised University:</p>
+                <p>(a) (i) holding analogous post on</p>
+                <p>regular basis; or</p>
+                <p>(ii) a post in level-7 in pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with two years’ regular</p>
+                <p>service in the grade, or</p>
+                <p>(iii) a post in level-6 in pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with six years` regular</p>
+                <p>service in the grade,</p>
+                <p>(b) having experience in</p>
+                <p>administrative or establishment or</p>
+                <p>court matters.</p>
+                <p>Note 1: The departmental officers in</p>
+                <p>the feeder grade who are in direct line</p>
+                <p>of promotion shall not be eligible for</p>
+                <p>consideration for appointment on</p>
+                <p>deputation. Similarly, deputationists</p>
+                <p>shall not be eligible for consideration</p>
+                <p>for appointment by promotion.</p>
+                <p>Note 2: The period of deputation</p>
+                <p>including the period of deputation in</p>
+                <p>another ex-cadre post held</p>
+                <p>immediately preceding this</p>
+                <p>appointment shall ordinarily not</p>
+                <p>exceed five years.</p>
+                <p>Note 3: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty six years as on the</p>
+                <p>closing date of receipt of applications.</p>
+                <p>Note 4: For purposes of appointment</p>
+                <p>on deputation/ absorption basis, the</p>
+                <p>service rendered on a regular basis by</p>
+                <p>an officer prior to 01st January, 2016</p>
+                <p>or the date from which the revised pay</p>
+                <p>structure based on the Seventh Central</p>
+                <p>Pay Commission recommendations</p>
+                <p>has been extended, shall be deemed to</p>
+                <p>be service rendered in the</p>
+                <p>corresponding level in the pay matrix</p>
+                <p>of the Seventh Central Pay</p>
+                <p>Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_11">
+              <num>(11)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>11. Private 02* (2020) Not Level-8 (Rs. Non Not Not</p>
+                <p>Secretary. applicable. 47600 – Selection. applicable. applicable.</p>
+                <p>*subject to</p>
+                <p>151100).</p>
+                <p>variation</p>
+                <p>dependent on</p>
+                <p>workload.</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable. Not applicable. By promotion failing which by deputation/</p>
+                <p>absorption.</p>
+                <p>(11) (12) (13)</p>
+                <p>Promotion: Departmental Promotion Committee for promotion Not</p>
+                <p>and Selection Committee for deputation consisting of: applicable.</p>
+                <p>Stenographer Grade-III with ten years’</p>
+                <p>regular service in level-4 in pay matrix of (1) Chairperson of the Appellate Tribunal (or a</p>
+                <p>Seventh Central Pay Commission. Member of the Appellate Tribunal as his</p>
+                <p>nominee)– Chairperson;</p>
+                <p>Note 1: Where juniors who have</p>
+                <p>completed their qualifying or eligibility (2) Nominee of the Secretary, Ministry of Corporate</p>
+                <p>service are being considered for Affairs (not below the rank of Deputy</p>
+                <p>promotion, their seniors would also be Secretary/Director)- Member; and</p>
+                <p>considered provided they are not short of</p>
+                <p>(3) Registrar of the Appellate Tribunal – Member.</p>
+                <p>the requisite qualifying or eligibility</p>
+                <p>service by more than half of such</p>
+                <p>qualifying or eligibility service or two</p>
+                <p>years, whichever is less, and have</p>
+                <p>successfully completed their probation</p>
+                <p>period for promotion to the next higher</p>
+                <p>grade along with their juniors who have</p>
+                <p>already completed such qualifying or</p>
+                <p>eligibility service.</p>
+                <p>Note 2: For the purpose of computing</p>
+                <p>minimum qualifying service for</p>
+                <p>promotion, the service rendered on a</p>
+                <p>regular basis by an officer prior to 1st</p>
+                <p>January, 2016 or the date from which the</p>
+                <p>revised pay structure based on the</p>
+                <p>Seventh Central Pay Commission</p>
+                <p>recommendations has been extended,</p>
+                <p>shall be deemed to be service rendered in</p>
+                <p>the corresponding Level in the pay matrix</p>
+                <p>of Seventh Central Pay Commission.</p>
+                <p>Deputation/Absorption:</p>
+                <p>Officers working under Central or State</p>
+                <p>Governments or Union Territories or</p>
+                <p>Courts or Tribunals possessing skill</p>
+                <p>norms i.e. dictation @ 110WPM</p>
+                <p>(English).</p>
+                <p>Transcription on computers fifty five</p>
+                <p>word per minute:</p>
+                <p>(i) holding analogous post on regular</p>
+                <p>basis; or</p>
+                <p>(ii) a post in level-7 in pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with two years’ regular service</p>
+                <p>in the grade, or</p>
+                <p>(iii) a post in level-6 in pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with six years’ regular service</p>
+                <p>in the grade.</p>
+                <p>Note 1: The departmental officers in the</p>
+                <p>feeder grade who are in direct line of</p>
+                <p>promotion shall not be eligible for</p>
+                <p>consideration for appointment on</p>
+                <p>deputation. Similarly, deputationists</p>
+                <p>shall not be eligible for consideration for</p>
+                <p>appointment by promotion.</p>
+                <p>Note 2: The period of deputation</p>
+                <p>including the period of deputation in</p>
+                <p>another ex-cadre post held immediately</p>
+                <p>preceding this appointment shall</p>
+                <p>ordinarily not exceed three years.</p>
+                <p>Note 3: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty six years as on the closing</p>
+                <p>date of receipt of applications.</p>
+                <p>Note 4: For purposes of appointment</p>
+                <p>on deputation/ absorption basis, the</p>
+                <p>service rendered on a regular basis by an</p>
+                <p>officer prior to 01st January, 2016 or the</p>
+                <p>date from which the revised pay structure</p>
+                <p>based on the Seventh Central Pay</p>
+                <p>Commission recommendations has been</p>
+                <p>extended, shall be deemed to be service</p>
+                <p>rendered in the corresponding level in the</p>
+                <p>Pay matrix of the Seventh Central Pay</p>
+                <p>Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_12">
+              <num>(12)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>12. Senior 2* (2020) Not applicable. Level-7 Non Not Not</p>
+                <p>Legal (Rs. 44900 – Selection. applicable. applicable.</p>
+                <p>*subject to</p>
+                <p>Assistant 142400).</p>
+                <p>variation</p>
+                <p>dependent on</p>
+                <p>workload.</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable. Not applicable. By promotion failing which by deputation/</p>
+                <p>absorption.</p>
+                <p>(11) (12) (13)</p>
+                <p>Promotion: Departmental Promotion Committee for promotion Not</p>
+                <p>and Selection Committee for deputation consisting of: applicable</p>
+                <p>Junior Legal Assistant in level-6 in</p>
+                <p>pay matrix of Seventh Central Pay (1) Chairperson of the Appellate Tribunal (or a</p>
+                <p>Commission with five years’ regular Member of the Appellate Tribunal as his nominee)–</p>
+                <p>service in the grade. Chairperson;</p>
+                <p>Note 1: Where juniors who have (2) Nominee of the Secretary, Ministry of Corporate</p>
+                <p>completed their qualifying or Affairs (not below the rank of Deputy</p>
+                <p>eligibility service are being considered Secretary/Director)- Member;</p>
+                <p>for promotion, their seniors would also</p>
+                <p>(3) Registrar of the Appellate Tribunal – Member.</p>
+                <p>be considered provided they are not</p>
+                <p>short of the requisite qualifying or</p>
+                <p>eligibility service by more than half of</p>
+                <p>such qualifying or eligibility service or</p>
+                <p>two years, whichever is less, and have</p>
+                <p>successfully completed probation</p>
+                <p>period for promotion to the next</p>
+                <p>higher grade along with their juniors</p>
+                <p>who have already completed such</p>
+                <p>qualifying or eligibility service.</p>
+                <p>Note 2: For the purpose of computing</p>
+                <p>minimum qualifying service for</p>
+                <p>promotion, the service rendered on a</p>
+                <p>regular basis by an officer prior to 1st</p>
+                <p>January, 2016 or the date from which</p>
+                <p>the revised pay structure based on the</p>
+                <p>Seventh Central Pay Commission</p>
+                <p>recommendations has been extended,</p>
+                <p>shall be deemed to be service rendered</p>
+                <p>in the corresponding Level in the pay</p>
+                <p>matrix of Seventh Central Pay</p>
+                <p>Commission.</p>
+                <p>Deputation/Absorption:</p>
+                <p>Officers working in Central</p>
+                <p>Government or State Governments or</p>
+                <p>Union Territories or Courts or</p>
+                <p>Tribunals possessing degree in law</p>
+                <p>from a recognised university:</p>
+                <p>(i) holding analogous post on regular</p>
+                <p>basis; or</p>
+                <p>(ii) a post in level-6 in pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with five years’ regular</p>
+                <p>service in the grade; or</p>
+                <p>(iii) a post in level-5 in pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with eight years’ regular</p>
+                <p>service in the grade;</p>
+                <p>Note 1: The departmental officers in</p>
+                <p>the feeder grade who are in direct line</p>
+                <p>of promotion shall not be eligible for</p>
+                <p>consideration for appointment on</p>
+                <p>deputation. Similarly, deputationists</p>
+                <p>shall not be eligible for consideration</p>
+                <p>for appointment by promotion.</p>
+                <p>Note 2: The period of deputation</p>
+                <p>including the period of deputation in</p>
+                <p>another ex-cadre post held</p>
+                <p>immediately preceding this</p>
+                <p>appointment shall ordinarily not</p>
+                <p>exceed three years.</p>
+                <p>Note 3: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty-six years as on the</p>
+                <p>closing date of receipt of applications.</p>
+                <p>Note 4: For purposes of</p>
+                <p>appointment on deputation/ absorption</p>
+                <p>basis, the service rendered on a regular</p>
+                <p>basis by an officer prior to 01st</p>
+                <p>January, 2016 or the date from which</p>
+                <p>the revised pay structure based on the</p>
+                <p>Seventh Central Pay Commission</p>
+                <p>recommendations has been extended,</p>
+                <p>shall be deemed to be service rendered</p>
+                <p>in the corresponding level in the Pay</p>
+                <p>matrix of the Seventh Central Pay</p>
+                <p>Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_13">
+              <num>(13)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5)</p>
+                <p>18. Assistant 03* (2020) Not Level-7 (Rs. 44900 – Not applicable.</p>
+                <p>Programmer. applicable. 142400).</p>
+                <p>*Subject to variation</p>
+                <p>dependent on</p>
+                <p>workload.</p>
+                <p>(6) (7)</p>
+                <p>Between 18 and 30 years of age. Bachelor of Engineering or Bachelor of technology in</p>
+                <p>Computer Science or Information Technology or Master of</p>
+                <p>Note: Relaxable for Government servant upto</p>
+                <p>Computer Applications or equivalent degree from a</p>
+                <p>five years in accordance with the instructions or</p>
+                <p>recognised institute.</p>
+                <p>orders issued by the Central Government.</p>
+                <p>(8) (9) (10) (11) (12) (13)</p>
+                <p>Not Two By direct Not Departmental Committee (for Not</p>
+                <p>applicable. years. recruitment. applicable. considering confirmation) consisting of: applicable.</p>
+                <p>(1) Chairperson of the Appellate Tribunal</p>
+                <p>(or a Member of the Appellate Tribunal</p>
+                <p>as his nominee)– Chairperson;</p>
+                <p>(2) Nominee of the Secretary, Ministry</p>
+                <p>of Corporate Affairs (not below the</p>
+                <p>rank of Deputy Secretary/Director)--</p>
+                <p>Member; and</p>
+                <p>(3) Registrar of the Appellate Tribunal –</p>
+                <p>Member.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_14">
+              <num>(14)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5)</p>
+                <p>10. Junior Legal 3* (2020) Not applicable. Level-6 (Rs. Not applicable.</p>
+                <p>Assistant. 35400 – 112400).</p>
+                <p>*Subject to variation</p>
+                <p>dependent on workload.</p>
+                <p>(6) (7)</p>
+                <p>Between 18 and 30 years of age. Graduate in law from a</p>
+                <p>recognised university and</p>
+                <p>Note 1: Relaxable for Government Servant upto five years in accordance</p>
+                <p>having knowledge of computer</p>
+                <p>with the instructions or orders issued by the Central Government.</p>
+                <p>operation.</p>
+                <p>Note 2: The crucial date for determining the age limit shall be closing date</p>
+                <p>for receipt of applications except for those in Assam, Meghalaya, Arunachal</p>
+                <p>Pradesh, Mizoram, Manipur, Nagaland, Sikkim, Union Territory of Ladakh,</p>
+                <p>Lahual &amp; Spiti Division and Pangi Sub-Division of Chamba District of</p>
+                <p>Himachal Pradesh, Andaman &amp; Nicobar Island and Lakshadweep.</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable. Two years. 100% by direct recruitment.</p>
+                <p>(11) (12) (13)</p>
+                <p>Not applicable. Confirmation Committee (for considering confirmation) consisting of: Not applicable.</p>
+                <p>1. A Member of the Appellate Tribunal (to be nominated by the</p>
+                <p>Chairperson) –Chairperson;</p>
+                <p>2. Nominee of the Secretary, Ministry of Corporate Affairs (not below</p>
+                <p>the rank of Deputy Secretary/Under Secretary)- Member; and</p>
+                <p>3. Registrar of the Appellate Tribunal – Member.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_15">
+              <num>(15)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5)</p>
+                <p>11. Assistant. 04* (2020) Not applicable. Level-6 (Rs. 35400 Not applicable.</p>
+                <p>– 112400).</p>
+                <p>* subject to</p>
+                <p>variation</p>
+                <p>dependent upon</p>
+                <p>workload.</p>
+                <p>(6) (7)</p>
+                <p>Between 18 and 30 years of age. Degree in any discipline</p>
+                <p>preferably in law from a</p>
+                <p>Note 1: Relaxable for Government Servant upto five years in accordance</p>
+                <p>recognised university and having</p>
+                <p>with the instructions or orders issued by the Central Government.</p>
+                <p>knowledge of computer</p>
+                <p>Note 2: The crucial date for determining the age limit shall be closing date operation.</p>
+                <p>for receipt of applications except for those in Assam, Meghalaya,</p>
+                <p>Arunachal Pradesh, Mizoram, Manipur, Nagaland, Sikkim, Union Territory</p>
+                <p>of Ladakh, Lahual &amp; Spiti Division and Pangi Sub-Division of Chamba</p>
+                <p>District of Himachal Pradesh, Andaman &amp; Nicobar Island and</p>
+                <p>Lakshadweep.</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable. Two years for direct (i) 50% Promotion failing which by</p>
+                <p>recruitment. deputation.</p>
+                <p>(ii) 50% by direct</p>
+                <p>recruitment/absorption.</p>
+                <p>(11) (12) (13)</p>
+                <p>Promotion: Departmental promotion Committee (for Not applicable.</p>
+                <p>considering promotion and the Selection</p>
+                <p>Upper Division Clerk or Record Assistant</p>
+                <p>Committee for confirmation) consisting of:</p>
+                <p>with ten years’ regular service in level-4</p>
+                <p>in pay matrix of Seventh Central Pay (1) A Member of the Appellate Tribunal (to be</p>
+                <p>Commission in the ratio of 33:67. The nominated by the Chairperson) –</p>
+                <p>first vacancy shall be filled from the Chairperson;</p>
+                <p>category of Upper Division Clerk</p>
+                <p>(2) Nominee of the Secretary, Ministry of</p>
+                <p>thereafter by Record Assistant:</p>
+                <p>Corporate Affairs (not below the rank of</p>
+                <p>Deputy Secretary/Director)- Member; and</p>
+                <p>Provided that if therein be no officer (3) Registrar of the Appellate Tribunal –</p>
+                <p>available or found fit for promotion out of Member.</p>
+                <p>the officers falling in consideration zone</p>
+                <p>in any one of the above said categories,</p>
+                <p>the vacancy may be filled from the other</p>
+                <p>category by rotation as above subject to</p>
+                <p>adjustment at the future</p>
+                <p>selection/selections but without prejudice</p>
+                <p>to the seniority of the person(s) already</p>
+                <p>appointed.</p>
+                <p>Note 1: Where juniors who have</p>
+                <p>completed their qualifying or eligibility</p>
+                <p>service are being considered for</p>
+                <p>promotion, their seniors would also be</p>
+                <p>considered provided they are not short of</p>
+                <p>the requisite qualifying or eligibility</p>
+                <p>service by more than half of such</p>
+                <p>qualifying or eligibility service or two</p>
+                <p>years, whichever is less, and have</p>
+                <p>successfully completed probation period</p>
+                <p>for promotion to the next higher grade</p>
+                <p>along with their juniors who have already</p>
+                <p>completed such qualifying or eligibility</p>
+                <p>service.</p>
+                <p>Note 2: For the purpose of computing</p>
+                <p>minimum qualifying service for</p>
+                <p>promotion, the service rendered on a</p>
+                <p>regular basis by an officer prior to 1st</p>
+                <p>January, 2016 or the date from which the</p>
+                <p>revised pay structure based on the</p>
+                <p>Seventh Central Pay Commission</p>
+                <p>recommendations has been extended,</p>
+                <p>shall be deemed to be service rendered in</p>
+                <p>the corresponding Level in the pay matrix</p>
+                <p>of Seventh Central Pay Commission.</p>
+                <p>Deputation/Absorption:</p>
+                <p>Officials working under Central</p>
+                <p>Government or State Governments or</p>
+                <p>Union Territories or Courts or Tribunals:</p>
+                <p>(a) (i) holding analogous post on regular</p>
+                <p>basis; or</p>
+                <p>(ii) a post in level-5 in pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with six years’ regular service</p>
+                <p>in the grade; or</p>
+                <p>(iii) a post in level-4 in pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with ten years’ regular service</p>
+                <p>in the grade.</p>
+                <p>(b) having knowledge of computer</p>
+                <p>operation.</p>
+                <p>Note 1: The departmental officers in the</p>
+                <p>feeder grade who are in direct line of</p>
+                <p>promotion shall not be eligible for</p>
+                <p>consideration for appointment on</p>
+                <p>deputation. Similarly, deputationists</p>
+                <p>shall not be eligible for consideration for</p>
+                <p>appointment by promotion.</p>
+                <p>Note 2: The period of deputation</p>
+                <p>including the period of deputation in</p>
+                <p>another ex-cadre post held immediately</p>
+                <p>preceding this appointment shall</p>
+                <p>ordinarily not exceed three years.</p>
+                <p>Note 3: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty six years as on the closing</p>
+                <p>date of receipt of applications.</p>
+                <p>Note 4: For purposes of appointment</p>
+                <p>on deputation/ absorption basis, the</p>
+                <p>service rendered on a regular basis by an</p>
+                <p>officer prior to 01st January, 2016 or the</p>
+                <p>date from which the revised pay structure</p>
+                <p>based on the Seventh Central Pay</p>
+                <p>Commission recommendations has been</p>
+                <p>extended, shall be deemed to be service</p>
+                <p>rendered in the corresponding level in the</p>
+                <p>Pay matrix of the Seventh Central Pay</p>
+                <p>Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_16">
+              <num>(16)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5)</p>
+                <p>19. Library and 01* (2020) Not applicable. Level-6 (Rs. 35400 Not applicable.</p>
+                <p>Information Assistant. – 112400).</p>
+                <p>*subject to variation</p>
+                <p>dependent on</p>
+                <p>workload.</p>
+                <p>(6) (7)</p>
+                <p>Between 18 and 30 years of age. (i) Bachelor degree in Library Science or</p>
+                <p>Library and Information Science from a</p>
+                <p>Note 1: Relaxable for Government Servant upto five years in</p>
+                <p>recognised university or institute / bachelor</p>
+                <p>accordance with the instructions or orders issued by the</p>
+                <p>degree in any discipline from a recognised</p>
+                <p>Central Government.</p>
+                <p>university with diploma in Library Science;</p>
+                <p>Note 2: The crucial date for determining the age limit shall</p>
+                <p>(ii) Two years professional experience in a</p>
+                <p>be closing date for receipt of applications except for those in</p>
+                <p>library.</p>
+                <p>Assam, Meghalaya, Arunachal Pradesh, Mizoram, Manipur,</p>
+                <p>Nagaland, Sikkim, Union Territory of Ladakh, Lahual &amp;</p>
+                <p>Spiti Division and Pangi Sub-Division of Chamba District of</p>
+                <p>Himachal Pradesh, Andaman &amp; Nicobar Island and</p>
+                <p>Lakshadweep.</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable. Two years for direct By Direct Recruitment failing which</p>
+                <p>recruitment. by deputation.</p>
+                <p>(11) (12) (13)</p>
+                <p>Deputation/Absorption: Departmental Selection Committee (for Not</p>
+                <p>deputation) and Committee (for confirmation) applicable.</p>
+                <p>Officials working under Central or State</p>
+                <p>consisting of:</p>
+                <p>Governments or Courts or Tribunals</p>
+                <p>possessing the educational qualifications and 1. A Member of the Appellate Tribunal (to be</p>
+                <p>experience prescribed for direct recruits nominated by the Chairperson) –Chairperson;</p>
+                <p>under column (7):</p>
+                <p>2. Nominee of the Secretary, Ministry of Corporate</p>
+                <p>(i) holding analogous posts on regular basis; Affairs (not below the rank of Deputy</p>
+                <p>or Secretary)- Member;</p>
+                <p>(ii) a post in level-5 in pay matrix of Seventh 3. Registrar of the Appellate Tribunal – Member.</p>
+                <p>Central Pay Commission or equivalent with</p>
+                <p>six years’ regular service in that grade; or</p>
+                <p>(iii) a post in level-4 in pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with ten years’ regular service in</p>
+                <p>that grade;</p>
+                <p>Note 1: The period of deputation including</p>
+                <p>the period of deputation in another ex-cadre</p>
+                <p>post held immediately preceding this</p>
+                <p>appointment shall ordinarily not exceed</p>
+                <p>three years.</p>
+                <p>Note 2: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty six years as on the closing</p>
+                <p>date of receipt of applications.</p>
+                <p>Note 3: For purposes of appointment on</p>
+                <p>deputation/ absorption basis, the service</p>
+                <p>rendered on a regular basis by an officer</p>
+                <p>prior to 01st January, 2016 or the date from</p>
+                <p>which the revised pay structure based on the</p>
+                <p>Seventh Central Pay Commission</p>
+                <p>recommendations has been extended, shall</p>
+                <p>be deemed to be service rendered in the</p>
+                <p>corresponding level in the Pay matrix of the</p>
+                <p>Seventh Central Pay Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_17">
+              <num>(17)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>17. Senior 02* Not Level-6 (Rs. Not Not applicable. Not</p>
+                <p>Accountant. applicable. 35400 – 112400) applicable. applicable.</p>
+                <p>*subject to</p>
+                <p>or Level 5 (Rs.</p>
+                <p>variation</p>
+                <p>29200 – 92300).</p>
+                <p>dependent</p>
+                <p>on</p>
+                <p>workload.</p>
+                <p>(8) (9) (10) (11) (12) (13)</p>
+                <p>Not Not From Civil Accounts Not applicable. Not Not</p>
+                <p>applicable. applicable. Service. applicable. applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_18">
+              <num>(18)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5)</p>
+                <p>18. Stenographer 06* (2020) Not applicable. Level-4 (Rs. 25500 Not applicable.</p>
+                <p>Grade-III. – 81100).</p>
+                <p>*subject to variation</p>
+                <p>dependent on workload.</p>
+                <p>(6) (7)</p>
+                <p>Between 18 and 25 years of age. (i) 12th Class pass or equivalent from</p>
+                <p>a recognised Board or university; and</p>
+                <p>Note 1: Relaxable for Government Servant upto five years in</p>
+                <p>accordance with the instructions or orders issued by the Central (ii) Skill Test Norms:</p>
+                <p>Government.</p>
+                <p>Dictation: 10 minutes @ 80 w.p.m.</p>
+                <p>Note 2: The crucial date for determining the age limit shall be closing (English).</p>
+                <p>date for receipt of applications except for those in Assam, Meghalaya,</p>
+                <p>Transcription: 40 minutes on</p>
+                <p>Arunachal Pradesh, Mizoram, Manipur, Nagaland, Sikkim, Union</p>
+                <p>computer.</p>
+                <p>Territory of Ladakh, Lahual &amp; Spiti Division and Pangi Sub-Division</p>
+                <p>of Chamba District of Himachal Pradesh, Andaman &amp; Nicobar Island</p>
+                <p>and Lakshadweep.</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable. Two years for direct By direct recruitment on the basis of written examination and</p>
+                <p>recruitment. skill test in english/hindi shorthand at the prescribed speed</p>
+                <p>failing which by deputation.</p>
+                <p>(11) (12) (13)</p>
+                <p>Deputation: Departmental Committee (for confirmation) and Not</p>
+                <p>Selection Committee (for deputation) consisting applicable.</p>
+                <p>Officials working under Central or State</p>
+                <p>of:</p>
+                <p>Governments or Union Territories or</p>
+                <p>Courts or Tribunals, possessing skill norms (1) Registrar of the Appellate Tribunal –</p>
+                <p>test as per column (7): Chairperson;</p>
+                <p>(i) holding analogous posts on regular (2) Nominee of the Secretary, Ministry of</p>
+                <p>basis; or Corporate Affairs (not below the rank of</p>
+                <p>Under Secretary)- Member;</p>
+                <p>(ii) a post in level-3 in pay matrix of</p>
+                <p>Seventh Central Pay Commission or (3) Deputy Registrar of the Appellate Tribunal</p>
+                <p>equivalent with five years’ regular service (as nominated by the Chairperson)– Member.</p>
+                <p>in that grade;</p>
+                <p>(iii) a post in level-2 in pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with eight years’ regular service</p>
+                <p>in that grade;</p>
+                <p>Note 1: The period of deputation including</p>
+                <p>the period of deputation in another ex-</p>
+                <p>cadre post held immediately preceding this</p>
+                <p>appointment shall ordinarily not exceed</p>
+                <p>three years.</p>
+                <p>Note 2: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty six years as on the closing</p>
+                <p>date of receipt of applications.</p>
+                <p>Note 3: For purposes of appointment on</p>
+                <p>deputation basis, the service rendered on a</p>
+                <p>regular basis by an officer prior to 01st</p>
+                <p>January, 2016 or the date from which the</p>
+                <p>revised pay structure based on the Seventh</p>
+                <p>Central Pay Commission recommendations</p>
+                <p>has been extended, shall be deemed to be</p>
+                <p>service rendered in the corresponding level</p>
+                <p>in the Pay matrix of the Seventh Central</p>
+                <p>Pay Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_19">
+              <num>(19)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>19. 01* (2020) Not applicable. Level-4 (Rs. Not Not Not</p>
+                <p>Cashier. 25500 – applicable. applicable. applicable.</p>
+                <p>*Subject to</p>
+                <p>81100).</p>
+                <p>variation</p>
+                <p>dependent on</p>
+                <p>workload.</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable. Not applicable. By deputation.</p>
+                <p>(11) (12) (13)</p>
+                <p>Deputation: Selection Committee (for deputation) consisting Not</p>
+                <p>of: applicable.</p>
+                <p>Officials working under Central Government</p>
+                <p>or State Governments or Courts or Tribunals 1. Registrar of the Appellate Tribunal –</p>
+                <p>or statutory organisations and holding: Chairperson;</p>
+                <p>(i) analogous posts on regular basis; or 2. Nominee of the Secretary, Ministry of</p>
+                <p>Corporate Affairs (not below the rank of</p>
+                <p>(ii) a post in level-3 in pay matrix of Seventh</p>
+                <p>Under Secretary)- Member; and</p>
+                <p>Central Pay Commission or equivalent with</p>
+                <p>five years’ regular service in that grade and 3. Deputy Registrar of the Appellate Tribunal</p>
+                <p>having successfully completed cash and (to be nominated by the Chairperson) –</p>
+                <p>accounts training; and Member.</p>
+                <p>(iii) a post in level-2 in pay matrix of</p>
+                <p>Seventh Central Pay Commission or</p>
+                <p>equivalent with eight years’ regular service</p>
+                <p>in that grade and having successfully</p>
+                <p>completed cash and accounts training.</p>
+                <p>Note 1: The departmental officers in the</p>
+                <p>feeder grade who are in direct line of</p>
+                <p>promotion shall not be eligible for</p>
+                <p>consideration for appointment on deputation.</p>
+                <p>Similarly, deputationists shall not be eligible</p>
+                <p>for consideration for appointment by</p>
+                <p>promotion.</p>
+                <p>Note 2: The period of deputation including</p>
+                <p>the period of deputation in another ex-cadre</p>
+                <p>post held immediately preceding this</p>
+                <p>appointment shall ordinarily not exceed</p>
+                <p>three years.</p>
+                <p>Note 3: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty six years as on the closing</p>
+                <p>date of receipt of applications.</p>
+                <p>Note 4: For purposes of appointment on</p>
+                <p>deputation basis, the service rendered on a</p>
+                <p>regular basis by an officer prior to 01st</p>
+                <p>January, 2016 or the date from which the</p>
+                <p>revised pay structure based on the Seventh</p>
+                <p>Central Pay Commission recommendations</p>
+                <p>has been extended, shall be deemed to be</p>
+                <p>service rendered in the corresponding level</p>
+                <p>in the Pay matrix of the Seventh Central Pay</p>
+                <p>Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_20">
+              <num>(20)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>20. 02* (2020) Not applicable. Level-4 (Rs. Non- Not Not</p>
+                <p>Record 25500 – selection. applicable. applicable.</p>
+                <p>*Subject to</p>
+                <p>Assistant 81100).</p>
+                <p>variation</p>
+                <p>dependent on</p>
+                <p>workload.</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable. Not applicable. By promotion failing which by deputation/ absorption.</p>
+                <p>(11) (12) (13)</p>
+                <p>Promotion: Departmental Promotion Committee (for Not</p>
+                <p>Multi-Tasking Staff with eleven years’ regular promotion) and Selection Committee (for applicable.</p>
+                <p>service in the grade alongwith typing speed of deputation) consisting of:</p>
+                <p>thirty five w.p.m. in English on computer. 1.Registrar of the Appellate Tribunal</p>
+                <p>–Chairperson;</p>
+                <p>Note 1: Where juniors who have completed</p>
+                <p>their qualifying or eligibility service are being 2. Nominee of the Secretary, Ministry of</p>
+                <p>considered for promotion, their seniors would Corporate Affairs (not below the rank of Under</p>
+                <p>also be considered provided they are not short Secretary) - Member; and</p>
+                <p>of the requisite qualifying or eligibility 3.Deputy Registrar of the Appellate Tribunal</p>
+                <p>service by more than half of such qualifying (to be nominated by the Chairperson)</p>
+                <p>or eligibility service or two years, whichever – Member.</p>
+                <p>is less, and have successfully completed</p>
+                <p>probation period for promotion to the next</p>
+                <p>higher grade along with their juniors who</p>
+                <p>have already completed such qualifying or</p>
+                <p>eligibility service.</p>
+                <p>Note 2: For the purpose of computing</p>
+                <p>minimum qualifying service for promotion,</p>
+                <p>the service rendered on a regular basis by an</p>
+                <p>officer prior to 1st January, 2016 or the date</p>
+                <p>from which the revised pay structure based on</p>
+                <p>the Seventh Central Pay Commission</p>
+                <p>recommendations has been extended, shall be</p>
+                <p>deemed to be service rendered in the</p>
+                <p>corresponding Level in the pay matrix of</p>
+                <p>Seventh Central Pay Commission.</p>
+                <p>Deputation/Absorption:</p>
+                <p>Officials working under Central Government</p>
+                <p>or State Governments or Courts or Tribunals</p>
+                <p>or statutory organisations:</p>
+                <p>(i) holding analogous posts on regular basis;</p>
+                <p>or</p>
+                <p>ii) a post in level-3 in pay matrix of Seventh</p>
+                <p>Central Pay Commission or equivalent with</p>
+                <p>five years’ regular service in that grade.</p>
+                <p>(iii) a post in level-2 in pay matrix of Seventh</p>
+                <p>Central Pay Commission or equivalent with</p>
+                <p>eight years’ regular service in that grade.</p>
+                <p>Note 1: The departmental officers in the</p>
+                <p>feeder grade who are in direct line of</p>
+                <p>promotion shall not be eligible for</p>
+                <p>consideration for appointment on deputation.</p>
+                <p>Similarly, deputationists shall not be eligible</p>
+                <p>for consideration for appointment by</p>
+                <p>promotion.</p>
+                <p>Note 2: The period of deputation including the</p>
+                <p>period of deputation in another ex-cadre post</p>
+                <p>held immediately preceding this appointment</p>
+                <p>shall ordinarily not exceed three years.</p>
+                <p>Note 3: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty six years as on the closing</p>
+                <p>date of receipt of applications.</p>
+                <p>Note 4: For purposes of appointment on</p>
+                <p>deputation/absorption basis, the service</p>
+                <p>rendered on a regular basis by an officer prior</p>
+                <p>to 01st January, 2016 or the date from which</p>
+                <p>the revised pay structure based on the Seventh</p>
+                <p>Central Pay Commission recommendations</p>
+                <p>has been extended, shall be deemed to be</p>
+                <p>service rendered in the corresponding level in</p>
+                <p>the Pay matrix of the Seventh Central Pay</p>
+                <p>Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_21">
+              <num>(21)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5) (6) (7)</p>
+                <p>21. Upper 01* (2020) Not Level-4 Non- Not applicable. Not</p>
+                <p>Division applicable. selection. applicable.</p>
+                <p>*subject to (Rs. 25500 –</p>
+                <p>Clerk.</p>
+                <p>variation 81100).</p>
+                <p>dependent on</p>
+                <p>workload.</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable. Not applicable. By promotion failing which by</p>
+                <p>deputation.</p>
+                <p>(11) (12) (13)</p>
+                <p>Promotion: Departmental Promotion Committee (for Not</p>
+                <p>promotion) and Selection Committee (for applicable.</p>
+                <p>Multi-Tasking Staff with eleven years’ regular</p>
+                <p>deputation) consisting of:</p>
+                <p>service in the grade alongwith typing speed of</p>
+                <p>thirty five w.p.m. in English on computer. 1. Registrar of the Appellate Tribunal –</p>
+                <p>Chairperson;</p>
+                <p>Note 1: Where juniors who have completed their</p>
+                <p>qualifying or eligibility service are being 2. Nominee of the Secretary, Ministry of</p>
+                <p>considered for promotion, their seniors would Corporate Affairs (not below the rank of Deputy</p>
+                <p>also be considered provided they are not short of Secretary/Under Secretary)- Member; and</p>
+                <p>the requisite qualifying or eligibility service by</p>
+                <p>3. Deputy Registrar of the Appellate Tribunal</p>
+                <p>more than half of such qualifying or eligibility</p>
+                <p>(to be nominated by the Chairperson) –</p>
+                <p>service or two years, whichever is less, and have</p>
+                <p>Member.</p>
+                <p>successfully completed probation period for</p>
+                <p>promotion to the next higher grade along with</p>
+                <p>their juniors who have already completed such</p>
+                <p>qualifying or eligibility service.</p>
+                <p>Note 2: For the purpose of computing minimum</p>
+                <p>qualifying service for promotion, the service</p>
+                <p>rendered on a regular basis by an officer prior to</p>
+                <p>1st January, 2016 or the date from which the</p>
+                <p>revised pay structure based on the Seventh</p>
+                <p>Central Pay Commission recommendations has</p>
+                <p>been extended, shall be deemed to be service</p>
+                <p>rendered in the corresponding Level in the pay</p>
+                <p>matrix of Seventh Central Pay Commission.</p>
+                <p>Deputation:</p>
+                <p>Officials working under Central or State</p>
+                <p>Governments or Courts or Tribunals or statutory</p>
+                <p>organisations:</p>
+                <p>(i) holding analogous posts on regular basis; or</p>
+                <p>(ii) a post in level-3 in pay matrix of Seventh</p>
+                <p>Central Pay Commission or equivalent with five</p>
+                <p>years’ regular service in that grade.</p>
+                <p>(iii) a post in level-2 in pay matrix of Seventh</p>
+                <p>Central Pay Commission or equivalent with eight</p>
+                <p>years’ regular service in that grade.</p>
+                <p>Note 1: The departmental officers in the feeder</p>
+                <p>grade who are in direct line of promotion shall</p>
+                <p>not be eligible for consideration for appointment</p>
+                <p>on deputation. Similarly, deputationists shall not</p>
+                <p>be eligible for consideration for appointment by</p>
+                <p>promotion.</p>
+                <p>Note 2: The period of deputation including the</p>
+                <p>period of deputation in another ex-cadre post</p>
+                <p>held immediately preceding this appointment</p>
+                <p>shall ordinarily not exceed three years.</p>
+                <p>Note 3: The maximum age limit for appointment</p>
+                <p>by deputation shall not be exceeding fifty six</p>
+                <p>years as on the closing date of receipt of</p>
+                <p>applications.</p>
+                <p>Note 4: For purposes of appointment on</p>
+                <p>deputation basis, the service rendered on a</p>
+                <p>regular basis by an officer prior to 01st January,</p>
+                <p>2016 or the date from which the revised pay</p>
+                <p>structure based on the Seventh Central Pay</p>
+                <p>Commission recommendations has been</p>
+                <p>extended, shall be deemed to be service rendered</p>
+                <p>in the corresponding level in the Pay matrix of</p>
+                <p>the Seventh Central Pay Commission.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_22">
+              <num>(22)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5)</p>
+                <p>22. Multi- 12* (2020) Not applicable. Level-1 Not applicable.</p>
+                <p>Tasking Staff.</p>
+                <p>* subject to variation (Rs. 18000 – 56900).</p>
+                <p>dependent on</p>
+                <p>workload.</p>
+                <p>(6) (7)</p>
+                <p>Between 18 and 25 years of age. Matriculation pass or</p>
+                <p>equivalent from a recognised</p>
+                <p>Note 1: Relaxable for Government Servant upto five years in accordance</p>
+                <p>board.</p>
+                <p>with the instructions or orders issued by the Central Government.</p>
+                <p>Note 2: The crucial date for determining the age limit shall be closing date</p>
+                <p>for receipt of applications except for those in Assam, Meghalaya, Arunachal</p>
+                <p>Pradesh, Mizoram, Manipur, Nagaland, Sikkim, Union Territory of Ladakh,</p>
+                <p>Lahual &amp; Spiti Division and Pangi Sub-Division of Chamba District of</p>
+                <p>Himachal Pradesh, Andaman &amp; Nicobar Island and Lakshadweep.</p>
+                <p>(8) (9) (10) (11) (12) (13)</p>
+                <p>Not Two By direct Not Departmental Committee (for considering Not</p>
+                <p>applicable. years. recruitment. applicable. confirmation):- applicable.</p>
+                <p>1. Registrar of the Appellate Tribunal</p>
+                <p>–Chairperson;</p>
+                <p>2. Nominee of the Secretary, Ministry of</p>
+                <p>Corporate Affairs (not below the rank of</p>
+                <p>Under Secretary) - Member; and</p>
+                <p>3. Deputy Registrar of the Appellate</p>
+                <p>Tribunal (to be nominated by the</p>
+                <p>Chairperson) – Member.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_23">
+              <num>(23)</num>
+              <content>
+                <p>(1) (2) (3) (4) (5)</p>
+                <p>23. Library 01* (2020) Not applicable. Level-1 Not applicable.</p>
+                <p>Attendant.</p>
+                <p>*subject to variation (Rs. 18000 – 56900).</p>
+                <p>dependent on workload.</p>
+                <p>(6) (7)</p>
+                <p>Between 18 and 25 years of age. Matriculation pass or equivalent from a</p>
+                <p>recognised board and experience in any type of</p>
+                <p>Note 1: Relaxable for Government Servant upto five years in</p>
+                <p>library for a minimum of one year during the</p>
+                <p>accordance with the instructions or orders issued by the</p>
+                <p>last five years.</p>
+                <p>Central Government.</p>
+                <p>Note 2: The crucial date for determining the age limit shall be</p>
+                <p>closing date for receipt of applications except for those in</p>
+                <p>Assam, Meghalaya, Arunachal Pradesh, Mizoram, Manipur,</p>
+                <p>Nagaland, Sikkim, Union Territory of Ladakh, Lahual &amp; Spiti</p>
+                <p>Division and Pangi Sub-Division of Chamba District of</p>
+                <p>Himachal Pradesh, Andaman &amp; Nicobar Island and</p>
+                <p>Lakshadweep.</p>
+                <p>(8) (9) (10)</p>
+                <p>Not applicable. Two years for direct recruitment. By direct recruitment failing which by deputation.</p>
+                <p>(11) (12) (13)</p>
+                <p>Deputation/Absorption: Departmental Selection Committee (for deputation) Not</p>
+                <p>and Committee (for confirmation) consisting of: applicable.</p>
+                <p>Officials working under Central</p>
+                <p>Government/ State Governments/ Courts/ 1. Registrar of the Appellate Tribunal –Chairperson;</p>
+                <p>Tribunals/ statutory organisations having</p>
+                <p>2. Nominee of the Secretary, Ministry of Corporate</p>
+                <p>a minimum of matriculation degree or its</p>
+                <p>Affairs (not below the rank of Under Secretary)-</p>
+                <p>equivalent:</p>
+                <p>Member; and</p>
+                <p>holding analogous posts on regular basis</p>
+                <p>3. Deputy Registrar of the Appellate Tribunal (to be</p>
+                <p>and worked in any type of library for a</p>
+                <p>nominated by the Chairperson) – Member.</p>
+                <p>minimum of one year during the last five</p>
+                <p>years.</p>
+                <p>Note 1: The period of deputation</p>
+                <p>including the period of deputation in</p>
+                <p>another ex-cadre post held immediately</p>
+                <p>preceding this appointment shall</p>
+                <p>ordinarily not exceed five years.</p>
+                <p>Note 2: The maximum age limit for</p>
+                <p>appointment by deputation shall not be</p>
+                <p>exceeding fifty six years as on the closing</p>
+                <p>date of receipt of applications.</p>
+                <p>Note 3: For purposes of appointment on</p>
+                <p>deputation/ absorption basis, the service</p>
+                <p>rendered on a regular basis by an officer</p>
+                <p>prior to 01st January, 2016 or the date</p>
+                <p>from which the revised pay structure</p>
+                <p>based on the Seventh Central Pay</p>
+                <p>Commission recommendations has been</p>
+                <p>extended, shall be deemed to be service</p>
+                <p>rendered in the corresponding level in the</p>
+                <p>Pay matrix of the Seventh Central Pay</p>
+                <p>Commission.</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2020/42E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2020/42E" />
+                <FRBRalias value="National Company Law Appellate Tribunal (Recruitment, Salary and other Terms and Conditions of Service of Officers and other Employees) Rules, 2020: Schedule-II" name="title" />
+                <FRBRdate date="2020-01-21" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="42E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2020/42E/eng@2020-01-21/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2020/42E/eng@2020-01-21" />
+                <FRBRdate date="2020-01-21" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2020/42E/eng@2020-01-21/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2020/42E/eng@2020-01-21.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Schedule-II</p>
+            <p class="reference">[See rule 11 (4)]</p>
+            <p class="heading">MEDICAL FACILITIES</p>
+          </preface>
+          <mainBody>
+            <paragraph eId="sched_2__para_1">
+              <num>1.</num>
+              <intro>
+                <p>Outdoor Medical expenses-</p>
+              </intro>
+              <subparagraph eId="sched_2__para_1__subpara_1">
+                <num>(1)</num>
+                <intro>
+                  <p>Officers and employees shall be eligible to get medical reimbursement for self and declared members of family.</p>
+                </intro>
+                <hcontainer eId="sched_2__para_1__subpara_1__hcontainer_1" name="explanation">
+                  <num>Explanation.–</num>
+                  <content>
+                    <p>For the purpose of this clause, the expression ―family‖ has the same meaning as assigned to it in the Central Services (Medical Attendance) Rules, 1944.</p>
+                  </content>
+                </hcontainer>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_1__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>The reimbursement of outdoor medical expenses during the year shall be limited to the actual expenses or one month’s pay on the 1st January of the year (Basic pay + Dearness Allowance) whichever is less.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_1__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>The claim should be supported by doctor’s prescription and the original cash memos or bills for treatment by the doctor and purchase of medicines and the release of increment or promotion during the year shall not affect the reimbursement limit as on the 1st January.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_1__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>For the officers and employees joining during the year, the annual entitlement shall be restricted on pro-rata basis.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_1__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>The outdoor treatment shall be taken from the authorised medical attendants from the panel to be maintained by the Appellate Tribunal.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2__para_2">
+              <num>2.</num>
+              <heading>Indoor treatment</heading>
+              <subparagraph eId="sched_2__para_2__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>For the purpose of indoor treatment, the officers and employees of the Appellate Tribunal shall be entitled for medical treatment at hospitals authorised by the Appellate Appellate Tribunal in this behalf, and for this purpose, the cost of treatment including hospital accommodation, nursing home facility shall be as per the provisions of the Central Services (Medical Attendance) Rules, 1944 as applicable to the Central Government employees drawing equivalent pay.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_2__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>The authorised hospitals for the purpose of <ref href="#sched_2__para_2__subpara_1">clause (1)</ref> above shall be the same as are available to the Central Government employees regulated by Central Services (Medical Attendance) Rules, 1944.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_2__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Treatment at authorised hospitals may be taken on the advice of the authorised medical attendants only in emergency.</p>
+                  <p>[F. No. A-12018/02/2017-Ad.IV]</p>
+                  <p>GYANESHWAR KUMAR SINGH, Jt. Secy.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

@@ -1,0 +1,1074 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="regulation" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/cci/2024/3/!main" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2024/3" />
+          <FRBRalias value="The Competition Commission of India (Commitment) Regulations, 2024" name="title" />
+          <FRBRalias value="CCI/Reg-C.R./2024" name="notificationNumber" />
+          <FRBRdate date="2024-03-06" name="publication" />
+          <FRBRauthor href="#cci" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="3" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/cci/2024/3/eng@2026-08-18/!main" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2024/3/eng@2026-08-18" />
+          <FRBRdate date="2026-08-18" name="version" />
+          <FRBRauthor href="#cci" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/cci/2024/3/eng@2026-08-18/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2024/3/eng@2026-08-18.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2024-03-06" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="135" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2024-03-06" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20240306_1" date="2024-03-06" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20260818_2" date="2026-08-18" source="#cci_2026_1" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20260818_3" date="2026-08-18" source="#cci_2026_1" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20260818_4" date="2026-08-18" source="#cci_2026_1" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_3__subrule_3" />
+            <force period="#tg_4" />
+            <old href="#rule_3__subrule_3__ver_20240306">
+              <h:p>45 (forty five)</h:p>
+            </old>
+            <new href="#rule_3__subrule_3">
+              <h:p>60 (sixty)</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_3__subrule_4" />
+            <force period="#tg_4" />
+            <old href="#rule_3__subrule_4__ver_20240306">
+              <h:p>the Commitment Applicant may be asked to remove such defect(s) or furnish the required information including document(s). The Commitment Applicant shall rectify such defects or furnish the required information including document(s) within ten (10) working days of the receipt of communication or such other period as may be specified by the Commission, failing which the Commitment Application may be treated as invalid</h:p>
+            </old>
+            <new href="#rule_3__subrule_4">
+              <h:p>(a) the same shall be returned to the applicant, indicating the defects or deficiencies to be rectified. (b) the applicant shall, within ten (10) working days from the date of receipt of such communication, refile the application after curing the defects and ensuring compliance with these regulations (c) the fee paid for the original application shall be adjusted against the fee payable upon refiling in accordance with regulation 3(4)(b) (d) In case of failure to remove the defects, within the time as specified in regulation 3 (4) (b), the Commitment Application shall be considered invalid</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_4__subrule_1" />
+            <force period="#tg_4" />
+            <old href="#rule_4__subrule_1__ver_20240306">
+              <h:p>7 (seven)</h:p>
+            </old>
+            <new href="#rule_4__subrule_1">
+              <h:p>15 (fifteen)</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_4__subrule_7" />
+            <force period="#tg_4" />
+            <old href="#rule_4__subrule_7__ver_20240306">
+              <h:p>130 (one hundred and thirty)</h:p>
+            </old>
+            <new href="#rule_4__subrule_7">
+              <h:p>180 (one hundred and eighty)</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_5" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_4__subrule_7__proviso_1" />
+            <force period="#tg_4" />
+            <new>
+              <h:p>Provided that, for the purpose of computing the said period, any time taken or extension availed by the Commitment Applicant or any other party in furnishing the requisite information, clarification, or response shall stand excluded. In case the commitment proceedings are not concluded within the stipulated period, after excluding such time, the inquiry under section 26 of the Act against the Commitment Applicant shall stand resumed.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_4__subrule_7__proviso_2" />
+            <force period="#tg_4" />
+            <old href="#rule_4__subrule_7__proviso_2__ver_20240306">
+              <h:p>Provided</h:p>
+            </old>
+            <new href="#rule_4__subrule_7__proviso_2">
+              <h:p>Provided further</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_7" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_4__subrule_7__proviso_2" />
+            <force period="#tg_4" />
+            <old href="#rule_4__subrule_7__proviso_2__ver_20240306">
+              <h:p>130 (one hundred and thirty)</h:p>
+            </old>
+            <new href="#rule_4__subrule_7__proviso_2">
+              <h:p>180 (one hundred and eighty)</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_8" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_5__subrule_2" />
+            <force period="#tg_5" />
+            <old href="#rule_5__subrule_2__ver_20240306">
+              <h:p>filed by the concerned parties</h:p>
+            </old>
+            <new href="#rule_5__subrule_2" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_9" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_5__subrule_2__cl_a" />
+            <force period="#tg_4" />
+            <old href="#rule_5__subrule_2__cl_a__ver_20240306">
+              <h:p>the concerned party and its</h:p>
+            </old>
+            <new href="#rule_5__subrule_2__cl_a">
+              <h:p>such person and their</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_10" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_9" />
+            <force period="#tg_4" />
+            <old href="#rule_9__ver_20240306">
+              <h:p>Competition Commission of India (General) Regulations, 2009</h:p>
+            </old>
+            <new href="#rule_9">
+              <h:p>CCI (General) Regulations, 2024</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_11" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_11__subrule_3" />
+            <force period="#tg_4" />
+            <old href="#rule_11__subrule_3__ver_20240306">
+              <h:p>regulation 35 of the Competition Commission of India (General) Regulations, 2009</h:p>
+            </old>
+            <new href="#rule_11__subrule_3">
+              <h:p>regulation 36 of the CCI (General) Regulations, 2024</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_12" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_13__subrule_1" />
+            <force period="#tg_4" />
+            <old href="#rule_13__subrule_1__ver_20240306">
+              <h:p>Competition Commission of India (General) Regulations, 2009</h:p>
+            </old>
+            <new href="#rule_13__subrule_1">
+              <h:p>CCI (General) Regulations, 2024</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_13" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_13__subrule_2" />
+            <force period="#tg_4" />
+            <old href="#rule_13__subrule_2__ver_20240306">
+              <h:p>Competition Commission of India (General) Regulations, 2009</h:p>
+            </old>
+            <new href="#rule_13__subrule_2">
+              <h:p>CCI (General) Regulations, 2024</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_14" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_14__subrule_1" />
+            <force period="#tg_4" />
+            <old href="#rule_14__subrule_1__ver_20240306">
+              <h:p>regulation 37 and regulation 50 of the Competition Commission of India (General) Regulations, 2009</h:p>
+            </old>
+            <new href="#rule_14__subrule_1">
+              <h:p>regulation 38 and regulation 51 of the CCI (General) Regulations, 2024</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_15" bnl:basis="stated">
+            <source href="#cci_2026_1" />
+            <destination href="#rule_14__subrule_1__proviso_1" />
+            <force period="#tg_4" />
+            <old href="#rule_14__subrule_1__proviso_1__ver_20240306">
+              <h:p>regulation 35 of the Competition Commission of India (General) Regulations, 2009</h:p>
+            </old>
+            <new href="#rule_14__subrule_1__proviso_1">
+              <h:p>regulation 36 of the CCI (General) Regulations, 2024</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_64" />
+            <source href="/akn/in/act/2003/12/~sec_48B" />
+            <destination href="/akn/in/act/regulation/cci/2024/3" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20240306_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20260818_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20240306_1" end="#e_amendment_20260818_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_amendment_20260818_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_omission_20260818_4" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/cci/2024/3/eng@2024-03-06" showAs="The Competition Commission of India (Commitment) Regulations, 2024" />
+        <passiveRef eId="cci_2026_1" href="/akn/in/act/regulation/cci/2026/1" showAs="Competition Commission of India (Commitment) Amendment Regulations, 2026 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 514) is dated Tuesday 18 August 2026, the same as the notification; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="cci" href="/ontology/organization/in/cci" showAs="Competition Commission of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2024-03-06">New Delhi, the 6th March, 2024</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>No. CCI/Reg-C.R./2024.—In exercise of the powers conferred by section 64 read with section 48B of the Competition Act, 2002 (12 of 2003), the Competition Commission of India hereby makes the following regulations to specify the procedure for filing of commitment applications and for conducting the commitment proceedings, and matters connected therewith or incidental thereto, namely: -</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These regulations may be called the Competition Commission of India (Commitment) Regulations, 2024.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these regulations, unless the context otherwise requires:</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Commission” means the Competition Commission of India established under sub-section (1) of section 7 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Director General” means the Director General as defined in clause (g) of section 2 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Commitment Applicant” means any enterprise, as defined in clause (h) of section 2 of the Act, against whom any inquiry has been initiated under sub-section (1) of section 26 of the Act for alleged contraventions of sub-section (4) of section 3 or section 4 of the Act, and submits a Commitment Application;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“Commitment Application” means an application submitted by a Commitment Applicant to the Commission under these regulations offering commitments in respect of proceedings initiated for the alleged contraventions of sub-section (4) of section 3 or section 4 of the Act stated in the order passed by the Commission under sub-section (1) of section 26 of the Act.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used but not defined in these regulations shall have the same meanings as assigned to them in the Act or in the regulations framed thereunder or in the Companies Act, 2013 (18 of 2013), as the case may be.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Application for Commitment</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>A Commitment Applicant may make an application to the Commission in writing, accompanied by such fee as provided under <ref href="#rule_8__subrule_1">sub-regulation (1) of regulation 8</ref>, containing the information as specified below:</p>
+          </intro>
+          <clause eId="rule_3__subrule_1__cl_a">
+            <num>a)</num>
+            <content>
+              <p>name, legal status (company or firm or LLP or trust, etc.), registration number (if applicable), contact details including complete registered address, principal business address (with area code, city and country), mobile/ telephone number, email and website address (if any) of the Commitment Applicant.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_b">
+            <num>b)</num>
+            <content>
+              <p>name of the authorised representative(s) of the Commitment Applicant and their contact details including complete business address, telephone number and email.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_c">
+            <num>c)</num>
+            <content>
+              <p>proof of payment of fees to the Commission under <ref href="#rule_8">regulation 8</ref>.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_d">
+            <num>d)</num>
+            <content>
+              <p>details of the prima facie opinion of the Commission recorded in the order passed under sub-section (1) of section 26 of the Act in relation to the Commitment Applicant.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_e">
+            <num>e)</num>
+            <content>
+              <p>full and true disclosure of facts in respect of the alleged contraventions of the Act.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_f">
+            <num>f)</num>
+            <content>
+              <p>details of the commitments offered including how the same address the alleged contraventions, competition concerns and the manner of implementation and monitoring thereof.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_g">
+            <num>g)</num>
+            <content>
+              <p>whether the Commitment Applicant, has previously been found to have contravened any provision of the Act or whether any proceeding against the Commitment Applicant is pending for any alleged violation of the provisions of the Act or whether the Commitment Applicant has in the past made any settlement or commitment application(s). If so, the details thereof.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_h">
+            <num>h)</num>
+            <content>
+              <p>details of nature, gravity and impact of the alleged contraventions, and the duration of the enterprise’s involvement in the alleged contraventions.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_i">
+            <num>i)</num>
+            <content>
+              <p>a summary, not containing any confidential information, comprising of prima facie opinion of the Commission expressed in the order issued under sub-section (1) of section 26 of the Act along with details of competition concerns, alleged contraventions, duly capturing commitments offered by the Commitment Applicant and how they address the competition concerns.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_j">
+            <num>j)</num>
+            <content>
+              <p>details of other competition authorities, fora or courts, if any, which have examined or are currently examining the alleged contraventions including those where the Commitment Applicant has filed commitment and / or settlement applications.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_k">
+            <num>k)</num>
+            <content>
+              <p>Undertakings and waivers as per <ref href="#sched_1">Schedule I</ref>.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_l">
+            <num>l)</num>
+            <content>
+              <p>any other information that may assist the Commission in determining the terms of the commitment having due regard to the factors specified under <ref href="#rule_7">regulation 7</ref>.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Commitment Application under <ref href="#rule_3__subrule_1">sub-regulation (1)</ref> may be submitted at any time after an order under sub-section (1) of section 26 of the Act has been passed by the Commission but within the time prescribed under <ref href="#rule_3__subrule_3">sub-regulation (3)</ref> or prior to receipt by the party of the report of the Director General under sub-section (4) of section 26 of the Act, whichever is earlier.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3__ver_20240306" wId="rule_3__subrule_3" period="#tg_3">
+          <num>(3)</num>
+          <intro>
+            <p>A Commitment Application shall be filed within 45 (forty five) days from the receipt of the order passed by the Commission under sub-section (1) of section 26 of the Act.</p>
+          </intro>
+          <proviso eId="rule_3__subrule_3__ver_20240306__proviso_1">
+            <content>
+              <p>Provided that the Commission may entertain a Commitment Application after the period specified above, if the Commitment Application is received within a further period of 30 (thirty) days and the Commission is satisfied that there had been sufficient cause for not filing the same within the specified period after recording reasons for condoning such delay.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_3" wId="rule_3__subrule_3" period="#tg_2">
+          <num>(3)</num>
+          <intro>
+            <p>A Commitment Application shall be filed within 60 (sixty) days from the receipt of the order passed by the Commission under sub-section (1) of section 26 of the Act.</p>
+          </intro>
+          <proviso eId="rule_3__subrule_3__proviso_1">
+            <content>
+              <p>Provided that the Commission may entertain a Commitment Application after the period specified above, if the Commitment Application is received within a further period of 30 (thirty) days and the Commission is satisfied that there had been sufficient cause for not filing the same within the specified period after recording reasons for condoning such delay.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_4__ver_20240306" wId="rule_3__subrule_4" period="#tg_3">
+          <num>(4)</num>
+          <content>
+            <p>Where the Commitment Application is incomplete in any respect or does not conform to the requirements of these regulations, the Commitment Applicant may be asked to remove such defect(s) or furnish the required information including document(s). The Commitment Applicant shall rectify such defects or furnish the required information including document(s) within ten (10) working days of the receipt of communication or such other period as may be specified by the Commission, failing which the Commitment Application may be treated as invalid.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_4" wId="rule_3__subrule_4" period="#tg_2">
+          <num>(4)</num>
+          <intro>
+            <p>Where the Commitment Application is incomplete in any respect or does not conform to the requirements of these regulations,</p>
+          </intro>
+          <clause eId="rule_3__subrule_4__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the same shall be returned to the applicant, indicating the defects or deficiencies to be rectified.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_4__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the applicant shall, within ten (10) working days from the date of receipt of such communication, refile the application after curing the defects and ensuring compliance with these regulations</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_4__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>the fee paid for the original application shall be adjusted against the fee payable upon refiling in accordance with <ref href="#rule_3__subrule_4__cl_b" bnl:basis="inferred">regulation 3(4)(b)</ref>
+              </p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_4__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>In case of failure to remove the defects, within the time as specified in <ref href="#rule_3__subrule_4__cl_b" bnl:basis="inferred">regulation 3</ref> (4) (b), the Commitment Application shall be considered invalid.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>A Commitment Application may be withdrawn by the Commitment Applicant at any time prior to the passing of an order by the Commission under <ref href="#rule_4">regulation 4</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>No Commitment Application shall be considered if any amount due under the Act is liable for recovery from the Commitment Applicant.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Consideration of proposal for Commitment</heading>
+        <subrule eId="rule_4__subrule_1__ver_20240306" wId="rule_4__subrule_1" period="#tg_3">
+          <num>(1)</num>
+          <content>
+            <p>The Commitment Application complete in all respects in terms of <ref href="#rule_3">regulation 3</ref> shall be placed for consideration before the Commission in its ordinary meeting within 7 (seven) working days of receipt thereof.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_1" wId="rule_4__subrule_1" period="#tg_2">
+          <num>(1)</num>
+          <content>
+            <p>The Commitment Application complete in all respects in terms of <ref href="#rule_3">regulation 3</ref> shall be placed for consideration before the Commission in its ordinary meeting within 15 (fifteen) working days of receipt thereof.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>If the Commission is prima facie not satisfied with the commitments offered by the Commitment Applicant, it shall communicate to the Commitment Applicant the reasons for the same and call upon the Commitment Applicant to furnish, within 15 (fifteen) working days of the receipt of the said communication, revised Commitment Application.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>When the Commitment Application complete in all respects is placed for consideration before the Commission under <ref href="#rule_4__subrule_1">sub-regulation (1)</ref> above, the Commission may keep the inquiry against the Commitment Applicant in abeyance till final decision on the Commitment Application or till such time, as may be decided by the Commission.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>While considering the commitments offered under the Commitment Application, the Commission shall invite objections and suggestions in terms of <ref href="#rule_5">regulation 5</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_5">
+          <num>(5)</num>
+          <intro>
+            <p>After consideration of the nature, gravity and impact of the alleged contraventions, the commitments offered by the Commitment Applicant and the comments, objections, or suggestions received under <ref href="#rule_5">regulation 5</ref>,</p>
+          </intro>
+          <clause eId="rule_4__subrule_5__cl_a">
+            <num>a)</num>
+            <content>
+              <p>the Commission may pass an order in terms of sub-section (3) of section 48B of the Act agreeing to the commitments offered as contained in the Commitment Application filed under <ref href="#rule_3__subrule_1">sub-regulation (1) of regulation 3</ref> or the revised Commitment Application filed under <ref href="#rule_4__subrule_2">sub-regulation (2)</ref> above, as the case may be, subject to such other terms relating to manner of implementation and monitoring of commitments and close the proceedings against the Commitment Applicant forthwith.</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_5__cl_b">
+            <num>b)</num>
+            <content>
+              <p>if the Commission is of the opinion that the Commitment Application filed under <ref href="#rule_3__subrule_1">sub-regulation (1) of regulation 3</ref> or the revised Commitment Application filed under <ref href="#rule_4__subrule_2">sub-regulation (2)</ref> above, as the case may be, are not appropriate in the circumstances, it shall by order passed in terms of sub-section (5) of section 48B of the Act, reject the Commitment Application and proceed with its inquiry under section 26 of the Act.</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_5__cl_c">
+            <num>c)</num>
+            <content>
+              <p>if the Commission is not satisfied with the Commitment Application, it shall within 15 (fifteen) working days after the expiry of period specified in <ref href="#rule_5">regulation 5</ref>, communicate to the Commitment Applicant the reasons for the same and call upon the Commitment Applicant to furnish, within 30 (thirty) days of the receipt of the said communication, revised Commitment Application.</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_5__cl_d">
+            <num>d)</num>
+            <content>
+              <p>if the Commission after considering the revised Commitment Application filed under <ref href="#rule_4__subrule_5__cl_c">clause (c)</ref> of this <ref href="#rule_4__subrule_5">sub-regulation (5)</ref> agrees with the same, it shall pass an order in terms of sub-section (3) of section 48B of the Act agreeing to the commitments offered subject to such other terms relating to manner of implementation and monitoring of commitment and close the proceedings against the Commitment Applicant forthwith.</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_5__cl_e">
+            <num>e)</num>
+            <content>
+              <p>if the Commission after considering the revised Commitment Application filed under <ref href="#rule_4__subrule_5__cl_c">clause (c)</ref> of this <ref href="#rule_4__subrule_5">sub-regulation (5)</ref> is not satisfied with the same, it shall by an order passed in terms of sub-section (5) of section 48B of the Act, reject the revised Commitment Application and proceed with its inquiry under section 26 of the Act.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_4__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>In case the Commitment Applicant fails to submit the revised Commitment Application within the time period specified in <ref href="#rule_4__subrule_2">sub-regulation (2)</ref> and <ref href="#rule_4__subrule_5__cl_c">clause (c) of sub-regulation (5)</ref> above or fails to provide clarification, information, or data as sought under <ref href="#rule_4__subrule_8">sub-regulation (8)</ref>, the Commission shall by an order passed in terms of sub-section (5) of section 48B of the Act reject the Commitment Application and proceed with its inquiry under section 26 of the Act.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_7__ver_20240306" wId="rule_4__subrule_7" period="#tg_3">
+          <num>(7)</num>
+          <intro>
+            <p>The entire commitment proceedings shall be concluded within 130 (one hundred and thirty) working days of the receipt of the Commitment Application complete in all respect in terms of <ref href="#rule_3">regulation 3</ref>, failing which the inquiry under section 26 of the Act against the Commitment Applicant shall stand resumed.</p>
+          </intro>
+          <proviso eId="rule_4__subrule_7__ver_20240306__proviso_1">
+            <content>
+              <p>Provided that the Commission may extend the said period of 130 (one hundred and thirty) working days by such further period as may be specified, if deemed appropriate, for reasons to be recorded in writing.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__subrule_7" wId="rule_4__subrule_7" period="#tg_2">
+          <num>(7)</num>
+          <intro>
+            <p>The entire commitment proceedings shall be concluded within 180 (one hundred and eighty) working days of the receipt of the Commitment Application complete in all respect in terms of <ref href="#rule_3">regulation 3</ref>, failing which the inquiry under section 26 of the Act against the Commitment Applicant shall stand resumed.</p>
+          </intro>
+          <proviso eId="rule_4__subrule_7__proviso_1" period="#tg_2">
+            <content>
+              <p>Provided that, for the purpose of computing the said period, any time taken or extension availed by the Commitment Applicant or any other party in furnishing the requisite information, clarification, or response shall stand excluded. In case the commitment proceedings are not concluded within the stipulated period, after excluding such time, the inquiry under section 26 of the Act against the Commitment Applicant shall stand resumed.</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_4__subrule_7__proviso_2__ver_20240306" wId="rule_4__subrule_7__proviso_2" period="#tg_3">
+            <content>
+              <p>Provided that the Commission may extend the said period of 130 (one hundred and thirty) working days by such further period as may be specified, if deemed appropriate, for reasons to be recorded in writing.</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_4__subrule_7__proviso_2" wId="rule_4__subrule_7__proviso_2" period="#tg_2">
+            <content>
+              <p>Provided further that the Commission may extend the said period of 180 (one hundred and eighty) working days by such further period as may be specified, if deemed appropriate, for reasons to be recorded in writing.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__subrule_8">
+          <num>(8)</num>
+          <content>
+            <p>The Commission may seek clarification, information, or data from the Commitment Applicant, as deemed appropriate, which shall be provided by the Commitment Applicant within the time specified by the Commission.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_9">
+          <num>(9)</num>
+          <intro>
+            <p>Notwithstanding the above provisions, a Commitment Application may also be rejected at any time on the following grounds:</p>
+          </intro>
+          <clause eId="rule_4__subrule_9__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>Where the Commitment Applicant refuses to receive or respond to the communications sent by the Commission.</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_9__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>Where the Commitment Applicant violates in any manner or does not abide by the undertaking and waivers given as per <ref href="#sched_1">Schedule-I</ref>.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_4__subrule_10">
+          <num>(10)</num>
+          <content>
+            <p>The Commission shall before passing an order rejecting a Commitment Application under clause <ref href="#rule_4__subrule_5__cl_b">(b)</ref> and <ref href="#rule_4__subrule_5__cl_e">(e)</ref> of sub-regulation (5), <ref href="#rule_4__subrule_6">sub-regulation (6)</ref> and <ref href="#rule_4__subrule_9">sub-regulation (9)</ref> above, grant the Commitment Applicant an opportunity of being heard.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_11">
+          <num>(11)</num>
+          <intro>
+            <p>The rejection under this regulation shall be communicated to the Commitment Applicant:</p>
+          </intro>
+          <proviso eId="rule_4__subrule_11__proviso_1">
+            <content>
+              <p>Provided that the Commitment Applicant shall continue to be bound by undertakings and waivers given as per <ref href="#sched_1">Schedule I</ref>.</p>
+            </content>
+          </proviso>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Invitation of objections and suggestions on proposal for commitment</heading>
+        <subrule eId="rule_5__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>While considering the commitments offered, the Commission shall provide an opportunity to the party concerned, the Director General, or any other party to submit their comments, objections, or suggestions, if any, within 21 (twenty one) days. For the said purpose, the Commission would share a summary, not containing any confidential information, comprising of prima facie opinion of the Commission expressed in the order issued under sub-section (1) of section 26 of the Act along with details of the competition concerns, alleged contraventions, duly capturing commitments offered by the Commitment Applicant, how they address the competition concerns and any other detail as deemed fit.</p>
+          </intro>
+          <proviso eId="rule_5__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the Commission may also invite public to submit comments, objections and suggestions, if any, within 21 (twenty one) days, by publishing the above-mentioned summary on its website.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_5__subrule_2__ver_20240306" wId="rule_5__subrule_2" period="#tg_3">
+          <num>(2)</num>
+          <intro>
+            <p>The comments, objections and suggestions filed by the concerned parties shall contain the following details:</p>
+          </intro>
+          <clause eId="rule_5__subrule_2__ver_20240306__cl_a">
+            <num>a)</num>
+            <content>
+              <p>name and contact details including address, telephone number, email of the concerned party and its authorised representative(s), if any.</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__ver_20240306__cl_b">
+            <num>b)</num>
+            <content>
+              <p>statement of comments, objections and suggestions duly authenticated by the authorised representative and supported by relevant documents.</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__ver_20240306__cl_c">
+            <num>c)</num>
+            <content>
+              <p>a summary of the comments, objections and suggestions not running into more than four pages.</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__ver_20240306__cl_d">
+            <num>d)</num>
+            <content>
+              <p>any other information that may assist the Commission in determining the terms of the commitment.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_5__subrule_2" wId="rule_5__subrule_2" period="#tg_2">
+          <num>(2)</num>
+          <intro>
+            <p>The comments, objections and suggestions shall contain the following details:</p>
+          </intro>
+          <clause eId="rule_5__subrule_2__cl_a__ver_20240306" wId="rule_5__subrule_2__cl_a" period="#tg_3">
+            <num>a)</num>
+            <content>
+              <p>name and contact details including address, telephone number, email of the concerned party and its authorised representative(s), if any.</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_a" wId="rule_5__subrule_2__cl_a" period="#tg_2">
+            <num>a)</num>
+            <content>
+              <p>name and contact details including address, telephone number, email of such person and their authorised representative(s), if any.</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_b">
+            <num>b)</num>
+            <content>
+              <p>statement of comments, objections and suggestions duly authenticated by the authorised representative and supported by relevant documents.</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_c">
+            <num>c)</num>
+            <content>
+              <p>a summary of the comments, objections and suggestions not running into more than four pages.</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_d">
+            <num>d)</num>
+            <content>
+              <p>any other information that may assist the Commission in determining the terms of the commitment.</p>
+            </content>
+          </clause>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Nature and effect of commitment order</heading>
+        <subrule eId="rule_6__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The order passed by the Commission agreeing to the commitments offered shall not be construed as a finding of contravention by the Commission against the Commitment Applicant.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Filing of the Commitment Application or issuance of commitment order by the Commission shall have no bearing on the inquiry under section 26 of the Act in relation to the alleged contraventions, in respect of the other parties to the inquiry who are not part of the commitment proceedings.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The commitment order shall be final and binding upon the Commitment Applicant.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Assessment of the terms of the commitment</heading>
+        <intro>
+          <p>The Commission shall while considering the nature, gravity and impact of the alleged contraventions and effectiveness of the commitments offered, have due regard to all or any of the following factors, including:</p>
+        </intro>
+        <clause eId="rule_7__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>the nature of conduct, its type, duration and extent of the alleged contraventions;</p>
+          </content>
+        </clause>
+        <clause eId="rule_7__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>whether the commitment terms address the identified competition concerns, alleged contraventions, and the same can be implemented effectively and expeditiously besides being easy to monitor;</p>
+          </content>
+        </clause>
+        <clause eId="rule_7__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>whether the terms of commitment make the markets more contestable;</p>
+          </content>
+        </clause>
+        <clause eId="rule_7__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>procedural efficiencies, self-executing terms and early correction of market distortions;</p>
+          </content>
+        </clause>
+        <clause eId="rule_7__cl_e">
+          <num>(e)</num>
+          <content>
+            <p>whether the Commitment Applicant, has previously been found to have contravened any provision of the Act or any investigation or inquiry is pending against the Commitment Applicant in respect of any alleged violation of the provisions of the Act or whether the Commitment Applicant has previously made any settlement or commitment application(s);</p>
+          </content>
+        </clause>
+        <clause eId="rule_7__cl_f">
+          <num>(f)</num>
+          <content>
+            <p>whether the Commitment Applicant has already modified its conduct and policies which have been found to be in prima facie violation of the Act by the Commission or steps taken by the Commitment Applicant to minimize future violations or lapses;</p>
+          </content>
+        </clause>
+        <clause eId="rule_7__cl_g">
+          <num>(g)</num>
+          <content>
+            <p>any other factor, as may be deemed appropriate by the Commission in the facts and circumstances of the case.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Fee under sub-section (1) of section 48B of the Act</heading>
+        <subrule eId="rule_8__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Every application received under sub-section (1) of section 48B of the Act by the Commission shall be accompanied with proof of payment of non-refundable fees as under:</p>
+          </intro>
+          <clause eId="rule_8__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>Rs. 2,50,000 (rupees two lakh fifty thousand) only in case the Commitment Applicant has a total turnover of up to Rs. 50,00,00,000 (rupees fifty crores) in India in the preceding financial year; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_8__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>Rs. 10,00,000 (rupees ten lakh) only in case the Commitment Applicant has a total turnover exceeding Rs. 50,00,00,000 (rupees fifty crores) and up to Rs. 500,00,00,000 (rupees five hundred crores) in India in the preceding financial year; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_8__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>Rs. 50,00,000 (rupees fifty lakh) only in case the Commitment Applicant has a total turnover exceeding Rs. 500,00,00,000 (rupees five hundred crores) in India in the preceding year.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_8__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The fee can be paid either by tendering demand draft or pay order or banker’s cheque, payable in favour of Competition Commission of India (Competition Fund), New Delhi or through Electronic Clearance Service (ECS) by direct remittance to the Competition Commission of India (Competition Fund), Account No. 1988002100187687 with “Punjab National Bank, Bhikaji Cama Place, New Delhi- 110066”.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_9__ver_20240306" wId="rule_9" period="#tg_3">
+        <num>9.</num>
+        <heading>Implementation and monitoring of commitment order</heading>
+        <content>
+          <p>Where the Commission is of the opinion that the implementation of the commitments needs monitoring, it may appoint agencies to oversee such implementation in terms of the <ref href="/akn/in/act/regulation/cci/2009/2" bnl:deemed="/akn/in/act/regulation/cci/2024/8" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">Competition Commission of India (General) Regulations, 2009</ref> and on such terms and conditions as may be specified by the Commission.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" wId="rule_9" period="#tg_2">
+        <num>9.</num>
+        <heading>Implementation and monitoring of commitment order</heading>
+        <content>
+          <p>Where the Commission is of the opinion that the implementation of the commitments needs monitoring, it may appoint agencies to oversee such implementation in terms of the CCI (General) Regulations, 2024 and on such terms and conditions as may be specified by the Commission.</p>
+        </content>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Revocation of the Commitment Order</heading>
+        <subrule eId="rule_10__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>If a Commitment Applicant fails to comply with the order passed by the Commission under section 48B of the Act or it comes to the notice of the Commission that the Commitment Applicant has not made full and true disclosure during the commitment proceedings or there has been a material change in the facts, the order passed under section 48B of the Act shall stand revoked and withdrawn.</p>
+          </intro>
+          <proviso eId="rule_10__subrule_1__proviso_1">
+            <content>
+              <p>Provided that before making an opinion in this regard, the Commission shall give an opportunity to the Commitment Applicant to show-cause, within a period of 15 working days from the date of receipt of the show-cause notice, as to why the Commission should not form an opinion that the Commitment Applicant has failed to comply with the order passed by the Commission under section 48B of the Act or the Commitment Applicant has failed to make full and true disclosure during the commitment proceedings or there has been a material change in the facts, as the case may be.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_10__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Where the commitment order stands revoked and withdrawn as per <ref href="#rule_10__subrule_1">sub-regulation (1)</ref> above, the Commitment Applicant shall be liable to pay legal costs incurred by the Commission, as may be determined by the Commission, subject to a maximum of rupees one crore which shall be paid in terms of <ref href="#rule_8__subrule_2">sub-regulation (2) of regulation 8</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Such legal costs imposed upon a Commitment Applicant shall be recoverable in the same manner under section 39 of the Act read with the Competition Commission of India (Manner of Recovery of Monetary Penalty) Regulations, 2011, as has been prescribed for recovery of penalty imposed under the Act.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Further, where the commitment order stands revoked and withdrawn as per <ref href="#rule_10__subrule_1">sub-regulation (1)</ref> above, the Commission may also restore or initiate against the Commitment Applicant, inquiry or investigation in respect of which the order under section 48B was passed.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_11" period="#tg_1">
+        <num>11.</num>
+        <heading>Power to use information</heading>
+        <subrule eId="rule_11__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Where the Commission has revoked and withdrawn its commitment order in terms of section 48C of the Act read with <ref href="#rule_10">regulation 10</ref>, the Commission and the Director General may rely upon the information and document(s) submitted by the Commitment Applicant in the proceedings under the Act.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Where a Commitment Application is rejected or withdrawn, the Commission and the Director General may use the information gathered from sources other than Commitment Applicant in the proceedings under the Act.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_3__ver_20240306" wId="rule_11__subrule_3" period="#tg_3">
+          <num>(3)</num>
+          <content>
+            <p>The Commission may, subject to the provisions of <ref href="/akn/in/act/regulation/cci/2009/2/~rule_35" bnl:deemed="/akn/in/act/regulation/cci/2024/8/~rule_36" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">regulation 35</ref> of the <ref href="/akn/in/act/regulation/cci/2009/2" bnl:deemed="/akn/in/act/regulation/cci/2024/8" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">Competition Commission of India (General) Regulations, 2009</ref> read with section 57 of the Act, use the information submitted by the Commitment Applicant against other parties to the inquiry who are not part of the commitment proceedings.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_3" wId="rule_11__subrule_3" period="#tg_2">
+          <num>(3)</num>
+          <content>
+            <p>The Commission may, subject to the provisions of regulation 36 of the CCI (General) Regulations, 2024 read with section 57 of the Act, use the information submitted by the Commitment Applicant against other parties to the inquiry who are not part of the commitment proceedings.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The facts established against the Commitment Applicant or admitted in any ongoing or concluded proceedings in India or outside India, with respect to the same cause of action, under any law, shall be deemed to be admitted by the Commitment Applicant in respect of the proceedings proposed to be closed under these regulations.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_12" period="#tg_1">
+        <num>12.</num>
+        <heading>Partial commitments offered not to affect inquiry in respect of other alleged contraventions</heading>
+        <content>
+          <p>If the Commitment Application is made in respect of some of the contraventions noted by the Commission in its order passed under sub-section (1) of section 26 of the Act, the inquiry qua remaining contraventions mentioned therein shall continue.</p>
+        </content>
+      </rule>
+      <rule eId="rule_13" period="#tg_1">
+        <num>13.</num>
+        <heading>Request for Confidentiality</heading>
+        <subrule eId="rule_13__subrule_1__ver_20240306" wId="rule_13__subrule_1" period="#tg_3">
+          <num>(1)</num>
+          <content>
+            <p>If any request for confidentiality of information or document(s) is submitted during commitment proceedings, such request may be filed as per the procedure laid down in the <ref href="/akn/in/act/regulation/cci/2009/2" bnl:deemed="/akn/in/act/regulation/cci/2024/8" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">Competition Commission of India (General) Regulations, 2009</ref>, as amended from time to time.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_13__subrule_1" wId="rule_13__subrule_1" period="#tg_2">
+          <num>(1)</num>
+          <content>
+            <p>If any request for confidentiality of information or document(s) is submitted during commitment proceedings, such request may be filed as per the procedure laid down in the CCI (General) Regulations, 2024, as amended from time to time.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_13__subrule_2__ver_20240306" wId="rule_13__subrule_2" period="#tg_3">
+          <num>(2)</num>
+          <content>
+            <p>Such request for confidentiality shall be duly considered in accordance with the provisions laid down in the <ref href="/akn/in/act/regulation/cci/2009/2" bnl:deemed="/akn/in/act/regulation/cci/2024/8" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">Competition Commission of India (General) Regulations, 2009</ref>, as amended from time to time read with section 57 of the Act.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_13__subrule_2" wId="rule_13__subrule_2" period="#tg_2">
+          <num>(2)</num>
+          <content>
+            <p>Such request for confidentiality shall be duly considered in accordance with the provisions laid down in the CCI (General) Regulations, 2024, as amended from time to time read with section 57 of the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_14" period="#tg_1">
+        <num>14.</num>
+        <heading>Inspection and certified copies of documents</heading>
+        <subrule eId="rule_14__subrule_1__ver_20240306" wId="rule_14__subrule_1" period="#tg_3">
+          <num>(1)</num>
+          <intro>
+            <p>Notwithstanding anything contained to the contrary in <ref href="/akn/in/act/regulation/cci/2009/2/~rule_37" bnl:deemed="/akn/in/act/regulation/cci/2024/8/~rule_38" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">regulation 37</ref> and <ref href="/akn/in/act/regulation/cci/2009/2/~rule_50" bnl:deemed="/akn/in/act/regulation/cci/2024/8/~rule_51" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">regulation 50</ref> of the <ref href="/akn/in/act/regulation/cci/2009/2" bnl:deemed="/akn/in/act/regulation/cci/2024/8" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">Competition Commission of India (General) Regulations, 2009</ref>, inspection and certified copies of documents submitted during commitment proceedings may be granted only to the Informant and the Commitment Applicant.</p>
+          </intro>
+          <proviso eId="rule_14__subrule_1__ver_20240306__proviso_1">
+            <content>
+              <p>Provided that the inspection and certified copies of the confidential version of such documents shall be granted as per provisions of <ref href="/akn/in/act/regulation/cci/2009/2/~rule_35" bnl:deemed="/akn/in/act/regulation/cci/2024/8/~rule_36" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">regulation 35</ref> of the <ref href="/akn/in/act/regulation/cci/2009/2" bnl:deemed="/akn/in/act/regulation/cci/2024/8" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">Competition Commission of India (General) Regulations, 2009</ref>.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_14__subrule_1" wId="rule_14__subrule_1" period="#tg_2">
+          <num>(1)</num>
+          <intro>
+            <p>Notwithstanding anything contained to the contrary in regulation 38 and regulation 51 of the CCI (General) Regulations, 2024, inspection and certified copies of documents submitted during commitment proceedings may be granted only to the Informant and the Commitment Applicant.</p>
+          </intro>
+          <proviso eId="rule_14__subrule_1__proviso_1__ver_20240306" wId="rule_14__subrule_1__proviso_1" period="#tg_3">
+            <content>
+              <p>Provided that the inspection and certified copies of the confidential version of such documents shall be granted as per provisions of <ref href="/akn/in/act/regulation/cci/2009/2/~rule_35" bnl:deemed="/akn/in/act/regulation/cci/2024/8/~rule_36" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">regulation 35</ref> of the <ref href="/akn/in/act/regulation/cci/2009/2" bnl:deemed="/akn/in/act/regulation/cci/2024/8" bnl:deemedFrom="2024-09-17" bnl:deemedBy="/akn/in/act/regulation/cci/2024/8/~rule_57__subrule_2__cl_c" bnl:basis="inferred">Competition Commission of India (General) Regulations, 2009</ref>.</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_14__subrule_1__proviso_1" wId="rule_14__subrule_1__proviso_1" period="#tg_2">
+            <content>
+              <p>Provided that the inspection and certified copies of the confidential version of such documents shall be granted as per provisions of regulation 36 of the CCI (General) Regulations, 2024.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_14__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Inspection and certified copies of comments received under <ref href="#rule_5">regulation 5</ref> shall be allowed only after expiry of the period of 21 (twenty-one) days mentioned therein.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_15" period="#tg_1">
+        <num>15.</num>
+        <heading>Powers to determine procedure in certain circumstances</heading>
+        <content>
+          <p>In a situation not provided for in these regulations, the Commission may, for reasons to be recorded in writing, determine the procedure in a particular case.</p>
+        </content>
+      </rule>
+      <rule eId="rule_16" period="#tg_1">
+        <num>16.</num>
+        <heading>Power to remove difficulties</heading>
+        <content>
+          <p>In the matter of implementation of these regulations, if any doubt or difficulty arises, the Commission shall have the powers to issue clarifications and specify procedures through circulars or guidelines and the decision of the Commission thereon shall be binding.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/3/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/3" />
+                <FRBRalias value="The Competition Commission of India (Commitment) Regulations, 2024: Schedule I" name="title" />
+                <FRBRdate date="2024-03-06" name="publication" />
+                <FRBRauthor href="#cci" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="3" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/3/eng@2026-08-18/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/3/eng@2026-08-18" />
+                <FRBRdate date="2026-08-18" name="version" />
+                <FRBRauthor href="#cci" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/3/eng@2026-08-18/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/3/eng@2026-08-18.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Schedule I</p>
+            <p class="heading">Undertakings and Waivers</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>I/We, …………………, the Commitment Applicant(s) herein, as a condition for making the enclosed application to the Commission for examining and consideration of the application, hereby declare that I/we agree and undertake that:</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__para_1">
+              <num>1.</num>
+              <content>
+                <p>The Commitment Applicant admits the jurisdiction and right of the Competition Commission of India (the Commission) to initiate proceedings in respect of the alleged contraventions under the Competition Act, 2002.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_2">
+              <num>2.</num>
+              <content>
+                <p>The Commission may enforce any claims against the Commitment Applicant arising from or in relation to any violation of the commitment order passed pursuant to this application.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_3">
+              <num>3.</num>
+              <content>
+                <p>The Commitment Applicant waives its right of taking any legal proceedings against the Commission concerning any of the issues covered in the commitment order that may be passed.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_4">
+              <num>4.</num>
+              <intro>
+                <p>The Commitment Applicant further waives the following:</p>
+              </intro>
+              <clause eId="sched_1__para_4__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>the findings of fact and conclusions of law;</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__para_4__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>appeal or review before the National Company Law Appellate Tribunal or other courts;</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__para_4__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>any plea of limitation or laches for initiating or restoring of the proceedings, if the Commitment Applicant violates the commitment order.</p>
+                </content>
+              </clause>
+            </paragraph>
+            <hcontainer eId="sched_1__wrap_1" name="wrap">
+              <content>
+                <p>(Signature of the Commitment Applicant with stamp and seal of the body corporate)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_2" name="wrap">
+              <content>
+                <p>Before me.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_3" name="wrap">
+              <content>
+                <p>Notary.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

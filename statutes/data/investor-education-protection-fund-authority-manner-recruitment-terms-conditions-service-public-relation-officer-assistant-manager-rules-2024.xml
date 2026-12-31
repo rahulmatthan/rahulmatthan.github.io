@@ -1,0 +1,410 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2024/431E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2024/431E" />
+          <FRBRalias value="The Investor Education and Protection Fund Authority (Manner of Recruitment and Terms and Conditions of Service of Public Relation Officer and Assistant Manager) Rules, 2024" name="title" />
+          <FRBRdate date="2024-07-22" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="431E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2024/431E/eng@2024-07-22/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2024/431E/eng@2024-07-22" />
+          <FRBRdate date="2024-07-22" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2024/431E/eng@2024-07-22/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2024/431E/eng@2024-07-22.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2024-07-22" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="392" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2024-07-22" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20240722_1" date="2024-07-22" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_125__subsec_7" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_1" />
+            <destination href="/akn/in/act/gsr/2024/431E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20240722_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2024/431E/eng@2024-07-22" showAs="The Investor Education and Protection Fund Authority (Manner of Recruitment and Terms and Conditions of Service of Public Relation Officer and Assistant Manager) Rules, 2024" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2024-07-11">New Delhi, the 11th July, 2024</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 431(E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_125__subsec_7">sub-section (7) of section 125</ref> and <ref href="/akn/in/act/2013/18/~sec_469__subsec_1">sub-section (1) of section 469 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following rules, namely:-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Investor Education and Protection Fund Authority (Manner of Recruitment and Terms and Conditions of Service of Public Relation Officer and Assistant Manager) Rules, 2024.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>These rules shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Number of posts, classification and level in the pay matrix</heading>
+        <content>
+          <p>The number of posts, their classification and level in the pay matrix attached thereto, shall be as specified in columns (2) to (4) of <ref href="#sched_1">the Schedule</ref> annexed to these rules.</p>
+        </content>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Method of recruitment, eligibility etc</heading>
+        <content>
+          <p>The method of recruitment, age limits, qualifications and other matters relating thereto shall be such as specified in columns (5) to (13) of <ref href="#sched_1" bnl:basis="inferred">the said Schedule</ref>.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Conditions of service</heading>
+        <content>
+          <p>The conditions of service of Public Relation Officer and Assistant Manager of the Investor Education and Protection Fund Authority in matters of pay, allowances, leave and other conditions of service shall be regulated in accordance with such rules and regulations as are for the time being applicable to the officers and employees of the corresponding pay level of the Central Government.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Accommodation</heading>
+        <intro>
+          <p>The Public Relation Officer and the Assistant Manager of the Investor Education and Protection Fund Authority shall have the option of claiming house rent allowance in accordance with the rate prescribed by the Central Government as applicable to officers of the corresponding pay levels of the Central Government:</p>
+        </intro>
+        <proviso eId="rule_5__proviso_1">
+          <content>
+            <p>Provided that they shall not be eligible for house rent allowance in case they are declared eligible for general pool residential accommodation and occupy such Government accommodation allotted to them.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Disciplinary Proceedings</heading>
+        <content>
+          <p>The Public Relation Officer and the Assistant Manager of the Investor Education and Protection Fund Authority shall be subject to disciplinary proceedings as per rules and regulations applicable to officers and employees of the corresponding level in pay matrix of the Central Government.</p>
+        </content>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Disqualification</heading>
+        <intro>
+          <p>No person;</p>
+        </intro>
+        <subclause eId="rule_7__subcl_i">
+          <num>(i)</num>
+          <content>
+            <p>who has entered into or contracted a marriage with a person having a spouse living; or</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_7__subcl_ii">
+          <num>(ii)</num>
+          <content>
+            <p>who, having a spouse living, has entered into or contracted a marriage with any person, shall be eligible for appointment to the said posts:</p>
+          </content>
+        </subclause>
+        <proviso eId="rule_7__proviso_1">
+          <content>
+            <p>Provided that the Central Government may, if satisfied that such marriage is permissible under the personal law applicable to such person and the other party to the marriage and that there are other grounds for so doing, exempt any person from the operation of this rule.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Power to relax</heading>
+        <content>
+          <p>Where the Central Government is of the opinion that it is necessary or expedient so to do, it may, by order, and for reasons to be recorded in writing, relax any of the provisions of these rules with respect to any class or category of persons.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Saving</heading>
+        <content>
+          <p>Nothing in these rules shall affect the reservation , relaxation in age limit and other concession required to be provided for the scheduled casts, the scheduled tribes , the other backward classes , the ex serviceman and other special categories of persons in accordance with the order issued by the central government.</p>
+        </content>
+      </rule>
+    </body>
+    <conclusions>
+      <p>[F. No. 09003/1/2024-IEPF]</p>
+      <p>ANITA SHAH AKELLA, Jt. Secy.</p>
+    </conclusions>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2024/431E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2024/431E" />
+                <FRBRalias value="The Investor Education and Protection Fund Authority (Manner of Recruitment and Terms and Conditions of Service of Public Relation Officer and Assistant Manager) Rules, 2024: SCHEDULE" name="title" />
+                <FRBRdate date="2024-07-22" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="431E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2024/431E/eng@2024-07-22/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2024/431E/eng@2024-07-22" />
+                <FRBRdate date="2024-07-22" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2024/431E/eng@2024-07-22/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2024/431E/eng@2024-07-22.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>(1) Name of the post</p>
+                <p>(2) Number of post</p>
+                <p>(3) Classification</p>
+                <p>(4) Level in the pay matrix</p>
+                <p>(5) Whether selectionor non-selection post</p>
+                <p>(6) Age limit for direct recruits</p>
+                <p>(7) Education and other qualification required for direct recruits</p>
+                <p>(8) Whether age and educational qualifications prescribed for direct recruits will apply in the case of promotees</p>
+                <p>(9) Period of probation, if any</p>
+                <p>(10) Method of recruitment, whether by direct recruitment or by promotion or by deputation or absorption and percentage of posts to be filled by various methods</p>
+                <p>(11) In case of recruitment by promotion or deputation or absorption grades from which promotion /deputation/absorption is to be made</p>
+                <p>(12) If a Depart- mental Promotion Committee exists, what is its compo- sition</p>
+                <p>(13) Circumstances in which UPSC is to be consulted in making recruitment</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__para_1">
+              <num>1.</num>
+              <intro>
+                <p>Public Relation Officer</p>
+              </intro>
+              <subparagraph eId="sched_1__para_1__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>1* (2024)</p>
+                  <p>*Subject to variation depending on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Group “A”</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Level-10 in the pay matrix of ₹56100-177500</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Deputation (including short-term contract)</p>
+                  <p>Deputation (including short-term contract)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>Deputation (including short-term contract):</p>
+                  <p>Officers of the Central Government or State Government or Union territory Administration or public sector undertaking or statutory or autonomous body:</p>
+                  <p>(a)</p>
+                  <p>(i) holding analogous post on regular basis or equivalent in the parent cadre or department; or</p>
+                  <p>(ii) with four years regular service in Level-8 in the pay matrix of Rs.47600-151100 or equivalent in the parent cadre or department rendered after appointment thereto on regular basis; and</p>
+                  <p>(b) possessing the following educational qualification and experience:-</p>
+                  <p>(i) Bachelor’s Degree or equivalent in any discipline or Post Graduate Diploma in Journalism or Mass Communication from a recognised University or Institute; and</p>
+                  <p>(ii) two years’ experience of journalistic publicity or public relation work in a Government Department or public sector Undertaking or autonomous bodies organization/body dealing with organising promotional events, exhibitions, visits etc.</p>
+                  <p>Note 1.- The period of deputation (including short term contract) including the period of deputation in another ex-cadre post held immediately preceding this appointment in the same or some other organisation or department of the central government shall ordinarily not exceed three years .</p>
+                  <p>Note 2.- The maximum age limit for appointment by deputation (including short term contract) shall be not exceeding fifty six years as on the last date of receipt of applications</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>The Selection Committee for considering deputation (including short- term contract) consists of:</p>
+                  <p>Chief Executive officer, Investor Education and Protection Fund Authority –Chairman</p>
+                  <p>(ii) General Manager, Investor Education and Protection Fund Authority -Member</p>
+                  <p>(iii) Director / Deputy Secretary, Ministry of Corporate Affairs -Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Not Applicable.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_2">
+              <num>2.</num>
+              <intro>
+                <p>Assistant Manager</p>
+              </intro>
+              <subparagraph eId="sched_1__para_2__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>4* (2024)</p>
+                  <p>*Subject to variation depending on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Group ‘B’</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Level-8 in the pay matrix of ₹47600-151100</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Deputation (including short-term contract)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>Deputation (including short-term contract):</p>
+                  <p>Officers of the Central Government or State Government or Union territories or public sector undertakings or statutory or autonomous bodies:</p>
+                  <p>(a)</p>
+                  <p>(i) holding analogous post on regular basis or equivalent.</p>
+                  <p>(ii) with two years regular service in Level-7 in the pay matrix of (Rs.44900- 142400) or equivalent in the parent cadre or department rendered after appointment thereto on regular basis or</p>
+                  <p>(iii) with six years regular service in Level-6 in the pay matrix of (Rs.35400-112400) or equivalent in the parent cadre or department; and</p>
+                  <p>(b) possessing the following educational qualification and experience:</p>
+                  <p>Essential.-</p>
+                  <p>(i) Bachelor’s Degree or equivalent preferably in Commerce from a recognised University or Institute and</p>
+                  <p>(ii) two years’ experience in administration or establishment matters.</p>
+                  <p>Desirable.-</p>
+                  <p>(i) Charted Accountant or Cost &amp; Management Accountant or Company Secretary</p>
+                  <p>Note 1. The period of deputation (including short term contract) including the period of deputation in another ex-cadre post held immediately preceding this appointment in the same or some other organisation or department of the Central Government shall ordinarily not exceed three years</p>
+                  <p>Note 2: The maximum age limit for appointment by deputation (including short term contract) shall be not exceeding fifty six years as on the last date of receipt of applications</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>Selection Committee for considering deputation (including short- term contract) consists of:</p>
+                  <p>(i) General Manager, Investor Education and Protection Fund Authority–Chairman</p>
+                  <p>(ii) Deputy General Manager, Investor Education and Protection Fund Authority -Member</p>
+                  <p>(iii) Under Secretary, Ministry of Corporate Affairs – Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

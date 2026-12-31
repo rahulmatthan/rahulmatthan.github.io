@@ -1,0 +1,1760 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2014/253E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/253E" />
+          <FRBRalias value="The Companies (Miscellaneous) Rules, 2014" name="title" />
+          <FRBRdate date="2014-03-31" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="253E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23" />
+          <FRBRdate date="2023-01-23" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2014-03-31" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="184" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2014-03-31" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20140401_1" date="2014-04-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20140718_2" date="2014-07-18" source="#gsr_2014_506E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20140718_5" date="2014-07-18" source="#gsr_2014_506E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20230123_3" date="2023-01-23" source="#gsr_2023_46E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20230123_4" date="2023-01-23" source="#gsr_2023_46E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20230123_6" date="2023-01-23" source="#gsr_2023_46E" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="insertion" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2014_506E" />
+            <destination href="#rule_11" />
+            <force period="#tg_5" />
+            <new>
+              <h:p>11. [Applications or forms pending before Central Government, Regional Director or Registrar of Companies] Any application or form filed with the Central Government or Regional Director or Registrar (hereinafter referred to as ‘the authority’) prior to the commencement of these rules but not disposed of by such authority for want of any information or document shall, on its submission, to the satisfaction of the authority, be disposed of in accordance with the rules made under the Companies Act, 1956 (1 of 1956).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2023_46E" />
+            <destination href="#rule_3__proviso_1__subcl_iv__proviso_1" />
+            <force period="#tg_6" />
+            <old href="#rule_3__proviso_1__subcl_iv__proviso_1__ver_20140401">
+              <h:p>and enclosing the same with Form MSC-1</h:p>
+            </old>
+            <new href="#rule_3__proviso_1__subcl_iv__proviso_1" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2023_46E" />
+            <destination href="#rule_3__proviso_1__subcl_v" />
+            <force period="#tg_6" />
+            <old href="#rule_3__proviso_1__subcl_v__ver_20140401">
+              <h:p>and a certificate in this regard is enclosed with Form MSC-1</h:p>
+            </old>
+            <new href="#rule_3__proviso_1__subcl_v" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2023_46E" />
+            <destination href="#sched_1" />
+            <force period="#tg_7" />
+            <old href="#sched_1__ver_20140401" />
+            <new href="#sched_1" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2023_46E" />
+            <destination href="#sched_3" />
+            <force period="#tg_7" />
+            <old href="#sched_3__ver_20140401" />
+            <new href="#sched_3" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2023_46E" />
+            <destination href="#sched_4" />
+            <force period="#tg_7" />
+            <old href="#sched_4__ver_20140401" />
+            <new href="#sched_4" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_455" />
+            <source href="/akn/in/act/2013/18/~sec_459__subsec_2" />
+            <source href="/akn/in/act/2013/18/~sec_464__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_2" />
+            <destination href="/akn/in/act/gsr/2014/253E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20140401_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20140718_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20230123_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20230123_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_amendment_20140718_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_omission_20230123_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_amendment_20230123_4" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2014/253E/eng@2014-04-01" showAs="The Companies (Miscellaneous) Rules, 2014" />
+        <passiveRef eId="gsr_2014_506E" href="/akn/in/act/gsr/2014/506E" showAs="The Companies (Miscellaneous) Amendment Rules, 2014 (rule 1(2): “from the date of their publication in the Official Gazette”; the notification is dated 17 July 2014 and the Gazette that publishes it is dated 18 July 2014; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2023_46E" href="/akn/in/act/gsr/2023/46E" showAs="The Companies (Miscellaneous) Amendment Rules, 2023 (rule 1(2): “with effect from the 23rd day of January, 2023”)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2014-03-31">New Delhi, the 31st March, 2014</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 253(E).—In exercise of the powers conferred under <ref href="/akn/in/act/2013/18/~sec_455">section 455</ref>, <ref href="/akn/in/act/2013/18/~sec_459__subsec_2">sub-section (2) of section 459</ref> and <ref href="/akn/in/act/2013/18/~sec_464__subsec_1">sub-section (1) of section 464</ref> read with <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref>, and in supersession of the Companies (Central Government’s) General Rules and Forms, 1956 or any other rules prescribed under the Companies Act, 1956 (1 of 1956) on matters covered under these rules, except as respects things done or omitted to be done before such supersession, the Central Government hereby makes the following rules, namely:-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Miscellaneous) Rules, 2014.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the 1st day of April, 2014.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Annexure” means Annexure enclosed to these Rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Fees” means fees as prescribed in the Companies (Registration Offices and Fees) Rules, 2014;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>”Form” or “e-Form” means a form set forth in Annexure to these rules which shall be used for the matter to which it relates;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“section” means section of the Act;</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used in these rules but not defined, and defined in the Act or in the Company (Specification of definitions details) Rules, 2014 shall have the meanings respectively assigned to them in the Act or in the said Rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Application for obtaining status of dormant company</heading>
+        <intro>
+          <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_455__subsec_1">sub-section (1) of section 455</ref>, a company may make an application in Form MSC-1 along with such fee as provided in the Companies (Registration Offices and Fees) Rules, 2014 to the Registrar for obtaining the status of a Dormant Company in accordance with the provisions of <ref href="/akn/in/act/2013/18/~sec_455">section 455</ref> after passing a special resolution to this effect in the general meeting of the company or after issuing a notice to all the shareholders of the company for this purpose and obtaining consent of at least 3/4th shareholders (in value):</p>
+        </intro>
+        <proviso eId="rule_3__proviso_1">
+          <intro>
+            <p>Provided that a company shall be eligible to apply under this rule only, if-</p>
+          </intro>
+          <subclause eId="rule_3__proviso_1__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>no inspection, inquiry or investigation has been ordered or taken up or carried out against the company;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_3__proviso_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>no prosecution has been initiated and pending against the company under any law;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_3__proviso_1__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>the company is neither having any public deposits which are outstanding nor the company is in default in payment thereof or interest thereon;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_3__proviso_1__subcl_iv">
+            <num>(iv)</num>
+            <intro>
+              <p>the company is not having any outstanding loan, whether secured or unsecured:</p>
+            </intro>
+            <proviso eId="rule_3__proviso_1__subcl_iv__proviso_1__ver_20140401" wId="rule_3__proviso_1__subcl_iv__proviso_1" period="#tg_4">
+              <content>
+                <p>Provided that if there is any outstanding unsecured loan, the company may apply under this rule after obtaining concurrence of the lender and enclosing the same with Form MSC-1 ;</p>
+              </content>
+            </proviso>
+            <proviso eId="rule_3__proviso_1__subcl_iv__proviso_1" wId="rule_3__proviso_1__subcl_iv__proviso_1" period="#tg_3">
+              <content>
+                <p>Provided that if there is any outstanding unsecured loan, the company may apply under this rule after obtaining concurrence of the lender;</p>
+              </content>
+            </proviso>
+          </subclause>
+          <subclause eId="rule_3__proviso_1__subcl_v__ver_20140401" wId="rule_3__proviso_1__subcl_v" period="#tg_4">
+            <num>(v)</num>
+            <content>
+              <p>there is no dispute in the management or ownership of the company and a certificate in this regard is enclosed with Form MSC-1;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_3__proviso_1__subcl_v" wId="rule_3__proviso_1__subcl_v" period="#tg_3">
+            <num>(v)</num>
+            <content>
+              <p>there is no dispute in the management or ownership of the company;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_3__proviso_1__subcl_vi">
+            <num>(vi)</num>
+            <content>
+              <p>the company does not have any outstanding statutory taxes, dues, duties etc. payable to the Central Government or any State Government or local authorities etc.;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_3__proviso_1__subcl_vii">
+            <num>(vii)</num>
+            <content>
+              <p>the company has not defaulted in the payment of workmen’s dues;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_3__proviso_1__subcl_viii">
+            <num>(viii)</num>
+            <content>
+              <p>the securities of the company are not listed on any stock exchange within or outside India.</p>
+            </content>
+          </subclause>
+        </proviso>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Certificate of status of dormant company</heading>
+        <content>
+          <p>The Registrar shall, after considering the application filed in Form MSC-1, issue a certificate in Form MSC-2 allowing the status of a Dormant Company to the applicant.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Register of dormant companies</heading>
+        <content>
+          <p>The Register maintained under the portal maintained by the Ministry of Corporate Affairs on its web-site www.mca.gov.in or any other website notified by the Central Government, shall be the register for dormant companies.</p>
+        </content>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Minimum number of directors for dormant company</heading>
+        <intro>
+          <p>A dormant company shall have a minimum number of three directors in case of a public company, two directors in case of a private company and one director in case of a One Person Company:</p>
+        </intro>
+        <proviso eId="rule_6__proviso_1">
+          <content>
+            <p>Provided that the provisions of the Act in relation to the rotation of auditors shall not apply on dormant companies.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Return of dormant companies</heading>
+        <intro>
+          <p>A dormant company shall file a “Return of Dormant Company” annually, inter-alia, indicating financial position duly audited by a chartered accountant in practice in Form MSC-3 along with such annual fee as provided in the Companies (Registration Offices and Fees) Rules, 2014 within a period of thirty days from the end of each financial year:</p>
+        </intro>
+        <proviso eId="rule_7__proviso_1">
+          <content>
+            <p>Provided that the company shall continue to file the return or returns of allotment and change in directors in the</p>
+            <p>manner and within the time specified in the Act, whenever the company allots any security to any person or there is any change in the directors of the company.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Application for seeking status of an active company</heading>
+        <subrule eId="rule_8__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>An application, under <ref href="/akn/in/act/2013/18/~sec_455__subsec_5">sub-section (5) of section 455</ref>, for obtaining the status of an active company shall be made in Form MSC-4 along with fees as provided in the Companies (Registration Offices and Fees) Rules, 2014 and shall be accompanied by a return in Form MSC-3 in respect of the financial year in which the application for obtaining the status of an active company is being filed:</p>
+          </intro>
+          <proviso eId="rule_8__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the Registrar shall initiate the process of striking off the name of the company if the company</p>
+              <p>remains as a dormant company for a period of consecutive five years.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_8__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Registrar shall, after considering the application filed under <ref href="#rule_8__subrule_1">sub-rule (1)</ref>, issue a certificate in Form MSC-5 allowing the status of an active company to the applicant.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Where a dormant company does or omits to do any act mentioned in the Grounds of application in Form MSC-1 submitted to Registrar for obtaining the status of dormant company, affecting its status of dormant company, the directors shall within seven days from such event, file an application, under <ref href="#rule_8__subrule_1">sub-rule (1)</ref> of this rule, for obtaining the status of an active company.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Where the Registrar has reasonable cause to believe that any company registered as ‘dormant company’ under his jurisdiction has been functioning in any manner, directly or indirectly, he may initiate the proceedings for enquiry under <ref href="/akn/in/act/2013/18/~sec_206">section 206 of the Act</ref> and if, after giving a reasonable opportunity of being heard to the company in this regard, it is found that the company has actually been functioning, the Registrar may remove the name of such company from register of dormant companies and treat it as an active company.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Fees for application to Central Government</heading>
+        <intro>
+          <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_459__subsec_2">sub-section (2) of section 459</ref>, every application which may be, or is required to be, made to the Central Government under any provision of the Act-</p>
+        </intro>
+        <clause eId="rule_9__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>in respect of any approval, sanction, consent, confirmation or recognition to be accorded by that Government to, or in relation to, any matter; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_9__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>in respect of any direction or exemption to be given or granted by that Government in relation to any matter; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_9__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>in respect of any other matter,</p>
+          </content>
+        </clause>
+        <wrapUp>
+          <p>shall be accompanied by such fee as provided in the Companies (Registration Offices and Fees) Rules, 2014.</p>
+        </wrapUp>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Association or partnership of persons exceeding certain number</heading>
+        <content>
+          <p>No association or partnership shall be formed, consisting of more than fifty persons for the purpose of carrying on any business that has for its objects the acquisition of gain by the association or partnership or by individual members thereof, unless it is registered as a company under the Act or is formed under any other law for the time being in force.</p>
+        </content>
+      </rule>
+      <rule eId="rule_11" period="#tg_2">
+        <num>11.</num>
+        <heading>Applications or forms pending before Central Government, Regional Director or Registrar of Companies</heading>
+        <content>
+          <p>Any application or form filed with the Central Government or Regional Director or Registrar (hereinafter referred to as ‘the authority’) prior to the commencement of these rules but not disposed of by such authority for want of any information or document shall, on its submission, to the satisfaction of the authority, be disposed of in accordance with the rules made under the Companies Act, 1956 (1 of 1956).</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1__ver_20140401" wId="sched_1" period="#tg_4">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/!schedule_1_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E" />
+                <FRBRalias value="The Companies (Miscellaneous) Rules, 2014: FORM NO. MSC.1" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="253E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_1_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_1_20140401.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. MSC.1</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__ver_20140401__intro">
+              <content>
+                <p>[Pursuant to sub-section (1) of section Application to Registrar 455 of The Companies Act, 2013 read with rule 3 of the Companies for obtaining the status (Miscellaneous) Rules, 2014] of dormant company</p>
+                <p>Form language o English o Hindi Refer the instruction kit for filing the form.</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__ver_20140401__para_1">
+              <num>1.</num>
+              <content>
+                <p>*Whether the company is incorporated under</p>
+                <p>o Companies Act 2013o Any previous Companies Act</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_2">
+              <num>2.</num>
+              <clause eId="sched_1__ver_20140401__para_2__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*CIN Pre-fill (b) GLN</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_3">
+              <num>3.</num>
+              <clause eId="sched_1__ver_20140401__para_3__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Name of the company</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20140401__para_3__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Registered office address</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20140401__para_3__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>email Id</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_4">
+              <num>4.</num>
+              <content>
+                <p>Type of company</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_5">
+              <num>5.</num>
+              <content>
+                <p>Date of incorporation of the company</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_6">
+              <num>6.</num>
+              <content>
+                <p>Object of the company as per Memorandum of Association (MOA)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_7">
+              <num>7.</num>
+              <clause eId="sched_1__ver_20140401__para_7__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Date of passing board resolution</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20140401__para_7__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>*Date of passing special resolution</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20140401__para_7__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>*SRN of Form filed for special resolution</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_8">
+              <num>8.</num>
+              <clause eId="sched_1__ver_20140401__para_8__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Whether the objects of the company are being regulated under any special Act</p>
+                  <p>O Yes O No</p>
+                  <p>*(b) (i) Name of the regulatory body</p>
+                  <p>(ii) Date of obtaining the approval/NOC of regulatory body for obtaining the status of</p>
+                  <p>a dormant company</p>
+                  <p>(iii) Order number</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_9">
+              <num>9.</num>
+              <clause eId="sched_1__ver_20140401__para_9__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Number of directors</p>
+                </content>
+              </clause>
+              <clause eId="sched_1__ver_20140401__para_9__cl_b">
+                <num>(b)</num>
+                <intro>
+                  <p>Particulars in respect of each director</p>
+                </intro>
+                <subclause eId="sched_1__ver_20140401__para_9__cl_b__subcl_i">
+                  <num>(i)</num>
+                  <content>
+                    <p>*Director identification number (DIN) Pre-fill</p>
+                  </content>
+                </subclause>
+                <subclause eId="sched_1__ver_20140401__para_9__cl_b__subcl_ii">
+                  <num>(ii)</num>
+                  <content>
+                    <p>Name</p>
+                  </content>
+                </subclause>
+                <subclause eId="sched_1__ver_20140401__para_9__cl_b__subcl_iii">
+                  <num>(iii)</num>
+                  <content>
+                    <p>*Designation</p>
+                  </content>
+                </subclause>
+                <subclause eId="sched_1__ver_20140401__para_9__cl_b__subcl_iv">
+                  <num>(iv)</num>
+                  <content>
+                    <p>*Category</p>
+                  </content>
+                </subclause>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_10">
+              <num>10.</num>
+              <content>
+                <p>*Grounds of application The company is formed and registered under the Companies Act, 2013 for o any future project. o holding an asset or intellectual property.</p>
+                <p>AND</p>
+                <p>The company has no significant transaction since incorporation. The Company has not been carrying on any business or operation since The company has not made any significant accounting transaction during the last two financial years. The company has not filed financial statements and annual returns during the last two financial years.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20140401__para_11">
+              <num>11.</num>
+              <clause eId="sched_1__ver_20140401__para_11__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>*Whether the company have any assets or liabilities O Yes O No (b) (i)Financial year end date to which last financial statement and annual return pertains</p>
+                  <p>(ii) Date on which last financial statement and annual return were filed (Attach the latest financial statement and annual return of the company)</p>
+                  <p>(iii) *If the financial statement and annual return is not filed for any year in the last two financial years, reasons thereof</p>
+                  <p>(c) (i) Date on which last significant accounting transaction was made (ii) Nature of such transaction Attachments List of attachments 1 *Copy of board resolution authorizing</p>
+                  <p>Attachment</p>
+                  <p>making of this application;</p>
+                  <p>Attachment</p>
+                  <p>2. *Copy of special resolution; 3 *Auditor’s certificate; Attachment 4. Statement of affairs duly certified</p>
+                  <p>Attachment</p>
+                  <p>by Chartered Accountant or Auditor(s) of the company;</p>
+                  <p>Attachment</p>
+                  <p>5. Copy of approval or no objection certificate (NOC) from the regulatory authority, if</p>
+                  <p>Attachment</p>
+                  <p>Applicable;</p>
+                  <p>6. Consent of the lender if any loan is</p>
+                  <p>Attachment</p>
+                  <p>subsisting;</p>
+                  <p>7. latest financial statement and annual return</p>
+                  <p>Attachment</p>
+                  <p>of the company;</p>
+                  <p>8. Certificate regarding no dispute in the Attachment Remove Attachment management or ownership;</p>
+                  <p>9. Optional attachment(s), if any.</p>
+                  <p>Declaration</p>
+                  <p>I *, hereby confirm that (i) no inspection, inquiry or investigation has been ordered or taken up or carried out against the company;</p>
+                  <p>(ii) no prosecution has been initiated or pending against the company under any law;</p>
+                  <p>(iii) the company is neither having any public deposits which are outstanding nor the company is in default in payment thereof or interest thereon;</p>
+                  <p>(iv) the company is not having any outstanding loan or if there is any, the concurrence of the lender has been obtained and is enclosed herewith this application;</p>
+                  <p>(v) there is no dispute in the management or ownership of the company;</p>
+                  <p>(vi) the company does not have any outstanding statutory taxes, dues, duties etc. payable to the Central Government or any State Government or local authorities etc.;</p>
+                  <p>(vii) the company has not defaulted in the payment of workmen’s dues;</p>
+                  <p>(viii) the securities of the company are not listed on any stock exchange within or outside India;</p>
+                  <p>(ix) this application has not been made with an objective to deceive the creditors or to defraud any other person.</p>
+                  <p>(x) I am authorized by the Board of Directors of the company vide resolution number * dated* to sign this form and declare that all the requirements of The Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I further declare that a Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information material to the subject matter of this form has been suppressed or concealed and is as per the original records maintained by the company. b All the required attachments have been completely and legibly attached to this form all the information given herein above is true, correct and complete including the attachments to this form and nothing material has been suppressed.</p>
+                  <p>(xi) I understand that furnishing any false or incorrect particulars of any information or Suppression of any material information shall attract punishment under section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref>.</p>
+                  <p>*To be digitally signed by DSC *Designation</p>
+                  <p>*DIN of the director; DIN or Income Tax PAN of the manager or CEO or CFO; or membership number of company secretary Note: Attention is drawn to provisions of section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> which provide for punishment for false statement and punishment for false evidence respectively.</p>
+                </content>
+              </clause>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E" />
+                <FRBRalias value="The Companies (Miscellaneous) Rules, 2014: Form No. MSC-1" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="253E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. MSC-1</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>English Hindi</p>
+                <p>Application to ROC for obtaining the status of dormant Company [Pursuant to <ref href="/akn/in/act/2013/18/~sec_455__subsec_1">sub-section (1) of section 455 of The Companies Act, 2013</ref> read with <ref href="#rule_3">rule 3 of The Companies (Miscellaneous) Rules, 2014</ref>]</p>
+                <p>Refer instruction kit for filing the form All fields marked in * are mandatory</p>
+                <p>Company Information</p>
+                <p>1 Are you filing the application on the basis of notice issued by ROC to declare the Yes No company as a Dormant company?</p>
+                <p>2 *Corporate Identity Number (CIN)</p>
+                <p>3 (a) *Name of the company (b) *Registered office address (c) *Email ID</p>
+                <p>4 *Date of incorporation of the company (DD/MM/YYYY)</p>
+                <p>5 *Whether the company is incorporated under Companies Act 2013 Any previous Companies Act</p>
+                <p>6 *Type of company</p>
+                <p>7 *Object of the company as per Memorandum of Association (MOA)</p>
+                <p>Details of Special Resolution</p>
+                <p>8 (a) *Date of passing special resolution (DD/MM/YYYY) (b) *SRN of MGT-14</p>
+                <p>Special Act related details</p>
+                <p>9 (a) *Whether the objects of the company are being regulated under any special Act? Yes No (b)(i) If Yes, specify Name of the regulator (Reserve Bank of India/Securities and Exchange Board of India/Insurance Regulatory and Development Authority/Others)</p>
+                <p>(ii) If Others, please specify</p>
+                <p>(iii) Date of obtaining the approval/NOC of regulator for obtaining the status of a dormant company (DD/MM/YYYY) Director Details</p>
+                <p>10 (a) *Number of Directors (b) *Particulars in respect of each director S.No Director identification Name Designation Category number (DIN)</p>
+                <p>11 Grounds for application</p>
+                <p>(b)(i) *Financial year end date to which last financial statement and annual return pertains (DD/MM/YYYY)</p>
+                <p>(ii) Date on which last financial statement was filed (DD/MM/YYYY)</p>
+                <p>(iii) Date on which last annual return was filed (DD/MM/YYYY)</p>
+                <p>(iv) If the financial statement and annual return is not filed for any year in the last two financial years, reasons thereof</p>
+                <p>(c)(i) Date on which last significant accounting transaction was made (DD/MM/YYYY)</p>
+                <p>(ii) Nature of such transaction</p>
+                <p>(b) Optional attachment(s), if any Max 2 MB Choose Remove Download</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>The company is formed and registered under the Companies Act, 2013 for:</p>
+                <p>any future project holding an asset or intellectual property</p>
+                <p>AND</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>The company has no significant transaction since incorporation</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>The Company has not been carrying on any business or operation since (DD/MM/YYYY)</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>The company has not made any significant accounting transaction during the last two or more financial years</p>
+              </content>
+            </clause>
+            <clause eId="sched_1__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>The company has not filed financial statements and annual returns during the last two or more financial years</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_1__wrap_1" name="wrap">
+              <content>
+                <p>Other information</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_2" name="wrap">
+              <content>
+                <p>12 (a) *Whether the company has any assets or liabilities Yes No</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_3" name="wrap">
+              <content>
+                <p>Attachments (a) Copy of approval or no objection certificate (NOC) from the Max 2 MB Choose Remove Download regulator if applicable File</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_4" name="wrap">
+              <content>
+                <p>File</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_5" name="wrap">
+              <content>
+                <p>Declaration</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_6" name="wrap">
+              <content>
+                <p>I* hereby confirm that</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_7" name="wrap">
+              <content>
+                <p>i) no inspection, inquiry or investigation has been ordered or taken up or carried out against the company; ii) no prosecution has been initiated or pending against the company under any law; iii) the company is neither having any public deposits which are outstanding, nor the company is in default in payment thereof or interest thereon; iv) the company is not having any outstanding loan or if there is any, the concurrence of the lender has been obtained; v) there is no dispute in the management or ownership of the company; vi) the company does not have any outstanding statutory taxes, dues, duties etc. payable to the Central Government or any State Government or local authorities etc.; vii) the company has not defaulted in the payment of workmen’s dues; viii) the securities of the company are not listed on any stock exchange within or outside India; ix) this application has not been made with an objective to deceive the creditors or to defraud any other person. x) I am authorised by the Board of Directors of the Company vide resolution number* dated* (DD/MM/YYYY) to sign this form.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_8" name="wrap">
+              <content>
+                <p>a. Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information material to the subject matter of this form has been suppressed or concealed and is as per the original records maintained by the company. b. All the required attachments have been completely and legibly attached to this form all the information given herein above is true, correct and complete including the attachments to this form and nothing material has been suppressed. xi) I understand that furnishing any false or incorrect particulars of any information or Suppression of any material information shall attract punishment under section <ref href="/akn/in/act/2013/18/~sec_447">447</ref>, <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref>.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_9" name="wrap">
+              <content>
+                <p>DSC BOX *To be digitally signed by</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_10" name="wrap">
+              <content>
+                <p>*Designation (Director/Manager/Company Secretary/CFO/CEO) *DIN of the director; or DIN or Income Tax PAN of the manager or CEO or CFO; or membership number of company secretary</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_11" name="wrap">
+              <content>
+                <p>Certificate by Practicing Professional</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_12" name="wrap">
+              <content>
+                <p>I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder for the subject matter of this form and matters incidental thereto relevant to this form and I have verified the above particulars (including attachment(s)) from the original/certified records maintained by the Company/applicant which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_13" name="wrap">
+              <content>
+                <p>I further certify that: i. The said records have been properly prepared, signed by the required officers of the Company and maintained as per the relevant provisions of the Companies Act, 2013 and were found to be in order; ii. All the required attachments have been completely and legibly attached to this form. To be digitally signed by: Chartered accountant (in whole-time practice) or DSC BOX</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_14" name="wrap">
+              <content>
+                <p>Cost accountant (in whole-time practice) or</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_15" name="wrap">
+              <content>
+                <p>Company secretary (in whole-time practice)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_16" name="wrap">
+              <content>
+                <p>Whether associate or fellow:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_17" name="wrap">
+              <content>
+                <p>Associate Fellow</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_18" name="wrap">
+              <content>
+                <p>Membership number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_19" name="wrap">
+              <content>
+                <p>Certificate of practice number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_20" name="wrap">
+              <content>
+                <p>Declaration by Statutory Auditor *Statement of affairs duly certified by the Auditor(s) of the Max 2 MB Choose Remove Download Company not older than 30 days from the date of the application File</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_21" name="wrap">
+              <content>
+                <p>Statement of affairs attached to the form in excel is made up to a day, not more than thirty days before the date of application</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_22" name="wrap">
+              <content>
+                <p>I hereby duly certify that the company is complying with Rule 3 of the Company (Miscellaneous) Rules, 2014</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_23" name="wrap">
+              <content>
+                <p>*To be digitally signed by DSC BOX</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_24" name="wrap">
+              <content>
+                <p>*Name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_25" name="wrap">
+              <content>
+                <p>*Designation</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_26" name="wrap">
+              <content>
+                <p>*Whether associate or fellow: Associate Fellow</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_27" name="wrap">
+              <content>
+                <p>*Membership number/Certificate of practice number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_28" name="wrap">
+              <content>
+                <p>Save Submit</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is drawn to provisions of <ref href="/akn/in/act/2013/18/~sec_447">section 447</ref> read with 448 and 449 of the Companies Act, 2013 which provide for punishment for false statement / certificate and punishment for false evidence respectively.</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date (DD/MM/YYYY)</p>
+                <p>Digital signature of the authorising officer DSC BOX This eForm is hereby approved</p>
+                <p>This eForm is hereby rejected DSC BOX</p>
+                <p>Date of signing (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E" />
+                <FRBRalias value="The Companies (Miscellaneous) Rules, 2014: Form No. MSC-2" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="253E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. MSC-2</p>
+            <p class="heading">Certificate of status of a Dormant Company</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_455__subsec_2">sub-section (2) of section 455</ref> read with <ref href="#rule_4">rule 4</ref> of Companies (Miscellaneous)</p>
+                <p>Rules, 2014]</p>
+                <p>Corporate Identity Number: ---------------------Date of issue of certificate of incorporation: Name of the company: I hereby certify that the above named company has this day been declared as Dormant Company as per the provisions of <ref href="/akn/in/act/2013/18/~sec_455__subsec_2">Section 455(2) of the Companies Act, 2013</ref> on the basis of the application filed by the Company under <ref href="/akn/in/act/2013/18/~sec_455__subsec_1">Section 455(1)</ref>. Given under my hand at ------------- this ---- day of ------two thousand---Sd/-ROC/DROC/AROC ------------------------State</p>
+                <p>______________________________________________________________ Note: This certificate declaring the dormant status of the Company is being issued on the basis of the application filed by the Company only. The Company may get its status revived to ‘Active’ on compliance of the provisions of <ref href="/akn/in/act/2013/18/~sec_455__subsec_5">Section 455(5) of the Act</ref>. The name of the Company can also be struck off under <ref href="/akn/in/act/2013/18/~sec_455__subsec_6">Section 455(6) of the Act</ref>. The stakeholders are advised to check the latest status of the Company on www.mca.gov.in/MCA21/.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3__ver_20140401" wId="sched_3" period="#tg_4">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/!schedule_3_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E" />
+                <FRBRalias value="The Companies (Miscellaneous) Rules, 2014: FORM NO. MSC.3" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="253E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_3_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_3_20140401.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. MSC.3</p>
+            <p class="heading">[Pursuant to Section 4 5 5 (5) of The Return of dormant</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__ver_20140401__intro">
+              <content>
+                <p>Companies Act, 2013 and rule <ref href="#rule_7">7</ref> and <ref href="#rule_8">8</ref>
+                </p>
+                <p>companies</p>
+                <p>of the Companies (Miscellaneous) Rules, 2014]</p>
+                <p>Form language o English o Hindi</p>
+                <p>Refer the instruction kit for filing the form.</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_3__ver_20140401__para_1">
+              <num>1.</num>
+              <content>
+                <p>*(a) CIN Pre-fill (b) GLN</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_2">
+              <num>2.</num>
+              <clause eId="sched_3__ver_20140401__para_2__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Name of the company</p>
+                </content>
+              </clause>
+              <clause eId="sched_3__ver_20140401__para_2__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Registered office address</p>
+                </content>
+              </clause>
+              <clause eId="sched_3__ver_20140401__para_2__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>email Id</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_3">
+              <num>3.</num>
+              <content>
+                <p>Date of issue of certificate of dormant company</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_4">
+              <num>4.</num>
+              <content>
+                <p>*Brief particulars of the principal business activities of the company</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_5">
+              <num>5.</num>
+              <content>
+                <p>*Financial year end date to which this return relates</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_6">
+              <num>6.</num>
+              <content>
+                <p>*Number of directors</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_7">
+              <num>7.</num>
+              <content>
+                <p>Particulars of the Board meeting(s) held</p>
+                <p>S. No. Date of meeting Total number of Directors as Total No. of Directors present on the Date of Meeting in the Date of Meeting 1</p>
+                <p>2</p>
+                <p>3</p>
+                <p>4</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_8">
+              <num>8.</num>
+              <content>
+                <p>Change in the management of the company</p>
+                <p>Date of change Names of the key persons Reason(s) of change</p>
+                <p>in the new Management</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_9">
+              <num>9.</num>
+              <content>
+                <p>Statement of transactions other than significant accounting transactions; if any Particulars Amount (in Rupees) Payments for maintenance of its office and records</p>
+                <p>Payments made to fulfill the requirements of theAct</p>
+                <p>Payment of fees to Registrar</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_10">
+              <num>10.</num>
+              <content>
+                <p>Particulars of allotment of shares, if any (a) Date of allotting the shares (latest date in the current year) (b) Purpose of allotment (c) Number of shares allotted (d) Face value per share (e) Paid up value of such shares (f) Consideration received in</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_11">
+              <num>11.</num>
+              <content>
+                <p>*Particulars of the annual fee (Amount in Rupees) (Enter the amount to be paid along with this form)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_12">
+              <num>12.</num>
+              <content>
+                <p>*Whether any significant transaction is carried out during the year o Yes o No If yes, brief</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_3__ver_20140401__para_13">
+              <num>13.</num>
+              <content>
+                <p>Shareholding pattern of the company S. Category of share holders Percentage as on Percentage as on No.</p>
+                <p>1. Government (Central and State) 2. Government Companies 3. Public financial institutions 4. Nationalized or other bank(s) 5. Mutual Funds 6. Venture Capital 7. Foreign holdings (Foreign Institutional Investors, Foreign companies, Non-resident Indians, Foreign financial institutions or Overseas corporate bodies) 8. Bodies Corporate (not mentioned above) 9. Directors or relatives of directors 10. Other top fifty shareholders (other than mentioned above) 11. Others 12. Total Total number of shareholders</p>
+                <p>Attachments 1. *Copy of Board resolution showing authorization given for</p>
+                <p>Attach</p>
+                <p>filing this declaration;</p>
+                <p>Attach</p>
+                <p>2. *Duly audited statement of financial position;</p>
+                <p>Attach</p>
+                <p>3. Optional attachment(s), if any.</p>
+                <p>Declaration</p>
+                <p>I am authorized by the Board of Directors of the Company vide resolution no* dated* to sign this form and declare that all the requirements of Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. It is further declared that all the required attachments have been completely, correctly and legibly attached to this form. The status of the Company continues to be a Dormant Company under <ref href="/akn/in/act/2013/18/~sec_455__subsec_1">Section 455(1) of the Act</ref> as on date. *To be digitally signed by DSC Box</p>
+                <p>*Designation *DIN of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of the secretary</p>
+              </content>
+            </paragraph>
+            <hcontainer eId="sched_3__ver_20140401__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is also drawn to the provisions of <ref href="/akn/in/act/2013/18/~sec_448">section 448 of the Act</ref> which provides for punishment for false statements.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" wId="sched_3" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E" />
+                <FRBRalias value="The Companies (Miscellaneous) Rules, 2014: Form No. MSC-3" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="253E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. MSC-3</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__intro">
+              <content>
+                <p>English Hindi</p>
+                <p>Return of dormant company [Pursuant to <ref href="/akn/in/act/2013/18/~sec_455__subsec_5">sub-section (5) of section 455 of the Companies Act, 2013</ref> read with rule <ref href="#rule_7">7</ref> and <ref href="#rule_8">8</ref> of the Companies (Miscellaneous) Rules, 2014]</p>
+                <p>Refer instruction kit for filing the form All fields marked in * are mandatory</p>
+                <p>Company Information 1 *Corporate Identity Number (CIN)</p>
+                <p>2 (a) *Name of the company (b) *Registered office address (c) *Email ID</p>
+                <p>3 *Date of issue of certificate of dormant company (DD/MM/YYYY)</p>
+                <p>4 *Brief particulars of the principal business activities of the company</p>
+                <p>5 *Financial year end date to which this return relates (DD/MM/YYYY)</p>
+                <p>Board Meeting Details 6 (a) Particulars of the Board meeting(s) held S. Date of meeting Total number of Directors as on the Total number of Directors present</p>
+                <p>No. (DD/MM/YYYY) date of meeting in the date of meeting</p>
+                <p>(b) (c) (d) (e)</p>
+                <p>7 (i) Details of directors and Key managerial personnel as on the closure of financial year</p>
+                <p>(b) If yes, brief 12 Shareholding pattern of the company S Category of shareholders Percentage as on Percentage as on No (DD/MM/YYYY) (DD/MM/YYYY) .</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_3__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>* Number of Directors and Key managerial personnel</p>
+                <p>(who is not director) as on the financial year end date</p>
+                <p>Date of cessation (after closure of</p>
+                <p>*Number of equity share(s)</p>
+                <p>Name DIN/PAN Designation financial year: If any)</p>
+                <p>held</p>
+                <p>(DD/MM/YYYY)</p>
+              </content>
+            </clause>
+            <clause eId="sched_3__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>(c) (d) (e) (f)</p>
+                <p>(ii) Particulars of change in director(s) and Key managerial personnel during the year</p>
+              </content>
+            </clause>
+            <clause eId="sched_3__cl_a_dup">
+              <num>(a)</num>
+              <content>
+                <p>*Number of Directors and Key managerial personnel</p>
+                <p>change during the financial year</p>
+                <p>Designation at Date of appointment/ change in</p>
+                <p>the beginning / designation/ cessation Nature of change (Appointment/ Change in Name DIN/PAN during the (DD/MM/YYYY) designation/ Cessation)</p>
+                <p>financial year</p>
+              </content>
+            </clause>
+            <clause eId="sched_3__cl_b_dup">
+              <num>(b)</num>
+              <content>
+                <p>(c) (d) (e) (f)</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_3__wrap_1" name="wrap">
+              <content>
+                <p>8 Statement of transactions other than significant accounting transactions; if any</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_3__cl_a_dup_dup">
+              <num>(a)</num>
+              <content>
+                <p>Payments for maintenance of its office and records</p>
+              </content>
+            </clause>
+            <clause eId="sched_3__cl_b_dup_dup">
+              <num>(b)</num>
+              <content>
+                <p>Payments made to fulfill the requirements of the Act</p>
+              </content>
+            </clause>
+            <clause eId="sched_3__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>Payment of fees to Registrar</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_3__wrap_2" name="wrap">
+              <content>
+                <p>9 Break-up of paid-up share capital</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_3" name="wrap">
+              <content>
+                <p>Type of shares Equity Shares Preference shares</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_4" name="wrap">
+              <content>
+                <p>Number of class in Equity shares</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_5" name="wrap">
+              <content>
+                <p>Number of class in Preference shares</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_6" name="wrap">
+              <content>
+                <p>For equity shares, please fill below fields</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_7" name="wrap">
+              <content>
+                <p>Class of Shares Number of Total Nominal Total Paid- up Total Premium</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_8" name="wrap">
+              <content>
+                <p>shares Amount amount</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_9" name="wrap">
+              <content>
+                <p>Equity Description of the class shares</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_10" name="wrap">
+              <content>
+                <p>*At the beginning of the year</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_11" name="wrap">
+              <content>
+                <p>*Increase during the year</p>
+              </content>
+            </hcontainer>
+            <subclause eId="sched_3__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>*Public Issue</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>*Rights Issue</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>*Bonus Issue Class of Shares Number of Total Nominal Total Paid- up Total Premium shares Amount amount</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>*Private placement/ Preferential Allotment (v) *ESOPs</p>
+                <p>(vi) *Sweat Equity shares allotted (vii) *Conversion of preference shares (viii) *Conversion of Debentures</p>
+                <p>(ix) *GDRs/ADRs</p>
+                <p>(x) Others specify</p>
+                <p>*Decrease during the year</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_i_dup">
+              <num>(i)</num>
+              <content>
+                <p>*Buy back of shares</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_ii_dup">
+              <num>(ii)</num>
+              <content>
+                <p>*Shares Forfeited</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_iii_dup">
+              <num>(iii)</num>
+              <content>
+                <p>*Reduction of share capital</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_iv_dup">
+              <num>(iv)</num>
+              <content>
+                <p>Others specify</p>
+                <p>*At the end of the year</p>
+                <p>For preference shares, please fill below fields Class of Shares Number of Total Nominal Total Paid- up Total shares Amount amount Premium Preference Shares</p>
+                <p>*Description of the class</p>
+                <p>*At the beginning of the year *Increase during the year (i) *Issue of shares</p>
+                <p>(ii) *Re-issue of fortifies shares</p>
+                <p>(iii) Others, specify</p>
+                <p>*Decrease during the year</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_i_dup_dup">
+              <num>(i)</num>
+              <content>
+                <p>*Redemption of shares</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_ii_dup_dup">
+              <num>(ii)</num>
+              <content>
+                <p>*Shares Forfeited</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_iii_dup_dup">
+              <num>(iii)</num>
+              <content>
+                <p>*Reduction of share capita</p>
+              </content>
+            </subclause>
+            <subclause eId="sched_3__subcl_iv_dup_dup">
+              <num>(iv)</num>
+              <content>
+                <p>Others, specify</p>
+              </content>
+            </subclause>
+            <hcontainer eId="sched_3__wrap_12" name="wrap">
+              <content>
+                <p>*At the end of the year</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_13" name="wrap">
+              <content>
+                <p>10 *Particulars of the annual fee (Amount in Rupees) (Enter the amount to be paid along with this form)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_14" name="wrap">
+              <content>
+                <p>11 (a) *Whether any significant transaction is carried out during the year Yes No</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_15" name="wrap">
+              <content>
+                <p>1 Government (Central and State)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_16" name="wrap">
+              <content>
+                <p>2 Government Companies</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_17" name="wrap">
+              <content>
+                <p>3 Public financial institutions</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_18" name="wrap">
+              <content>
+                <p>4 Nationalized or other bank(s)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_19" name="wrap">
+              <content>
+                <p>5 Mutual Funds</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_20" name="wrap">
+              <content>
+                <p>6 Venture Capital</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_21" name="wrap">
+              <content>
+                <p>7 Foreign holdings (Foreign Institutional Investors, Foreign companies, Non-resident Indians, Foreign financial institutions or Overseas corporate bodies) 8 Bodies Corporate (not mentioned above)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_22" name="wrap">
+              <content>
+                <p>9 Directors or relatives of directors</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_23" name="wrap">
+              <content>
+                <p>10 Other top fifty shareholders (other than mentioned above)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_24" name="wrap">
+              <content>
+                <p>11 Others</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_25" name="wrap">
+              <content>
+                <p>12 Total</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_26" name="wrap">
+              <content>
+                <p>Total number of shareholders</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_27" name="wrap">
+              <content>
+                <p>Attachments</p>
+              </content>
+            </hcontainer>
+            <clause eId="sched_3__cl_a_dup_dup_dup">
+              <num>(a)</num>
+              <content>
+                <p>*Duly audited statement of financial position Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+                <p>Max 2 MB Choose Remove Download</p>
+              </content>
+            </clause>
+            <clause eId="sched_3__cl_b_dup_dup_dup">
+              <num>(b)</num>
+              <content>
+                <p>Optional attachment(s), if any</p>
+                <p>File</p>
+              </content>
+            </clause>
+            <hcontainer eId="sched_3__wrap_28" name="wrap">
+              <content>
+                <p>Declaration</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_29" name="wrap">
+              <content>
+                <p>I am authorised by the Board of Directors of the Company vide resolution no.* dated (DD/MM/YYYY)* to sign this Form and declare that all the require ments of the Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been compiled with. It is further declared that all the required attachments have been completely, correctly and legibly attached to this form.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_30" name="wrap">
+              <content>
+                <p>*The status of the Company continues to be a Dormant Company under <ref href="/akn/in/act/2013/18/~sec_455__subsec_1">Section 455(1) of the Act</ref> as on date.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_31" name="wrap">
+              <content>
+                <p>DSC BOX *To be digitally signed by</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_32" name="wrap">
+              <content>
+                <p>*Designation (Director/Manager/ Company Secretary/CFO/CEO) *Director identification number of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of the company secretary</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_33" name="wrap">
+              <content>
+                <p>Certificate by Practicing Professional I declare that I have been duly engaged for the purpose of certification of this form. This is hereby certified that I have gone through the provisions of the Companies Act, 2013 and rules thereunder for the subject matter of this form and matters incidental thereto and I have verified the above particulars (including attachment(s)) from the original/certified records maintained by the Company/applicant which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_34" name="wrap">
+              <content>
+                <p>I further certify that:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_35" name="wrap">
+              <content>
+                <p>i. The said records have been properly prepared, signed by the required officers of the Company and maintained as per the relevant provisions of the Companies Act, 2013 and were found to be in order;</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_36" name="wrap">
+              <content>
+                <p>ii. All the required attachments have been completely and legibly attached to this form.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_37" name="wrap">
+              <content>
+                <p>To be digitally signed by: DSC BOX</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_38" name="wrap">
+              <content>
+                <p>Chartered accountant (in whole-time practice) or</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_39" name="wrap">
+              <content>
+                <p>Cost accountant (in whole-time practice) or</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_40" name="wrap">
+              <content>
+                <p>Company secretary (in whole-time practice)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_41" name="wrap">
+              <content>
+                <p>Whether associate or fellow:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_42" name="wrap">
+              <content>
+                <p>Associate Fellow</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_43" name="wrap">
+              <content>
+                <p>Membership number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_44" name="wrap">
+              <content>
+                <p>Certificate of practice number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_45" name="wrap">
+              <content>
+                <p>Save Submit</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is drawn to provisions of <ref href="/akn/in/act/2013/18/~sec_447">section 447</ref> read with 448 and 449 of the Companies Act, 2013 which provide for punishment for false statement / certificate and punishment for false evidence respectively.</p>
+                <p>This eForm has been taken on file maintained by the Registrar of Companies through electronic mode and on the basis of statement of correctness given by the company.</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4__ver_20140401" wId="sched_4" period="#tg_4">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/!schedule_4_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E" />
+                <FRBRalias value="The Companies (Miscellaneous) Rules, 2014: FORM MSC-4" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="253E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_4_20140401" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_4_20140401.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM MSC-4</p>
+            <p class="heading">[Pursuant to Section 4 5 5 (5) of the Application for</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_4__ver_20140401__intro">
+              <content>
+                <p>Companies Act, 2013 and <ref href="#rule_8">rule 8</ref> of the seeking status of Companies (Miscellaneous) Rules, 2014] active company</p>
+                <p>Form language o English o Hindi Refer the instruction kit for filing the form.</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_4__ver_20140401__para_1">
+              <num>1.</num>
+              <content>
+                <p>*(a) CIN Pre-fill (b) GLN</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_4__ver_20140401__para_2">
+              <num>2.</num>
+              <clause eId="sched_4__ver_20140401__para_2__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Name of the company</p>
+                </content>
+              </clause>
+              <clause eId="sched_4__ver_20140401__para_2__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>Registered office address</p>
+                </content>
+              </clause>
+              <clause eId="sched_4__ver_20140401__para_2__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>email Id</p>
+                </content>
+              </clause>
+            </paragraph>
+            <paragraph eId="sched_4__ver_20140401__para_3">
+              <num>3.</num>
+              <content>
+                <p>*SRN of Form No. MSC.1 filed for seeking status of dormant company</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_4__ver_20140401__para_4">
+              <num>4.</num>
+              <content>
+                <p>SRN of latest declaration filed in Form No. MSC.3</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_4__ver_20140401__para_5">
+              <num>5.</num>
+              <content>
+                <p>*Company remained in dormant status since</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_4__ver_20140401__para_6">
+              <num>6.</num>
+              <content>
+                <p>*Reasons of dormant status (whether for future project or due to failure to respond to notice under <ref href="/akn/in/act/2013/18/~sec_455__subsec_4">sub-section (4) of section 455</ref> or for any other reason)</p>
+                <p>I *, do hereby apply for changing the status of the Company from Dormant to Active as per the provisions of <ref href="/akn/in/act/2013/18/~sec_455__subsec_5">sub- section (5) of section 455 of the Companies Act, 2013</ref>.</p>
+                <p>Attachments</p>
+                <p>1.*Copy of Board resolution authorizing the filing of this application; Attach 2. Optional attachment(s), if any</p>
+                <p>Attach</p>
+                <p>Declaration</p>
+                <p>I am authorized by the Board of Directors of the Company vide resolution number * dated* to sign this form and declare that all the requirements of Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. It is further declared that all the required attachments have been completely, correctly and legibly attached to this form.</p>
+                <p>*To be digitally signed by DSC Box *Designation</p>
+                <p>*DIN of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of the company secretary</p>
+              </content>
+            </paragraph>
+            <hcontainer eId="sched_4__ver_20140401__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is also drawn to the provisions of <ref href="/akn/in/act/2013/18/~sec_448">section 448 of the Act</ref> which provides for punishment for false statements.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4" wId="sched_4" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E" />
+                <FRBRalias value="The Companies (Miscellaneous) Rules, 2014: Form No. MSC-4" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="253E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_4.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. MSC-4</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_4__intro">
+              <content>
+                <p>English Hindi</p>
+                <p>Application for seeking status of active company [Pursuant to <ref href="/akn/in/act/2013/18/~sec_455__subsec_5">sub-section (5) of section 455 of the Companies Act, 2013</ref> read with <ref href="#rule_8">rule 8 of the Companies (Miscellaneous) Rules, 2014</ref>]</p>
+                <p>Refer instruction kit for filing the form All fields marked in * are mandatory Company Information</p>
+                <p>1 (a) *Corporate Identity Number (CIN) (b) *Name of the company (c) *Registered office address (d) *Email ID</p>
+                <p>Compliance related details</p>
+                <p>2 (a) *Whether the company seeks to obtain Active status on account of non-compliance Yes No of any condition of 'Dormant company' as specified in <ref href="#rule_8__subrule_3">Rule 8(3) of the Companies (Miscellaneous) Rules, 2014</ref> (b) Description of non-compliance condition (c) Date of non-compliance (DD/MM/YYYY)</p>
+                <p>SRN Details</p>
+                <p>3 (a) *Service Request Number (SRN) of Form No.MSC-1 filed for seeking status of dormant company (b) Service Request Number (SRN) of latest return filed in Form No. MSC-3, if any</p>
+                <p>Other Details 4 *Company remained in dormant status since (DD/MM/YYYY)</p>
+                <p>5 *Reasons of dormant status (whether for reasons stated under <ref href="/akn/in/act/2013/18/~sec_455__subsec_1">sub section (1) of section 455</ref> or on account of notice issued by ROC to declare the company as a Dormant company under <ref href="/akn/in/act/2013/18/~sec_455__subsec_4">sub-section (4) of section 455</ref>)</p>
+                <p>6 *I do hereby apply for changing the status of the Company from Dormant to Active as per the provisions of <ref href="/akn/in/act/2013/18/~sec_455__subsec_5">sub- section (5) of section 455 of the Companies Act, 2013</ref>
+                </p>
+                <p>Attachments</p>
+                <p>Optional attachment(s), if any Max 2 MB Choose Remove Download</p>
+                <p>File</p>
+                <p>Declaration</p>
+                <p>I am authorised by the Board of Directors of the Company vide resolution no. * dated (DD/MM/YYYY)* to sign this form and declare that all the requirements of Companies Act,2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been compiled with. It is further declared that all the required attachments have been completely, correctly and legibly attached to this form. DSC BOX *To be digitally signed by</p>
+                <p>*Designation (Director/Manager/ Company Secretary/CFO/CEO) *Director identification number of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of the company secretary</p>
+                <p>Certificate by Practicing Professional I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder for the subject matter of this form and matters incidental thereto and I have verified the above particulars (including attachment(s)) from the original/certified records maintained by the Company/applicant which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed. I further certify that: i. The said records have been properly prepared, signed by the required officers of the Company and maintained as per the relevant provisions of the Companies Act, 2013 and were found to be in order; ii. All the required attachments have been completely and legibly attached to this form.</p>
+                <p>To be digitally signed by: DSC BOX Chartered accountant (in whole-time practice) or Cost accountant (in whole-time practice) or Company secretary (in whole-time practice) Whether associate or fellow:</p>
+                <p>Associate Fellow</p>
+                <p>Membership number Certificate of practice number</p>
+                <p>Save Submit</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__hcontainer_1" name="note">
+              <num>Note:</num>
+              <content>
+                <p>Attention is drawn to provisions of <ref href="/akn/in/act/2013/18/~sec_447">section 447</ref> read with 448 and 449 of the Companies Act, 2013 which provide for punishment for false statements/ certificate and punishment for false evidence respectively.</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date (DD/MM/YYYY)</p>
+                <p>Digital signature of the authorising officer DSC BOX This eForm is hereby approved DSC BOX This eForm is hereby rejected</p>
+                <p>Date of signing (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_5" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/!schedule_5" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E" />
+                <FRBRalias value="The Companies (Miscellaneous) Rules, 2014: Form No. MSC-5" name="title" />
+                <FRBRdate date="2014-03-31" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="253E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_5" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23" />
+                <FRBRdate date="2023-01-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_5.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. MSC-5</p>
+            <p class="heading">Certificate of status of an active Company</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_5__intro">
+              <content>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_455__subsec_5">sub-section (5) of section 455</ref> read with <ref href="#rule_8__subrule_2">rule 8(2)</ref> of Companies</p>
+                <p>(Miscellaneous) Rules, 2014]</p>
+                <p>Corporate Identity Number: ---------------------Date of issue of certificate of incorporation:</p>
+                <p>Date of issue of certificate of status as dormant company:</p>
+                <p>Name of the company:</p>
+                <p>I hereby certify that the above named company has this day been declared as</p>
+                <p>Active Company as per the provisions of <ref href="/akn/in/act/2013/18/~sec_455__subsec_5">Section 455(5) of the Companies Act</ref>,</p>
+                <p>2013 on the basis of the application filed by the Company under <ref href="/akn/in/act/2013/18/~sec_455__subsec_5">Section 455(5)</ref>.</p>
+                <p>Given under my hand at ------------- this ---- day of ------two thousand---Sd/-ROC/DROC/AROC</p>
+                <p>State</p>
+                <p>_____________________________________________________________</p>
+                <p>Note: This certificate declaring the active status of the Company is being issued on</p>
+                <p>the basis of the application filed by the Company only. The stakeholders are advised to check the latest status of the Company on www.mca.gov.in/MCA21/.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

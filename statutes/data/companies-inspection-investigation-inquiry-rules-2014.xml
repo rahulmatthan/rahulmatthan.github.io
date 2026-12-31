@@ -1,0 +1,255 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2014/247E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/247E" />
+          <FRBRalias value="The Companies (Inspection, Investigation and Inquiry) Rules, 2014" name="title" />
+          <FRBRdate date="2014-04-01" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="247E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2014/247E/eng@2014-04-01/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/247E/eng@2014-04-01" />
+          <FRBRdate date="2014-04-01" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2014/247E/eng@2014-04-01/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2014/247E/eng@2014-04-01.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2014-04-01" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="179" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2014-04-01" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20140401_1" date="2014-04-01" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_211__subsec_2" />
+            <source href="/akn/in/act/2013/18/~sec_211__subsec_5" />
+            <source href="/akn/in/act/2013/18/~sec_214" />
+            <source href="/akn/in/act/2013/18/~sec_210__subsec_3" />
+            <source href="/akn/in/act/2013/18/~sec_217__subsec_11" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_2" />
+            <destination href="/akn/in/act/gsr/2014/247E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20140401_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2014/247E/eng@2014-04-01" showAs="The Companies (Inspection, Investigation and Inquiry) Rules, 2014" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2014-03-31">New Delhi, the 31st March, 2014</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 247(E).—In exercise of the powers conferred under <ref href="/akn/in/act/2013/18/~sec_211__subsec_2">sub-section (2) of Section 211</ref>, <ref href="/akn/in/act/2013/18/~sec_211__subsec_5">sub-section (5) of Section 211</ref>, <ref href="/akn/in/act/2013/18/~sec_214">Section 214</ref>, <ref href="/akn/in/act/2013/18/~sec_210__subsec_3">sub-section (3) of Section 210</ref>, and <ref href="/akn/in/act/2013/18/~sec_217__subsec_11">sub-section (11) of Section 217</ref>, read with sub-sections <ref href="/akn/in/act/2013/18/~sec_469__subsec_1">(1)</ref> and <ref href="/akn/in/act/2013/18/~sec_469__subsec_2">(2)</ref> of Section 469 of the Companies Act, 2013 (18 of 2013) and in supersession of the Companies (Central Government’s) General Rules and Forms, 1956 or any other relevant rules prescribed under the Companies Act, 1956 (1 of 1956) on matters covered under these rules, except as respects things done or omitted to be done before such supersession, the Central Government hereby makes the following rules, namely:—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Inspection, Investigation and Inquiry) Rules, 2014.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the 1st day of April, 2014.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,—</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>‘‘Act’’ means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>‘‘Annexure’’ means the Annexure to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>‘‘Fees’’ means the fees as specified in the Companies (Registration offices and fees) Rules, 2014;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Form’’ or “e form” means a form set forth in Annexure to these rules which shall be used for the matter to which it relates;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>‘‘Regional Director’’ means the person appointed by the Central Government in the Ministry of Corporate Affairs as a Regional Director;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>‘‘Section’’ means the section of the Act;</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used in these rules but not defined and defined in the Act or in Companies (Specification of definitions details) Rules, 2014 shall have the meanings respectively assigned to them in the Act and said rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Appointment of persons having expertise in various fields</heading>
+        <content>
+          <p>The Central Government may appoint persons having expertise in the fields of investigations, cyber forensics, financial accounting, management accounting, cost accounting and any other fields as may be necessary for the efficient discharge of Serious Fraud Investigation Office (SFIO) functions under the Act.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Terms and Condition of service</heading>
+        <intro>
+          <p>The terms and conditions of service of Director, experts and other officers and employees of the Serious Fraud Investigation Office under <ref href="/akn/in/act/2013/18/~sec_211__subsec_5">sub-section (5) of Section 211</ref> shall be as unders—</p>
+        </intro>
+        <clause eId="rule_4__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>the terms and conditions of appointment of Director shall be governed by the deputation rules under the Central Staffing Scheme of Government of India;</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>the terms and conditions of service of experts from the Central Government or the State Government or Union territory Government, Public Sector Undertaking, Autonomous Bodies and such other organizations shall be as per the recruitment rules which may be duly notified by the Central Government under article 309 of the Constitution of India;</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>the terms and conditions of service of other officers and employees from the Central Government or the State Government or Union Territory Government, Public Sector Undertaking, Autonomous Bodies and such other organizations shall be as per the recruitment rules which may be duly notified by the Central Government under article 309 of the Constitution of India;</p>
+          </content>
+        </clause>
+        <clause eId="rule_4__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>the Central Government may appoint experts or consultants or other professionals or professional firms on contractual basis as per the Scheme of engagement of experts or consultants which may be duly approved by the Central Government.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Security</heading>
+        <subrule eId="rule_5__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The Central Government may before appointing an inspector under <ref href="/akn/in/act/2013/18/~sec_210__subsec_3">sub-section (3) of Section 210</ref>, require the applicant to give a security not exceeding twenty-five thousand rupees for payment of the costs and expenses of investigation as per the criteria given below—</p>
+          </intro>
+          <hcontainer name="table" eId="rule_5__subrule_1__table_1">
+            <content>
+              <table eId="rule_5__subrule_1__table_1__table_1">
+                <tr>
+                  <th>
+                    <p>S. No</p>
+                  </th>
+                  <th>
+                    <p>Turnover as per previous year balance sheet (Rs.)</p>
+                  </th>
+                  <th>
+                    <p>Amount of security (Rs.)</p>
+                  </th>
+                </tr>
+                <tr>
+                  <td>
+                    <p>1</p>
+                  </td>
+                  <td>
+                    <p>Turnover up to Rs. 50 crore</p>
+                  </td>
+                  <td>
+                    <p>Rs. 10,000</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <p>2</p>
+                  </td>
+                  <td>
+                    <p>Turnover more than Rs. 50 crore and up to 200 crore</p>
+                  </td>
+                  <td>
+                    <p>Rs. 15,000</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <p>3</p>
+                  </td>
+                  <td>
+                    <p>Turnover more than Rs. 200 crore</p>
+                  </td>
+                  <td>
+                    <p>Rs. 25,000</p>
+                  </td>
+                </tr>
+              </table>
+            </content>
+          </hcontainer>
+        </subrule>
+        <subrule eId="rule_5__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The security shall be refunded to the applicant if the investigation results in prosecution.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Letter of Request, as per <ref href="/akn/in/act/2013/18/~sec_217">Section 217</ref>
+        </heading>
+        <content>
+          <p>The letter of request shall be transmitted in such manner as specified by the Ministry of Corporate Affairs.</p>
+        </content>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

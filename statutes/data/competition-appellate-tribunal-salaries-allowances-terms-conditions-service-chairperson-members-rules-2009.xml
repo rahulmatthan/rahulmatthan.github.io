@@ -1,0 +1,764 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2009/137E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2009/137E" />
+          <FRBRalias value="The Competition Appellate Tribunal (Salaries and Allowances and other terms and conditions of service of the Chairperson and other Members) Rules, 2009" name="title" />
+          <FRBRdate date="2009-02-27" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="137E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2009/137E/eng@2011-05-24/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2009/137E/eng@2011-05-24" />
+          <FRBRdate date="2011-05-24" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2009/137E/eng@2011-05-24/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2009/137E/eng@2011-05-24.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2009-02-27" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="119" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2009-02-27" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20090227_1" date="2009-02-27" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20090515_6" date="2009-05-15" source="#gsr_2009_339E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20090515_7" date="2009-05-15" source="#gsr_2009_339E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_omission_20090515_8" date="2009-05-15" source="#gsr_2009_339E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20091116_2" date="2009-11-16" source="#gsr_2009_827E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20091116_4" date="2009-11-16" source="#gsr_2009_827E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20091116_9" date="2009-11-16" source="#gsr_2009_827E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20110524_3" date="2011-05-24" source="#gsr_2011_397E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20110524_5" date="2011-05-24" source="#gsr_2011_397E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20110524_10" date="2011-05-24" source="#gsr_2011_397E" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="repeal" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2009_339E" />
+            <destination href="#rule_17__subrule_1" />
+            <force period="#tg_8" />
+            <old href="#rule_17__subrule_1__ver_20090227">
+              <h:p>before the Minister-in-charge of Ministry of Corporate Affairs</h:p>
+            </old>
+            <new href="#rule_17__subrule_1" />
+          </textualMod>
+          <textualMod type="repeal" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2009_339E" />
+            <destination href="#rule_17__subrule_2" />
+            <force period="#tg_8" />
+            <old href="#rule_17__subrule_2__ver_20090227">
+              <h:p>before the Chairperson</h:p>
+            </old>
+            <new href="#rule_17__subrule_2" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2009_827E" />
+            <destination href="#rule_4" />
+            <force period="#tg_9" />
+            <old href="#rule_4__ver_20090227">
+              <h:p>In case of serving Judge</h:p>
+            </old>
+            <new href="#rule_4">
+              <h:p>In case of serving or retired Judge of the Supreme Court or serving or retired Chief Justice of a High Court</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2009_827E" />
+            <destination href="#rule_7__subrule_1__subcl_i" />
+            <force period="#tg_9" />
+            <old href="#rule_7__subrule_1__subcl_i__ver_20090227">
+              <h:p>A serving Judge of the Supreme Court or Chief Justice of a High Court</h:p>
+            </old>
+            <new href="#rule_7__subrule_1__subcl_i">
+              <h:p>A serving or retired Judge of the Supreme Court or Chief Justice of a High Court</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2009_827E" />
+            <destination href="#rule_7__subrule_1__subcl_i__proviso_1" />
+            <force period="#tg_10" />
+            <old href="#rule_7__subrule_1__subcl_i__proviso_1__ver_20090227">
+              <h:p>Provided that where a serving Judge of the Supreme Court or Chief Justice of a High Court appointed as Chairperson continues to be Chairperson after his retirement from service as a Judge of the Supreme Court or Chief Justice of a High Court, he shall be governed in matter relating to his rights in respect of leave by the Central Civil Services (Leave) Rules, 1972, from the date of his retirement as a Judge of the Supreme Court, as the case may be, of the Chief Justice of a High Court, for the remaining period of his term of office. A person, not being a serving Judge of the Supreme Court or serving Chief Justice of a High Court, appointed as Chairperson shall be governed in matters relating to his rights in respect of leave by the Central Civil Services (Leave) Rules, 1972.</h:p>
+            </old>
+            <new href="#rule_7__subrule_1__subcl_i__proviso_1" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2009_827E" />
+            <destination href="#rule_10" />
+            <force period="#tg_9" />
+            <old href="#rule_10__ver_20090227">
+              <h:p>serving Judge</h:p>
+            </old>
+            <new href="#rule_10">
+              <h:p>serving or retired Judge of the Supreme Court or Chief Justice of a High Court</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_7" bnl:basis="stated">
+            <source href="#gsr_2009_827E" />
+            <destination href="#rule_10" />
+            <force period="#tg_10" />
+            <old href="#rule_10__ver_20090227">
+              <h:p>The retired Judge of the Supreme Court or the Chief Justice of India appointed as the Chairperson and</h:p>
+            </old>
+            <new href="#rule_10" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_8" bnl:basis="stated">
+            <source href="#gsr_2009_827E" />
+            <destination href="#rule_11" />
+            <force period="#tg_9" />
+            <old href="#rule_11__ver_20090227">
+              <h:p>The Chairperson</h:p>
+            </old>
+            <new href="#rule_11">
+              <h:p>When a serving or retired Judge of the Supreme Court or Chief Justice of a High Court is appointed as Chairperson, he shall be entitled to Leave Travel Concession as is admissible to a serving Judge of the Supreme Court or Chief Justice of a High Court, as the case may be;</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_9" bnl:basis="stated">
+            <source href="#gsr_2009_827E" />
+            <destination href="#rule_13" />
+            <force period="#tg_9" />
+            <old href="#rule_13__ver_20090227">
+              <h:p>A Member would be eligible for a fixed reimbursement for the use and maintenance of his personal car for transportation between residence and office as laid down by Department of Personnel and Training from time to time</h:p>
+            </old>
+            <new href="#rule_13">
+              <h:p>A Member shall be entitled for conveyance facilities as are admissible to Group ’A’ officer of the Central Government or State Government drawing an equivalent pay</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_10" bnl:basis="stated">
+            <source href="#gsr_2009_827E" />
+            <destination href="#rule_14" />
+            <force period="#tg_9" />
+            <old href="#rule_14__ver_20090227">
+              <h:p>14. [Accommodation] The Chairperson and Members of the Appellate Authority shall be entitled for a House Rent Allowance at the rate of 30 per cent of the basic pay, if they stay in Delhi. No house would be hired by the Appellate Authority or allotted by the Government. Outside Delhi, Members and the Chairperson would be entitled to rented unfurnished accommodation as laid down by Department of Personnel and Training from time to time.</h:p>
+            </old>
+            <new href="#rule_14">
+              <h:p>14. [Accommodation] The Chairperson and Members of the Appellate Tribunal shall be entitled for General Pool Residential Accommodation. If they do not avail the accommodation facilities, they shall be entitled for House Rent Allowance as is admissible to Group ’A’ officer of the Central Government or State Government drawing an equivalent pay.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_11" bnl:basis="stated">
+            <source href="#gsr_2009_827E" />
+            <destination href="#rule_19" />
+            <force period="#tg_9" />
+            <old href="#rule_19__ver_20090227">
+              <h:p>shall be referred by the Appellate Tribunal to the Central Government for its decision</h:p>
+            </old>
+            <new href="#rule_19">
+              <h:p>shall be determined by the rules and orders for the time being applicable to a serving Judge or Chief Justice of a High Court as the case may be in the case of Chairperson and officer drawing an equivalent pay in the Central Government in case of Member</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_12" bnl:basis="stated">
+            <source href="#gsr_2011_397E" />
+            <destination href="#rule_5__subrule_1" />
+            <force period="#tg_11" />
+            <old href="#rule_5__subrule_1__ver_20090227">
+              <h:p>(1) Subject to the provisions of sub-rule (2)</h:p>
+            </old>
+            <new href="#rule_5__subrule_1" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_13" bnl:basis="stated">
+            <source href="#gsr_2011_397E" />
+            <destination href="#rule_5__subrule_1__proviso_1" />
+            <force period="#tg_12" />
+            <old href="#rule_5__subrule_1__proviso_1__ver_20090227">
+              <h:p>to received</h:p>
+            </old>
+            <new href="#rule_5__subrule_1__proviso_1">
+              <h:p>to receive</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_mc" />
+            <source href="/akn/in/act/2003/12/~sec_53G__subsec_1" />
+            <destination href="/akn/in/act/gsr/2009/137E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20090227_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20091116_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20110524_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20090227_1" end="#e_amendment_20091116_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20090227_1" end="#e_amendment_20110524_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20090227_1" end="#e_amendment_20090515_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20090515_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_omission_20090515_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_amendment_20091116_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_omission_20091116_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_omission_20110524_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_amendment_20110524_5" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2009/137E/eng@2009-02-27" showAs="The Competition Appellate Tribunal (Salaries and Allowances and other terms and conditions of service of the Chairperson and other Members) Rules, 2009" />
+        <passiveRef eId="gsr_2009_339E" href="/akn/in/act/gsr/2009/339E" showAs="The Competition Appellate Tribunal (Salaries and Allowances and other terms and conditions of service of the Chairperson and other Members) Amendment Rules, 2009 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; Gazette (Extraordinary) No. 291 is dated Friday 15 May 2009, as is the notification (corpus rule))" />
+        <passiveRef eId="gsr_2009_827E" href="/akn/in/act/gsr/2009/827E" showAs="The Competition Appellate Tribunal (Salaries and Allowances and other terms and conditions of service of the Chairperson and other Members) Second Amendment Rules, 2009 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; Gazette (Extraordinary) No. 661 is dated Monday 16 November 2009, as is the notification (corpus rule))" />
+        <passiveRef eId="gsr_2011_397E" href="/akn/in/act/gsr/2011/397E" showAs="The Competition Appellate Tribunal (Salaries and Allowances and other terms and conditions of service of the Chairperson and other Members) Amendment Rules, 2011 (rule 1(2): “They shall come into force from the date of their publication in the Official Gazette”; Gazette (Extraordinary) No. 264 is dated Tuesday 24 May 2011, as is the notification (corpus rule))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2009-02-27">New Delhi, the 27th February, 2009</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 137(E).— In exercise of the powers conferred by clause (mc) of sub-section (2) of section 63 read with sub-section (1) of section 53G, of the Competition Act, 2002 (12 of 2003) the Central Government hereby makes the following rules, namely: -</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Competition Appellate Tribunal (Salaries and Allowances and other terms and conditions of service of the Chairperson and other Members) Rules, 2009.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires, –</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>‘Act’ means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>‘Chairperson’ means the Chairperson of the Appellate Tribunal appointed under sub-section (1) of section 53D of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>‘Committee’ means the Selection Committee constituted under Sub-section (1) of section 53E of the Act.</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>‘Member’ means the Member of the Appellate Tribunal appointed under sub-section (2) of section 53D of the Act;</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used in these rules and not defined, but defined in the Act shall have the meanings respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Salary, allowances, etc. of the Chairperson</heading>
+        <clause eId="rule_3__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>When a serving or a retired Judge of the Supreme Court, is appointed as Chairperson, he shall be entitled to a monthly salary, and to such allowances and other benefits, as are admissible to a serving Judge of the Supreme Court.</p>
+          </content>
+        </clause>
+        <clause eId="rule_3__cl_b">
+          <num>(b)</num>
+          <intro>
+            <p>When a serving or a retired Chief Justice of a High Court, is appointed as Chairperson, shall be entitled to a monthly salary and to such allowances and other benefits as are admissible to a serving Chief Justice of the High Court of the Headquarter station of the Appellate Tribunal.</p>
+          </intro>
+          <proviso eId="rule_3__cl_b__proviso_1">
+            <content>
+              <p>Provided that in case the retired Judge of the Supreme Court or the retired Chief Justice of a High Court, is in receipt of, or has received or has become entitled to receive any retirement benefits by way of pension, gratuity, employers contribution to the Contributory Provident Fund or other forms of retirement benefits, the pay of such Chairperson shall be reduced by the gross amount of pension or employers contribution to the Contributory Provident Fund or any other form of retirement benefits, if any (except pension equivalent of gratuity), drawn or to be drawn by him.</p>
+            </content>
+          </proviso>
+        </clause>
+      </rule>
+      <rule eId="rule_4__ver_20090227" wId="rule_4" period="#tg_4">
+        <num>4.</num>
+        <heading>Other conditions of service of Chairperson</heading>
+        <content>
+          <p>In case of serving Judge appointed to the Appellate Tribunal, the conditions of service of Chairperson for which no provision is made in these rules shall be governed by the Supreme Court Judges (Conditions of Service) Act, 1958 (41 of 1958), Supreme Court Judges (Travelling Allowance) Rules, 1959 and any other rules made under the Act, or the High Court Judges Act, 1954 (28 of 1954), High Court Judges (Travelling Allowance) Rules, 1956 and any other rule made under the Act, as the case may be.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" wId="rule_4" period="#tg_2">
+        <num>4.</num>
+        <heading>Other conditions of service of Chairperson</heading>
+        <content>
+          <p>In case of serving or retired Judge of the Supreme Court or serving or retired Chief Justice of a High Court appointed to the Appellate Tribunal, the conditions of service of Chairperson for which no provision is made in these rules shall be governed by the Supreme Court Judges (Conditions of Service) Act, 1958 (41 of 1958), Supreme Court Judges (Travelling Allowance) Rules, 1959 and any other rules made under the Act, or the High Court Judges Act, 1954 (28 of 1954), High Court Judges (Travelling Allowance) Rules, 1956 and any other rule made under the Act, as the case may be.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Salary of Member</heading>
+        <subrule eId="rule_5__subrule_1__ver_20090227" wId="rule_5__subrule_1" period="#tg_5">
+          <num>(1)</num>
+          <intro>
+            <p>Subject to the provisions of sub-rule (2), every Member shall be paid a salary of eighty thousand rupees (fixed) per mensem.</p>
+          </intro>
+          <proviso eId="rule_5__subrule_1__ver_20090227__proviso_1">
+            <content>
+              <p>Provided that in case of appointment of a person as a Member who has retired from the service under the Central Government or a State Government or any local body or authority owned or controlled by the Central Government or State Government or the Supreme Court or a High Court, as the case may be, who is in receipt of, or has received or has become entitled to received any retirement benefits by way of pension, gratuiry, employers contribution to the Contributory Provident Fund or other forms of retirement benefits, the pay of such Member shall be reduced by the gross amount of pension or employers contributions to the Contributory Provident Fund or any other form of retirement benefits, if any (except pension equivalent to gratuiry), drawn or to be drawn by him.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_5__subrule_1" wId="rule_5__subrule_1" period="#tg_3">
+          <intro>
+            <p>, every Member shall be paid a salary of eighty thousand rupees (fixed) per mensem.</p>
+          </intro>
+          <proviso eId="rule_5__subrule_1__proviso_1__ver_20090227" wId="rule_5__subrule_1__proviso_1" period="#tg_5">
+            <content>
+              <p>Provided that in case of appointment of a person as a Member who has retired from the service under the Central Government or a State Government or any local body or authority owned or controlled by the Central Government or State Government or the Supreme Court or a High Court, as the case may be, who is in receipt of, or has received or has become entitled to received any retirement benefits by way of pension, gratuiry, employers contribution to the Contributory Provident Fund or other forms of retirement benefits, the pay of such Member shall be reduced by the gross amount of pension or employers contributions to the Contributory Provident Fund or any other form of retirement benefits, if any (except pension equivalent to gratuiry), drawn or to be drawn by him.</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_5__subrule_1__proviso_1" wId="rule_5__subrule_1__proviso_1" period="#tg_3">
+            <content>
+              <p>Provided that in case of appointment of a person as a Member who has retired from the service under the Central Government or a State Government or any local body or authority owned or controlled by the Central Government or State Government or the Supreme Court or a High Court, as the case may be, who is in receipt of, or has received or has become entitled to receive any retirement benefits by way of pension, gratuiry, employers contribution to the Contributory Provident Fund or other forms of retirement benefits, the pay of such Member shall be reduced by the gross amount of pension or employers contributions to the Contributory Provident Fund or any other form of retirement benefits, if any (except pension equivalent to gratuiry), drawn or to be drawn by him.</p>
+            </content>
+          </proviso>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Dearness Allowance and other Allowances</heading>
+        <subrule eId="rule_6__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Chairperson who is or has been a Judge of the Supreme Court or Chief Justice of a High Court shall receive dearness allowance at the rate admissible to a Judge of the Supreme Court or the Chief Justice of a High Court, as the case may be as per orders issued by the concerned Courts from time to time.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Member shall receive dearness allowance and other allowances at the rates admissible to a Group 'A' Officer of the Central Government drawing an equivalent pay.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Leave</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The grant of leave to Chairperson and Members of the Appellate Tribunal shall be governed as under:-</p>
+          </intro>
+          <subclause eId="rule_7__subrule_1__subcl_i__ver_20090227" wId="rule_7__subrule_1__subcl_i" period="#tg_4">
+            <num>(i)</num>
+            <intro>
+              <p>Chairperson: A serving Judge of the Supreme Court or Chief Justice of a High Court appointed as Chairperson shall continue to be governed in matters relating to his rights in respect of leave by the provisions of the Supreme Court Judges (Conditions of Service) Act, 1958 (41 of 1958), or, as the case may be, the High Court Judges (Conditions of Service) Act, 1954 (28 of 1954), and the rules made thereunder:</p>
+            </intro>
+            <proviso eId="rule_7__subrule_1__subcl_i__ver_20090227__proviso_1">
+              <content>
+                <p>Provided that where a serving Judge of the Supreme Court or Chief Justice of a High Court appointed as Chairperson continues to be Chairperson after his retirement from service as a Judge of the Supreme Court or Chief Justice of a High Court, he shall be governed in matter relating to his rights in respect of leave by the Central Civil Services (Leave) Rules, 1972, from the date of his retirement as a Judge of the Supreme Court, as the case may be, of the Chief Justice of a High Court, for the remaining period of his term of office. A person, not being a serving Judge of the Supreme Court or serving Chief Justice of a High Court, appointed as Chairperson shall be governed in matters relating to his rights in respect of leave by the Central Civil Services (Leave) Rules, 1972.</p>
+              </content>
+            </proviso>
+          </subclause>
+          <subclause eId="rule_7__subrule_1__subcl_i" wId="rule_7__subrule_1__subcl_i" period="#tg_2">
+            <num>(i)</num>
+            <intro>
+              <p>Chairperson: A serving or retired Judge of the Supreme Court or Chief Justice of a High Court appointed as Chairperson shall continue to be governed in matters relating to his rights in respect of leave by the provisions of the Supreme Court Judges (Conditions of Service) Act, 1958 (41 of 1958), or, as the case may be, the High Court Judges (Conditions of Service) Act, 1954 (28 of 1954), and the rules made thereunder:</p>
+            </intro>
+            <proviso eId="rule_7__subrule_1__subcl_i__proviso_1__ver_20090227" wId="rule_7__subrule_1__subcl_i__proviso_1" period="#tg_4">
+              <content>
+                <p>Provided that where a serving Judge of the Supreme Court or Chief Justice of a High Court appointed as Chairperson continues to be Chairperson after his retirement from service as a Judge of the Supreme Court or Chief Justice of a High Court, he shall be governed in matter relating to his rights in respect of leave by the Central Civil Services (Leave) Rules, 1972, from the date of his retirement as a Judge of the Supreme Court, as the case may be, of the Chief Justice of a High Court, for the remaining period of his term of office. A person, not being a serving Judge of the Supreme Court or serving Chief Justice of a High Court, appointed as Chairperson shall be governed in matters relating to his rights in respect of leave by the Central Civil Services (Leave) Rules, 1972.</p>
+              </content>
+            </proviso>
+            <proviso eId="rule_7__subrule_1__subcl_i__proviso_1" wId="rule_7__subrule_1__subcl_i__proviso_1" period="#tg_2" status="removed">
+              <content>
+                <p />
+              </content>
+            </proviso>
+          </subclause>
+          <subclause eId="rule_7__subrule_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>Member: The Member shall be governed in the matters relating to his rights in respect of leave by the Central Civil Services (Leave) Rules, 1972.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The payment of leave salary to the persons appointed as Chairpersons after their retirement from the Supreme Court or the High Court and Members during leave shall be governed by rule 40 of the Central Civil Services (Leave) Rules, 1972.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Chairperson and Members shall be entitled to encashment of leave in respect of the Earned Leave standing to his credit, subject to the condition that maximum leave encashment, including received at the time of retirement from previous service shall not in any case exceed the prescribed limit of 300 days.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Leave sanctioning authority</heading>
+        <content>
+          <p>In the case of the Chairperson, the Minister in charge of the Ministry of Corporate Affairs, and in the case of a Member, the Chairperson, shall be the leave sanctioning authority.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Pension</heading>
+        <content>
+          <p>The Chairperson and a Member shall have the option either to be governed by New Pension Scheme or annuitization or complete withdrawal of the corpus plus accretion.</p>
+        </content>
+      </rule>
+      <rule eId="rule_10__ver_20090227" wId="rule_10" period="#tg_4">
+        <num>10.</num>
+        <heading>Travelling Allowance</heading>
+        <content>
+          <p>When a serving Judge is appointed to the Appellate Tribunal as Chairperson he while on tour or on transfer (including the journey undertaken to join Appellate Tribunal or on the expiry of his term with the Appellate Tribunal to proceed to his home town) shall be entitled to travelling allowance, daily allowances, transportation of personal effects and other similar matters at the same scale and at the same rates as are applicable to Supreme Court Judge or Chief Justice of High Courts as per orders issued by the concerned Courts from time to time. The retired Judge of the Supreme Court or the Chief Justice of India appointed as the Chairperson and Members of Appellate Tribunal, while on tour or on transfer (including the journey undertaken to join Appellate Tribunal or on the expiry of his term with the Appellate Tribunal to proceed to his home town) shall be entitled to travelling allowance, daily allowances, transportation of personal effects and other similar matters at the same scale and at the same rates as are applicable to Group 'A’ Officers of the Central Government or State Government drawing an equivalent pay.</p>
+        </content>
+      </rule>
+      <rule eId="rule_10" wId="rule_10" period="#tg_2">
+        <num>10.</num>
+        <heading>Travelling Allowance</heading>
+        <content>
+          <p>When a serving or retired Judge of the Supreme Court or Chief Justice of a High Court is appointed to the Appellate Tribunal as Chairperson he while on tour or on transfer (including the journey undertaken to join Appellate Tribunal or on the expiry of his term with the Appellate Tribunal to proceed to his home town) shall be entitled to travelling allowance, daily allowances, transportation of personal effects and other similar matters at the same scale and at the same rates as are applicable to Supreme Court Judge or Chief Justice of High Courts as per orders issued by the concerned Courts from time to time. Members of Appellate Tribunal, while on tour or on transfer (including the journey undertaken to join Appellate Tribunal or on the expiry of his term with the Appellate Tribunal to proceed to his home town) shall be entitled to travelling allowance, daily allowances, transportation of personal effects and other similar matters at the same scale and at the same rates as are applicable to Group 'A’ Officers of the Central Government or State Government drawing an equivalent pay.</p>
+        </content>
+      </rule>
+      <rule eId="rule_11__ver_20090227" wId="rule_11" period="#tg_4">
+        <num>11.</num>
+        <heading>Leave Travel Concession</heading>
+        <content>
+          <p>The Chairperson and Members of Appellate Tribunal shall be entitled to Leave Travel Concession for self and family as admissible to re-employed pensioners and the entitlement will be that of the highest grade in the Central Government.</p>
+        </content>
+      </rule>
+      <rule eId="rule_11" wId="rule_11" period="#tg_2">
+        <num>11.</num>
+        <heading>Leave Travel Concession</heading>
+        <content>
+          <p>When a serving or retired Judge of the Supreme Court or Chief Justice of a High Court is appointed as Chairperson, he shall be entitled to Leave Travel Concession as is admissible to a serving Judge of the Supreme Court or Chief Justice of a High Court, as the case may be; and Members of Appellate Tribunal shall be entitled to Leave Travel Concession for self and family as admissible to re-employed pensioners and the entitlement will be that of the highest grade in the Central Government.</p>
+        </content>
+      </rule>
+      <rule eId="rule_12" period="#tg_1">
+        <num>12.</num>
+        <heading>Facilities of Medical Treatment</heading>
+        <content>
+          <p>The Chairperson and Members of Appellate Tribunal shall, while in service be entitled to medical treatment and hospital facilities as provided in the Contributory Health Services Rules, 1954 and in places where Central Health Services Scheme is not in operation, the said Chairperson and Member shall be entitled to the facilities as provided in the Central Services (Medical Attendance) Rules, 1944.</p>
+        </content>
+      </rule>
+      <rule eId="rule_13__ver_20090227" wId="rule_13" period="#tg_4">
+        <num>13.</num>
+        <heading>Transport</heading>
+        <content>
+          <p>The Chairperson shall be entitled for conveyance facilities as admissible to serving Judge of a Supreme Court or Chief Justice of a High Court as the case may be. A Member would be eligible for a fixed reimbursement for the use and maintenance of his personal car for transportation between residence and office as laid down by Department of Personnel and Training from time to time.</p>
+        </content>
+      </rule>
+      <rule eId="rule_13" wId="rule_13" period="#tg_2">
+        <num>13.</num>
+        <heading>Transport</heading>
+        <content>
+          <p>The Chairperson shall be entitled for conveyance facilities as admissible to serving Judge of a Supreme Court or Chief Justice of a High Court as the case may be. A Member shall be entitled for conveyance facilities as are admissible to Group ’A’ officer of the Central Government or State Government drawing an equivalent pay.</p>
+        </content>
+      </rule>
+      <rule eId="rule_14__ver_20090227" wId="rule_14" period="#tg_4">
+        <num>14.</num>
+        <heading>Accommodation</heading>
+        <content>
+          <p>The Chairperson and Members of the Appellate Authority shall be entitled for a House Rent Allowance at the rate of 30 per cent of the basic pay, if they stay in Delhi. No house would be hired by the Appellate Authority or allotted by the Government. Outside Delhi, Members and the Chairperson would be entitled to rented unfurnished accommodation as laid down by Department of Personnel and Training from time to time.</p>
+        </content>
+      </rule>
+      <rule eId="rule_14" wId="rule_14" period="#tg_2">
+        <num>14.</num>
+        <heading>Accommodation</heading>
+        <content>
+          <p>The Chairperson and Members of the Appellate Tribunal shall be entitled for General Pool Residential Accommodation. If they do not avail the accommodation facilities, they shall be entitled for House Rent</p>
+          <p>Allowance as is admissible to Group ’A’ officer of the Central Government or State Government drawing an equivalent pay.</p>
+        </content>
+      </rule>
+      <rule eId="rule_15" period="#tg_1">
+        <num>15.</num>
+        <heading>Official visits abroad</heading>
+        <subrule eId="rule_15__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Official visits abroad by the Chairperson shall be undertaken with the prior approval of Minister-in-charge of the Ministry of Corporate Affairs and by the members with prior approval of the Chairperson, after clearance from the Ministry of External Affairs from political angle and from the Ministry of Home Affairs for acceptance of foreign hospitality, if any, under the provisions of the Foreign Contribution (Regulation) Act, 1976.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_15__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The daily allowance and provision of hotel accommodation during the period of tour abroad in case of Chairperson shall be regulated in accordance with his entitlement before joining the Appellate Tribunal and in case of Members shall be regulated in accordance with the Central Government instructions as applicable to Group ‘A’ officers of the Central Government drawing an equivalent pay.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_15__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Indian missions abroad shall take care of arrangements and extend facilities as admissible to the Chairperson and the Member.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_15__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The instructions issued by Ministry of External Affairs and Ministry of Finance as amended from time to time will be applicable and shall be followed while undertaking visits abroad.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_16" period="#tg_1">
+        <num>16.</num>
+        <heading>Applicability of rules</heading>
+        <intro>
+          <p>When a serving Judge of the Supreme Court or the Chief Justice of a High Court is appointed as the Chairperson, his terms and conditions of service shall be the same as were applicable to him prior to his appointment as the Chairperson:</p>
+        </intro>
+        <proviso eId="rule_16__proviso_1">
+          <content>
+            <p>Provided that in case of superannuation of Chairperson as Judge before the expiry of his term as Chairperson, his terms and conditions of service shall be the same as are applicable to a retired Judge of the Supreme Court or a retired Chief Justice of a High Court, as the case may be, under these rules, for remainder period of his term.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_17" period="#tg_1">
+        <num>17.</num>
+        <heading>Oath of office and secrecy</heading>
+        <subrule eId="rule_17__subrule_1__ver_20090227" wId="rule_17__subrule_1" period="#tg_6">
+          <num>(1)</num>
+          <content>
+            <p>Every person appointed as the Chairperson shall, before entering upon his office, make and subscribe an oath of office and secrecy before the Minister-in-charge of Ministry of Corporate Affairs, in Form I and Form II respectively annexed to these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_17__subrule_1" wId="rule_17__subrule_1" period="#tg_7">
+          <num>(1)</num>
+          <content>
+            <p>Every person appointed as the Chairperson shall, before entering upon his office, make and subscribe an oath of office and secrecy, in Form I and Form II respectively annexed to these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_17__subrule_2__ver_20090227" wId="rule_17__subrule_2" period="#tg_6">
+          <num>(2)</num>
+          <content>
+            <p>Every person appointed as a member shall, before entering upon his office, make and subscribe an oath of office and secrecy before the Chairperson, in Form I and Form II respectively annexed to these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_17__subrule_2" wId="rule_17__subrule_2" period="#tg_7">
+          <num>(2)</num>
+          <content>
+            <p>Every person appointed as a member shall, before entering upon his office, make and subscribe an oath of office and secrecy, in Form I and Form II respectively annexed to these rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_18" period="#tg_1">
+        <num>18.</num>
+        <heading>Declaration of financial or other interest</heading>
+        <content>
+          <p>Every person, on his appointment as the Chairperson or Member, as the case may be, shall give a declaration in Form III annexed to these rules, to the satisfaction of the Central Government, that he does not have any such financial or other interest as is likely to affect prejudicially his functions as Chairperson or Member, as the case may be.</p>
+        </content>
+      </rule>
+      <rule eId="rule_19__ver_20090227" wId="rule_19" period="#tg_4">
+        <num>19.</num>
+        <heading>Residuary provisions</heading>
+        <content>
+          <p>Matters relating to the terms and conditions of service of the Chairperson or Member with respect to which no express provision has been made in these rules, shall be referred by the Appellate Tribunal to the Central Government for its decision.</p>
+        </content>
+      </rule>
+      <rule eId="rule_19" wId="rule_19" period="#tg_2">
+        <num>19.</num>
+        <heading>Residuary provisions</heading>
+        <content>
+          <p>Matters relating to the terms and conditions of service of the Chairperson or Member with respect to which no express provision has been made in these rules, shall be determined by the rules and orders for the time being applicable to a serving Judge or Chief Justice of a High Court as the case may be in the case of Chairperson and officer drawing an equivalent pay in the Central Government in case of Member.</p>
+        </content>
+      </rule>
+      <rule eId="rule_20" period="#tg_1">
+        <num>20.</num>
+        <heading>Powers to relax</heading>
+        <content>
+          <p>The Central Government shall have power to relax any provision of these rules with respect to any class or category of persons.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2009/137E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2009/137E" />
+                <FRBRalias value="The Competition Appellate Tribunal (Salaries and Allowances and other terms and conditions of service of the Chairperson and other Members) Rules, 2009: FORM I" name="title" />
+                <FRBRdate date="2009-02-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="137E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2009/137E/eng@2011-05-24/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2009/137E/eng@2011-05-24" />
+                <FRBRdate date="2011-05-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2009/137E/eng@2011-05-24/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2009/137E/eng@2011-05-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM I</p>
+            <p class="heading">(See rule 17)</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>Form of oath of office for Chairperson or Members of the</p>
+                <p>Competition Appellate Tribunal</p>
+                <p>"I, _ __, having been appointed as Chairperson or member</p>
+                <p>of the Competition Appellate Tribunal</p>
+                <p>do solemnly affirm</p>
+                <p>swear in the name of God that I will faithfully and conscientiously discharge my duties as Chairperson or member to the best of my ability, knowledge and judgment, without fear or favour, affection or ill-will.” (Signature) Name: Place: Date: Designation:</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2009/137E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2009/137E" />
+                <FRBRalias value="The Competition Appellate Tribunal (Salaries and Allowances and other terms and conditions of service of the Chairperson and other Members) Rules, 2009: FORM II" name="title" />
+                <FRBRdate date="2009-02-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="137E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2009/137E/eng@2011-05-24/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2009/137E/eng@2011-05-24" />
+                <FRBRdate date="2011-05-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2009/137E/eng@2011-05-24/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2009/137E/eng@2011-05-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM II</p>
+            <p class="heading">(See rule 17)</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>Form of oath of secrecy for Chairperson or Members of the</p>
+                <p>Competition Appellate Tribunal</p>
+                <p>"I, ________, having been appointed as Chairperson or member of the</p>
+                <p>Competition Appellate Tribunal</p>
+                <p>do solemnly affirm</p>
+                <p>swear in the name of God</p>
+                <p>that I will not directly or indirectly communicate or reveal to any person or persons any matter which shall be brought under my consideration or shall become known to me as Chairperson or member of the said Tribunal except as may be required for the due discharge of my duties as Chairperson or member.”</p>
+                <p>(Signature) Name: Place: Designation: Date:</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2009/137E/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2009/137E" />
+                <FRBRalias value="The Competition Appellate Tribunal (Salaries and Allowances and other terms and conditions of service of the Chairperson and other Members) Rules, 2009: FORM – III" name="title" />
+                <FRBRdate date="2009-02-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="137E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2009/137E/eng@2011-05-24/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2009/137E/eng@2011-05-24" />
+                <FRBRdate date="2011-05-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2009/137E/eng@2011-05-24/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2009/137E/eng@2011-05-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM – III</p>
+            <p class="heading">(See rule 18)</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__intro">
+              <content>
+                <p>Declaration against acquisition of any adverse financial or other interest</p>
+                <p>I, ________________, having been appointed as the Chairperson or Member</p>
+                <p>(cross out portion not applicable) of the Competition Appellate Tribunal, do solemnly</p>
+                <p>affirm and declare that I do not have, nor shall have in future any financial or other</p>
+                <p>interest which is likely to affect prejudicially my functioning as the Chairperson or</p>
+                <p>Member (cross out portion not applicable), of the Competition Appellate Tribunal.</p>
+                <p>(Signature)</p>
+                <p>Name: Place:</p>
+                <p>Designation: Date:</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

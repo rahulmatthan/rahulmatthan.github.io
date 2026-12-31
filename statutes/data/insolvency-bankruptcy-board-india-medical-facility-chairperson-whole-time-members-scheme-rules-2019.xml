@@ -1,0 +1,211 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2019/553E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2019/553E" />
+          <FRBRalias value="The Insolvency and Bankruptcy Board of India (Medical Facility to Chairperson and Whole -time Members) Scheme Rules, 2019" name="title" />
+          <FRBRdate date="2019-08-05" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="553E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2019/553E/eng@2019-08-05/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2019/553E/eng@2019-08-05" />
+          <FRBRdate date="2019-08-05" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2019/553E/eng@2019-08-05/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2019/553E/eng@2019-08-05.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2019-08-05" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="446" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2019-08-05" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20190805_1" date="2019-08-05" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_2__cl_zd" />
+            <source href="/akn/in/act/2016/31/~sec_189__subsec_5" />
+            <destination href="/akn/in/act/gsr/2019/553E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20190805_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2019/553E/eng@2019-08-05" showAs="The Insolvency and Bankruptcy Board of India (Medical Facility to Chairperson and Whole -time Members) Scheme Rules, 2019" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2019-08-02">New Delhi, the 2nd August, 2019</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 553(E).—In exercise of the powers conferred by clause (zd) of sub-section (2) of section 239 read with sub-section (5) of section 189 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016) and in supersession of the Insolvency and Bankruptcy Board of India (Medical Facility to Chairperson and Whole -time Members) Scheme, 2019, except as respects things done or omitted to be done before such supersession, the Central Government hereby makes the following rules, namely: —</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Insolvency and Bankruptcy Board of India (Medical Facility to Chairperson and Whole -time Members) Scheme Rules, 2019.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <intro>
+          <p>In these rules, unless the context otherwise requires,-</p>
+        </intro>
+        <clause eId="rule_2__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>“Code” means the Insolvency and Bankruptcy Code, 2016 (31 of 2016) ;</p>
+          </content>
+        </clause>
+        <clause eId="rule_2__cl_b">
+          <num>(b)</num>
+          <intro>
+            <p>family mean,-</p>
+          </intro>
+          <subclause eId="rule_2__cl_b__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>self;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_2__cl_b__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>spouse;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_2__cl_b__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>parents(female employee can have either her parents or her parents- in-law as dependents);</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_2__cl_b__subcl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>sisters, widowed sisters, widowed daughters, minor brothers and minor sisters;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_2__cl_b__subcl_v">
+            <num>(v)</num>
+            <content>
+              <p>children and step-children normally residing with the employee (son up to the age of twenty-five years or till his marriage, whichever is earlier, and daughter till she gets married);</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_2__cl_b__subcl_vi">
+            <num>(vi)</num>
+            <content>
+              <p>divorced or separated daughters (including their minor children) and step-mother;</p>
+            </content>
+          </subclause>
+          <hcontainer eId="rule_2__cl_b__hcontainer_1" name="explanation">
+            <num>Explanation.-</num>
+            <content>
+              <p>For the purposes of this clause, it is hereby clarified that, except for spouse, the family members must be dependent on the employee;</p>
+            </content>
+          </hcontainer>
+        </clause>
+        <clause eId="rule_2__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>“Group Mediclaim Policy” means health insurance policy as being purchased by the Insolvency and Bankruptcy Board of India for their employees.</p>
+          </content>
+        </clause>
+        <clause eId="rule_2__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>words and expressions used in these rules but not defined, and defined in the Code shall have the meanings respectively assigned to them in the Code.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Outdoor treatment</heading>
+        <content>
+          <p>The Chairperson and the whole-time members shall be entitled to reimbursement of expenses incurred on outdoor medical treatment, including medicines, tests, procedures, dentures and spectacles, for self and family members, as per actuals subject to maximum expenditure upto sixty-five thousand rupees annually if claim is supported by prescription of a registered medical practitioner or Government hospital or private hospital registered under the law.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Indoor treatment</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Chairperson and the whole-time members shall be covered under a Group Mediclaim Policy with an annual cover up to fifteen lakh rupees for self and family subject to the condition that treatment has been taken as per the terms and conditions of the Group Mediclaim Policy.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Insolvency and Bankruptcy Board of India will bear the expenditure towards premium for coverage under a family floater Group Mediclaim Policy.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Monthly subscriptions</heading>
+        <subrule eId="rule_5__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The monthly subscription payable by the Chairperson and the whole-time members shall be at the rate of one thousand rupees per month.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The subscription once paid shall not be refundable.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The monthly subscription so received shall be utilised for payment towards purchase of Group Mediclaim Policy, referred to in <ref href="#rule_4">rule 4</ref>, for the Chairperson and the whole-time members and other related expenses on treatment.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Exercise of option by beneficiary</heading>
+        <content>
+          <p>In case the beneficiary of the scheme under these rules is also the beneficiary of the Central Government Health Scheme or other health scheme, the beneficiary shall have to exercise option for availing of any one Scheme.</p>
+        </content>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

@@ -1,0 +1,364 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2014/252E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/252E" />
+          <FRBRalias value="The Companies (Issue of Global Depository Receipts) Rules, 2014" name="title" />
+          <FRBRdate date="2014-04-01" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="252E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2014/252E/eng@2020-02-13/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/252E/eng@2020-02-13" />
+          <FRBRdate date="2020-02-13" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2014/252E/eng@2020-02-13/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2014/252E/eng@2020-02-13.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2014-04-01" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="183" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2014-04-01" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20140401_1" date="2014-04-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20200213_2" date="2020-02-13" source="#gsr_2020_111E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20200213_3" date="2020-02-13" source="#gsr_2020_111E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20200213_4" date="2020-02-13" source="#gsr_2020_111E" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2020_111E" />
+            <destination href="#rule_2__subrule_1__cl_c" />
+            <destination href="#rule_2__subrule_2" />
+            <force period="#tg_4" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2020_111E" />
+            <destination href="#rule_2__subrule_1__cl_aa" />
+            <force period="#tg_4" />
+            <new>
+              <h:p>(aa) ‘’overseas depository” or “overseas depository bank” shall mean ‘foreign depository’ as defined in the Scheme.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2020_111E" />
+            <destination href="#rule_5__subrule_1" />
+            <force period="#tg_4" />
+            <old href="#rule_5__subrule_1__ver_20140401">
+              <h:p>(1) The depository receipts can be issued by way of public offering or private placement or in any other manner prevalent abroad and may be listed or traded in an overseas listing or trading platform.</h:p>
+            </old>
+            <new href="#rule_5__subrule_1">
+              <h:p>(1) The depository receipts can be issued by way of public offering or private placement or in any other manner prevalent in the concerned jurisdiction and may be listed or traded on the listing or trading platform in the concerned jurisdiction.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2020_111E" />
+            <destination href="#rule_5__subrule_3" />
+            <force period="#tg_5" />
+            <old href="#rule_5__subrule_3__ver_20140401">
+              <h:p>abroad</h:p>
+            </old>
+            <new href="#rule_5__subrule_3" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2020_111E" />
+            <destination href="#rule_7__proviso_1" />
+            <force period="#tg_4" />
+            <new>
+              <h:p>Provided that proceeds of issue of depository receipts may be remitted in an International Financial Services Centre Banking Unit (IBU) and utilised in accordance with the instructions issued by the Reserve Bank of India from time to time.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2020_111E" />
+            <destination href="#rule_9__subrule_1" />
+            <force period="#tg_5" />
+            <old href="#rule_9__subrule_1__ver_20140401">
+              <h:p>abroad</h:p>
+            </old>
+            <new href="#rule_9__subrule_1" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_41" />
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <destination href="/akn/in/act/gsr/2014/252E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20140401_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20200213_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20200213_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_amendment_20200213_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_omission_20200213_4" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2014/252E/eng@2014-04-01" showAs="The Companies (Issue of Global Depository Receipts) Rules, 2014" />
+        <passiveRef eId="gsr_2020_111E" href="/akn/in/act/gsr/2020/111E" showAs="The Companies (Issue of Global Depository Receipts) Amendment Rules, 2020 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 93) is dated 13 February 2020; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2014-03-31">New Delhi, the 31st March, 2014</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 252(E).— In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_41">section 41</ref> read with <ref href="/akn/in/act/2013/18/~sec_469">469</ref> of the Companies Act, 2013, the Central Government hereby makes the following rules, namely:-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These Rules may be called Companies (Issue of Global Depository Receipts) Rules, 2014.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the 1st day of April, 2014.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these Rules, unless the context otherwise requires, -</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_aa" period="#tg_2">
+            <num>(aa)</num>
+            <content>
+              <p>‘’overseas depository” or “overseas depository bank” shall mean ‘foreign depository’ as defined in the Scheme.</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Section” means section of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c__ver_20140401" wId="rule_2__subrule_1__cl_c" period="#tg_3">
+            <num>(c)</num>
+            <content>
+              <p>“Scheme” means the Foreign Currency Convertible Bonds and Ordinary Shares (Through Depository Receipt Mechanism) Scheme, 1993 or any modification or re-enactment thereof;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c" wId="rule_2__subrule_1__cl_c" period="#tg_2">
+            <num>(c)</num>
+            <content>
+              <p>“Scheme” means the Depository Receipts Scheme, 2014 or any modification or re-enactment thereof;</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2__ver_20140401" wId="rule_2__subrule_2" period="#tg_3">
+          <num>(2)</num>
+          <content>
+            <p>The Words and expressions used in these rules but not defined and defined in the Act or in the Companies (Specification of definitions details) Rules, 2014 or in the Foreign Currency Convertible Bonds and Ordinary Shares (Through Depository Receipt Mechanism) Scheme, 1993 shall have the meanings respectively assigned to them in the Act or in the said rules or scheme.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_2__subrule_2" wId="rule_2__subrule_2" period="#tg_2">
+          <num>(2)</num>
+          <content>
+            <p>The Words and expressions used in these rules but not defined and defined in the Act or in the Companies (Specification of definitions details) Rules, 2014 or in the Depository Receipts Scheme, 2014 shall have the meanings respectively assigned to them in the Act or in the said rules or scheme.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Eligibility to issue depository receipts</heading>
+        <content>
+          <p>A company may issue depository receipts provided it is eligible to do so in terms of the Scheme and relevant provisions of the Foreign Exchange Management Rules and Regulations.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Conditions for issue of depository receipts</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Board of Directors of the company intending to issue depository receipts shall pass a resolution authorising the company to do so.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The company shall take prior approval of its shareholders by a special resolution to be passed at a general meeting:</p>
+          </intro>
+          <proviso eId="rule_4__subrule_2__proviso_1">
+            <content>
+              <p>Provided that a special resolution passed under <ref href="/akn/in/act/2013/18/~sec_62">section 62</ref> for issue of shares underlying the depository receipts, shall be deemed to be a special resolution for the purpose of <ref href="/akn/in/act/2013/18/~sec_41">section 41</ref> as well.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The depository receipts shall be issued by an overseas depository bank appointed by the company and the underlying shares shall be kept in the custody of a domestic custodian bank.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The company shall ensure that all the applicable provisions of the Scheme and the rules or regulations or guidelines issued by the Reserve Bank of India are complied with before and after the issue of depository receipts.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_5">
+          <num>(5)</num>
+          <intro>
+            <p>The company shall appoint a merchant banker or a practising chartered accountant or a practising cost accountant or a practising company secretary to oversee all the compliances relating to issue of depository receipts and the compliance report taken from such merchant banker or practising chartered accountant or practising cost accountant or practising company secretary, as the case may be, shall be placed at the meeting of the Board of Directors of the company or of the committee of the Board of directors authorised by the Board in this regard to be held immediately after closure of all formalities of the issue of depository receipts:</p>
+          </intro>
+          <proviso eId="rule_4__subrule_5__proviso_1">
+            <content>
+              <p>Provided that the committee of the Board of directors referred to above shall have at least one independent director in case the company is required to have independent directors.</p>
+            </content>
+          </proviso>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Manner and form of depository receipts</heading>
+        <subrule eId="rule_5__subrule_1__ver_20140401" wId="rule_5__subrule_1" period="#tg_3">
+          <num>(1)</num>
+          <content>
+            <p>The depository receipts can be issued by way of public offering or private placement or in any other manner prevalent abroad and may be listed or traded in an overseas listing or trading platform.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_1" wId="rule_5__subrule_1" period="#tg_2">
+          <num>(1)</num>
+          <content>
+            <p>The depository receipts can be issued by way of public offering or private placement or in any other manner prevalent in the concerned jurisdiction and may be listed or traded on the listing or trading platform in the concerned jurisdiction.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The depository receipts may be issued against issue of new shares or may be sponsored against shares held by shareholders of the company in accordance with such conditions as the Central Government or Reserve Bank of India may prescribe or specify from time to time.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_3__ver_20140401" wId="rule_5__subrule_3" period="#tg_3">
+          <num>(3)</num>
+          <content>
+            <p>The underlying shares shall be allotted in the name of the overseas depository bank and against such shares, the depository receipts shall be issued by the overseas depository bank abroad.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_3" wId="rule_5__subrule_3" period="#tg_2">
+          <num>(3)</num>
+          <content>
+            <p>The underlying shares shall be allotted in the name of the overseas depository bank and against such shares, the depository receipts shall be issued by the overseas depository bank.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Voting rights</heading>
+        <subrule eId="rule_6__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>A holder of depository receipts may become a member of the company and shall be entitled to vote as such only on conversion of the depository receipts into underlying shares after following the procedure provided in the Scheme and the provisions of this Act.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Until the conversion of depository receipts, the overseas depository shall be entitled to vote on behalf of the holders of depository receipts in accordance with the provisions of the agreement entered into between the depository, holders of depository receipts and the company in this regard.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Proceeds of issue</heading>
+        <intro>
+          <p>The proceeds of issues of depository receipts shall either be remitted to a bank account in India or deposited in an Indian bank operating abroad or any foreign bank (which is a Scheduled Bank under the Reserve Bank of India Act, 1934) having operations in India with an agreement that the foreign bank having operations in India shall take responsibility for furnishing all the information which may be required and in the event of a sponsored issue of Depository Receipts, the proceeds of the sale shall be credited to the respective bank account of the shareholders.</p>
+        </intro>
+        <proviso eId="rule_7__proviso_1" period="#tg_2">
+          <content>
+            <p>Provided that proceeds of issue of depository receipts may be remitted in an International Financial Services Centre Banking Unit (IBU) and utilised in accordance with the instructions issued by the Reserve Bank of India from time to time.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Depository receipts prior to commencement</heading>
+        <subrule eId="rule_8__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>A company which has issued depository receipts prior to commencement of these rules shall comply with the requirements under these rules within six months of such commencement.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Any issue of depository receipts after six months of commencement of these rules shall be in accordance with the requirements of these rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Non applicability of certain provisions of the Act</heading>
+        <subrule eId="rule_9__subrule_1__ver_20140401" wId="rule_9__subrule_1" period="#tg_3">
+          <num>(1)</num>
+          <content>
+            <p>The provisions of the Act and any rules issued thereunder insofar as they relate to public issue of shares or debentures shall not apply to issue of depository receipts abroad.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_9__subrule_1" wId="rule_9__subrule_1" period="#tg_2">
+          <num>(1)</num>
+          <content>
+            <p>The provisions of the Act and any rules issued thereunder insofar as they relate to public issue of shares or debentures shall not apply to issue of depository receipts.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_9__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The offer document, by whatever name called and if prepared for the issue of depository receipts, shall not be treated as a prospectus or an offer document within the meaning of this Act and all the provisions as applicable to a prospectus or an offer document shall not apply to a depository receipts offer document.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_9__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Notwithstanding anything contained under <ref href="/akn/in/act/2013/18/~sec_88">section 88 of the Act</ref>, until the redemption of depository receipts, the name of the overseas depository bank shall be entered in the Register of Members of the company.</p>
+          </content>
+        </subrule>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

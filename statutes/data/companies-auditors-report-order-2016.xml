@@ -1,0 +1,801 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="so" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/so/2016/1228E/!main" />
+          <FRBRuri value="/akn/in/act/so/2016/1228E" />
+          <FRBRalias value="The Companies (Auditor's Report) Order, 2016" name="title" />
+          <FRBRdate date="2016-03-29" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="so" />
+          <FRBRnumber value="1228E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/so/2016/1228E/eng@2020-02-25/!main" />
+          <FRBRuri value="/akn/in/act/so/2016/1228E/eng@2020-02-25" />
+          <FRBRdate date="2020-02-25" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/so/2016/1228E/eng@2020-02-25/!main.xml" />
+          <FRBRuri value="/akn/in/act/so/2016/1228E/eng@2020-02-25.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2016-03-29" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii)" showAs="Gazette of India" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2016-03-29" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20160329_1" date="2016-03-29" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_omission_20200225_2" date="2020-02-25" source="#so_2020_849E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_succession_20200225_3" date="2020-02-25" source="#succ_para_1" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_4" date="2020-02-25" source="#succ_para_1__subpara_1" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_5" date="2020-02-25" source="#succ_para_1__subpara_2" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_6" date="2020-02-25" source="#succ_para_1__subpara_2__cl_i" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_7" date="2020-02-25" source="#succ_para_1__subpara_2__cl_ii" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_8" date="2020-02-25" source="#succ_para_1__subpara_2__cl_iii" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_9" date="2020-02-25" source="#succ_para_1__subpara_2__cl_iv" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_10" date="2020-02-25" source="#succ_para_1__subpara_2__cl_v" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_11" date="2020-02-25" source="#succ_para_2" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_12" date="2020-02-25" source="#succ_para_2__proviso_1" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_13" date="2020-02-25" source="#succ_para_3" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_14" date="2020-02-25" source="#succ_para_3__cl_i" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_15" date="2020-02-25" source="#succ_para_3__cl_i__subcl_a__point_A" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_16" date="2020-02-25" source="#succ_para_3__cl_i__subcl_b" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_17" date="2020-02-25" source="#succ_para_3__cl_i__subcl_c" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_18" date="2020-02-25" source="#succ_para_3__cl_ii__subcl_a" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_19" date="2020-02-25" source="#succ_para_3__cl_iii" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_20" date="2020-02-25" source="#succ_para_3__cl_iii__subcl_b" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_21" date="2020-02-25" source="#succ_para_3__cl_iii__subcl_c" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_22" date="2020-02-25" source="#succ_para_3__cl_iii__subcl_d" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_23" date="2020-02-25" source="#succ_para_3__cl_iv" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_24" date="2020-02-25" source="#succ_para_3__cl_v" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_25" date="2020-02-25" source="#succ_para_3__cl_vi" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_26" date="2020-02-25" source="#succ_para_3__cl_vii" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_27" date="2020-02-25" source="#succ_para_3__cl_vii__subcl_a" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_28" date="2020-02-25" source="#succ_para_3__cl_vii__subcl_b" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_29" date="2020-02-25" source="#succ_para_3__cl_ix__subcl_a" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_30" date="2020-02-25" source="#succ_para_3__cl_x__subcl_a" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_31" date="2020-02-25" source="#succ_para_3__cl_xi__subcl_a" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_32" date="2020-02-25" source="#so_2020_849E" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_33" date="2020-02-25" source="#succ_para_3__cl_xii__subcl_a" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_34" date="2020-02-25" source="#succ_para_3__cl_xiii" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_35" date="2020-02-25" source="#succ_para_3__cl_x__subcl_b" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_36" date="2020-02-25" source="#succ_para_3__cl_xv" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_37" date="2020-02-25" source="#succ_para_3__cl_xvi__subcl_a" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_38" date="2020-02-25" source="#succ_para_4" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_39" date="2020-02-25" source="#succ_para_4__subpara_1" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_succession_20200225_40" date="2020-02-25" source="#succ_para_4__subpara_2" type="amendment" refersTo="#succession" />
+        <eventRef eId="e_savings_20200225_41" date="2020-02-25" source="#so_2020_849E" type="amendment" refersTo="#savings" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <forceMod type="reEnactment" eId="mod_1" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_1">
+            <source href="#succ_para_1" />
+            <destination href="#para_1" />
+            <force period="#tg_2" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_2" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_2">
+            <source href="#succ_para_1__subpara_1" />
+            <destination href="#para_1__subpara_1" />
+            <force period="#tg_3" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_3" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_3">
+            <source href="#succ_para_1__subpara_2" />
+            <destination href="#para_1__subpara_2" />
+            <force period="#tg_4" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_4" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_para_1__subpara_2__cl_i" />
+            <destination href="#para_1__subpara_2__cl_i" />
+            <force period="#tg_5" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_5" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_para_1__subpara_2__cl_ii" />
+            <destination href="#para_1__subpara_2__cl_ii" />
+            <force period="#tg_6" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_6" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_para_1__subpara_2__cl_iii" />
+            <destination href="#para_1__subpara_2__cl_iii" />
+            <force period="#tg_7" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_7" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_7">
+            <source href="#succ_para_1__subpara_2__cl_iv" />
+            <destination href="#para_1__subpara_2__cl_iv" />
+            <force period="#tg_8" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_8" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_8">
+            <source href="#succ_para_1__subpara_2__cl_v" />
+            <destination href="#para_1__subpara_2__cl_v" />
+            <force period="#tg_9" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_9" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_9">
+            <source href="#succ_para_2" />
+            <destination href="#para_2" />
+            <force period="#tg_10" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_10" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_10">
+            <source href="#succ_para_2__proviso_1" />
+            <destination href="#para_2__proviso_1" />
+            <force period="#tg_11" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_11" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_11">
+            <source href="#succ_para_3" />
+            <destination href="#para_3" />
+            <force period="#tg_12" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_12" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_12">
+            <source href="#succ_para_3__cl_i" />
+            <destination href="#para_3__cl_i" />
+            <force period="#tg_13" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_13" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_13">
+            <source href="#succ_para_3__cl_i__subcl_a__point_A" />
+            <destination href="#para_3__cl_i__subcl_a" />
+            <force period="#tg_14" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_14" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_14">
+            <source href="#succ_para_3__cl_i__subcl_b" />
+            <destination href="#para_3__cl_i__subcl_b" />
+            <force period="#tg_15" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_15" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_15">
+            <source href="#succ_para_3__cl_i__subcl_c" />
+            <destination href="#para_3__cl_i__subcl_c" />
+            <force period="#tg_16" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_16" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_16">
+            <source href="#succ_para_3__cl_ii__subcl_a" />
+            <destination href="#para_3__cl_ii" />
+            <force period="#tg_17" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_17" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_17">
+            <source href="#succ_para_3__cl_iii" />
+            <destination href="#para_3__cl_iii" />
+            <force period="#tg_18" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_18" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_18">
+            <source href="#succ_para_3__cl_iii__subcl_b" />
+            <destination href="#para_3__cl_iii__subcl_a" />
+            <force period="#tg_19" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_19" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_19">
+            <source href="#succ_para_3__cl_iii__subcl_c" />
+            <destination href="#para_3__cl_iii__subcl_b" />
+            <force period="#tg_20" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_20" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_para_3__cl_iii__subcl_d" />
+            <destination href="#para_3__cl_iii__subcl_c" />
+            <force period="#tg_21" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_21" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_21">
+            <source href="#succ_para_3__cl_iv" />
+            <destination href="#para_3__cl_iv" />
+            <force period="#tg_22" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_22" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_22">
+            <source href="#succ_para_3__cl_v" />
+            <destination href="#para_3__cl_v" />
+            <force period="#tg_23" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_23" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_23">
+            <source href="#succ_para_3__cl_vi" />
+            <destination href="#para_3__cl_vi" />
+            <force period="#tg_24" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_24" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_24">
+            <source href="#succ_para_3__cl_vii" />
+            <destination href="#para_3__cl_vii" />
+            <force period="#tg_25" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_25" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_25">
+            <source href="#succ_para_3__cl_vii__subcl_a" />
+            <destination href="#para_3__cl_vii__subcl_a" />
+            <force period="#tg_26" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_26" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_26">
+            <source href="#succ_para_3__cl_vii__subcl_b" />
+            <destination href="#para_3__cl_vii__subcl_b" />
+            <force period="#tg_27" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_27" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_27">
+            <source href="#succ_para_3__cl_ix__subcl_a" />
+            <destination href="#para_3__cl_viii" />
+            <force period="#tg_28" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_28" bnl:basis="inferred" bnl:fidelity="split" refersTo="#note_mod_28">
+            <source href="#succ_para_3__cl_x__subcl_a" />
+            <source href="#succ_para_3__cl_ix__subcl_c" />
+            <destination href="#para_3__cl_ix" />
+            <force period="#tg_29" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_29" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_29">
+            <source href="#succ_para_3__cl_xi__subcl_a" />
+            <destination href="#para_3__cl_x" />
+            <force period="#tg_30" />
+          </forceMod>
+          <forceMod type="endOfEnactment" eId="mod_30" bnl:basis="inferred" bnl:fidelity="dropped" refersTo="#note_mod_30">
+            <source href="#so_2020_849E" />
+            <destination href="#para_3__cl_xi" />
+            <force period="#tg_31" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_31" bnl:basis="inferred" bnl:fidelity="split" refersTo="#note_mod_31">
+            <source href="#succ_para_3__cl_xii__subcl_a" />
+            <source href="#succ_para_3__cl_xii__subcl_b" />
+            <destination href="#para_3__cl_xii" />
+            <force period="#tg_32" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_32" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_32">
+            <source href="#succ_para_3__cl_xiii" />
+            <destination href="#para_3__cl_xiii" />
+            <force period="#tg_33" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_33" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_33">
+            <source href="#succ_para_3__cl_x__subcl_b" />
+            <destination href="#para_3__cl_xiv" />
+            <force period="#tg_34" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_34" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_34">
+            <source href="#succ_para_3__cl_xv" />
+            <destination href="#para_3__cl_xv" />
+            <force period="#tg_35" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_35" bnl:basis="inferred" bnl:fidelity="changed" refersTo="#note_mod_35">
+            <source href="#succ_para_3__cl_xvi__subcl_a" />
+            <destination href="#para_3__cl_xvi" />
+            <force period="#tg_36" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_36" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_para_4" />
+            <destination href="#para_4" />
+            <force period="#tg_37" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_37" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_para_4__subpara_1" />
+            <destination href="#para_4__subpara_1" />
+            <force period="#tg_38" />
+          </forceMod>
+          <forceMod type="reEnactment" eId="mod_38" bnl:basis="inferred" bnl:fidelity="same">
+            <source href="#succ_para_4__subpara_2" />
+            <destination href="#para_4__subpara_2" />
+            <force period="#tg_39" />
+          </forceMod>
+          <efficacyMod type="prorogationOfEfficacy" eId="mod_39" bnl:basis="stated" bnl:eventsBefore="2020-02-25" refersTo="#note_mod_39">
+            <source href="#so_2020_849E" />
+            <destination href="/akn/in/act/so/2016/1228E" />
+            <efficacy period="#tg_40" />
+          </efficacyMod>
+          <textualMod type="repeal" eId="mod_40" bnl:basis="stated">
+            <source href="#so_2020_849E" />
+            <destination href="#para_1" />
+            <destination href="#para_2" />
+            <destination href="#para_3" />
+            <destination href="#para_4" />
+            <force period="#tg_41" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_143__subsec_11" />
+            <destination href="/akn/in/act/so/2016/1228E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20160329_1" end="#e_omission_20200225_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_succession_20200225_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_succession_20200225_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_succession_20200225_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_succession_20200225_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_succession_20200225_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_succession_20200225_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_succession_20200225_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_succession_20200225_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_succession_20200225_11" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_succession_20200225_12" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_succession_20200225_13" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_succession_20200225_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_succession_20200225_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_15">
+          <timeInterval start="#e_succession_20200225_16" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_16">
+          <timeInterval start="#e_succession_20200225_17" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_17">
+          <timeInterval start="#e_succession_20200225_18" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_18">
+          <timeInterval start="#e_succession_20200225_19" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_19">
+          <timeInterval start="#e_succession_20200225_20" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_20">
+          <timeInterval start="#e_succession_20200225_21" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_21">
+          <timeInterval start="#e_succession_20200225_22" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_22">
+          <timeInterval start="#e_succession_20200225_23" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_23">
+          <timeInterval start="#e_succession_20200225_24" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_24">
+          <timeInterval start="#e_succession_20200225_25" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_25">
+          <timeInterval start="#e_succession_20200225_26" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_26">
+          <timeInterval start="#e_succession_20200225_27" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_27">
+          <timeInterval start="#e_succession_20200225_28" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_28">
+          <timeInterval start="#e_succession_20200225_29" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_29">
+          <timeInterval start="#e_succession_20200225_30" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_30">
+          <timeInterval start="#e_succession_20200225_31" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_31">
+          <timeInterval start="#e_succession_20200225_32" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_32">
+          <timeInterval start="#e_succession_20200225_33" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_33">
+          <timeInterval start="#e_succession_20200225_34" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_34">
+          <timeInterval start="#e_succession_20200225_35" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_35">
+          <timeInterval start="#e_succession_20200225_36" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_36">
+          <timeInterval start="#e_succession_20200225_37" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_37">
+          <timeInterval start="#e_succession_20200225_38" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_38">
+          <timeInterval start="#e_succession_20200225_39" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_39">
+          <timeInterval start="#e_succession_20200225_40" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_40">
+          <timeInterval start="#e_savings_20200225_41" refersTo="#inEffect" />
+        </temporalGroup>
+        <temporalGroup eId="tg_41">
+          <timeInterval start="#e_omission_20200225_2" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/so/2016/1228E/eng@2016-03-29" showAs="The Companies (Auditor's Report) Order, 2016" />
+        <passiveRef eId="so_2020_849E" href="/akn/in/act/so/2020/849E" showAs="S.O. 849(E), 25 February 2020: the Companies (Auditor's Report) Order, 2020" />
+        <passiveRef eId="succ_para_1" href="/akn/in/act/so/2020/849E/~para_1" showAs="CARO 2020, para 1" />
+        <passiveRef eId="succ_para_1__subpara_1" href="/akn/in/act/so/2020/849E/~para_1__subpara_1" showAs="CARO 2020, para 1(1)" />
+        <passiveRef eId="succ_para_1__subpara_2" href="/akn/in/act/so/2020/849E/~para_1__subpara_2" showAs="CARO 2020, para 1(2)" />
+        <passiveRef eId="succ_para_1__subpara_2__cl_i" href="/akn/in/act/so/2020/849E/~para_1__subpara_2__cl_i" showAs="CARO 2020, para 1(2)(i)" />
+        <passiveRef eId="succ_para_1__subpara_2__cl_ii" href="/akn/in/act/so/2020/849E/~para_1__subpara_2__cl_ii" showAs="CARO 2020, para 1(2)(ii)" />
+        <passiveRef eId="succ_para_1__subpara_2__cl_iii" href="/akn/in/act/so/2020/849E/~para_1__subpara_2__cl_iii" showAs="CARO 2020, para 1(2)(iii)" />
+        <passiveRef eId="succ_para_1__subpara_2__cl_iv" href="/akn/in/act/so/2020/849E/~para_1__subpara_2__cl_iv" showAs="CARO 2020, para 1(2)(iv)" />
+        <passiveRef eId="succ_para_1__subpara_2__cl_v" href="/akn/in/act/so/2020/849E/~para_1__subpara_2__cl_v" showAs="CARO 2020, para 1(2)(v)" />
+        <passiveRef eId="succ_para_2" href="/akn/in/act/so/2020/849E/~para_2" showAs="CARO 2020, para 2" />
+        <passiveRef eId="succ_para_2__proviso_1" href="/akn/in/act/so/2020/849E/~para_2__proviso_1" showAs="CARO 2020, para 2, proviso 1" />
+        <passiveRef eId="succ_para_3" href="/akn/in/act/so/2020/849E/~para_3" showAs="CARO 2020, para 3" />
+        <passiveRef eId="succ_para_3__cl_i" href="/akn/in/act/so/2020/849E/~para_3__cl_i" showAs="CARO 2020, para 3(i)" />
+        <passiveRef eId="succ_para_3__cl_i__subcl_a__point_A" href="/akn/in/act/so/2020/849E/~para_3__cl_i__subcl_a__point_A" showAs="CARO 2020, para 3(i)(a)(A)" />
+        <passiveRef eId="succ_para_3__cl_i__subcl_b" href="/akn/in/act/so/2020/849E/~para_3__cl_i__subcl_b" showAs="CARO 2020, para 3(i)(b)" />
+        <passiveRef eId="succ_para_3__cl_i__subcl_c" href="/akn/in/act/so/2020/849E/~para_3__cl_i__subcl_c" showAs="CARO 2020, para 3(i)(c)" />
+        <passiveRef eId="succ_para_3__cl_ii__subcl_a" href="/akn/in/act/so/2020/849E/~para_3__cl_ii__subcl_a" showAs="CARO 2020, para 3(ii)(a)" />
+        <passiveRef eId="succ_para_3__cl_iii" href="/akn/in/act/so/2020/849E/~para_3__cl_iii" showAs="CARO 2020, para 3(iii)" />
+        <passiveRef eId="succ_para_3__cl_iii__subcl_b" href="/akn/in/act/so/2020/849E/~para_3__cl_iii__subcl_b" showAs="CARO 2020, para 3(iii)(b)" />
+        <passiveRef eId="succ_para_3__cl_iii__subcl_c" href="/akn/in/act/so/2020/849E/~para_3__cl_iii__subcl_c" showAs="CARO 2020, para 3(iii)(c)" />
+        <passiveRef eId="succ_para_3__cl_iii__subcl_d" href="/akn/in/act/so/2020/849E/~para_3__cl_iii__subcl_d" showAs="CARO 2020, para 3(iii)(d)" />
+        <passiveRef eId="succ_para_3__cl_iv" href="/akn/in/act/so/2020/849E/~para_3__cl_iv" showAs="CARO 2020, para 3(iv)" />
+        <passiveRef eId="succ_para_3__cl_ix__subcl_a" href="/akn/in/act/so/2020/849E/~para_3__cl_ix__subcl_a" showAs="CARO 2020, para 3(ix)(a)" />
+        <passiveRef eId="succ_para_3__cl_ix__subcl_c" href="/akn/in/act/so/2020/849E/~para_3__cl_ix__subcl_c" showAs="CARO 2020, para 3(ix)(c)" />
+        <passiveRef eId="succ_para_3__cl_v" href="/akn/in/act/so/2020/849E/~para_3__cl_v" showAs="CARO 2020, para 3(v)" />
+        <passiveRef eId="succ_para_3__cl_vi" href="/akn/in/act/so/2020/849E/~para_3__cl_vi" showAs="CARO 2020, para 3(vi)" />
+        <passiveRef eId="succ_para_3__cl_vii" href="/akn/in/act/so/2020/849E/~para_3__cl_vii" showAs="CARO 2020, para 3(vii)" />
+        <passiveRef eId="succ_para_3__cl_vii__subcl_a" href="/akn/in/act/so/2020/849E/~para_3__cl_vii__subcl_a" showAs="CARO 2020, para 3(vii)(a)" />
+        <passiveRef eId="succ_para_3__cl_vii__subcl_b" href="/akn/in/act/so/2020/849E/~para_3__cl_vii__subcl_b" showAs="CARO 2020, para 3(vii)(b)" />
+        <passiveRef eId="succ_para_3__cl_x__subcl_a" href="/akn/in/act/so/2020/849E/~para_3__cl_x__subcl_a" showAs="CARO 2020, para 3(x)(a)" />
+        <passiveRef eId="succ_para_3__cl_x__subcl_b" href="/akn/in/act/so/2020/849E/~para_3__cl_x__subcl_b" showAs="CARO 2020, para 3(x)(b)" />
+        <passiveRef eId="succ_para_3__cl_xi__subcl_a" href="/akn/in/act/so/2020/849E/~para_3__cl_xi__subcl_a" showAs="CARO 2020, para 3(xi)(a)" />
+        <passiveRef eId="succ_para_3__cl_xii__subcl_a" href="/akn/in/act/so/2020/849E/~para_3__cl_xii__subcl_a" showAs="CARO 2020, para 3(xii)(a)" />
+        <passiveRef eId="succ_para_3__cl_xii__subcl_b" href="/akn/in/act/so/2020/849E/~para_3__cl_xii__subcl_b" showAs="CARO 2020, para 3(xii)(b)" />
+        <passiveRef eId="succ_para_3__cl_xiii" href="/akn/in/act/so/2020/849E/~para_3__cl_xiii" showAs="CARO 2020, para 3(xiii)" />
+        <passiveRef eId="succ_para_3__cl_xv" href="/akn/in/act/so/2020/849E/~para_3__cl_xv" showAs="CARO 2020, para 3(xv)" />
+        <passiveRef eId="succ_para_3__cl_xvi__subcl_a" href="/akn/in/act/so/2020/849E/~para_3__cl_xvi__subcl_a" showAs="CARO 2020, para 3(xvi)(a)" />
+        <passiveRef eId="succ_para_4" href="/akn/in/act/so/2020/849E/~para_4" showAs="CARO 2020, para 4" />
+        <passiveRef eId="succ_para_4__subpara_1" href="/akn/in/act/so/2020/849E/~para_4__subpara_1" showAs="CARO 2020, para 4(1)" />
+        <passiveRef eId="succ_para_4__subpara_2" href="/akn/in/act/so/2020/849E/~para_4__subpara_2" showAs="CARO 2020, para 4(2)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+        <TLCEvent eId="savings" href="/ontology/event/in/savings" showAs="savings" />
+        <TLCEvent eId="succession" href="/ontology/event/in/succession" showAs="succession" />
+        <TLCConcept eId="inEffect" href="/ontology/concept/in/inEffect" showAs="in effect" />
+      </references>
+      <notes source="#lex-kernel">
+        <note eId="note_mod_1">
+          <p>its own words are the same, but what it holds changed (a provision below it is changed, split or dropped; batch-19 adversary, 28 Dec 2026)</p>
+        </note>
+        <note eId="note_mod_2">
+          <p>the new short title</p>
+        </note>
+        <note eId="note_mod_3">
+          <p>its own words are the same, but what it holds changed (a provision below it is changed, split or dropped; batch-19 adversary, 28 Dec 2026)</p>
+        </note>
+        <note eId="note_mod_7">
+          <p>wording only: “defined under clause” becomes “defined in clause”</p>
+        </note>
+        <note eId="note_mod_8">
+          <p>wording only: the same thresholds (₹1 crore, ₹1 crore, ₹10 crore), “rupees one crore” becoming “one crore rupees”</p>
+        </note>
+        <note eId="note_mod_9">
+          <p>financial years from 1 April 2015 become financial years from 1 April 2019 (deferred to 2020, then 2021, by S.O. 1219(E) and S.O. 4588(E))</p>
+        </note>
+        <note eId="note_mod_10">
+          <p>clause (xxi) of paragraph 3 now applies to the report on consolidated financial statements</p>
+        </note>
+        <note eId="note_mod_11">
+          <p>the heading drops “the”; the lead-in is the same</p>
+        </note>
+        <note eId="note_mod_12">
+          <p>its own words are the same, but what it holds changed (a provision below it is changed, split or dropped; batch-19 adversary, 28 Dec 2026)</p>
+        </note>
+        <note eId="note_mod_13">
+          <p>“fixed assets” become “Property, Plant and Equipment”; intangible assets get their own item (B)</p>
+        </note>
+        <note eId="note_mod_14">
+          <p>“fixed assets” become “Property, Plant and Equipment”</p>
+        </note>
+        <note eId="note_mod_15">
+          <p>leased properties excluded, properties “disclosed in the financial statements”, and details in a set format</p>
+        </note>
+        <note eId="note_mod_16">
+          <p>the auditor's opinion on the coverage and procedure of verification is added, and discrepancies of 10% or more per class replace “material discrepancies”</p>
+        </note>
+        <note eId="note_mod_17">
+          <p>no longer limited to parties in the section 189 register; investments, guarantees, security and advances in the nature of loans added</p>
+        </note>
+        <note eId="note_mod_18">
+          <p>extended to investments, guarantees and security, and to all loans and advances in the nature of loans</p>
+        </note>
+        <note eId="note_mod_19">
+          <p>“in respect of loans and advances in the nature of loans” added</p>
+        </note>
+        <note eId="note_mod_21">
+          <p>wording only: “Companies Act, 2013” becomes “Companies Act”, the short form para 1(2) defines; no change of effect</p>
+        </note>
+        <note eId="note_mod_22">
+          <p>extended to “amounts which are deemed to be deposits”</p>
+        </note>
+        <note eId="note_mod_23">
+          <p>wording only: “Companies Act, 2013” becomes “Companies Act”, the short form para 1(2) defines; no change of effect</p>
+        </note>
+        <note eId="note_mod_24">
+          <p>its own words are the same, but what it holds changed (a provision below it is changed, split or dropped; batch-19 adversary, 28 Dec 2026)</p>
+        </note>
+        <note eId="note_mod_25">
+          <p>Goods and Services Tax added to the dues listed</p>
+        </note>
+        <note eId="note_mod_26">
+          <p>the list of taxes becomes “statutory dues referred to in sub-clause (a)”</p>
+        </note>
+        <note eId="note_mod_27">
+          <p>defaults to any lender, on loans or other borrowings or interest, reported in a set format</p>
+        </note>
+        <note eId="note_mod_28">
+          <p>public offer money goes to (x)(a); term loans to (ix)(c)</p>
+        </note>
+        <note eId="note_mod_29">
+          <p>fraud on the company no longer limited to fraud “by its officers or employees”</p>
+        </note>
+        <note eId="note_mod_30">
+          <p>CARO 2020 has no clause on managerial remuneration (the Act's s.197(16), inserted in 2017, asks the auditor's report about it)</p>
+        </note>
+        <note eId="note_mod_31">
+          <p>the net owned funds ratio and the 10% unencumbered deposits become separate sub-clauses</p>
+        </note>
+        <note eId="note_mod_32">
+          <p>wording only: “Companies Act, 2013” becomes “Companies Act”, the short form para 1(2) defines; no change of effect</p>
+        </note>
+        <note eId="note_mod_33">
+          <p>section 62 added to section 42; optionally convertible debentures added</p>
+        </note>
+        <note eId="note_mod_34">
+          <p>wording only: “Companies Act, 2013” becomes “Companies Act”, the short form para 1(2) defines; no change of effect</p>
+        </note>
+        <note eId="note_mod_35">
+          <p>wording only: the RBI Act's citation “(2 of 1934)” added</p>
+        </note>
+        <note eId="note_mod_39">
+          <p>Things done or omitted to be done before 25 February 2020 remain governed by CARO 2016 (opening words of S.O. 849(E): “in supersession of the Companies (Auditor's Report) Order, 2016 ... except as respects things done or omitted to be done before such supersession”)</p>
+        </note>
+      </notes>
+    </meta>
+    <preface>
+      <p class="docAuthority">MINISTRY OF CORPORATE AFFAIRS</p>
+      <p class="docType">ORDER</p>
+      <p>
+        <docDate date="2016-03-29">New Delhi, the 29th March, 2016</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>S.O. 1228(E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_143__subsec_11">sub-section (11) of section 143 of the Companies Act, 2013</ref> (18 of 2013 ) and in supersession of the Companies (Auditor's Report) Order, 2015 published in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii), vide number S.O. 990 (E), dated the 10th April, 2015, except as respects things done or omitted to be done before such supersession, the Central Government, after consultation with the, committee constituted under proviso to <ref href="/akn/in/act/2013/18/~sec_143__subsec_11">sub-section (11) of section 143 of the Companies Act, 2013</ref> hereby makes the following Order, namely:—</p>
+    </preamble>
+    <body>
+      <paragraph eId="para_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title, application and commencement</heading>
+        <subparagraph eId="para_1__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>This Order may be called the Companies (Auditor's Report) Order, 2016.</p>
+          </content>
+        </subparagraph>
+        <subparagraph eId="para_1__subpara_2">
+          <num>(2)</num>
+          <intro>
+            <p>It shall apply to every company including a foreign company as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_42">clause (42) of section 2 of the Companies Act, 2013</ref> (18 of 2013) [hereinafter referred to as the Companies Act], except–</p>
+          </intro>
+          <clause eId="para_1__subpara_2__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>a banking company as defined in clause (c) of section 5 of the Banking Regulation Act, 1949 (10 of 1949);</p>
+            </content>
+          </clause>
+          <clause eId="para_1__subpara_2__cl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>an insurance company as defined under the Insurance Act,1938 (4 of 1938);</p>
+            </content>
+          </clause>
+          <clause eId="para_1__subpara_2__cl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>a company licensed to operate under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Companies Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="para_1__subpara_2__cl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>a One Person Company as defined under <ref href="/akn/in/act/2013/18/~sec_2__cl_62">clause (62) of section 2 of the Companies Act</ref> and a small company as defined under <ref href="/akn/in/act/2013/18/~sec_2__cl_85">clause (85) of section 2 of the Companies Act</ref>; and</p>
+            </content>
+          </clause>
+          <clause eId="para_1__subpara_2__cl_v">
+            <num>(v)</num>
+            <content>
+              <p>a private limited company, not being a subsidiary or holding company of a public company, having a paid up capital and reserves and surplus not more than rupees one crore as on the balance sheet date and which does not have total borrowings exceeding rupees one crore from any bank or financial institution at any point of time during the financial year and which does not have a total revenue as disclosed in Scheduled III to the Companies Act, 2013 (including revenue from discontinuing operations) exceeding rupees ten crore during the financial year as per the financial statements.</p>
+            </content>
+          </clause>
+        </subparagraph>
+      </paragraph>
+      <paragraph eId="para_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Auditor's report to contain matters specified in paragraphs <ref href="#para_3">3</ref> and <ref href="#para_4">4</ref>
+        </heading>
+        <intro>
+          <p>Every report made by the auditor under <ref href="/akn/in/act/2013/18/~sec_143">section 143 of the Companies Act, 2013</ref> on the accounts of every company audited by him, to which this Order applies, for the financial years commencing on or after 1st April, 2015, shall in addition, contain the matters specified in paragraphs <ref href="#para_3">3</ref> and <ref href="#para_4">4</ref>, as may be applicable:</p>
+        </intro>
+        <proviso eId="para_2__proviso_1">
+          <content>
+            <p>Provided the Order shall not apply to the auditor’s report on consolidated financial statements.</p>
+          </content>
+        </proviso>
+      </paragraph>
+      <paragraph eId="para_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Matters to be included in the auditor's report</heading>
+        <intro>
+          <p>The auditor's report on the accounts of a company to which this Order applies shall include a statement on the following matters, namely:-</p>
+        </intro>
+        <clause eId="para_3__cl_i">
+          <num>(i)</num>
+          <subclause eId="para_3__cl_i__subcl_a">
+            <num>(a)</num>
+            <content>
+              <p>whether the company is maintaining proper records showing full particulars, including quantitative details and situation of fixed assets;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_i__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>whether these fixed assets have been physically verified by the management at reasonable intervals; whether any material discrepancies were noticed on such verification and if so, whether the same have been properly dealt with in the books of account;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_i__subcl_c">
+            <num>(c)</num>
+            <content>
+              <p>whether the title deeds of immovable properties are held in the name of the company. If not, provide the details thereof;</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_3__cl_ii">
+          <num>(ii)</num>
+          <content>
+            <p>whether physical verification of inventory has been conducted at reasonable intervals by the management and whether any material discrepancies were noticed and if so, whether they have been properly dealt with in the books of account;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_iii">
+          <num>(iii)</num>
+          <intro>
+            <p>whether the company has granted any loans, secured or unsecured to companies, firms, Limited Liability Partnerships or other parties covered in the register maintained under <ref href="/akn/in/act/2013/18/~sec_189">section 189 of the Companies Act, 2013</ref>. If so,</p>
+          </intro>
+          <subclause eId="para_3__cl_iii__subcl_a">
+            <num>(a)</num>
+            <content>
+              <p>whether the terms and conditions of the grant of such loans are not prejudicial to the company’s interest;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_iii__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>whether the schedule of repayment of principal and payment of interest has been stipulated and whether the repayments or receipts are regular;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_iii__subcl_c">
+            <num>(c)</num>
+            <content>
+              <p>if the amount is overdue, state the total amount overdue for more than ninety days, and whether reasonable steps have been taken by the company for recovery of the principal and interest;</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_3__cl_iv">
+          <num>(iv)</num>
+          <content>
+            <p>in respect of loans, investments, guarantees, and security whether provisions of section <ref href="/akn/in/act/2013/18/~sec_185">185</ref> and <ref href="/akn/in/act/2013/18/~sec_186">186</ref> of the Companies Act, 2013 have been complied with. If not, provide the details thereof.</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_v">
+          <num>(v)</num>
+          <content>
+            <p>in case, the company has accepted deposits, whether the directives issued by the Reserve Bank of India and the provisions of <ref href="/akn/in/act/2013/18/~sec_73">sections 73 to 76</ref> or any other relevant provisions of the Companies Act, 2013 and the rules framed thereunder, where applicable, have been complied with? If not, the nature of such contraventions be stated; If an order has been passed by Company Law Board or National Company Law Tribunal or Reserve Bank of India or any court or any other tribunal, whether the same has been complied with or not?</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_vi">
+          <num>(vi)</num>
+          <content>
+            <p>whether maintenance of cost records has been specified by the Central Government under <ref href="/akn/in/act/2013/18/~sec_148__subsec_1">sub-section (1) of section 148 of the Companies Act, 2013</ref> and whether such accounts and records have been so made and maintained.</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_vii">
+          <num>(vii)</num>
+          <subclause eId="para_3__cl_vii__subcl_a">
+            <num>(a)</num>
+            <content>
+              <p>whether the company is regular in depositing undisputed statutory dues including provident fund, employees' state insurance, income-tax, sales-tax, service tax, duty of customs, duty of excise, value added tax, cess and any other statutory dues to the appropriate authorities and if not, the extent of the arrears of outstanding statutory dues as on the last day of the financial year concerned for a period of more than six months from the date they became payable, shall be indicated;</p>
+            </content>
+          </subclause>
+          <subclause eId="para_3__cl_vii__subcl_b">
+            <num>(b)</num>
+            <content>
+              <p>where dues of income tax or sales tax or service tax or duty of customs or duty of excise or value added tax have not been deposited on account of any dispute, then the amounts involved and the forum where dispute is pending shall be mentioned. (A mere representation to the concerned Department shall not be treated as a dispute).</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="para_3__cl_viii">
+          <num>(viii)</num>
+          <content>
+            <p>whether the company has defaulted in repayment of loans or borrowing to a financial institution, bank, Government or dues to debenture holders? If yes, the period and the amount of default to be reported (in case of defaults to banks, financial institutions, and Government, lender wise details to be provided).</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_ix">
+          <num>(ix)</num>
+          <content>
+            <p>whether moneys raised by way of initial public offer or further public offer (including debt instruments) and term loans were applied for the purposes for which those are raised. If not, the details together with delays or default and subsequent rectification, if any, as may be applicable, be reported;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_x">
+          <num>(x)</num>
+          <content>
+            <p>whether any fraud by the company or any fraud on the Company by its officers or employees has been noticed or reported during the year; If yes, the nature and the amount involved is to be indicated;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_xi">
+          <num>(xi)</num>
+          <content>
+            <p>whether managerial remuneration has been paid or provided in accordance with the requisite approvals mandated by the provisions of <ref href="/akn/in/act/2013/18/~sec_197">section 197</ref> read with Schedule V to the Companies Act? If not, state the amount involved and steps taken by the company for securing refund of the same;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_xii">
+          <num>(xii)</num>
+          <content>
+            <p>whether the Nidhi Company has complied with the Net Owned Funds to Deposits in the ratio of 1: 20 to meet out the liability and whether the Nidhi Company is maintaining ten per cent unencumbered term deposits as specified in the Nidhi Rules, 2014 to meet out the liability;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_xiii">
+          <num>(xiii)</num>
+          <content>
+            <p>whether all transactions with the related parties are in compliance with sections <ref href="/akn/in/act/2013/18/~sec_177">177</ref> and <ref href="/akn/in/act/2013/18/~sec_188">188</ref> of Companies Act, 2013 where applicable and the details have been disclosed in the Financial Statements etc., as required by the applicable accounting standards;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_xiv">
+          <num>(xiv)</num>
+          <content>
+            <p>whether the company has made any preferential allotment or private placement of shares or fully or partly convertible debentures during the year under review and if so, as to whether the requirement of <ref href="/akn/in/act/2013/18/~sec_42">section 42 of the Companies Act, 2013</ref> have been complied with and the amount raised have been used for the purposes for which the funds were raised. If not, provide the details in respect of the amount involved and nature of non-compliance;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_xv">
+          <num>(xv)</num>
+          <content>
+            <p>whether the company has entered into any non-cash transactions with directors or persons connected with him and if so, whether the provisions of <ref href="/akn/in/act/2013/18/~sec_192">section 192 of Companies Act, 2013</ref> have been complied with;</p>
+          </content>
+        </clause>
+        <clause eId="para_3__cl_xvi">
+          <num>(xvi)</num>
+          <content>
+            <p>whether the company is required to be registered under section 45-IA of the Reserve Bank of India Act, 1934 and if so, whether the registration has been obtained.</p>
+          </content>
+        </clause>
+      </paragraph>
+      <paragraph eId="para_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Reasons to be stated for unfavourable or qualified answers</heading>
+        <subparagraph eId="para_4__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>Where, in the auditor's report, the answer to any of the questions referred to in <ref href="#para_3">paragraph 3</ref> is unfavourable or qualified, the auditor's report shall also state the basis for such unfavourable or qualified answer, as the case may be.</p>
+          </content>
+        </subparagraph>
+        <subparagraph eId="para_4__subpara_2">
+          <num>(2)</num>
+          <content>
+            <p>Where the auditor is unable to express any opinion on any specified matter, his report shall indicate such fact together with the reasons as to why it is not possible for him to give his opinion on the same.</p>
+          </content>
+        </subparagraph>
+      </paragraph>
+    </body>
+    <conclusions>
+      <p>[F. No. 17/45/2015-CL-V]</p>
+      <p>AMARDEEP SINGH BHATIA, Jt. Secy.</p>
+    </conclusions>
+  </act>
+</akomaNtoso>

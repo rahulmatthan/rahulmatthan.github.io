@@ -1,0 +1,1496 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2010/290E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2010/290E" />
+          <FRBRalias value="The Competition Appellate Tribunal (Recruitment, salaries and other terms and conditions of service of officers and other employees) Rules, 2010" name="title" />
+          <FRBRdate date="2010-04-08" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="290E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2010/290E/eng@2010-04-08/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2010/290E/eng@2010-04-08" />
+          <FRBRdate date="2010-04-08" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2010/290E/eng@2010-04-08/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2010/290E/eng@2010-04-08.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2010-04-08" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="175" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2010-04-08" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20100408_1" date="2010-04-08" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_md" />
+            <destination href="/akn/in/act/gsr/2010/290E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20100408_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2010/290E/eng@2010-04-08" showAs="The Competition Appellate Tribunal (Recruitment, salaries and other terms and conditions of service of officers and other employees) Rules, 2010" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2010-04-08">New Delhi, the 8th April, 2010</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>SCHUDULE</p>
+      <p>G.S.R. 290(E).— In exercise of the powers conferred by clause (md) of sub-section (2) of section 63 of the Competition Act, 2002 (12 of 2003), the Central Government hereby makes the following rules, namely: -</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Competition Appellate Tribunal (Recruitment, salaries and other terms and conditions of service of officers and other employees) Rules, 2010.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>‘Act’ means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>'Appellate Tribunal’ means the Competition Appellate Tribunal established under sub-section (1) of section 53A of the Act;</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used but not defined in these rules and defined in the Competition Act, 2002 (12 of 2003) shall have the same meaning assigned to them in that Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Recruitment and Salary of the officers and other employees of the Competition Appellate Tribunal</heading>
+        <content>
+          <p>The nature and categories of officers and other employees of the Appellate Tribunal, their number, method of recruitment and salary shall be as specified in <ref href="#sched_1">the Schedule</ref>.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Conditions of service</heading>
+        <content>
+          <p>The conditions of service of the officers and other employees</p>
+          <p>of the Appellate Tribunal in the matter of pay, allowances, leave, joining time, provident fund,</p>
+          <p>age of superannuation, medical facilities and other conditions of service shall be regulated in</p>
+          <p>accordance with the provisions of such rules as are applicable to officers and employees of the</p>
+          <p>Central Government belonging to Group 'A’, Group 'B’ and Group 'C’, as the case may be, and drawing salary in equivalent or similar pay grades.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Accommodation</heading>
+        <subrule eId="rule_5__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The officers and employees of the Appellate Tribunal shall be eligible for general pool accommodation.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The officers and employees of the Appellate Tribunal including those on deputation, who</p>
+            <p>are Government employees and have been allotted residential accommodation under the</p>
+            <p>General Pool shall be eligible to retain the facility of Government residential accommodation.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The officers and employees of the Appellate Tribunal not allotted accommodation shall</p>
+            <p>be eligible for House Rent Allowance as admissible to officers and employees of the Central Government drawing similar pay scales.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Official visits abroad</heading>
+        <content>
+          <p>Official visits abroad by officers and other employees of the</p>
+          <p>Appellate Tribunal shall be undertaken with the prior approval of the Chairperson of the</p>
+          <p>Appellate Tribunal or any other Member or officer of the Appellate Tribunal authorised by the</p>
+          <p>Chairperson and shall be regulated as per the guidelines or instructions issued by the Central Government from time to time.</p>
+        </content>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Powers to relax</heading>
+        <content>
+          <p>The Central Government shall have power to relax the provisions of any of these rules in respect of any class or category of persons.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2010/290E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2010/290E" />
+                <FRBRalias value="The Competition Appellate Tribunal (Recruitment, salaries and other terms and conditions of service of officers and other employees) Rules, 2010: Schedule" name="title" />
+                <FRBRdate date="2010-04-08" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="290E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2010/290E/eng@2010-04-08/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2010/290E/eng@2010-04-08" />
+                <FRBRdate date="2010-04-08" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2010/290E/eng@2010-04-08/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2010/290E/eng@2010-04-08.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Schedule</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>(1) Name of the Post</p>
+                <p>(2) Number of Post</p>
+                <p>(3) Classification</p>
+                <p>(4) Scale of pay</p>
+                <p>(5) Whether selection post or non-selection post</p>
+                <p>(6) Whether the benefit of added years of services admissible under the rule 30 of the Central Civil Services (Pension) Rules 1972.</p>
+                <p>(7) Age limit for direct recruits</p>
+                <p>(8) Educational and other qualifications required for direct recruits</p>
+                <p>(9) Whether age and educational qualifications prescribed for direct recruits will apply in the case of promotees</p>
+                <p>(10) Period of probation, if any *</p>
+                <p>(11) Method of Recruitment, whether by direct recruitment or by promotion or by deputation or absorptions and percentage of posts to be filled by various methods</p>
+                <p>(12) In case of recruitment by promotion or deputation or absorption to be made.</p>
+                <p>(13) If a Departmental Promotion Committee exists, what is its composition</p>
+                <p>(14) Circumstances in which Union Public Service Commission is to be consulted in making recruitment.</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__para_1">
+              <num>1.</num>
+              <intro>
+                <p>Registrar</p>
+              </intro>
+              <subparagraph eId="sched_1__para_1__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>*1(2009) * Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs.37400-67000 + Grade Pay 10000</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation / short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>(1) Officers of the Central Government or State Government possessing degree in law from a recognized university and holding / held (a) analogous post in Central Government or State Government or High Court on regular basis; or (b) Post in Central Government or State Government or High Court, with two years regular service in the payband of Rs.37,400-67,000 with grade pay of Rs.8900 or equivalent; (c) Post in Central or State Government or High Court, with three years regular service in the payband of Rs.37,400-67,000 with grade pay of 8700 or equivalent or 2) Officers holding posts of District Judge or Additional District Judge or Registrar or Additional Registrar or Joint Registrar of Supreme Court/ High Courts.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Search-cum-Selection Committee consisting of:-( i) Chairperson of the Appellate Tribunal - Chairman (ii) One Member of the Appellate Tribunal - Member (iii) An Additional Secretary of the Ministry of Corporate Affairs – Member Expert – person of eminence nominated by the Central government - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_1__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_2">
+              <num>2.</num>
+              <intro>
+                <p>Deputy Registrar</p>
+              </intro>
+              <subparagraph eId="sched_1__para_2__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>*1(2009) * Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs.15,600-39100 + Grade Pay 7600</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>Deputation / short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>(1) Officers possessing degree in law from a recognized university and holding /held (a) analogous posts in Central Government or State Government or High Court on regular basis; or (b) with five years regular service in the payband of Rs. 15600-39100 with grade pay of 6600 or equivalent; or judicial officers with minimum service of eight years, officers holding posts of Additional Registrar or Joint Registrar or Deputy Registrar in Supreme Court/ High Courts with at least five years regular service.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of: -( i) Member of the Appellate Tribunal or equivalent officer of the Central Government – Chairman (ii) Registrar of the Appellate Tribunal – Member (iii) A Joint Secretary of the Ministry of Corporate Affairs - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_2__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_3">
+              <num>3.</num>
+              <intro>
+                <p>Accounts Officer</p>
+              </intro>
+              <subparagraph eId="sched_1__para_3__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>1</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_3__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_3__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 9300-34800 + Grade Pay 5400</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_3__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_3__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_3__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_3__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_3__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_3__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_3__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation/ short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_3__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>Officers holding analogous posts on regular basis or with two years regular service in the pay band of Rs.9300-34800 with grade pay of Rs.4800 or equivalent or with 3 years regular service with grade pay of Rs.4600 or equivalent and possessing any one of the following qualifications: (i) A pass in the SAS or equivalent examination conducted by any of the Organised Accounts Departments of the Central Government; (ii) Successful completion of training in the Cash &amp; Accounts Work in the ISTM or equivalent and experience in Cash, Accounts &amp; Budget Work.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_3__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of:- (i) Member of the Appellate Tribunal- Chairman (ii) Deputy Registrar of the Appellate Tribunal or equivalent officer of the Central Government - Member (iii) A Deputy Secretary of the Ministry of Corporate Affairs - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_3__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_4">
+              <num>4.</num>
+              <intro>
+                <p>Section Officer</p>
+              </intro>
+              <subparagraph eId="sched_1__para_4__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>1</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_4__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_4__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 9300-34800 + Grade Pay 4800</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_4__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_4__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_4__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_4__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_4__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_4__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_4__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation/ short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_4__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>Officers holding analogous posts on regular basis or with two years regular service in the pay band of Rs.9300-34800 with grade pay of Rs.4600 or equivalent or with 6 years regular service with grade pay of Rs.4200 or equivalent</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_4__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of:- (i) Member of the Appellate Tribunal- Chairman (ii) Deputy Registrar of the Appellate Tribunal or equivalent officer of the Central Government – Member (iii) A Deputy Secretary of the Ministry of Corporate Affairs - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_4__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_5">
+              <num>5.</num>
+              <intro>
+                <p>Accounts Assistant</p>
+              </intro>
+              <subparagraph eId="sched_1__para_5__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>1</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_5__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_5__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 9300-34800 + Grade Pay 4200</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_5__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_5__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_5__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_5__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_5__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_5__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_5__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation/ short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_5__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>Officers holding analogous posts on regular basis or with 6 years regular service in the pay band of Rs.5200-20200 with grade pay of Rs.2800 or equivalent or with 10 years regular service in the pay band of Rs.5200-20200 with grade pay of Rs.2400 or equivalent and possessing any one of the following qualifications: (i) Passed SAS or equivalent examination conducted by any of the Organised Accounts Departments of the Central Government; (ii) Successful completion of training in the Cash &amp; Accounts Work in the ISTM or equivalent and experience in Cash, Accounts &amp; Budget Work.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_5__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of:- (i) Member of the Appellate Tribunal- Chairman (ii) Deputy Registrar of the Appellate Tribunal or equivalent officer of the Central Government – Member (iii) Accounts Officer of the Appellate Tribunal - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_5__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p />
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_6">
+              <num>6.</num>
+              <intro>
+                <p>Court Master</p>
+              </intro>
+              <subparagraph eId="sched_1__para_6__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>* 1(2009) * Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_6__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_6__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 9300-34800 + Grade Pay 4200</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_6__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_6__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_6__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_6__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_6__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_6__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_6__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>Deputation/ short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_6__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>1) Officers possessing a bachelors degree from a recognized university or equivalent 2) having speed of 120 wpm in shorthand (English) (i) Holding / held analogous posts on regular basis; or (ii) with six years regular service in the payband of 5200-20200 with grade pay of Rs. 2800 or equivalent. (iii) with ten years Regular service in the payband of Rs.5200-20200 with grade pay of Rs.2400 or equivalent.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_6__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of:-(i) Registrar of the Appellate Tribunal or equivalent officer of the Central Government - Chairman (ii) Deputy Registrar of the Appellate Tribunal - Member (iii) A Deputy Secretary of the Ministry of Corporate Affairs - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_6__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_7">
+              <num>7.</num>
+              <intro>
+                <p>Senior Principal Private Secretary</p>
+              </intro>
+              <subparagraph eId="sched_1__para_7__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>* 1(2009) * Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_7__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_7__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 15,600-39100 + Grade Pay 7600</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_7__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Selection Post</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_7__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_7__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_7__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_7__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_7__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_7__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>Deputation. / short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_7__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>Officer holding analogous post on regular basis; or holding / held the post of PPS in the payband of Rs. 15600-39000 with grade pay Rs. 6600 or equivalent with 5 years regular service Desirable: Holding degree in law.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_7__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of:- (i) Member of the Appellate Tribunal - Chairman (ii) Registrar of the Appellate Tribunal or equivalent officer of the Central Government - Member (iii) A Joint Secretary of the Ministry of Corporate Affairs - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_7__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_8">
+              <num>8.</num>
+              <intro>
+                <p>Principal Private Secretary</p>
+              </intro>
+              <subparagraph eId="sched_1__para_8__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>* 2(Two) * Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_8__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_8__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs.15,600-39100 + Grade Pay 6600</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_8__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_8__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_8__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_8__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_8__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_8__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_8__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>Deputation. / short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_8__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>Officers under the Central Government. a)- (i) holding / held analogous posts on regular basis; or (ii) with 5 years regular service in the scale of Rs. 9300-34800 with grade pay of Rs.5400 or equivalent.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_8__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of:- (i) Registrar of the Appellate Tribunal or equivalent officer of the Central Government - Chairman (ii) Deputy Registrar of the Appellate Tribunal – Member (iii) A Deputy Secretary of the Ministry of Corporate Affairs - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_8__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_9">
+              <num>9.</num>
+              <intro>
+                <p>Private Secretary</p>
+              </intro>
+              <subparagraph eId="sched_1__para_9__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>* 1(2009) * Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_9__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_9__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 9,300-34,800 + Grade Pay 4200</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_9__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_9__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_9__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_9__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_9__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_9__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_9__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>Deputation. / short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_9__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>Officers under the Central Govt. a)- i) holding / held analogous posts on regular basis; or (ii) with 6 years regular service in the payband of 5200-20200 with grade pay of Rs. 2800 or equivalent. iii) with 10 years regular service in the scale of Rs.5200-20200 with grade pay of Rs.2400 or Equivalent.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_9__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of:- (i) Registrar of the Appellate Tribunal or equivalent officer of the Central Government - Chairman (ii) Deputy Registrar of the Appellate Tribunal – Member (iii) A Deputy Secretary of the Ministry of Corporate Affairs - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_9__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_10">
+              <num bnl:basis="inferred" bnl:printed="[illegible]">10.<authorialNote eId="sched_1__para_10__note_num" marker="*" placement="side">
+                  <p>The number cannot be read in the faint English print: “10.” is read from the Hindi text of the same notification (page 12: “10. वैयक्तिक सहायक”).</p>
+                </authorialNote>
+              </num>
+              <intro>
+                <p>Personal Assistant</p>
+              </intro>
+              <subparagraph eId="sched_1__para_10__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>* 4(Four) * Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_10__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_10__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 9,300-34,800 + GP 4200</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_10__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not applicable.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_10__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_10__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_10__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_10__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_10__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_10__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>Deputation / short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_10__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>Officers under the Central Government a)- (i) holding / held analogous posts on regular basis; or (ii) with 6 years regular service in the payband of 5200-20200 with grade pay of Rs. 2800 or equivalent. (iii) with 10 years regular service in the scale of Rs.5200-20200 with grade pay of Rs. 2400 or Equivalent</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_10__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of:- (i) Registrar of the Appellate Tribunal or equivalent officer of the Central Government – Chairman (ii) Deputy Registrar of the Appellate Tribunal – Member (iii) A Deputy Secretary of the Ministry of Corporate Affairs - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_10__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_11">
+              <num>11.</num>
+              <intro>
+                <p>Stenographer Grade III</p>
+              </intro>
+              <subparagraph eId="sched_1__para_11__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>*2 (2009) * Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_11__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_11__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 5,200-20,200 + GP 2400</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_11__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_11__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_11__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_11__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_11__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_11__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_11__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>Deputation/ short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_11__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>Officers Under the Central Government a)- (i) holding / held analogous posts Possessing speed of stenography of 100 w.p.m. (English/Hindi).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_11__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of:- (i) Registrar of the Appellate Tribunal or equivalent officer of the Central Government – Chairman (ii) Deputy Registrar of the Appellate Tribunal - Member (iii) A Under Secretary of the Ministry of Corporate Affairs - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_11__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_12">
+              <num bnl:basis="inferred" bnl:printed="[illegible]">12.<authorialNote eId="sched_1__para_12__note_num" marker="*" placement="side">
+                  <p>The number cannot be read in the faint English print: “12.” is read from the Hindi text of the same notification (page 14: “12. सहायक”).</p>
+                </authorialNote>
+              </num>
+              <intro>
+                <p>Assistant</p>
+              </intro>
+              <subparagraph eId="sched_1__para_12__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>*3 (2009) * Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_12__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Equivalent to group “B” post Non-Gazetted in the Central Government</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_12__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 9,300-34,800 + Grade Pay 4200</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_12__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_12__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_12__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_12__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_12__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_12__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_12__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>Deputation / short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_12__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>Officers under the Central Government (i) holding / held analogous posts on regular basis; or (ii) with 6 years regular service in the payband of Rs.5200-20200 with grade pay of Rs.2800 or equivalent. (iii) with 10 years regular service in the scale of Rs.5200-20200 with grade pay of Rs. 2400 or equivalent.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_12__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of:- (i) Registrar of the Appellate Tribunal or equivalent officer of the Central Government – Chairman (ii) Deputy Registrar of the Appellate Tribunal – Member (iii) A Under Secretary of the Ministry of Corporate Affairs - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_12__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_13">
+              <num>13.</num>
+              <intro>
+                <p>Senior Hindi Translator</p>
+              </intro>
+              <subparagraph eId="sched_1__para_13__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>*1 (One) * Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_13__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_13__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 9,300-34,800 + Grade Pay 4200</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_13__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_13__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_13__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_13__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>A graduate ;</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_13__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>No</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_13__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>One year</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_13__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation/ short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_13__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>Officials of Central/State Govt. (I) holding / held analogous post</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_13__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of:-(i) Registrar of the Appellate Tribunal or equivalent officer of the Central Government – Chairman (ii) Deputy Registrar of the Appellate Tribunal – Member (iii) A Under Secretary of the Ministry of Corporate Affairs - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_13__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_14">
+              <num>14.</num>
+              <intro>
+                <p>Staff Car Driver</p>
+              </intro>
+              <subparagraph eId="sched_1__para_14__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>1</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_14__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Group ‘C’</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_14__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 5,200-20,200 + Grade Pay 1900</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_14__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_14__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_14__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_14__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_14__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_14__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_14__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation/ short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_14__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>Officers holding analogous posts on regular basis with three years regular service in the pay band of Rs.5200-20200 with grade pay of Rs.1900. Minimum qualification 10th pass or equivalent and possession of valid driving licence for motorcar and knowledge of motor machines.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_14__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of:- (i) Member of the Appellate Tribunal- Chairman (ii) Deputy Registrar of the Appellate Tribunal or equivalent officer of the Central Government - Member (iii) Accounts Officer of the Appellate Tribunal - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_14__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_1__para_15">
+              <num>15.</num>
+              <intro>
+                <p>Jamadar /Peon</p>
+              </intro>
+              <subparagraph eId="sched_1__para_15__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>4</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_15__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Group ‘D’</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_15__subpara_4">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 5,200-20,200 + Grade Pay 1800</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_15__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_15__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_15__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_15__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_15__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_15__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_15__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation/ short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_15__subpara_12">
+                <num>(12)</num>
+                <content>
+                  <p>Officers holding analogous posts on regular basis with two years regular service in the pay band of Rs.5200-20200 with grade pay of Rs. 1800. Minimum qualification 10th pass or equivalent.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_15__subpara_13">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of:- (i) Member of the Appellate Tribunal- Chairman (ii) Deputy Registrar of the Appellate Tribunal or equivalent officer of the Central Government - Member (iii) Accounts Officer of the Appellate Tribunal - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_1__para_15__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

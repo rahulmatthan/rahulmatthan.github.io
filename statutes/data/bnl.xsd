@@ -65,9 +65,33 @@
     </xs:simpleType>
   </xs:attribute>
 
+  <!-- A provision enacted but never brought into force (Companies Act 2013: ss.253-269, 289, 304-323, 325,
+       omitted by the Insolvency and Bankruptcy Code 2016 before any notification named them). It stands
+       in place of a commencement date (rule BNL-1). -->
+  <xs:attribute name="commenced">
+    <xs:simpleType>
+      <xs:restriction base="xs:token">
+        <xs:enumeration value="no"/>
+      </xs:restriction>
+    </xs:simpleType>
+  </xs:attribute>
+
   <!-- A savings clause: the old law still governs events before this date
        (on efficacyMod prorogationOfEfficacy). -->
   <xs:attribute name="eventsBefore" type="xs:date"/>
+
+  <!-- On a num: the number as printed in the gazette, where the BNL text gives another (with bnl:basis and a note
+       saying why; e.g. a list printed (a), (b), (c), (b), (c) and lettered (a) to (e) in the Hindi text). -->
+  <xs:attribute name="printed" type="xs:string"/>
+
+  <!-- On a ref: a citation that a later instrument deems to be a reference to its own provisions (a repeal that says
+       "any reference thereto ... shall be deemed to be a reference to the corresponding provisions of these
+       regulations"). deemed = the corresponding provision; deemedFrom = the day the deeming took effect; deemedBy =
+       the deeming provision; with bnl:basis (inferred where the correspondence is read by us). The href stays the
+       printed citation. -->
+  <xs:attribute name="deemed" type="xs:string"/>
+  <xs:attribute name="deemedFrom" type="xs:date"/>
+  <xs:attribute name="deemedBy" type="xs:string"/>
 
   <!-- Why a circular binds (in <proprietary> of a <doc name="circular">): ground is one or more of
        time (a time limit extended), fees (a fee waived or relaxed), relaxation (a relaxation a power

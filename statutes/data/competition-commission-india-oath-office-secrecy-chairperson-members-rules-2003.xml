@@ -1,0 +1,208 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2003/757E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2003/757E" />
+          <FRBRalias value="Competition Commission of India (Oath of Office and of Secrecy for Chairperson and other Members) Rules, 2003" name="title" />
+          <FRBRdate date="2003-09-23" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="757E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2003/757E/eng@2003-09-23/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2003/757E/eng@2003-09-23" />
+          <FRBRdate date="2003-09-23" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2003/757E/eng@2003-09-23/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2003/757E/eng@2003-09-23.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2003-09-23" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="458" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2003-09-23" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20030923_1" date="2003-09-23" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_b" />
+            <source href="/akn/in/act/2003/12/~sec_10__subsec_3" />
+            <destination href="/akn/in/act/gsr/2003/757E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20030923_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2003/757E/eng@2003-09-23" showAs="Competition Commission of India (Oath of Office and of Secrecy for Chairperson and other Members) Rules, 2003" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2003-09-23">New Delhi, the 23rd September, 2003</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 757(E).—In exercise of the powers conferred by clause (b) of Sub-section (2) of Section 63, read with Sub-section (3) of Section 10, of the Competition Act, 2002 (12 of 2003), the Central Government hereby makes the following rules, namely :—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Competition Commission of India (Oath of Office and of Secrecy for Chairperson and other Members) Rules, 2003.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires, —</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Chairperson” means the Chairperson of the Commission appointed under Sub-section (1) of Section 8 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Commission” means the Competition Commission of India established under Sub-section (1) of Section 7 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Form” means a form specified in <ref href="#sched_1">the Schedule</ref> to these Rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“Member” means a member of the Commission appointed under Sub-section (1) of Section 8 of the Act.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>All other words and expressions used in these rules but not defined, shall have the same meanings respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Oath of office and of secrecy</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Every person appointed to be the Chairperson shall, before entering upon his office, make and subscribe to an oath of office and of secrecy before the Minister in charge of the Department of Company Affairs in the Form I and Form II, respectively, as specified in <ref href="#sched_1">the Schedule</ref> annexed to these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Every person appointed to be a member shall, before entering upon his office, make and subscribe to an oath of office and of secrecy before the Chairperson, or, in his absence, before the senior-most member acting as Chairperson, or, in the absence of such Chairperson or senior-most member acting as Chairperson, before the Secretary to the Government of India in the Department of Company Affairs, in Form I and Form II, respectively, as specified in <ref href="#sched_1">the Schedule</ref> annexed to these rules.</p>
+          </content>
+        </subrule>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2003/757E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2003/757E" />
+                <FRBRalias value="Competition Commission of India (Oath of Office and of Secrecy for Chairperson and other Members) Rules, 2003: THE SCHEDULE" name="title" />
+                <FRBRdate date="2003-09-23" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="757E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2003/757E/eng@2003-09-23/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2003/757E/eng@2003-09-23" />
+                <FRBRdate date="2003-09-23" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2003/757E/eng@2003-09-23/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2003/757E/eng@2003-09-23.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">THE SCHEDULE</p>
+          </preface>
+          <mainBody>
+            <part eId="sched_1__part_I">
+              <num>FORM I</num>
+              <content>
+                <p>(See <ref href="#rule_3">rule 3</ref>)</p>
+                <p>Form of oath of office for Chairperson/Members of the Competition Commission of India</p>
+                <p>“I, A.B., having been appointed as Chairperson/member of the Competition Commission of India do</p>
+                <p>Solemnly affirm</p>
+                <p>Swear in the name of God</p>
+                <p>that I will faithfully and conscientiously discharge my duties as Chairperson/member to the best of my ability, knowledge and judgment, without fear or favour, affection or ill-will.”</p>
+              </content>
+            </part>
+            <part eId="sched_1__part_II">
+              <num>FORM II</num>
+              <content>
+                <p>(See <ref href="#rule_3">rule 3</ref>)</p>
+                <p>Form of oath of secrecy for Chairperson/Members of the Competition Commission of India</p>
+                <p>“I, A.B., having been appointed as Chairperson/member of the Competition Commission of India do</p>
+                <p>Solemnly affirm</p>
+                <p>Swear in the name of God</p>
+                <p>that I will not directly or indirectly communicate or reveal to any person or persons any matter which shall be brought under my consideration or shall become known to me as Chairperson/member of the said Commission except as may be required for the due discharge of my duties as Chairperson/member.”</p>
+              </content>
+            </part>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2024/547E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2024/547E" />
+          <FRBRalias value="The Competition (Minimum Value of Assets or Turnover) Rules, 2024" name="title" />
+          <FRBRdate date="2024-09-09" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="547E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2024/547E/eng@2024-09-10/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2024/547E/eng@2024-09-10" />
+          <FRBRdate date="2024-09-10" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2024/547E/eng@2024-09-10/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2024/547E/eng@2024-09-10.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2024-09-09" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="505" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2024-09-09" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20240910_1" date="2024-09-10" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_a" />
+            <destination href="/akn/in/act/gsr/2024/547E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20240910_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2024/547E/eng@2024-09-10" showAs="The Competition (Minimum Value of Assets or Turnover) Rules, 2024" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2024-09-09">New Delhi, the 9th September, 2024</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 547(E).— In exercise of the powers conferred by clause (a) of sub-section (2) of section 63 of the Competition Act, 2002 (12 of 2003), the Central Government hereby makes the following rules namely:–</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Competition (Minimum Value of Assets or Turnover) Rules, 2024.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force with effect from the 10th day of September, 2024.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>In these rules, unless the context otherwise requires, "Act" means the Competition Act, 2002 (12 of 2003).</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The words and expressions used in these rules but not defined, shall have the same meanings, respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Minimum Value of Assets and Turnover</heading>
+        <intro>
+          <p>For the purposes of clause (e) of section 5 of the Act,––</p>
+        </intro>
+        <clause eId="rule_3__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>the value of assets shall be rupees four hundred and fifty crore; and</p>
+          </content>
+        </clause>
+        <clause eId="rule_3__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>the value of turnover shall be rupees one thousand two hundred and fifty crore.</p>
+          </content>
+        </clause>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

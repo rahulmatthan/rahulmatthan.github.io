@@ -1,0 +1,581 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2014/238E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/238E" />
+          <FRBRalias value="The Companies (Specification of definitions details) Rules, 2014" name="title" />
+          <FRBRdate date="2014-03-31" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="238E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2014/238E/eng@2025-12-01/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2014/238E/eng@2025-12-01" />
+          <FRBRdate date="2025-12-01" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2014/238E/eng@2025-12-01/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2014/238E/eng@2025-12-01.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2014-03-31" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="170" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2014-03-31" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20140401_1" date="2014-04-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20140718_3" date="2014-07-18" source="#gsr_2014_507E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20140718_12" date="2014-07-18" source="#gsr_2014_507E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20180507_10" date="2018-05-07" source="#gsr_2018_433E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20180507_11" date="2018-05-07" source="#gsr_2018_433E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_omission_20180507_13" date="2018-05-07" source="#gsr_2018_433E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20210401_2" date="2021-04-01" source="#gsr_2021_123E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20210401_4" date="2021-04-01" source="#gsr_2021_92E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20210401_14" date="2021-04-01" source="#gsr_2021_92E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20210401_15" date="2021-04-01" source="#gsr_2021_123E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20210805_6" date="2021-08-05" source="#gsr_2021_539E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20210805_16" date="2021-08-05" source="#gsr_2021_539E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20220915_5" date="2022-09-15" source="#gsr_2022_700E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20220915_7" date="2022-09-15" source="#gsr_2022_700E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20251201_8" date="2025-12-01" source="#gsr_2025_880E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20251201_9" date="2025-12-01" source="#gsr_2025_880E" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2014_507E" />
+            <destination href="#rule_3" />
+            <force period="#tg_11" />
+            <old href="#rule_3__ver_20140401">
+              <h:p>a director</h:p>
+            </old>
+            <new href="#rule_3">
+              <h:p>a director other than an independent director</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2018_433E" />
+            <destination href="#rule_2__subrule_1__cl_r" />
+            <force period="#tg_12" />
+            <old href="#rule_2__subrule_1__cl_r__ver_20140401">
+              <h:p>(r) “Total Share Capital”, for the purposes of clause (6) and clause (87) of section 2, means the aggregate of the - (a) paid-up equity share capital; and (b) convertible preference share capital;</h:p>
+            </old>
+            <new href="#rule_2__subrule_1__cl_r" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2021_92E" />
+            <destination href="#rule_2__subrule_1__cl_t__ver_20210401" />
+            <force period="#tg_13" />
+            <new>
+              <h:p>(t) For the purposes of sub-clause (i) and sub-clause (ii) of clause (85) of section 2 of the Act, paid up capital and turnover of the small company shall not exceed rupees two crores and rupees twenty crores respectively.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2021_123E" />
+            <destination href="#rule_2A" />
+            <force period="#tg_14" />
+            <new>
+              <h:p>2A. [Companies not to be considered as listed companies] For the purposes of the proviso to clause (52) of section 2 of the Act, the following classes of companies shall not be considered as listed companies, namely:- (a) Public companies which have not listed their equity shares on a recognized stock exchange but have listed their – (i) non-convertible debt securities issued on private placement basis in terms of SEBI (Issue and Listing of Debt Securities) Regulations, 2008; or (ii) non-convertible redeemable preference shares issued on private placement basis in terms of SEBI (Issue and Listing of Non-Convertible Redeemable Preference Shares) Regulations, 2013; or (iii) both categories of (i) and (ii) above. (b) Private companies which have listed their non-convertible debt securities on private placement basis on a recognized stock exchange in terms of SEBI (Issue and Listing of Debt Securities) Regulations, 2008; (c) Public companies which have not listed their equity shares on a recognized stock exchange but whose equity shares are listed on a stock exchange in a jurisdiction as specified in sub-section (3) of section 23 of the Act.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2021_539E" />
+            <destination href="#rule_2__subrule_1__cl_h__hcontainer_1" />
+            <force period="#tg_15" />
+            <new>
+              <h:p>Explanation.- For the purposes of this clause, electronic based offering of securities, subscription thereof or listing of securities in the International Financial Services Centres set up under section 18 of the Special Economic Zones Act, 2005 (28 of 2005) shall not be construed as ‘electronic mode’ for the purpose of clause (42) of section 2 of the Act.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2022_700E" />
+            <destination href="#rule_2__subrule_1__cl_t__ver_20220915" />
+            <force period="#tg_16" />
+            <old href="#rule_2__subrule_1__cl_t__ver_20210401">
+              <h:p>(t) For the purposes of sub-clause (i) and sub-clause (ii) of clause (85) of section 2 of the Act, paid up capital and turnover of the small company shall not exceed rupees two crores and rupees twenty crores respectively.</h:p>
+            </old>
+            <new href="#rule_2__subrule_1__cl_t__ver_20220915">
+              <h:p>(t) For the purposes of sub-clause (i) and sub-clause (ii) of clause (85) of section 2 of the Act, paid up capital and turnover of the small company shall not exceed rupees four crore and rupees forty crore respectively.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_7" bnl:basis="stated">
+            <source href="#gsr_2025_880E" />
+            <destination href="#rule_2__subrule_1__cl_t" />
+            <force period="#tg_17" />
+            <old href="#rule_2__subrule_1__cl_t__ver_20220915">
+              <h:p>(t) For the purposes of sub-clause (i) and sub-clause (ii) of clause (85) of section 2 of the Act, paid up capital and turnover of the small company shall not exceed rupees four crore and rupees forty crore respectively.</h:p>
+            </old>
+            <new href="#rule_2__subrule_1__cl_t">
+              <h:p>(t) For the purposes of sub-clause (i) and sub-clause (ii) of clause (85) of section 2 of the Act, paid up capital and turnover of the small company shall not exceed rupees ten crores and rupees one hundred crores respectively.</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_2__cl_76__subcl_ix" />
+            <source href="/akn/in/act/2013/18/~sec_2__cl_77__subcl_iii" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_2" />
+            <destination href="/akn/in/act/gsr/2014/238E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20140401_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20210401_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20140718_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20210401_4" end="#e_amendment_20220915_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20210805_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20220915_7" end="#e_amendment_20251201_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20251201_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20180507_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_commencement_20180507_11" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_commencement_20140401_1" end="#e_amendment_20140718_12" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_amendment_20140718_12" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_omission_20180507_13" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_amendment_20210401_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_amendment_20210401_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_15">
+          <timeInterval start="#e_amendment_20210805_16" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_16">
+          <timeInterval start="#e_amendment_20220915_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_17">
+          <timeInterval start="#e_amendment_20251201_8" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2014/238E/eng@2014-04-01" showAs="The Companies (Specification of definitions details) Rules, 2014" />
+        <passiveRef eId="gsr_2014_507E" href="/akn/in/act/gsr/2014/507E" showAs="The Companies (Specification of definitions details) Amendment Rules, 2014 (rule 1(2): “on the date of their publication in the Official Gazette”; the Gazette issue (No. 369) is dated 18 July 2014, the notification 17 July; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2018_433E" href="/akn/in/act/gsr/2018/433E" showAs="The Companies (Specification of Definitions Details) Amendment Rules, 2018 (rule 1(2): “on the date of their publication in the Official Gazette” (Gazette No. 295 of 7 May 2018))" />
+        <passiveRef eId="gsr_2021_123E" href="/akn/in/act/gsr/2021/123E" showAs="The Companies (Specification of definitions details) Second Amendment Rules, 2021 (rule 1(2): “with effect from the 1st day of April, 2021”)" />
+        <passiveRef eId="gsr_2021_539E" href="/akn/in/act/gsr/2021/539E" showAs="The Companies (Specification of definitions details) Third Amendment Rules, 2021 (rule 1(2): “on the date of their publication in the Official Gazette” (Gazette No. 440 of 5 August 2021))" />
+        <passiveRef eId="gsr_2021_92E" href="/akn/in/act/gsr/2021/92E" showAs="The Companies (Specification of Definitions Details) Amendment Rules, 2021 (rule 1(2): “on the 1st day April, 2021”)" />
+        <passiveRef eId="gsr_2022_700E" href="/akn/in/act/gsr/2022/700E" showAs="The Companies (Specification of definition details) Amendment Rules, 2022 (rule 1(2): “from the date of their publication of this notification in the Official Gazette” (Gazette No. 620 of 15 September 2022))" />
+        <passiveRef eId="gsr_2025_880E" href="/akn/in/act/gsr/2025/880E" showAs="The Companies (Specification of definition details) Amendment Rules, 2025 (rule 1(2): “from the date of their publication in the Official Gazette” (Gazette No. 794 of 1 December 2025))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2014-03-31">New Delhi, the 31st March, 2014</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R 238 (E).—In exercise of the powers conferred under <ref href="/akn/in/act/2013/18/~sec_2__cl_76__subcl_ix">sub-clause (ix) of clause (76)</ref>, <ref href="/akn/in/act/2013/18/~sec_2__cl_77__subcl_iii">sub-clause (iii) of clause (77) of section 2</ref>, read with sub-sections <ref href="/akn/in/act/2013/18/~sec_469__subsec_1">(1)</ref> and <ref href="/akn/in/act/2013/18/~sec_469__subsec_2">(2)</ref> of section 469 of the Companies Act, 2013 (18 of 2013), the Central Government hereby makes the following rules, namely:—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Specification of definitions details) Rules, 2014.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the 1st day of April, 2014.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,—</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Certifying Authority” for the purpose of Digital Signature Certificate means a person who has been granted a licence to issue a Digital Signature Certificate under section 24 of the Information Technology Act, 2000 (21 of 2000) and the Certified Filing Center (CFC) under the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“digital signature” means the digital signature as defined under clause (p) of sub-section (1) of section 2 of the Information Technology Act, 2000 (21 of 2000);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Digital Signature Certificate” means a Digital Signature Certificate as defined under clause (q) of sub-section (1) of section 2 of the Information Technology Act, 2000 (21 of 2000);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <intro>
+              <p>“Director Identification Number” (DIN) means an identification number allotted by the Central Government to any individual, intending to be appointed as director or to any existing director of a company, for the purpose of his identification as a director of a company;</p>
+            </intro>
+            <proviso eId="rule_2__subrule_1__cl_e__proviso_1">
+              <content>
+                <p>Provided that the Director Identification Number (DIN) obtained by the individuals prior to the notification of these rules shall be the DIN for the purpose of the Companies Act, 2013:</p>
+              </content>
+            </proviso>
+            <proviso eId="rule_2__subrule_1__cl_e__proviso_2">
+              <content>
+                <p>Provided further that "Director Identification Number" (DIN) includes the Designated Partnership Identification Number (DPIN) issued under section 7 of the Limited Liability Partnership Act, 2008 (6 of 2009) and the rules made thereunder;</p>
+              </content>
+            </proviso>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“e-Form” means a form in the electronic form as prescribed under the Act or the rules made thereunder and notified by the Central Government under the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>“electronic Mail” means the message sent, received or forwarded in digital form using any electronic communication mechanism that the message so sent, received or forwarded is storable and retrievable;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_h">
+            <num>(h)</num>
+            <intro>
+              <p>“electronic mode”, for the purposes of <ref href="/akn/in/act/2013/18/~sec_2__cl_42">clause (42) of section 2 of the Act</ref>, means carrying out electronically based, whether main server is installed in India or not, including, but not limited to-</p>
+            </intro>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>business to business and business to consumer transactions, data interchange and other digital supply transactions;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>offering to accept deposits or inviting deposits or accepting deposits or subscriptions in securities, in India or from citizens of India;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>financial settlements, web based marketing, advisory and transactional services, database services and products, supply chain management;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>online services such as telemarketing, telecommuting, telemedicine, education and information research; and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_v">
+              <num>(v)</num>
+              <content>
+                <p>all related data communication services,</p>
+              </content>
+            </subclause>
+            <hcontainer name="continuation" eId="rule_2__subrule_1__cl_h__wrap_1">
+              <content>
+                <p>whether conducted by e-mail, mobile devices, social media, cloud computing, document management, voice or data transmission or otherwise;</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="rule_2__subrule_1__cl_h__hcontainer_1" name="explanation" period="#tg_5">
+              <num>Explanation.-</num>
+              <content>
+                <p>For the purposes of this clause, electronic based offering of securities, subscription thereof or listing of securities in the International Financial Services Centres set up under section 18 of the Special Economic Zones Act, 2005 (28 of 2005) shall not be construed as ‘electronic mode’ for the purpose of <ref href="/akn/in/act/2013/18/~sec_2__cl_42">clause (42) of section 2 of the Act</ref>.</p>
+              </content>
+            </hcontainer>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>“electronic record” means the electronic record as defined under clause (t) of sub-section (1) of section 2 of the Information Technology Act, 2000;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_j">
+            <num>(j)</num>
+            <content>
+              <p>“electronic Registry” means an electronic repository or storage system of the Central Government in which the information or documents are received, stored, protected and preserved in electronic form;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_k">
+            <num>(k)</num>
+            <content>
+              <p>“Executive Director” means a whole time director as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_94">clause (94) of section 2 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_l">
+            <num>(l)</num>
+            <content>
+              <p>”Fees” means the fees as specified in the Companies (Registration Offices and Fees) Rules, 2014;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_m">
+            <num>(m)</num>
+            <content>
+              <p>”Form” means a form set forth in the Act or the rules made thereunder which shall be used for the matter to which it relates;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_n">
+            <num>(n)</num>
+            <content>
+              <p>“Pre-fill” means the automated process of data input by the computer system from the database maintained in electronic registry of the Central Government;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_o">
+            <num>(o)</num>
+            <content>
+              <p>“Registrar’s Front Office” means an office maintained by the Central Government or an agency authorised by it to facilitate e-filing of documents into the electronic registry and their inspection and viewing;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_p">
+            <num>(p)</num>
+            <content>
+              <p>“Regional Director” means the person appointed by the Central Government in the Ministry of Corporate Affairs as a Regional Director;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_q">
+            <num>(q)</num>
+            <content>
+              <p>“section” means the section of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_r__ver_20140401" wId="rule_2__subrule_1__cl_r" period="#tg_8">
+            <num>(r)</num>
+            <intro>
+              <p>“Total Share Capital”, for the purposes of <ref href="/akn/in/act/2013/18/~sec_2__cl_6">clause (6)</ref> and <ref href="/akn/in/act/2013/18/~sec_2__cl_87">clause (87) of section 2</ref>, means the aggregate of the -</p>
+            </intro>
+            <clause eId="rule_2__subrule_1__cl_r__ver_20140401__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>paid-up equity share capital; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_r__ver_20140401__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>convertible preference share capital;</p>
+              </content>
+            </clause>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_r" wId="rule_2__subrule_1__cl_r" period="#tg_9" status="removed">
+            <num>(r)</num>
+            <content>
+              <p />
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_s">
+            <num>(s)</num>
+            <content>
+              <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_164__subsec_1__cl_d">clause (d) of sub-section (1) of Section 164</ref> and <ref href="/akn/in/act/2013/18/~sec_167__subsec_1__cl_f">clause (f) of sub-section (1) of section 167 of the Act</ref>, “or otherwise” means any offence in respect of which he has been convicted by a Court under this Act or the Companies Act, 1956;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_t__ver_20210401" wId="rule_2__subrule_1__cl_t" period="#tg_4">
+            <num>(t)</num>
+            <content>
+              <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_2__cl_85__subcl_i">sub-clause (i)</ref> and <ref href="/akn/in/act/2013/18/~sec_2__cl_85__subcl_ii">sub-clause (ii) of clause (85) of section 2 of the Act</ref>, paid up capital and turnover of the small company shall not exceed rupees two crores and rupees twenty crores respectively.</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_t__ver_20220915" wId="rule_2__subrule_1__cl_t" period="#tg_6">
+            <num>(t)</num>
+            <content>
+              <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_2__cl_85__subcl_i">sub-clause (i)</ref> and <ref href="/akn/in/act/2013/18/~sec_2__cl_85__subcl_ii">sub-clause (ii) of clause (85) of section 2 of the Act</ref>, paid up capital and turnover of the small company shall not exceed rupees four crore and rupees forty crore respectively.</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_t" wId="rule_2__subrule_1__cl_t" period="#tg_7">
+            <num>(t)</num>
+            <content>
+              <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_2__cl_85__subcl_i">sub-clause (i)</ref> and <ref href="/akn/in/act/2013/18/~sec_2__cl_85__subcl_ii">sub-clause (ii) of clause (85) of section 2 of the Act</ref>, paid up capital and turnover of the small company shall not exceed rupees ten crores and rupees one hundred crores respectively.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The words and expressions used in these rules but not defined and defined in the Act or in (i) the Securities Contracts (Regulation) Act, 1956 (42 of 1956) or (ii) the Securities and Exchange Board of India Act, 1992 (15 of 1992) or (iii) the Depositories Act, 1996 (22 of 1996) or (iv) the Information Technology Act, 2000 (21 of 2000) or rules and regulations made thereunder shall have the meanings respectively assigned to them under the Act or those Acts.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2A" period="#tg_2">
+        <num>2A.</num>
+        <heading>Companies not to be considered as listed companies</heading>
+        <intro>
+          <p>For the purposes of the proviso to <ref href="/akn/in/act/2013/18/~sec_2__cl_52">clause (52) of section 2 of the Act</ref>, the following classes of companies shall not be considered as listed companies, namely:-</p>
+        </intro>
+        <clause eId="rule_2A__cl_a">
+          <num>(a)</num>
+          <intro>
+            <p>Public companies which have not listed their equity shares on a recognized stock exchange but have listed their –</p>
+          </intro>
+          <subclause eId="rule_2A__cl_a__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>non-convertible debt securities issued on private placement basis in terms of SEBI (Issue and Listing of Debt Securities) Regulations, 2008; or</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_2A__cl_a__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>non-convertible redeemable preference shares issued on private placement basis in terms of SEBI (Issue and Listing of Non-Convertible Redeemable Preference Shares) Regulations, 2013; or</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_2A__cl_a__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>both categories of (i) and (ii) above.</p>
+            </content>
+          </subclause>
+        </clause>
+        <clause eId="rule_2A__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>Private companies which have listed their non-convertible debt securities on private placement basis on a recognized stock exchange in terms of SEBI (Issue and Listing of Debt Securities) Regulations, 2008;</p>
+          </content>
+        </clause>
+        <clause eId="rule_2A__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>Public companies which have not listed their equity shares on a recognized stock exchange but whose equity shares are listed on a stock exchange in a jurisdiction as specified in <ref href="/akn/in/act/2013/18/~sec_23__subsec_3">sub-section (3) of section 23 of the Act</ref>.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_3__ver_20140401" wId="rule_3" period="#tg_10">
+        <num>3.</num>
+        <heading>Related party</heading>
+        <content>
+          <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_2__cl_76__subcl_ix">sub-clause (ix) of clause (76) of section 2 of the Act</ref>, a director or key managerial personnel of the holding company or his relative with reference to a company, shall be deemed to be a related party.</p>
+        </content>
+      </rule>
+      <rule eId="rule_3" wId="rule_3" period="#tg_3">
+        <num>3.</num>
+        <heading>Related party</heading>
+        <content>
+          <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_2__cl_76__subcl_ix">sub-clause (ix) of clause (76) of section 2 of the Act</ref>, a director other than an independent director or key managerial personnel of the holding company or his relative with reference to a company, shall be deemed to be a related party.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>List of relatives in terms of <ref href="/akn/in/act/2013/18/~sec_2__cl_77">clause (77) of section 2</ref>
+        </heading>
+        <intro>
+          <p>A person shall be deemed to be the relative of another, if he or she is related to another in the following manner, namely:-</p>
+        </intro>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Father:</p>
+          </intro>
+          <proviso eId="rule_4__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the term “Father” includes step-father.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>Mother:</p>
+          </intro>
+          <proviso eId="rule_4__subrule_2__proviso_1">
+            <content>
+              <p>Provided that the term “Mother” includes the step-mother.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>Son:</p>
+          </intro>
+          <proviso eId="rule_4__subrule_3__proviso_1">
+            <content>
+              <p>Provided that the term “Son” includes the step-son.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Son’s wife.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>Daughter.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>Daughter’s husband.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_7">
+          <num>(7)</num>
+          <intro>
+            <p>Brother:</p>
+          </intro>
+          <proviso eId="rule_4__subrule_7__proviso_1">
+            <content>
+              <p>Provided that the term “Brother” includes the step-brother;</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__subrule_8">
+          <num>(8)</num>
+          <intro>
+            <p>Sister:</p>
+          </intro>
+          <proviso eId="rule_4__subrule_8__proviso_1">
+            <content>
+              <p>Provided that the term “Sister” includes the step-sister.</p>
+            </content>
+          </proviso>
+        </subrule>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

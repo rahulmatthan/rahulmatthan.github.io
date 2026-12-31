@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2006/490E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2006/490E" />
+          <FRBRalias value="The Chartered Accountants (Nomination of Members to the Council) Rules, 2006" name="title" />
+          <FRBRdate date="2006-08-18" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="490E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2006/490E/eng@2006-08-19/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2006/490E/eng@2006-08-19" />
+          <FRBRdate date="2006-08-19" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2006/490E/eng@2006-08-19/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2006/490E/eng@2006-08-19.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2006-08-18" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="381" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2006-08-18" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20060819_1" date="2006-08-19" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/1949/38/~sec_29A__subsec_2__cl_a" />
+            <source href="/akn/in/act/1949/38/~sec_9__subsec_2" />
+            <destination href="/akn/in/act/gsr/2006/490E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20060819_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2006/490E/eng@2006-08-19" showAs="The Chartered Accountants (Nomination of Members to the Council) Rules, 2006" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2006-08-18">New Delhi, the 18th August, 2006</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 490(E). — In exercise of the powers conferred by clause (a) of Sub-section (2) of Section 29A of, read with Sub-section (2) of Section 9 of the Chartered Accountants Act, 1949 (38 of 1949), the Central Government hereby makes the following rules namely : —</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These Rules may be called the Chartered Accountants (Nomination of Members to the Council) Rules, 2006.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>In these Rules, unless the context otherwise requires “Act” means the Chartered Accountants Act, 1949;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>All other words and expressions used and not defined in these rules but defined in the Act shall have the meanings respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Field of consideration for nominations</heading>
+        <intro>
+          <p>The Central Government shall make nominations to the Council under clause (b) of Sub-section (2) of Section 9 of the Act from amongst —</p>
+        </intro>
+        <clause eId="rule_3__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>persons who are holding a position in Government of India not below the rank of a Director, or</p>
+          </content>
+        </clause>
+        <clause eId="rule_3__cl_b">
+          <num>(b)</num>
+          <intro>
+            <p>persons of eminence from the fields of law, banking, economics, business, finance, industry, management, public affairs or in any other matter which in opinion of the Central Government may be useful for the profession of Chartered Accountants :</p>
+          </intro>
+          <proviso eId="rule_3__cl_b__proviso_1">
+            <content>
+              <p>Provided that the persons so nominated should not be a member of the Institute.</p>
+            </content>
+          </proviso>
+        </clause>
+        <hcontainer eId="rule_3__hcontainer_1" name="explanation">
+          <num>Explanation. —</num>
+          <content>
+            <p>For the purpose of this rule, “holding position under Government of India” shall also include a person holding position under the Comptroller and Auditor General of India, Reserve Bank of India or any other Organization under the control of Government of India.</p>
+          </content>
+        </hcontainer>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

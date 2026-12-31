@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="so" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/so/2017/3400E/!main" />
+          <FRBRuri value="/akn/in/act/so/2017/3400E" />
+          <FRBRalias value="The Companies (Removal of Difficulties) Second Order, 2017" name="title" />
+          <FRBRdate date="2017-10-23" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="so" />
+          <FRBRnumber value="3400E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/so/2017/3400E/eng@2017-10-23/!main" />
+          <FRBRuri value="/akn/in/act/so/2017/3400E/eng@2017-10-23" />
+          <FRBRdate date="2017-10-23" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/so/2017/3400E/eng@2017-10-23/!main.xml" />
+          <FRBRuri value="/akn/in/act/so/2017/3400E/eng@2017-10-23.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2017-10-23" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii)" showAs="Gazette of India" number="2979" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2017-10-23" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20171023_1" date="2017-10-23" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_470__subsec_1" />
+            <destination href="/akn/in/act/so/2017/3400E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20171023_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/so/2017/3400E/eng@2017-10-23" showAs="The Companies (Removal of Difficulties) Second Order, 2017" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docAuthority">MINISTRY OF CORPORATE AFFAIRS</p>
+      <p class="docType">ORDER</p>
+      <p>
+        <docDate date="2017-10-23">New Delhi, the 23rd October, 2017</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>S.O. 3400.(E).—Whereas, <ref href="/akn/in/act/2013/18/~sec_247__subsec_1">sub-section (1) of section 247 of the Companies Act, 2013</ref> (18 of 2013) (hereafter referred to as the said Act) provides that where a valuation is required to be made in respect of any property, stocks, shares, debentures, securities or goodwill or any other assets or net worth of a company or its liabilities, it shall be valued by a person having such qualifications and experience and registered as a valuer in such manner, on such terms and conditions as may be prescribed and appointed by the audit committee or in its absence by the Board of Directors of that company. <ref href="/akn/in/act/2013/18/~sec_247__subsec_2">Sub-section (2) of section 247</ref> provides for the functions and duties of registered valuers. <ref href="/akn/in/act/2013/18/~sec_247__subsec_3" bnl:basis="inferred">Sub-sections (3)</ref> and <ref href="/akn/in/act/2013/18/~sec_247__subsec_4" bnl:basis="inferred">(4) of said section</ref> provide for the punishment and the liability of the valuers;</p>
+      <p>And, whereas, a difficulty has arisen in view of the fact that there are a number of different organisations dealing with various, distinct group of assets, such as land and building, machinery and equipment, having separate set of valuers for valuation;</p>
+      <p>And, whereas, unless these different organisations are recognised, it would be difficult to ensure the required level of regulation for the valuers by registering them directly with the Central Government and further, it is necessary to recognise the varying standards of internal procedures and conduct practiced in these organisations to improve the standards in valuations in order to register the valuers under the said section;</p>
+      <p>And, whereas, although the said section provides for valuation to be made by a person having such qualifications and experience and registered as a valuer in such manner, on such terms and conditions as may be prescribed, there is a need to provide clarity and remove the difficulty of having no reference to an organisation to which the valuer may belong;</p>
+      <p>Now, therefore, in exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_470__subsec_1">sub-section (1) of section 470 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following Order to remove the above said difficulties, namely:-</p>
+    </preamble>
+    <body>
+      <paragraph eId="para_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subparagraph eId="para_1__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>This Order may be called the Companies (Removal of Difficulties) Second Order, 2017.</p>
+          </content>
+        </subparagraph>
+        <subparagraph eId="para_1__subpara_2">
+          <num>(2)</num>
+          <content>
+            <p>It shall come into force from the 23rd day of October, 2017.</p>
+          </content>
+        </subparagraph>
+      </paragraph>
+      <paragraph eId="para_2" period="#tg_1">
+        <num>2.</num>
+        <content>
+          <p>In the Companies Act, 2013, in <ref href="/akn/in/act/2013/18/~sec_247">section 247</ref>, in sub-section (1), for the words “a person having such qualifications and experience and registered as a valuer in such manner, on such terms and conditions as may be prescribed”, the words “a person having such qualifications and experience, registered as a valuer and being a member of an organisation recognised, in such manner, on such terms and conditions as may be prescribed” shall be substituted.</p>
+        </content>
+      </paragraph>
+    </body>
+    <conclusions>
+      <p>[F.No. 1/27/2013-CL-V]</p>
+      <p>AMARDEEP SINGH BHATIA, Jt. Secy.</p>
+    </conclusions>
+  </act>
+</akomaNtoso>

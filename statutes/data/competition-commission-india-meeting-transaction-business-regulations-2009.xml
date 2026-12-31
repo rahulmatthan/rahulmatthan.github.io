@@ -1,0 +1,404 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="regulation" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/cci/2009/3/!main" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2009/3" />
+          <FRBRalias value="The Competition Commission of India (Meeting for Transaction of Business) Regulations, 2009" name="title" />
+          <FRBRalias value="R-40007/6/Reg-Meeting/Noti./04-CCI" name="notificationNumber" />
+          <FRBRdate date="2009-05-22" name="publication" />
+          <FRBRauthor href="#cci" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="3" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/cci/2009/3/eng@2021-03-03/!main" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2009/3/eng@2021-03-03" />
+          <FRBRdate date="2021-03-03" name="version" />
+          <FRBRauthor href="#cci" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/cci/2009/3/eng@2021-03-03/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2009/3/eng@2021-03-03.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2009-05-22" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="82" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2009-05-22" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20090522_1" date="2009-05-22" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20210303_2" date="2021-03-03" source="#cci_reg_2021_2" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20210303_3" date="2021-03-03" source="#cci_reg_2021_2" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="insertion" eId="mod_1" bnl:basis="stated">
+            <source href="#cci_reg_2021_2" />
+            <destination href="#rule_3A" />
+            <force period="#tg_3" />
+            <new>
+              <h:p>3A. Coram for meetings of Commission- (1) Subject to the provisions of Section 22 of the Act, the Commission shall set down cases for final hearing after completion of pleadings and during such hearings, coram of the Commission would remain constant and such coram alone would continue to hear and participate in all subsequent proceedings on all hearing dates and would write the final orders. (2) If it becomes impossible to continue the hearings with the same coram, for any reason whatsoever, the matter would be heard afresh with new coram.</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_64" />
+            <source href="/akn/in/act/2003/12/~sec_22__subsec_1" />
+            <destination href="/akn/in/act/regulation/cci/2009/3" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20090522_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20210303_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_amendment_20210303_3" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/cci/2009/3/eng@2009-05-22" showAs="The Competition Commission of India (Meeting for Transaction of Business) Regulations, 2009" />
+        <passiveRef eId="cci_reg_2021_2" href="/akn/in/act/regulation/cci/2021/2" showAs="The Competition Commission of India (Meeting for Transaction of Business) Amendment Regulations, 2021 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 88) is dated Wednesday 3 March 2021; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="cci" href="/ontology/organization/in/cci" showAs="Competition Commission of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docProponent">THE COMPETITION COMMISSION OF INDIA</p>
+      <p class="docType">NOTIFICATION</p>
+      <p class="dateline">New Delhi, the 21st May, 2009</p>
+      <p class="docTitle">The Competition Commission of India (Meeting for Transaction of Business) Regulations, 2009</p>
+      <p>
+        <docNumber>(No. 3 of 2009)</docNumber>
+      </p>
+    </preface>
+    <preamble>
+      <p>No. R-40007/6/Reg-Meeting/Noti./04-CCI.— In exercise of the powers conferred by section 64 read with sub-section (1) of section 22 of the Competition Act, 2002 (12 of 2003), the Competition Commission of India hereby makes the following regulations, namely: –</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These regulations may be called the Competition Commission of India (Meeting for Transaction of Business) Regulations, 2009.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these regulations, unless the context otherwise requires, –</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Chairperson” means the Chairperson of the Commission appointed under sub-section (1) of section 8 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Commission” means the Competition Commission of India established under sub-section (1) of section 7 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Director General” means the Director General appointed under sub-section (1) of section 16 of the Act and includes any Additional, Joint, Deputy or Assistant Directors General appointed under that section;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“information” means an information related to any anti-competitive agreement or abuse of dominant position as referred to in clause (a) of sub-section (1) of section 19 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“Member” means a Member of the Commission appointed under sub-section (1) of section 8 of the Act and includes the Chairperson;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>“non-compliance”, of orders of the Commission shall also include less than full payment of monetary penalty or partial compliance of orders, as the case may be;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_h">
+            <num>(h)</num>
+            <intro>
+              <p>“reference” means a reference–</p>
+            </intro>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>received in the Commission from the Central Government or a State Government or a statutory authority under clause (b) of sub-section (1) of section 19 of the Act, or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>received in the Commission from a statutory authority under section 21 of the Act for opinion, or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>sent to a statutory authority for opinion by the Commission under section 21A of the Act, or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_2__subrule_1__cl_h__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>received in the Commission from the Central Government or a State Government for opinion under sub-section (1) of section 49 of the Act.</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>“Secretary” means the Secretary appointed under sub-section (1) of section 17 of the Act and includes an officer of the Commission authorized by the Chairperson to function as Secretary;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_j">
+            <num>(j)</num>
+            <content>
+              <p>"working day" for the office of the Commission at New Delhi or any other office of the Commission means the day on which it functions but does not include Saturday or Sunday or any other day which is declared to be a public holiday by the Central Government under the Negotiable Instruments Act, 1881 (26 of 1881) for New Delhi or for such other place, as the case may be.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used but not defined in these regulations shall have the same meanings respectively assigned to them in the Act or in the Companies Act, 1956 (1 of 1956), as the case may be.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Meetings for transaction of business and their procedure</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Commission may hold as many meetings and at such places as may be required for the purpose of discharging its functions under the Act.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The meetings of the Commission shall ordinarily be held at its head office situated in New Delhi:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_2__proviso_1">
+            <content>
+              <p>Provided that the Commission may also hold meetings at its other offices or at any other place in India, whenever, in the opinion of the Commission, it is expedient to do so.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>The Commission may conduct the following types of meetings, –</p>
+          </intro>
+          <clause eId="rule_3__subrule_3__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>ordinary meetings relating to a statutory inquiry or investigation, or other proceeding, to be conducted by the Commission, as per provisions of the Act, or the rules or regulations made thereunder; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_3__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>special meetings relating to all other functions not covered by the ordinary meeting.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>The Chairperson shall decide in advance, the date, time and place and the agenda for each meeting of the Commission:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_4__proviso_1">
+            <content>
+              <p>Provided that an item not included in the agenda of an ordinary meeting may be taken up for consideration, on grounds of urgency shown by an applicant in writing, with the approval of the Chairperson.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_5">
+          <num>(5)</num>
+          <intro>
+            <p>Procedure for ordinary meetings, –</p>
+          </intro>
+          <clause eId="rule_3__subrule_5__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the meeting hours of an ordinary meeting shall normally be from 10.30 AM to 1.00 PM and from 2.30PM to 4.30 PM, unless the Commission decides to extend the same in a particular matter;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_5__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>subject to section 35 of the Act, the Secretary and such other officers and persons as permitted by the Chairperson shall attend an ordinary meeting;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_5__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>subject to <ref href="#rule_3__subrule_4">sub-regulation (4)</ref>, the duration of each ordinary meeting shall be as directed by the Chairperson. Each party to the proceeding may be granted such opportunity to present its case as deemed appropriate by the Commission. The Commission may direct any party to file written submissions, which shall be considered along with replies thereto of the other parties to the proceeding. The Commission may also grant oral hearing to any party if it deems necessary;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_5__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>the Commission may, for reasons to be recorded in writing, adjourn the meeting;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_5__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>any Member unable to be present in a meeting for any reason, may if feasible, choose to participate in the said meeting, through video conferencing and this shall be considered as attendance by the Member for the purpose of casting vote during the meeting;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_5__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>subject to <ref href="#rule_3__subrule_4">sub-regulation (4)</ref>, the Commission shall hold, as far as practicable, an ordinary meeting once every month to review compliance of its orders and the Secretary shall report all matters of non-compliance for information or for further orders of the Commission, as the case may be;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_5__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>the proceedings of each ordinary meeting of the Commission shall be recorded under the superintendence and guidance of the Secretary or by any other officer authorized by the Chairperson. The minutes of each matter taken up during an ordinary meeting shall be given continuous serial number for a particular financial year.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_6">
+          <num>(6)</num>
+          <intro>
+            <p>Procedure for special meetings, –</p>
+          </intro>
+          <clause eId="rule_3__subrule_6__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>all special meetings of the Commission shall be attended by the Secretary and such other officers as directed by the Chairperson;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_6__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>subject to the provisions of the Act and these regulations, the Secretary shall notify the date, time and place and the agenda for each meeting of the Commission to the Members and other concerned officers, as far as practicable, in advance;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_6__cl_c">
+            <num>(c)</num>
+            <intro>
+              <p>the Secretary, for all special meetings, shall –</p>
+            </intro>
+            <subclause eId="rule_3__subrule_6__cl_c__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>arrange to prepare and record the minutes of every meeting of the Commission and after obtaining the approval of the Chairperson circulate them amongst the Members, the Director General and the senior officers. The minutes of such meetings shall be given a continuous serial number for a particular financial year;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_6__cl_c__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>communicate the decisions taken on each item of the agenda to all concerned for compliance of the orders and shall report action taken in the next meeting;</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_3__subrule_6__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>any Member unable to be present in a meeting for any reason, may if feasible, choose to participate in the said meeting, through video conferencing and this shall be considered as attendance by the Member for the purpose of casting vote during the meeting;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_6__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>the Chairperson may, without prior notice, convene a special meeting at any time to consider any item, which in his opinion requires urgent consideration;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_6__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>any matter to be considered in a special meeting, other than those requiring statutory approval of the Commission, may, with prior approval of the Chairperson, be decided on file by circulation.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>Without prejudice to <ref href="#rule_3__subrule_1">sub-regulation (1)</ref>, the Commission shall have at least one meeting every month for the promotion of competition advocacy, public awareness and imparting training about competition issues in compliance to sub-section (3) of section 49 of the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3A" period="#tg_2">
+        <num>3A.</num>
+        <heading>Coram for meetings of Commission</heading>
+        <subrule eId="rule_3A__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Subject to the provisions of Section 22 of the Act, the Commission shall set down cases for final hearing after completion of pleadings and during such hearings, coram of the Commission would remain constant and such coram alone would continue to hear and participate in all subsequent proceedings on all hearing dates and would write the final orders.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3A__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>If it becomes impossible to continue the hearings with the same coram, for any reason whatsoever, the matter would be heard afresh with new coram.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Power to regulate procedure in certain circumstances</heading>
+        <content>
+          <p>In a situation not provided for in these regulations, the Commission may, for reasons to be recorded in writing, determine the procedure in a particular case.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Effect of any irregularity of procedure</heading>
+        <content>
+          <p>No act or proceedings of the Commission shall be invalid merely by reason of any irregularity in the procedure of the Commission not affecting the merits of the case.</p>
+        </content>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Removal of difficulty</heading>
+        <content>
+          <p>In the matter of implementation of these regulations, if any doubt or difficulty arises, the same shall be placed before the Commission and the decision of the Commission thereon shall be final.</p>
+        </content>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

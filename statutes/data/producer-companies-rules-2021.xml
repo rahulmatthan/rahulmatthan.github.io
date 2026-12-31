@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2021/112E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2021/112E" />
+          <FRBRalias value="The Producer Companies Rules, 2021" name="title" />
+          <FRBRdate date="2021-02-11" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="112E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2021/112E/eng@2021-02-11/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2021/112E/eng@2021-02-11" />
+          <FRBRdate date="2021-02-11" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2021/112E/eng@2021-02-11/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2021/112E/eng@2021-02-11.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2021-02-11" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="73" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2021-02-11" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20210211_1" date="2021-02-11" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_378H__subsec_4" />
+            <source href="/akn/in/act/2013/18/~sec_378ZL__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_2" />
+            <destination href="/akn/in/act/gsr/2021/112E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20210211_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2021/112E/eng@2021-02-11" showAs="The Producer Companies Rules, 2021" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2021-02-11">New Delhi, the 11th February, 2021</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 112(E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_378H__subsec_4">sub-section (4) of section 378H</ref> and <ref href="/akn/in/act/2013/18/~sec_378ZL__subsec_1">sub-section (1) of section 378ZL</ref> read with sub-sections <ref href="/akn/in/act/2013/18/~sec_469__subsec_1">(1)</ref> and <ref href="/akn/in/act/2013/18/~sec_469__subsec_2">(2)</ref> of section 469 of the Companies Act, 2013 (18 of 2013), and in supersession of the Producer Companies (General Reserve) Rules, 2003, except as respects things done or omitted to be done before such supersession, the Central Government hereby makes the following rules, namely:—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Producer Companies Rules, 2021.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Applicability</heading>
+        <content>
+          <p>These rules shall apply to a Producer Company as referred in <ref href="/akn/in/act/2013/18/~sec_378A__cl_l">clause (l) of section 378A</ref>.</p>
+        </content>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_3__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>‘‘Act’’ means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>‘‘section’’ means the section of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“co-operative society” means a society registered or deemed to be registered under any law relating to co-operative societies for the time being in force in any State.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used in these rules but not defined and defined in the Act or in the Companies (Specification of Definitions Details) Rules, 2014, shall have the same meanings respectively assigned to them in the Act or in the said rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Change of place of registered office from one State to another</heading>
+        <content>
+          <p>The rules 27, 30 and 31 of the Companies (Incorporation) Rules, 2014, including the forms stated therein shall be applied for the purpose of change of place of registered office of a Producer Company from one State to another.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Investment of general reserves</heading>
+        <intro>
+          <p>A Producer Company shall make investments from and out of its general reserves in any one or in combination of the following, namely:--</p>
+        </intro>
+        <clause eId="rule_5__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>in approved securities, fixed deposits, units and bonds issued by the Central Government or State Governments or co-operative societies or scheduled bank; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>in a co-operative bank, State co-operative bank, co-operative land development bank or Central co-operative bank; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>with any other scheduled bank; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>in any of the securities specified in section 20 of the Indian Trusts Act, 1882 (02 of 1882); or</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_e">
+          <num>(e)</num>
+          <content>
+            <p>in the shares or securities of any other inter-State co-operative society or any co-operative society; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_f">
+          <num>(f)</num>
+          <content>
+            <p>in the shares, securities or assets of public financial institutions specified under <ref href="/akn/in/act/2013/18/~sec_2__cl_72">clause (72) of section 2 of the Act</ref>.</p>
+          </content>
+        </clause>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

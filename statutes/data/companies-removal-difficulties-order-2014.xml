@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="so" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/so/2014/1177E/!main" />
+          <FRBRuri value="/akn/in/act/so/2014/1177E" />
+          <FRBRalias value="The Companies (Removal of Difficulties) Order, 2014" name="title" />
+          <FRBRdate date="2014-04-30" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="so" />
+          <FRBRnumber value="1177E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/so/2014/1177E/eng@2014-04-30/!main" />
+          <FRBRuri value="/akn/in/act/so/2014/1177E/eng@2014-04-30" />
+          <FRBRdate date="2014-04-30" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/so/2014/1177E/eng@2014-04-30/!main.xml" />
+          <FRBRuri value="/akn/in/act/so/2014/1177E/eng@2014-04-30.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2014-04-30" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii)" showAs="Gazette of India" number="970" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2014-04-30" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20140430_1" date="2014-04-30" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_corrigendum_20140430_2" date="2014-04-30" source="#so_2014_1406E" refersTo="#corrigendum" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#so_2014_1406E" />
+            <destination href="#para_1__subpara_1" />
+            <force period="#tg_2" />
+            <old>
+              <h:p>This Order may be called the Companies (Removal of Difficulties) Second Order, 2014.</h:p>
+            </old>
+            <new>
+              <h:p>This Order may be called the Companies (Removal of Difficulties) Order, 2014.</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_470__subsec_1" />
+            <destination href="/akn/in/act/so/2014/1177E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20140430_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_corrigendum_20140430_2" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/so/2014/1177E/eng@2014-04-30" showAs="The Companies (Removal of Difficulties) Order, 2014" />
+        <passiveRef eId="so_2014_1406E" href="/akn/in/act/so/2014/1406E" showAs="S.O. 1406(E), 27 May 2014: corrigendum to S.O. 1177(E), 29 April 2014 (corrigendum S.O. 1406(E) of 27 May 2014 (Gazette of 29 May 2014): corrects the printed words of paragraph 1(1) as from the day S.O. 1177(E) was made)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="corrigendum" href="/ontology/event/in/corrigendum" showAs="correction of a printing error, effective from the original date" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docAuthority">MINISTRY OF CORPORATE AFFAIRS</p>
+      <p class="docType">ORDER</p>
+      <p>
+        <docDate date="2014-04-29">New Delhi, the 29th April, 2014</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>S.O. 1177 (E). — In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_470__subsec_1">sub-section (1) of Section 470 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following Order, namely:—</p>
+    </preamble>
+    <body>
+      <paragraph eId="para_1" period="#tg_1">
+        <num>1.</num>
+        <subparagraph eId="para_1__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>This Order may be called the Companies (Removal of Difficulties) Order, 2014.</p>
+          </content>
+        </subparagraph>
+        <subparagraph eId="para_1__subpara_2">
+          <num>(2)</num>
+          <content>
+            <p>It shall come into force at once.</p>
+          </content>
+        </subparagraph>
+      </paragraph>
+      <paragraph eId="para_2" period="#tg_1">
+        <num>2.</num>
+        <content>
+          <p>In <ref href="/akn/in/act/2013/18/~sec_92__subsec_2">sub-section (2) of Section 92 of the said Act</ref>, for the words “The annual return, filed by a listed company or, by a company having such paid-up capital and turnover as may be prescribed”, the words “The annual return, filed by a listed company or, by a company having such paid-up capital or turnover as may be prescribed” shall be substituted.</p>
+        </content>
+      </paragraph>
+    </body>
+  </act>
+</akomaNtoso>

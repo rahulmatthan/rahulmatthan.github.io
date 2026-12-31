@@ -1,0 +1,788 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2016/831E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2016/831E" />
+          <FRBRalias value="Insolvency and Bankruptcy Board of India (Salary, Allowances and other Terms and Conditions of Service of Chairperson and members) Rules, 2016" name="title" />
+          <FRBRdate date="2016-08-29" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="831E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2016/831E/eng@2024-09-10/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2016/831E/eng@2024-09-10" />
+          <FRBRdate date="2024-09-10" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2016/831E/eng@2024-09-10/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2016/831E/eng@2024-09-10.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2016-08-29" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="597" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2016-08-29" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20160829_1" date="2016-08-29" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20161001_10" date="2016-10-01" source="#gsr_2018_153E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20161001_11" date="2016-10-01" source="#gsr_2018_153E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20181105_5" date="2018-11-05" source="#gsr_2018_1083E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20181105_15" date="2018-11-05" source="#gsr_2018_1083E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20190122_2" date="2019-01-22" source="#gsr_2019_41E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20190122_12" date="2019-01-22" source="#gsr_2019_41E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20190301_3" date="2019-03-01" source="#gsr_2019_168E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20190301_13" date="2019-03-01" source="#gsr_2019_168E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20190527_7" date="2019-05-27" source="#gsr_2019_378E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20190527_8" date="2019-05-27" source="#gsr_2019_378E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_omission_20190527_16" date="2019-05-27" source="#gsr_2019_378E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20200114_6" date="2020-01-14" source="#gsr_2020_31E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20200114_14" date="2020-01-14" source="#gsr_2020_31E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20200114_17" date="2020-01-14" source="#gsr_2020_31E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_retrospectiveEffect_20240101_18" date="2024-01-01" source="#gsr_2024_560E" type="amendment" refersTo="#retrospectiveEffect" />
+        <eventRef eId="e_commencement_20240910_4" date="2024-09-10" source="#gsr_2024_560E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20240910_9" date="2024-09-10" source="#gsr_2024_560E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2018_153E" />
+            <destination href="#rule_4__subrule_2__ver_20161001" />
+            <force period="#tg_16" />
+            <old href="#rule_4__subrule_2__ver_20160829">
+              <h:p>Rs 3,75,000</h:p>
+            </old>
+            <new href="#rule_4__subrule_2__ver_20161001">
+              <h:p>Rs. 4,00,000/-</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2018_153E" />
+            <destination href="#rule_12__subrule_4__ver_20161001" />
+            <force period="#tg_16" />
+            <old href="#rule_12__subrule_4__ver_20160829">
+              <h:p>3,75,000/-</h:p>
+            </old>
+            <new href="#rule_12__subrule_4__ver_20161001">
+              <h:p>Rs. 4,00,000/-</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2018_153E" />
+            <destination href="#rule_13__subrule_3__ver_20161001" />
+            <force period="#tg_16" />
+            <old href="#rule_13__subrule_3__ver_20160829">
+              <h:p>3,75,000/-</h:p>
+            </old>
+            <new href="#rule_13__subrule_3__ver_20161001">
+              <h:p>Rs. 4,00,000/-</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2018_1083E" />
+            <destination href="#rule_20__subrule_1" />
+            <force period="#tg_17" />
+            <old href="#rule_20__subrule_1__ver_20160829">
+              <h:p>one thousand</h:p>
+            </old>
+            <new href="#rule_20__subrule_1">
+              <h:p>six thousand</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2019_41E" />
+            <destination href="#rule_9" />
+            <force period="#tg_18" />
+            <old href="#rule_9__ver_20160829">
+              <h:p>9. [Provident Fund] The Chairperson and a whole-time member shall be entitled to subscribe to the Contributory Pension Fund.</h:p>
+            </old>
+            <new href="#rule_9">
+              <h:p>9. Provident Fund and Pension—The Chairperson and whole-time members shall be governed by the provisions of the Contributory Provident Fund (India) Rules, 1962 and the Contribution Pension System</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2019_168E" />
+            <destination href="#rule_16" />
+            <force period="#tg_19" />
+            <old href="#rule_16__ver_20160829">
+              <h:p>16. [Encashment of Leave] The Chairperson or a whole time member shall be entitled to the encashment of leave in accordance with the rules applicable to Group ‘A’ officers of the Central Government, subject to a maximum encashment of three hundred days, including the leave encashed before superannuation.</h:p>
+            </old>
+            <new href="#rule_16">
+              <h:p>16. [Encashment of Leave] (1) The payment of leave salary during leave shall be governed by rule 40 of the Central Civil Services (Leave) Rules, 1972. (2) The Chairperson and a whole time member shall be entitled to encashment of fifty per cent of earned leave standing to their credit at any time.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_7" bnl:basis="stated">
+            <source href="#gsr_2019_378E" />
+            <destination href="#rule_3__subrule_2" />
+            <force period="#tg_20" />
+            <old href="#rule_3__subrule_2__ver_20160829">
+              <h:p>(2) The Chairperson and whole-time member appointed to fill-up a causal vacancy shall hold office for the remainder period of the term of the Chairperson or, as the case may be, whole-time member in whose place he is appointed.</h:p>
+            </old>
+            <new href="#rule_3__subrule_2" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_8" bnl:basis="stated">
+            <source href="#gsr_2020_31E" />
+            <destination href="#rule_19__subrule_2" />
+            <force period="#tg_21" />
+            <old href="#rule_19__subrule_2__ver_20160829">
+              <h:p>(2) Every part -time member shall hold office for such period, not exceeding three years, as may be specified in the order of his appointment, but shall be eligible for reappointment.</h:p>
+            </old>
+            <new href="#rule_19__subrule_2">
+              <h:p>(2) The term of office of part-time members shall be five years or till they attain the age of 65 years, whichever is earlier, and they shall be eligible for reappointment</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_9" bnl:basis="stated">
+            <source href="#gsr_2020_31E" />
+            <destination href="#rule_19__subrule_3" />
+            <force period="#tg_22" />
+            <old href="#rule_19__subrule_3__ver_20160829">
+              <h:p>(3) A part-time member appointed to fill up a casual vacancy, shall hold office for the reminder period of the term of whole-time or part-time member in whose place he is appointed.</h:p>
+            </old>
+            <new href="#rule_19__subrule_3" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_10" bnl:basis="stated">
+            <source href="#gsr_2024_560E" />
+            <destination href="#rule_4__subrule_1" />
+            <force period="#tg_23" />
+            <application period="#tg_24" />
+            <old href="#rule_4__subrule_1__ver_20160829">
+              <h:p>Rs 4,50,000</h:p>
+            </old>
+            <new href="#rule_4__subrule_1">
+              <h:p>Rs.5,62,500/-</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_11" bnl:basis="stated">
+            <source href="#gsr_2024_560E" />
+            <destination href="#rule_4__subrule_2" />
+            <force period="#tg_23" />
+            <application period="#tg_24" />
+            <old href="#rule_4__subrule_2__ver_20161001">
+              <h:p>Rs. 4,00,000/-</h:p>
+            </old>
+            <new href="#rule_4__subrule_2">
+              <h:p>Rs.5,00,000/-</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_12" bnl:basis="stated">
+            <source href="#gsr_2024_560E" />
+            <destination href="#rule_4__subrule_2__proviso_1" />
+            <force period="#tg_23" />
+            <application period="#tg_24" />
+            <new>
+              <h:p>Provided that the Chairperson and whole-time member shall be entitled to a salary under this sub-rule and sub-rule (1) from the 1st day of January, 2024.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_13" bnl:basis="stated">
+            <source href="#gsr_2024_560E" />
+            <destination href="#rule_12__subrule_4" />
+            <force period="#tg_23" />
+            <old href="#rule_12__subrule_4__ver_20161001">
+              <h:p>Rs. 4,50,000/-</h:p>
+            </old>
+            <new href="#rule_12__subrule_4">
+              <h:p>Rs.5,62,500/-</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_14" bnl:basis="stated">
+            <source href="#gsr_2024_560E" />
+            <destination href="#rule_12__subrule_4" />
+            <force period="#tg_23" />
+            <old href="#rule_12__subrule_4__ver_20161001">
+              <h:p>Rs. 4,00,000/-</h:p>
+            </old>
+            <new href="#rule_12__subrule_4">
+              <h:p>Rs.5,00,000/-</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_15" bnl:basis="stated">
+            <source href="#gsr_2024_560E" />
+            <destination href="#rule_13__subrule_3" />
+            <force period="#tg_23" />
+            <old href="#rule_13__subrule_3__ver_20161001">
+              <h:p>Rs. 4,50,000/-</h:p>
+            </old>
+            <new href="#rule_13__subrule_3">
+              <h:p>Rs.5,62,500/-</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_16" bnl:basis="stated">
+            <source href="#gsr_2024_560E" />
+            <destination href="#rule_13__subrule_3" />
+            <force period="#tg_23" />
+            <old href="#rule_13__subrule_3__ver_20161001">
+              <h:p>Rs. 4,00,000/-</h:p>
+            </old>
+            <new href="#rule_13__subrule_3">
+              <h:p>Rs.5,00,000/-</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_2__cl_zd" />
+            <source href="/akn/in/act/2016/31/~sec_189__subsec_5" />
+            <destination href="/akn/in/act/gsr/2016/831E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20160829_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20190122_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20190301_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20240910_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20181105_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20200114_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20160829_1" end="#e_amendment_20190527_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_commencement_20190527_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_commencement_20160829_1" end="#e_amendment_20240910_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_commencement_20160829_1" end="#e_amendment_20161001_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_commencement_20161001_11" end="#e_amendment_20240910_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_commencement_20160829_1" end="#e_amendment_20190122_12" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_commencement_20160829_1" end="#e_amendment_20190301_13" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_commencement_20160829_1" end="#e_amendment_20200114_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_15">
+          <timeInterval start="#e_commencement_20160829_1" end="#e_amendment_20181105_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_16">
+          <timeInterval start="#e_amendment_20161001_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_17">
+          <timeInterval start="#e_amendment_20181105_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_18">
+          <timeInterval start="#e_amendment_20190122_12" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_19">
+          <timeInterval start="#e_amendment_20190301_13" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_20">
+          <timeInterval start="#e_omission_20190527_16" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_21">
+          <timeInterval start="#e_amendment_20200114_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_22">
+          <timeInterval start="#e_omission_20200114_17" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_23">
+          <timeInterval start="#e_amendment_20240910_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_24">
+          <timeInterval start="#e_retrospectiveEffect_20240101_18" refersTo="#inEffect" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2016/831E/eng@2016-08-29" showAs="Insolvency and Bankruptcy Board of India (Salary, Allowances and other Terms and Conditions of Service of Chairperson and members) Rules, 2016" />
+        <passiveRef eId="gsr_2018_1083E" href="/akn/in/act/gsr/2018/1083E" showAs="Insolvency and Bankruptcy Board of India (Salary, Allowances and other Terms and Conditions of Services of Chairperson and Members) Second Amendment Rules, 2018 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The notification is dated 2 November 2018; the Gazette issue carrying it (Extraordinary No. 786) is dated Monday 5 November 2018; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2018_153E" href="/akn/in/act/gsr/2018/153E" showAs="Insolvency and Bankruptcy Board of India (Salary, Allowances and other Terms and Conditions of Service of Chairperson and Members) Amendment Rules, 2018 (rule 1(2): “They shall come into force w.e.f. 01.10.2016.” (notified and in the Gazette of 9 February 2018))" />
+        <passiveRef eId="gsr_2019_168E" href="/akn/in/act/gsr/2019/168E" showAs="Insolvency and Bankruptcy Board of India (Salary, Allowances and other Terms and Conditions of Service of Chairperson and members) Second Amendment Rules, 2019 (rule 1(2): “They shall come into force on the date of their publication in the official Gazette.” The notification is dated 26 February 2019; the Gazette issue carrying it (Extraordinary No. 148) is dated Friday 1 March 2019; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2019_378E" href="/akn/in/act/gsr/2019/378E" showAs="Insolvency and Bankruptcy Board of India (Salary, Allowances and other Terms and Conditions of Service of Chairperson and members) Third Amendment Rules, 2019 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The notification is dated 21 May 2019; the Gazette issue carrying it (Extraordinary No. 317) is dated Monday 27 May 2019; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2019_41E" href="/akn/in/act/gsr/2019/41E" showAs="Insolvency and Bankruptcy Board of India (Salary, Allowances and other Terms and Conditions of Chairperson and members) third Amendment Rules, 2019 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The notification is dated 18 January 2019; the Gazette issue carrying it (Extraordinary No. 40) is dated Tuesday 22 January 2019; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2020_31E" href="/akn/in/act/gsr/2020/31E" showAs="Insolvency and Bankruptcy Board of India (Salary, Allowances and other Terms and Conditions of Service of Chairperson and members) Amendment Rules, 2020 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The notification is dated 9 January 2020; the Gazette issue carrying it (Extraordinary No. 29) is dated Tuesday 14 January 2020; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2024_560E" href="/akn/in/act/gsr/2024/560E" showAs="Insolvency and Bankruptcy Board of India (Salary, Allowances and other Terms and Conditions of Service of Chairperson and members) Amendment Rules, 2024 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The notification and the Gazette issue (Extraordinary No. 518) are both dated 10 September 2024. The proviso it puts into rule 4(2) gives the salary “from the 1st day of January, 2024”)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+        <TLCEvent eId="retrospectiveEffect" href="/ontology/event/in/retrospectiveEffect" showAs="the new terms apply from a date before the words came into force (arrears from that date)" />
+        <TLCConcept eId="inEffect" href="/ontology/concept/in/inEffect" showAs="in effect" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2016-08-29">New Delhi, the 29th August, 2016</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 831(E).—In exercise of the powers conferred in clause (zd) of the sub-section (2) of section 239 read with sub-section (5) of section 189 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016), the Central Government hereby makes the following rules, namely:—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and Commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Insolvency and Bankruptcy Board of India (Salary, Allowances and other Terms and Conditions of Service of Chairperson and members) Rules, 2016.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of publication of this notification in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Code” means the Insolvency and Bankruptcy Code, 2016;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Board” means the Insolvency and Bankruptcy Board of India established under sub-section (1) of section 3 of the Code;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Chairperson” means the Chairperson of the Board appointed under clause (a) of sub-section (1) of section 189 of the Code;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“whole-time member” means the member of the Board appointed under clause (d) of sub-section (1) of section 189 of the Code;</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used in these rules and not defined, but defined in the Code shall have the meanings respectively assigned to them in the Code.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Terms and conditions of service of Chairperson and members</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Chairperson and the whole-time member shall be a person who shall not have any financial or other interests as are likely to affect prejudicially his functions as such Chairperson or member.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2__ver_20160829" wId="rule_3__subrule_2" period="#tg_7">
+          <num>(2)</num>
+          <content>
+            <p>The Chairperson and whole-time member appointed to fill-up a causal vacancy shall hold office for the remainder period of the term of the Chairperson or, as the case may be, whole-time member in whose place he is appointed.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2" wId="rule_3__subrule_2" period="#tg_8" status="removed">
+          <num>(2)</num>
+          <content>
+            <p />
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Chairperson and whole-time member shall not accept any employment before the expiry of a period of one year from the date of demitting the office in the Board, except with the previous sanction of the Central Government.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Pay</heading>
+        <subrule eId="rule_4__subrule_1__ver_20160829" wId="rule_4__subrule_1" period="#tg_9">
+          <num>(1)</num>
+          <content>
+            <p>The Chairperson shall have an option to receive pay as admissible to a Secretary to the Government of India or a consolidated salary of Rs 4,50,000 per month.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_1" wId="rule_4__subrule_1" period="#tg_4">
+          <num>(1)</num>
+          <content>
+            <p>The Chairperson shall have an option to receive pay as admissible to a Secretary to the Government of India or a consolidated salary of Rs.5,62,500/- per month.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2__ver_20160829" wId="rule_4__subrule_2" period="#tg_10">
+          <num>(2)</num>
+          <content>
+            <p>Every whole-time member shall have an option to receive pay as admissible to an Additional Secretary to the Government of India or a consolidated salary of Rs 3,75,000 per month.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2__ver_20161001" wId="rule_4__subrule_2" period="#tg_11">
+          <num>(2)</num>
+          <content>
+            <p>Every whole-time member shall have an option to receive pay as admissible to an Additional Secretary to the Government of India or a consolidated salary of Rs. 4,00,000/- per month.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2" wId="rule_4__subrule_2" period="#tg_4">
+          <num>(2)</num>
+          <intro>
+            <p>Every whole-time member shall have an option to receive pay as admissible to an Additional Secretary to the Government of India or a consolidated salary of Rs.5,00,000/- per month.</p>
+          </intro>
+          <proviso eId="rule_4__subrule_2__proviso_1" period="#tg_4">
+            <content>
+              <p>Provided that the Chairperson and whole-time member shall be entitled to a salary under this sub-rule and <ref href="#rule_4__subrule_1">sub-rule (1)</ref> from the 1st day of January, 2024.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>In the case of an appointment of a person as the Chairperson or a whole-time member shall have an option to receive pay as admissible to a Secretary or Additional Secretary to the Government of India respectively, who has retired from service under the Central Government or the State Government and who is in receipt of, or has received, or has become entitled to receive any retirement benefits by way of pension, gratuity, employer’s contribution to the Contributory Provident Fund or other Funds or retirement benefits, the pay and allowances of such Chairperson or member, as the case may be, shall be reduced by gross amount of pension and pension equivalent of gratuity or employer’s contribution to the Contributory Provident Fund or any other form of retirement benefits, if any, drawn or to be drawn by him.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Dearness Allowance</heading>
+        <content>
+          <p>The Chairperson and a whole-time member who has opted pay as admissible to a Secretary or an Additional Secretary to the Government of India respectively shall receive dearness allowance at the rates admissible to a Group ‘A’ Officer of the Central Government of equivalent rank.</p>
+        </content>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Entertainment Allowance</heading>
+        <content>
+          <p>The Chairperson and a whole-time member shall be entitled to entertainment allowance subject to a maximum of Rs. 6,000 per annum.</p>
+        </content>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Leave</heading>
+        <intro>
+          <p>The Chairperson and a whole-time member shall be entitled to a leave as follows:-</p>
+        </intro>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Earned Leave at the rate of thirty days for every completed calendar year of service:</p>
+          </intro>
+          <proviso eId="rule_7__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the leave account shall be credited with earned leave in advance in two installments of fifteen days each from the first day of January and first day of July of every calendar year:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_7__subrule_1__proviso_2">
+            <content>
+              <p>Provided further that the earned leave at the credit at the close of previous half year shall be carried forward to the next half year, subject to the condition that the leave so carried forward plus credited for half year do not exceed three hundred days.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Half Pay Leave on medical certificate or on private affairs at the rate of twenty days in respect of each completed year of service to be credited in advance in two installments of ten days each on first day of January and first day of July of every calendar year and leave salary for half pay leave shall be equivalent to half of the leave salary admissible during he earned leave;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Leave on Half Pay may be commuted to full pay leave at the discretion of the Chairperson or a whole-time member, if it is taken on medical grounds and is supported by a Medical Certificate by a competent medical authority;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Casual Leave at the rate of eight days in a calendar year;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>Restricted holidays at the rate of two days in a calendar year availing to their choice;</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>Extra-ordinary leave without pay and allowances up to a maximum period of one hundred and eighty days in one term of office ; and</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>Extra-ordinary leave without pay and allowances in a calendar year out of the holidays notified by the Central Government.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Leave Sanctioning Authority</heading>
+        <content>
+          <p>The Chairperson shall be the authority competent to sanction leave to a whole-time member and the President of India shall be the authority competent to sanction leave to the Chairperson.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9__ver_20160829" wId="rule_9" period="#tg_12">
+        <num>9.</num>
+        <heading>Provident Fund</heading>
+        <content>
+          <p>The Chairperson and a whole-time member shall be entitled to subscribe to the Contributory Pension Fund.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" wId="rule_9" period="#tg_2">
+        <num>9.</num>
+        <heading>Provident Fund and Pension</heading>
+        <content>
+          <p>The Chairperson and whole-time members shall be governed by the provisions of the Contributory Provident Fund (India) Rules, 1962 and the Contribution Pension System</p>
+        </content>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Travelling Allowance</heading>
+        <subrule eId="rule_10__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Chairperson, while on tour or on transfer (including the journey undertaken to join the Board or on the expiry of his term with the Board proceeds to his home town) shall be entitled to the travelling allowances, daily allowances, transportation of personal effects and other similar matters at the same scale and at the same rate as are prescribed for a Secretary to the Government of India.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>A whole-time member while on tour or on transfer (including the journey undertaken to join the Board or on the expiry of his term with the Board proceeds to his home town) shall be entitled to the travelling allowances, daily allowances, transportation of personal effects and other similar matters at the same scale and at the same rates as are prescribed for Group ‘A’ officer of equivalent rank of the Central Government.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_11" period="#tg_1">
+        <num>11.</num>
+        <heading>Leave Travel Concession</heading>
+        <subrule eId="rule_11__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Chairperson shall be entitled to Leave Travel Concession at the same rates and at the same scales as are applicable to a Secretary to the Government of India.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>A whole-time member shall be entitled to Leave Travel Concession at the same rates and at the same scales as are applicable to a Group ‘A’ officer of the equivalent rank of the Central Government.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Other conditions relating to Leave Travel Concession shall be governed by the rules relating to Group ‘A’ officers of the same rank of the Central Government.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_12" period="#tg_1">
+        <num>12.</num>
+        <heading>Accommodation</heading>
+        <subrule eId="rule_12__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Chairperson and a whole-time member shall be entitled to rent free unfurnished house and the Board shall approve the type of accommodation, purchase price or rent of the house to be used for residence by the Chairperson or a whole-time member.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Charges for water, electricity and fuel consumed in the house shall be borne by the occupant of the house.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Where the Chairperson or a whole-time member occupies his own accommodation or makes private arrangements, he shall be entitled to a compensation comprising of ten per cent of his Basic Pay and House Rent Allowance as admissible to a Group ’A’ officer of the Government of India.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_4__ver_20160829" wId="rule_12__subrule_4" period="#tg_10">
+          <num>(4)</num>
+          <content>
+            <p>Nothing in this rule shall apply to the Chairperson and a whole-time member who has opted a consolidated salary of Rs. 4,50,000/- per month or 3,75,000/- respectively.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_4__ver_20161001" wId="rule_12__subrule_4" period="#tg_11">
+          <num>(4)</num>
+          <content>
+            <p>Nothing in this rule shall apply to the Chairperson and a whole-time member who has opted a consolidated salary of Rs. 4,50,000/- per month or Rs. 4,00,000/- respectively.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_4" wId="rule_12__subrule_4" period="#tg_4">
+          <num>(4)</num>
+          <content>
+            <p>Nothing in this rule shall apply to the Chairperson and a whole-time member who has opted a consolidated salary of Rs.5,62,500/- per month or Rs.5,00,000/- respectively.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_13" period="#tg_1">
+        <num>13.</num>
+        <heading>Conveyance</heading>
+        <subrule eId="rule_13__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Chairperson and a whole-time member shall be entitled to a staff car of the Board for official purpose.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_13__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>No passenger vehicle shall be purchased by the Board and requirement of vehicles shall be met by hiring.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_13__subrule_3__ver_20160829" wId="rule_13__subrule_3" period="#tg_10">
+          <num>(3)</num>
+          <content>
+            <p>Nothing in this rule shall apply to the Chairperson and a whole-time member who has opted a consolidated salary of Rs. 4,50,000/-per month or 3,75,000/-respectively.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_13__subrule_3__ver_20161001" wId="rule_13__subrule_3" period="#tg_11">
+          <num>(3)</num>
+          <content>
+            <p>Nothing in this rule shall apply to the Chairperson and a whole-time member who has opted a consolidated salary of Rs. 4,50,000/-per month or Rs. 4,00,000/-respectively.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_13__subrule_3" wId="rule_13__subrule_3" period="#tg_4">
+          <num>(3)</num>
+          <content>
+            <p>Nothing in this rule shall apply to the Chairperson and a whole-time member who has opted a consolidated salary of Rs.5,62,500/-per month or Rs.5,00,000/-respectively.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_14" period="#tg_1">
+        <num>14.</num>
+        <heading>Bonus</heading>
+        <content>
+          <p>The Chairperson and a whole-time member shall not be entitled to any bonus.</p>
+        </content>
+      </rule>
+      <rule eId="rule_15" period="#tg_1">
+        <num>15.</num>
+        <heading>Sitting Fees and Board’s Meetings</heading>
+        <content>
+          <p>The Chairperson and a whole time member shall not be entitled to any sitting fees for attending meetings of the Board.</p>
+        </content>
+      </rule>
+      <rule eId="rule_16__ver_20160829" wId="rule_16" period="#tg_13">
+        <num>16.</num>
+        <heading>Encashment of Leave</heading>
+        <content>
+          <p>The Chairperson or a whole time member shall be entitled to the encashment of leave in accordance with the rules applicable to Group ‘A’ officers of the Central Government, subject to a maximum encashment of three hundred days, including the leave encashed before superannuation.</p>
+        </content>
+      </rule>
+      <rule eId="rule_16" wId="rule_16" period="#tg_3">
+        <num>16.</num>
+        <heading>Encashment of Leave</heading>
+        <subrule eId="rule_16__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The payment of leave salary during leave shall be governed by rule 40 of the Central Civil Services (Leave) Rules, 1972.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_16__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Chairperson and a whole time member shall be entitled to encashment of fifty per cent of earned leave standing to their credit at any time.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_17" period="#tg_1">
+        <num>17.</num>
+        <heading>Facilities for medical treatment</heading>
+        <content>
+          <p>The Chairperson and a whole-time member shall be covered under the Health Scheme as may be prescribed by the Central Government.</p>
+        </content>
+      </rule>
+      <rule eId="rule_18" period="#tg_1">
+        <num>18.</num>
+        <heading>Residuary Provisions</heading>
+        <content>
+          <p>Matters relating to the conditions of service of the Chairperson and a whole-time member with respect to which no express provision has been made in these rules shall be referred in each case, to the Central Government for its decision and the decision of the Central Government thereon shall be final.</p>
+        </content>
+      </rule>
+      <rule eId="rule_19" period="#tg_1">
+        <num>19.</num>
+        <heading>Terms and Conditions of Services of Part-time Members</heading>
+        <subrule eId="rule_19__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>A part-time member shall be a person who shall not have any such financial or other interest as is likely to affect prejudicially his functions as a part-time member.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_19__subrule_2__ver_20160829" wId="rule_19__subrule_2" period="#tg_14">
+          <num>(2)</num>
+          <content>
+            <p>Every part -time member shall hold office for such period, not exceeding three years, as may be specified in the order of his appointment, but shall be eligible for reappointment.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_19__subrule_2" wId="rule_19__subrule_2" period="#tg_6">
+          <num>(2)</num>
+          <content>
+            <p>The term of office of part-time members shall be five years or till they attain the age of 65 years, whichever is earlier, and they shall be eligible for reappointment</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_19__subrule_3__ver_20160829" wId="rule_19__subrule_3" period="#tg_14">
+          <num>(3)</num>
+          <content>
+            <p>A part-time member appointed to fill up a casual vacancy, shall hold office for the reminder period of the term of whole-time or part-time member in whose place he is appointed.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_19__subrule_3" wId="rule_19__subrule_3" period="#tg_6" status="removed">
+          <num>(3)</num>
+          <content>
+            <p />
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_20" period="#tg_1">
+        <num>20.</num>
+        <heading>Fee and Allowances of Part-time Members</heading>
+        <subrule eId="rule_20__subrule_1__ver_20160829" wId="rule_20__subrule_1" period="#tg_15">
+          <num>(1)</num>
+          <content>
+            <p>A part-time member shall be entitled to receive remuneration by way of a fee of rupees one thousand only for each meeting of the Board attended by him.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_20__subrule_1" wId="rule_20__subrule_1" period="#tg_5">
+          <num>(1)</num>
+          <content>
+            <p>A part-time member shall be entitled to receive remuneration by way of a fee of rupees six thousand only for each meeting of the Board attended by him.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_20__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>A part-time member while on tour (including the journey undertaken to attend a meeting of the Board) shall also be entitled to travelling allowance and daily allowances at the same rates and scale as are applicable to an Additional Secretary to the Government of India.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_21" period="#tg_1">
+        <num>21.</num>
+        <heading>Power to Relax</heading>
+        <content>
+          <p>The Central Government shall have power to relax the provisions of any of these rules with respect to any class or category of person.</p>
+        </content>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

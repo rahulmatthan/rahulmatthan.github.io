@@ -1,0 +1,338 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="regulation" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG008/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG008" />
+          <FRBRalias value="Insolvency and Bankruptcy Board of India (Advisory Committee) Regulations, 2017" name="title" />
+          <FRBRalias value="IBBI/2016-17/GN/REG008" name="notificationNumber" />
+          <FRBRdate date="2017-01-31" name="publication" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="REG008" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG008/eng@2017-01-31/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG008/eng@2017-01-31" />
+          <FRBRdate date="2017-01-31" name="version" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG008/eng@2017-01-31/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG008/eng@2017-01-31.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2017-01-31" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="36" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2017-01-31" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20170131_1" date="2017-01-31" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_197" />
+            <source href="/akn/in/act/2016/31/~sec_240" />
+            <destination href="/akn/in/act/regulation/ibbi/2017/REG008" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20170131_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/ibbi/2017/REG008/eng@2017-01-31" showAs="Insolvency and Bankruptcy Board of India (Advisory Committee) Regulations, 2017" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="ibbi" href="/ontology/organization/in/ibbi" showAs="Insolvency and Bankruptcy Board of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docProponent">INSOLVENCY AND BANKRUPTCY BOARD OF INDIA</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2017-01-30">New Delhi, the 30th January, 2017</docDate>
+      </p>
+      <p class="docTitle">Insolvency and Bankruptcy Board of India (Advisory Committee) Regulations, 2017</p>
+    </preface>
+    <preamble>
+      <p>IBBI/2016-17/GN/REG008.—In exercise of the powers conferred by section 197 read with section 240 of the Insolvency and Bankruptcy Code, 2016, the Insolvency and Bankruptcy Board of India hereby makes the following regulations, namely:—</p>
+    </preamble>
+    <body>
+      <chapter eId="chp_I">
+        <num>Chapter I</num>
+        <heading>Preliminary</heading>
+        <rule eId="rule_1" period="#tg_1">
+          <num>1.</num>
+          <heading>Short title and commencement.</heading>
+          <subrule eId="rule_1__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>These regulations may be called Insolvency and Bankruptcy Board of India (Advisory Committee) Regulations, 2017.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_1__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>These regulations shall come into force on the date of their publication in the Official Gazette.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_2" period="#tg_1">
+          <num>2.</num>
+          <heading>Definitions.</heading>
+          <subrule eId="rule_2__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>In these regulations, unless the context otherwise requires:—</p>
+            </intro>
+            <clause eId="rule_2__subrule_1__cl_a">
+              <num>a)</num>
+              <content>
+                <p>“Advisory Committee” means an Advisory Committee constituted by an order of the Board under section 197 of the Code read with these regulations;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_b">
+              <num>b)</num>
+              <content>
+                <p>“Board” means the Insolvency and Bankruptcy Board of India established under section 188(1) of the Code;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_c">
+              <num>c)</num>
+              <content>
+                <p>“Chairperson” means the Chairperson of the Advisory Committee;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_d">
+              <num>d)</num>
+              <content>
+                <p>“Code” means the Insolvency and Bankruptcy Code, 2016;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_e">
+              <num>e)</num>
+              <content>
+                <p>“Member” means a Member of the Advisory Committee and includes Chairperson;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_f">
+              <num>f)</num>
+              <content>
+                <p>“Secretary” means an officer of the Board designated as such by the Board;</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_2__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Words and expressions used and not defined in these regulations but defined in the Code shall have the meanings respectively assigned to them in the Code.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_II">
+        <num>Chapter II</num>
+        <heading>Constitution of Advisory Committee</heading>
+        <rule eId="rule_3" period="#tg_1">
+          <num>3.</num>
+          <heading>Constitution of Advisory Committee.</heading>
+          <subrule eId="rule_3__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Board may, by an order, constitute an Advisory Committee to obtain expert advice on issues relevant for the efficient discharge of its functions.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_3__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>The Board may constitute the following committees:-</p>
+            </intro>
+            <clause eId="rule_3__subrule_2__cl_a">
+              <num>a)</num>
+              <content>
+                <p>Advisory Committee on Service Providers;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_2__cl_b">
+              <num>b)</num>
+              <content>
+                <p>Advisory Committee on Corporate Insolvency and Liquidation;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_2__cl_c">
+              <num>c)</num>
+              <content>
+                <p>Advisory Committee on Individual Insolvency and Bankruptcy, and</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_2__cl_d">
+              <num>d)</num>
+              <content>
+                <p>Any other subject specific Advisory Committee as the Board may consider expedient from time to time.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_3__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>Every order under <ref href="#rule_3__subrule_1">sub-regulation (1)</ref> shall provide for composition of the Advisory Committee and the broad issues under its purview.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_3__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>An Advisory Committee may advise the Board on any issue under its purview on its own and shall advise and provide professional support on any issue under its purview on a request from the Board.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_4" period="#tg_1">
+          <num>4.</num>
+          <heading>Composition of Advisory Committee.</heading>
+          <subrule eId="rule_4__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>An Advisory Committee shall comprise of:-</p>
+            </intro>
+            <clause eId="rule_4__subrule_1__cl_a">
+              <num>a)</num>
+              <content>
+                <p>Professional Members, who are eminent academicians or practitioners in the relevant area, and</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_1__cl_b">
+              <num>b)</num>
+              <content>
+                <p>General Members, who are eminent citizens not having direct involvement or interest in the area:</p>
+              </content>
+            </clause>
+            <proviso eId="rule_4__subrule_1__proviso_1">
+              <content>
+                <p>Provided that Professional Members and General Members shall roughly be in the ratio of 2:1.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_4__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>No person shall be a Member of more than one Advisory Committee at any point of time.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_3">
+            <num>(3)</num>
+            <intro>
+              <p>The term of a Member shall not exceed three years:</p>
+            </intro>
+            <proviso eId="rule_4__subrule_3__proviso_1">
+              <content>
+                <p>Provided that a person shall be eligible for reappointment as Member of the same or another Advisory Committee.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_4__subrule_4">
+            <num>(4)</num>
+            <intro>
+              <p>The Board shall designate:</p>
+            </intro>
+            <clause eId="rule_4__subrule_4__cl_a">
+              <num>a)</num>
+              <content>
+                <p>one of the General Members of the Advisory Committee as its Chairperson; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_4__cl_b">
+              <num>b)</num>
+              <content>
+                <p>one of its senior Officers as Secretary to the Advisory Committee and such Secretary shall have right to speak, but not vote on any issue in the meetings of the Advisory Committee.</p>
+              </content>
+            </clause>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_III">
+        <num>Chapter III</num>
+        <heading>Meetings</heading>
+        <rule eId="rule_5" period="#tg_1">
+          <num>5.</num>
+          <heading>Meetings.</heading>
+          <subrule eId="rule_5__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>An Advisory Committee shall meet at such times and places as it considers expedient.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_5__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Fifty percent of the existing strength of the Advisory Committee shall constitute quorum for its meetings.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_5__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>Secretary to the Advisory Committee shall convene meetings of the Committee and maintain records of meetings.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_5__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>Chairperson of the Advisory Committee shall decide the agenda for the meetings and preside over the meetings of the Committee.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_6" period="#tg_1">
+          <num>6.</num>
+          <heading>Fee.</heading>
+          <subrule eId="rule_6__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>A Member of the Committee shall be entitled to a sitting fee of Rs.10,000 for a meeting of the Committee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>A Member of the Committee shall be entitled to reimbursement of expenses on his travel and accommodation for attending the meetings of the Committee at par with the entitlement of Secretary to Government of India.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_7" period="#tg_1">
+          <num>7.</num>
+          <heading>Conduct.</heading>
+          <subrule eId="rule_7__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>No member of the Advisory Committee shall communicate to the Press or to any other public media on issues that have been considered or are under consideration of the Committee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>A Member, who is directly or indirectly interested in any issue coming up for consideration at a meeting of the Committee, shall disclose the nature of his interest at such meeting.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>A Member shall not take part in any deliberation or discussion of the Committee with respect to such business except to the extent of professional advice if sought by the Committee.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+    </body>
+    <conclusions>
+      <p>Dr. M. S. SAHOO, Chairperson</p>
+      <p>[ADVT.-III/4/Exty./402/16]</p>
+    </conclusions>
+  </act>
+</akomaNtoso>

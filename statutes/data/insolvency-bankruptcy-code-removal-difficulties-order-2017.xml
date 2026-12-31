@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="so" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/so/2017/1683E/!main" />
+          <FRBRuri value="/akn/in/act/so/2017/1683E" />
+          <FRBRalias value="Insolvency and Bankruptcy Code (Removal of Difficulties) Order, 2017" name="title" />
+          <FRBRdate date="2017-05-24" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="so" />
+          <FRBRnumber value="1683E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/so/2017/1683E/eng@2017-05-24/!main" />
+          <FRBRuri value="/akn/in/act/so/2017/1683E/eng@2017-05-24" />
+          <FRBRdate date="2017-05-24" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/so/2017/1683E/eng@2017-05-24/!main.xml" />
+          <FRBRuri value="/akn/in/act/so/2017/1683E/eng@2017-05-24.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2017-05-24" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii)" showAs="Gazette of India" number="1490" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2017-05-24" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20170524_1" date="2017-05-24" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_242__subsec_1" />
+            <destination href="/akn/in/act/so/2017/1683E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20170524_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/so/2017/1683E/eng@2017-05-24" showAs="Insolvency and Bankruptcy Code (Removal of Difficulties) Order, 2017" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docAuthority">MINISTRY OF CORPORATE AFFAIRS</p>
+      <p class="docType">ORDER</p>
+      <p>
+        <docDate date="2017-05-24">New Delhi, the 24th May, 2017</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>S.O. 1683(E).—Whereas, the Insolvency and Bankruptcy Code, 2016 (31 of 2016) (hereinafter referred to as the said Code) received the assent of the President on 28th May, 2016 and was published in the official Gazette on the same date;</p>
+      <p>And, whereas, section 252 of the said Code amended the Sick Industrial Companies (Special Provisions) Repeal Act, 2003 (1 of 2004) in the manner specified in the Eighth Schedule to the said Code;</p>
+      <p>And, whereas, the un-amended second proviso to clause (b) of section 4 of the Sick Industrial Companies (Special Provisions) Repeal Act, 2003 provides that any scheme sanctioned under sub-section (4) or any scheme under implementation under sub-section (12) of section 18 of the repealed enactment i.e., the Sick Industrial Companies (Special Provisions) Act, 1985 (1 of 1986) shall be deemed to be a scheme under implementation under section 424D of the Companies Act, 1956 (1 of 1956) and shall be dealt with in accordance with the provisions contained in Part VIA of the Companies Act, 1956;</p>
+      <p>And, whereas, section 424D of the Companies Act, 1956 provided for review or monitoring of schemes that are sanctioned or are under implementation;</p>
+      <p>And, whereas the Companies Act, 1956 has been repealed and re-enacted as the Companies Act, 2013 (18 of 2013) which, inter alia, provides for scheme of revival and rehabilitation, sanction of scheme, scheme to be binding and for the implementation of scheme under <ref href="/akn/in/act/2013/18/~sec_261">sections 261 to 264 of the Companies Act, 2013</ref>;</p>
+      <p>And, whereas, <ref href="/akn/in/act/2013/18/~sec_253">sections 253 to 269 of the Companies Act, 2013</ref> have been omitted by Eleventh Schedule to the Insolvency and Bankruptcy Code, 2016;</p>
+      <p>And, whereas, clause (b) of section 4 of the Sick Industrial Companies (Special Provisions) Repeal Act, 2003 has been substituted by the Eighth Schedule to the Code, which provides that any appeal preferred to the Appellate Authority or any reference made or inquiry pending to or before the Board or any proceeding of whatever nature pending before the Appellate Authority or the Board under the Sick Industrial Companies (Special Provisions) Act, 1985 shall stand abated. Further, it was provided that a company in respect of which such appeal or reference or inquiry stands abated under this clause may make a reference to the National Company Law Tribunal under the Code within one hundred and eighty days from the date of commencement of the Code;</p>
+      <p>And, whereas, difficulties have arisen regarding review or monitoring of the schemes sanctioned under sub-section (4) or any scheme under implementation under sub-section (12) of section 18 of the Sick Industrial Companies (Special Provisions) Act, 1985 (1 of 1986) in view of the repeal of the Sick Industrial Companies (Special Provisions) Act, 1985, substitution of clause (b) of section 4 of the Sick Industrial Companies (Special Provisions) Repeal Act, 2003 and omission of <ref href="/akn/in/act/2013/18/~sec_253">sections 253 to 269 of the Companies Act, 2013</ref>;</p>
+      <p>Now, therefore, in exercise of the powers conferred by the sub-section (1) of the section 242 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016), the Central Government hereby makes the following Order to remove the above said difficulties, namely:—</p>
+    </preamble>
+    <body>
+      <paragraph eId="para_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subparagraph eId="para_1__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>This Order may be called the Insolvency and Bankruptcy Code (Removal of Difficulties) Order, 2017.</p>
+          </content>
+        </subparagraph>
+      </paragraph>
+      <paragraph eId="para_2" period="#tg_1">
+        <num>2.</num>
+        <content>
+          <p>In the Insolvency and Bankruptcy Code, 2016, in the Eighth Schedule, relating to amendment to the Sick Industrial Companies (Special Provisions) Repeal Act, 2003, in section 4, in clause (b), after the second proviso, the following provisos shall be inserted, namely:—</p>
+          <blockContainer class="quoted" eId="para_2__quote_1__blockContainer_1">
+            <p>“Provided also that any scheme sanctioned under sub-section (4) or any scheme under implementation under sub-section (12) of section 18 of the Sick Industrial Companies (Special Provisions) Act, 1985 shall be deemed to be an approved resolution plan under sub-section (1) of section 31 of the Insolvency and Bankruptcy Code, 2016 and the same shall be dealt with, in accordance with the provisions of Part II of the said Code:</p>
+            <p>Provided also that in case, the statutory period within which an appeal was allowed under the Sick Industrial Companies (Special Provisions) Act, 1985 against an order of the Board had not expired as on the date of notification of this Act, an appeal against any such deemed approved resolution plan may be preferred by any person before National Company Law Appellate Tribunal within ninety days from the date of publication of this order.”</p>
+          </blockContainer>
+        </content>
+      </paragraph>
+    </body>
+    <conclusions>
+      <p>[F. No. 30/7/2016-Insolvency-Part II]</p>
+      <p>AMARDEEP SINGH BHATIA, Jt. Secy.</p>
+    </conclusions>
+  </act>
+</akomaNtoso>

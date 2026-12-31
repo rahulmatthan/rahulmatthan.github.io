@@ -1,0 +1,286 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2008/111E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2008/111E" />
+          <FRBRalias value="The Competition Commission of India (Term of the Selection Committee and the manner of selection of panel of names) Rules, 2008" name="title" />
+          <FRBRdate date="2008-02-27" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="111E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2008/111E/eng@2018-09-06/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2008/111E/eng@2018-09-06" />
+          <FRBRdate date="2018-09-06" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2008/111E/eng@2018-09-06/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2008/111E/eng@2018-09-06.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2008-02-27" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="88" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2008-02-27" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20080227_1" date="2008-02-27" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20090306_2" date="2009-03-06" source="#gsr_2009_156E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20090306_6" date="2009-03-06" source="#gsr_2009_156E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20090420_3" date="2009-04-20" source="#gsr_2009_259E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20090420_8" date="2009-04-20" source="#gsr_2009_259E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20141015_4" date="2014-10-15" source="#gsr_2014_729E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20141015_9" date="2014-10-15" source="#gsr_2014_729E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20180906_5" date="2018-09-06" source="#gsr_2018_840E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20180906_7" date="2018-09-06" source="#gsr_2018_840E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2009_156E" />
+            <destination href="#rule_3" />
+            <force period="#tg_10" />
+            <old href="#rule_3__ver_20080227">
+              <h:p>one year</h:p>
+            </old>
+            <new href="#rule_3">
+              <h:p>one year and six months</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2009_259E" />
+            <destination href="#rule_4__subrule_4" />
+            <force period="#tg_11" />
+            <old href="#rule_4__subrule_4__ver_20080227">
+              <h:p>The Joint Secretary</h:p>
+            </old>
+            <new href="#rule_4__subrule_4">
+              <h:p>An officer not below the level of Joint Secretary</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2014_729E" />
+            <destination href="#rule_5__subcl_i" />
+            <force period="#tg_12" />
+            <old href="#rule_5__subcl_i__ver_20080227">
+              <h:p>sub-rule (2) of rule 4,</h:p>
+            </old>
+            <new href="#rule_5__subcl_i">
+              <h:p>sub-rule (2) of rule 4, in order of merit</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2018_840E" />
+            <destination href="#rule_4__subrule_3" />
+            <force period="#tg_13" />
+            <old href="#rule_4__subrule_3__ver_20080227">
+              <h:p>one hundred and twenty days</h:p>
+            </old>
+            <new href="#rule_4__subrule_3">
+              <h:p>one hundred and eighty days</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_a" />
+            <source href="/akn/in/act/2003/12/~sec_9__subsec_2" />
+            <destination href="/akn/in/act/gsr/2008/111E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20080227_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20090306_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20090420_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20141015_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20180906_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20080227_1" end="#e_amendment_20090306_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20080227_1" end="#e_amendment_20180906_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_commencement_20080227_1" end="#e_amendment_20090420_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_commencement_20080227_1" end="#e_amendment_20141015_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_amendment_20090306_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_amendment_20090420_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_amendment_20141015_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_amendment_20180906_7" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2008/111E/eng@2008-02-27" showAs="The Competition Commission of India (Term of the Selection Committee and the manner of selection of panel of names) Rules, 2008" />
+        <passiveRef eId="gsr_2009_156E" href="/akn/in/act/gsr/2009/156E" showAs="The Competition Commission of India (Term of the Selection Committee and the Manner of Selection of Panel of Names) Amendment Rules, 2009 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary No. 137) is dated Friday 6 March 2009, the notification's date; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2009_259E" href="/akn/in/act/gsr/2009/259E" showAs="The Competition Commission of India (Term of the Selection Committee and the Manner of Selection of Panel of Names) Second Amendment Rules, 2009 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary No. 226) is dated Monday 20 April 2009, the notification's date; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2014_729E" href="/akn/in/act/gsr/2014/729E" showAs="The Competition Commission of India (Term of the Selection Committee and the Manner of Selection of Panel of Names) Amendment Rules, 2014 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary No. 536) is dated Wednesday 15 October 2014, the notification's date; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2018_840E" href="/akn/in/act/gsr/2018/840E" showAs="The Competition Commission of India (Term of the Selection Committee and the manner of selection of panel of names) Amendment Rules, 2018 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary No. 617) is dated Thursday 6 September 2018, the notification's date; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2008-02-27">New Delhi, the 27th February, 2008</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 111(E).— In exercise of the powers conferred by clause (a) of sub-section (2) of section 63 read with sub-section (2) of section 9, of the Competition Act, 2002 (12 of 2003) and in supersession of the Competition Commission of India (Selection of Chairperson and other Members of the Commission) Rules, 2003 the Central Government hereby makes the following rules, namely: -</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Competition Commission of India (Term of the Selection Committee and the manner of selection of panel of names) Rules, 2008.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires, -</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>‘Act’ means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>‘Committee’ means the Selection Committee constituted under Sub-section (1) of section 9 of the Act.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used but not defined in these rules and defined in the Competition Act, 2002 (12 of 2003) shall have the same meaning assigned to them in that Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3__ver_20080227" wId="rule_3" period="#tg_6">
+        <num>3.</num>
+        <heading>Term of the Committee</heading>
+        <content>
+          <p>The term of the Committee constituted under sub-section (1) of section 9 shall be for a period of one year from the date of its constitution.</p>
+        </content>
+      </rule>
+      <rule eId="rule_3" wId="rule_3" period="#tg_2">
+        <num>3.</num>
+        <heading>Term of the Committee</heading>
+        <content>
+          <p>The term of the Committee constituted under sub-section (1) of section 9 shall be for a period of one year and six months from the date of its constitution.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Manner of Selection of a panel of names</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Whenever any vacancy of Chairperson or other Members of the Commission exists or as and when such vacancy arises or is likely to arise, the Central Government may make a reference to the Committee in respect of such vacancy or vacancies for recommendation of a panel of names.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Committee shall devise its own procedure for selecting the persons for inclusion in the panel of names to be recommended for appointment as the Chairperson or a Member of the Commission.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_3__ver_20080227" wId="rule_4__subrule_3" period="#tg_7">
+          <num>(3)</num>
+          <content>
+            <p>The Committee shall make its recommendations to the Central Government, within a period not exceeding one hundred and twenty days from the date of reference made under <ref href="#rule_4__subrule_1">sub-rule (1)</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_3" wId="rule_4__subrule_3" period="#tg_5">
+          <num>(3)</num>
+          <content>
+            <p>The Committee shall make its recommendations to the Central Government, within a period not exceeding one hundred and eighty days from the date of reference made under <ref href="#rule_4__subrule_1">sub-rule (1)</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4__ver_20080227" wId="rule_4__subrule_4" period="#tg_8">
+          <num>(4)</num>
+          <content>
+            <p>The Joint Secretary nominated by the Ministry of Corporate Affairs shall be the Convener of the Committee.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4" wId="rule_4__subrule_4" period="#tg_3">
+          <num>(4)</num>
+          <content>
+            <p>An officer not below the level of Joint Secretary nominated by the Ministry of Corporate Affairs shall be the Convener of the Committee.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Functions of Committee</heading>
+        <intro>
+          <p>On a reference made by the Central Government,-</p>
+        </intro>
+        <subclause eId="rule_5__subcl_i__ver_20080227" wId="rule_5__subcl_i" period="#tg_9">
+          <num>(i)</num>
+          <content>
+            <p>the Committee shall recommend a panel of not more than three persons, selected under <ref href="#rule_4__subrule_2">sub-rule (2) of rule 4</ref>, in respect of each vacancy that has been referred to the Committee.</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_5__subcl_i" wId="rule_5__subcl_i" period="#tg_4">
+          <num>(i)</num>
+          <content>
+            <p>the Committee shall recommend a panel of not more than three persons, selected under <ref href="#rule_4__subrule_2">sub-rule (2) of rule 4</ref>, in order of merit in respect of each vacancy that has been referred to the Committee.</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_5__subcl_ii">
+          <num>(ii)</num>
+          <content>
+            <p>the Committee shall review the appointments made to the Competition Commission of India before the commencement of these rules and make appropriate recommendations, in respect of such appointments.</p>
+          </content>
+        </subclause>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

@@ -1,0 +1,1075 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2015/692E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2015/692E" />
+          <FRBRalias value="The Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2015" name="title" />
+          <FRBRdate date="2015-09-10" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="692E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2015/692E/eng@2025-07-14/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2015/692E/eng@2025-07-14" />
+          <FRBRdate date="2025-07-14" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2015/692E/eng@2025-07-14/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2015/692E/eng@2025-07-14.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2015-09-10" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="558" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2015-09-10" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20150910_1" date="2015-09-10" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20160405_4" date="2016-04-05" source="#gsr_2016_397E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20160405_7" date="2016-04-05" source="#gsr_2016_397E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20171107_2" date="2017-11-07" source="#gsr_2017_1372E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20171107_8" date="2017-11-07" source="#gsr_2017_1372E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20171204_10" date="2017-12-04" source="#gsr_2017_1480E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20180308_5" date="2018-03-08" source="#gsr_2018_213E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20180308_9" date="2018-03-08" source="#gsr_2018_213E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20191016_11" date="2019-10-16" source="#gsr_2019_794E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20250714_3" date="2025-07-14" source="#gsr_2025_371E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20250714_6" date="2025-07-14" source="#gsr_2025_371E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2016_397E" />
+            <destination href="#rule_3__ver_20160405__subcl_iv__proviso_1" />
+            <force period="#tg_10" />
+            <old>
+              <h:p>Provided that the companies in Banking, Insurance, Power Sector and Non-Banking Financial companies are exempted from XBRL filing.</h:p>
+            </old>
+            <new>
+              <h:p>Provided that the companies in banking, insurance, power sector, non-banking financial companies and housing finance companies need not file financial statements under this rule.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2017_1372E" />
+            <destination href="#rule_3" />
+            <force period="#tg_11" />
+            <old href="#rule_3__ver_20160405">
+              <h:p>3. Filing of financial statement with Registrar:- The following class of companies shall file their financial statement and other documents under section 137 of the Act, with the Registrar in e-form AOC-4 XBRL given in Annexure-I for the financial years commencing on or after 1st April, 2014 using the XBRL taxonomy given in Annexure II, namely:- (i) all companies listed with any Stock Exchange(s) in India and their Indian subsidiaries; or (ii) all companies having paid up capital of rupees five crore or above; (iii) all companies having turnover of rupees hundred crore or above; or (iv) all companies which were hitherto covered under the Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2011: Provided that the companies in banking, insurance, power sector, non-banking financial companies and housing finance companies need not file financial statements under this rule.</h:p>
+            </old>
+            <new href="#rule_3">
+              <h:p>3. [Filing of financial statements with Registrar] The following class of companies shall file their financial statements and other documents under section 137 of the Act with the Registrar in e-form AOC-4 XBRL as per Annexure-I:- (i) companies listed with stock exchanges in India and their Indian subsidiaries; (ii) companies having paid up capital of five crore rupees or above; (iii) companies having turnover of one hundred crore rupees or above; (iv) all companies which are required to prepare their financial statements in accordance with Companies (Indian Accounting Standards) Rules, 2015: Provided that the companies preparing their financial statements under the Companies (Accounting Standards) Rules, 2006 shall file the statements using the Taxonomy provided in Annexure-II and companies preparing their financial statements under Companies (Indian Accounting Standards) Rules, 2015, shall file the statements using the Taxonomy provided in Annexure-II A: Provided further that non-banking financial companies, housing finance companies and companies engaged in the business of banking and insurance sector are exempted from filing of financial statements under these rules.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="renumbering" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2018_213E" />
+            <destination href="#rule_3__subrule_1" />
+            <force period="#tg_12" />
+            <new>
+              <h:p>(1)</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2018_213E" />
+            <destination href="#rule_3__subrule_2" />
+            <destination href="#rule_3__subrule_3" />
+            <force period="#tg_12" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2025_371E" />
+            <destination href="#rule_3__subrule_1A" />
+            <force period="#tg_13" />
+            <new>
+              <h:p>(1A) The companies which have filed their financial statements under sub-rule (1), shall also attach a copy of signed financial statements duly authenticated as specified in section 134 of the Act (including Board’s report, auditors’ report and other documents) in PDF format in eForm AOC-4 XBRL.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2017_1372E" />
+            <destination href="#sched_1__ver_20171107" />
+            <force period="#tg_11" />
+            <old href="#sched_1__ver_20150910" />
+            <new href="#sched_1__ver_20171107" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_7" bnl:basis="stated">
+            <source href="#gsr_2017_1372E" />
+            <destination href="#sched_2A" />
+            <force period="#tg_11" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_8" bnl:basis="inferred">
+            <source href="#gsr_2025_371E" />
+            <destination href="#sched_1" />
+            <force period="#tg_13" />
+            <old href="#sched_1__ver_20171107" />
+            <new href="#sched_1" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_9" bnl:basis="stated">
+            <source href="#gsr_2017_1480E" />
+            <destination href="#sched_3" />
+            <force period="#tg_14" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_10" bnl:basis="stated">
+            <source href="#gsr_2019_794E" />
+            <destination href="#sched_3" />
+            <force period="#tg_15" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_398" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_2" />
+            <destination href="/akn/in/act/gsr/2015/692E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20150910_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20171107_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20250714_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20160405_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20180308_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20171107_2" end="#e_amendment_20250714_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20150910_1" end="#e_amendment_20160405_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_commencement_20160405_4" end="#e_amendment_20171107_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_commencement_20150910_1" end="#e_amendment_20171107_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_amendment_20160405_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_amendment_20171107_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_amendment_20180308_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_amendment_20250714_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_amendment_20171204_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_15">
+          <timeInterval start="#e_amendment_20191016_11" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2015/692E/eng@2015-09-10" showAs="The Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2015" />
+        <passiveRef eId="gsr_2016_397E" href="/akn/in/act/gsr/2016/397E" showAs="The Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Amendment Rules, 2016 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 246) is dated 5 April 2016)" />
+        <passiveRef eId="gsr_2017_1372E" href="/akn/in/act/gsr/2017/1372E" showAs="The Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Amendment Rules, 2017 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 910) is dated 7 November 2017)" />
+        <passiveRef eId="gsr_2017_1480E" href="/akn/in/act/gsr/2017/1480E" showAs="The Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Second Amendment Rules, 2017 (rule 1(2): “They shall come into force from the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 976) is dated 4 December 2017)" />
+        <passiveRef eId="gsr_2018_213E" href="/akn/in/act/gsr/2018/213E" showAs="The Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Amendment Rules, 2018 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 125) is dated 8 March 2018)" />
+        <passiveRef eId="gsr_2019_794E" href="/akn/in/act/gsr/2019/794E" showAs="The Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Amendment Rules, 2019 (rule 1(2): “They shall come into force from the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 620) is dated 16 October 2019)" />
+        <passiveRef eId="gsr_2025_371E" href="/akn/in/act/gsr/2025/371E" showAs="The Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Amendment Rules, 2025 (rule 1(2): “They shall come into force with effect from the 14th day of July, 2025”)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+      <notes source="#lex-kernel">
+        <note eId="note_gap_2" marker="2">
+          <p>lex-kernel note: this annexure is an XBRL taxonomy (tables of element names) and is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 558, 10 September 2015, G.S.R. 692(E), pages 12 to 962.</p>
+        </note>
+        <note eId="note_gap_3" marker="3">
+          <p>lex-kernel note: this annexure is an XBRL taxonomy (tables of element names) and is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 558, 10 September 2015, G.S.R. 692(E), pages 963 to 1131. The table has since been substituted: from 4 December 2017 by G.S.R. 1480(E) (No. 976, 4 December 2017, pages 2 to 172), and from 16 October 2019 by G.S.R. 794(E) (No. 620, 16 October 2019, pages 2 to 151). Those substitutions are recorded, not applied; their tables are not reproduced either.</p>
+        </note>
+        <note eId="note_gap_2A" marker="2A">
+          <p>lex-kernel note: this annexure is an XBRL taxonomy (tables of element names) and is not reproduced here. It is printed in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), No. 910, 7 November 2017, G.S.R. 1372(E), pages 10 to 1216.</p>
+        </note>
+      </notes>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2015-09-09">New Delhi, the 9th September, 2015</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 692(E).—In exercise of the powers conferred by sub-sections <ref href="/akn/in/act/2013/18/~sec_469__subsec_1">(1)</ref> and <ref href="/akn/in/act/2013/18/~sec_469__subsec_2">(2)</ref> of section 469 read with <ref href="/akn/in/act/2013/18/~sec_398">section 398 of the Companies Act, 2013</ref> (18 of 2013), and in supersession of the Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2011, except as respects things done or omitted to be done before such supersession, the Central Government hereby makes the following rules, namely:</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <intro>
+          <p>Short title and commencement:-</p>
+        </intro>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2015.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force from the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <intro>
+          <p>Definitions: -</p>
+        </intro>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Annexure” means annexures appended to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Documents and forms” means the documents and forms required to be filed with any authority as specified under the Act or rules or regulations made thereunder;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“Extensible Business Reporting Language” (XBRL), means a standardised language for communication in electronic form to express, report or file financial information by the companies under the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“Taxonomy” means in XBRL, an electronic dictionary for reporting the business data as approved by the Central Government in respect of any documents or forms indicated in these rules.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used in these rules but not defined and defined in the Act or in the Companies (Specification of definitions details) Rules, 2014 shall have the meanings respectively assigned to them in the Act and said rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3__ver_20150910" wId="rule_3" period="#tg_7">
+        <num>3.</num>
+        <intro>
+          <p>Filing of financial statement with Registrar:- The following class of companies shall file their financial statement and other documents under <ref href="/akn/in/act/2013/18/~sec_137">section 137 of the Act</ref>, with the Registrar in e-form AOC-4 XBRL given in Annexure-I for the financial years commencing on or after 1st April, 2014 using the XBRL taxonomy given in Annexure II, namely:-</p>
+        </intro>
+        <subclause eId="rule_3__ver_20150910__subcl_i">
+          <num>(i)</num>
+          <content>
+            <p>all companies listed with any Stock Exchange(s) in India and their Indian subsidiaries; or</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_3__ver_20150910__subcl_ii">
+          <num>(ii)</num>
+          <content>
+            <p>all companies having paid up capital of rupees five crore or above;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_3__ver_20150910__subcl_iii">
+          <num>(iii)</num>
+          <content>
+            <p>all companies having turnover of rupees hundred crore or above; or</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_3__ver_20150910__subcl_iv">
+          <num>(iv)</num>
+          <intro>
+            <p>all companies which were hitherto covered under the Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2011:</p>
+          </intro>
+          <proviso eId="rule_3__ver_20150910__subcl_iv__proviso_1">
+            <content>
+              <p>Provided that the companies in Banking, Insurance, Power Sector and Non-Banking Financial companies are exempted from XBRL filing.</p>
+            </content>
+          </proviso>
+        </subclause>
+      </rule>
+      <rule eId="rule_3__ver_20160405" wId="rule_3" period="#tg_8">
+        <num>3.</num>
+        <intro>
+          <p>Filing of financial statement with Registrar:- The following class of companies shall file their financial statement and other documents under <ref href="/akn/in/act/2013/18/~sec_137">section 137 of the Act</ref>, with the Registrar in e-form AOC-4 XBRL given in Annexure-I for the financial years commencing on or after 1st April, 2014 using the XBRL taxonomy given in Annexure II, namely:-</p>
+        </intro>
+        <subclause eId="rule_3__ver_20160405__subcl_i">
+          <num>(i)</num>
+          <content>
+            <p>all companies listed with any Stock Exchange(s) in India and their Indian subsidiaries; or</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_3__ver_20160405__subcl_ii">
+          <num>(ii)</num>
+          <content>
+            <p>all companies having paid up capital of rupees five crore or above;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_3__ver_20160405__subcl_iii">
+          <num>(iii)</num>
+          <content>
+            <p>all companies having turnover of rupees hundred crore or above; or</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_3__ver_20160405__subcl_iv">
+          <num>(iv)</num>
+          <intro>
+            <p>all companies which were hitherto covered under the Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2011:</p>
+          </intro>
+          <proviso eId="rule_3__ver_20160405__subcl_iv__proviso_1" period="#tg_4">
+            <content>
+              <p>Provided that the companies in banking, insurance, power sector, non-banking financial companies and housing finance companies need not file financial statements under this rule.</p>
+            </content>
+          </proviso>
+        </subclause>
+      </rule>
+      <rule eId="rule_3" wId="rule_3" period="#tg_2">
+        <num>3.</num>
+        <heading>Filing of financial statements with Registrar</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The following class of companies shall file their financial statements and other documents under <ref href="/akn/in/act/2013/18/~sec_137">section 137 of the Act</ref> with the Registrar in e-form AOC-4 XBRL as per Annexure-I:-</p>
+          </intro>
+          <subclause eId="rule_3__subrule_1__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>companies listed with stock exchanges in India and their Indian subsidiaries;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_3__subrule_1__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>companies having paid up capital of five crore rupees or above;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_3__subrule_1__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>companies having turnover of one hundred crore rupees or above;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_3__subrule_1__subcl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>all companies which are required to prepare their financial statements in accordance with Companies (Indian Accounting Standards) Rules, 2015:</p>
+            </content>
+          </subclause>
+          <proviso eId="rule_3__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the companies preparing their financial statements under the Companies (Accounting Standards) Rules, 2006 shall file the statements using the Taxonomy provided in Annexure-II and companies preparing their financial statements under Companies (Indian Accounting Standards) Rules, 2015, shall file the statements using the Taxonomy provided in Annexure-II A:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_3__subrule_1__proviso_2">
+            <content>
+              <p>Provided further that non-banking financial companies, housing finance companies and companies engaged in the business of banking and insurance sector are exempted from filing of financial statements under these rules.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_1A" period="#tg_3">
+          <num>(1A)</num>
+          <content>
+            <p>The companies which have filed their financial statements under <ref href="#rule_3__subrule_1">sub-rule (1)</ref>, shall also attach a copy of signed financial statements duly authenticated as specified in <ref href="/akn/in/act/2013/18/~sec_134">section 134 of the Act</ref> (including Board’s report, auditors’ report and other documents) in PDF format in eForm AOC-4 XBRL.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2" period="#tg_5">
+          <num>(2)</num>
+          <content>
+            <p>The companies which have filed their financial statements under <ref href="#rule_3__subrule_1">sub-rule (1)</ref> shall continue to file their financial statements and other documents though they may not fall under the class of companies specified therein in succeeding years.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3" period="#tg_5">
+          <num>(3)</num>
+          <content>
+            <p>The companies which have filed their financial statements under the erstwhile rules, namely the Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2011, shall continue to file their financial statements and other documents as prescribed in <ref href="#rule_3__subrule_1">sub-rule (1)</ref> though they do not fall under the class of companies specified therein.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Filing of cost audit report</heading>
+        <content>
+          <p>A company required to furnish cost audit report and other documents to the Central Government under <ref href="/akn/in/act/2013/18/~sec_148__subsec_6">sub-section (6) of section 148 of the Act</ref> and rules made thereunder, shall file such report and other documents using the XBRL taxonomy given in Annexure-III for the financial years commencing on or after 1st April, 2014 in e-Form CRA-4 specified under the Companies (Cost Records and Audit) Rules, 2014.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1__ver_20150910" wId="sched_1" period="#tg_9">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/!schedule_1_20150910" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E" />
+                <FRBRalias value="The Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2015: Annexure-I" name="title" />
+                <FRBRdate date="2015-09-10" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="692E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/eng@2025-07-14/!schedule_1_20150910" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/eng@2025-07-14/!schedule_1_20150910.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Annexure-I</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1__ver_20150910__wrap_1" name="printedText">
+              <content>
+                <p>ANNEXURE - I</p>
+                <p>FORM NO. AOC- 4 XBRL Form for filing XBRL document</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_137">section 137</ref> of the in respect of financial statement</p>
+                <p>Companies Act, 2013 and rule 12(2) of and other documents with the</p>
+                <p>Companies (Accounts) Rules, 2014]</p>
+                <p>Registrar</p>
+                <p>Language o English o Hindi</p>
+                <p>Refer the instruction kit for filing the form.</p>
+                <p>Note -All fields marked in * are to be mandatorily filled.</p>
+                <p>Authorised capital of the company as on the date of filing</p>
+                <p>Number of members of the company as on the date of filing</p>
+                <p>1. (a) *Corporate identity number (CIN) of company Pre-fill</p>
+                <p>(b) Global location number (GLN) of company</p>
+                <p>2. (a) Name of the company</p>
+                <p>(b) Address of</p>
+                <p>registered office</p>
+                <p>of the company</p>
+                <p>(c) *e-mail id of the company</p>
+                <p>3. * Financial year to which financial statements relates</p>
+                <p>From (DD/MM/YYYY) To (DD/MM/YYYY)</p>
+                <p>4.(a)*Date of Board of Directors’ meeting in which financial statements are approved (DD/MM/YYYY)</p>
+                <p>(b) (i) *Nature of financial statements</p>
+                <p>(ii) Nature of revision o Financial statement o Directors Report o Both</p>
+                <p>(iii) Whether provisional financial statements filed earlier o Yes o No o Not applicable</p>
+                <p>(iv) Whether adopted in adjourned AGM o Yes o No o Not applicable</p>
+                <p>(v) Date of adjourned AGM in which financial statements were adopted</p>
+                <p>(vi) SRN of form INC-28</p>
+                <p>(vii) SRN of form AOC-4/AOC-4 XBRL</p>
+                <p>(viii) Date of order of competent authority (DD/MM/YYYY)</p>
+                <p>5.(a) Whether Annual General Meeting (AGM) is held o Yes o No o Not applicable</p>
+                <p>(b) If yes, date of AGM (DD/MM/YYYY)</p>
+                <p>(c) *Due Date, of AGM (DD/MM/YYYY)</p>
+                <p>(d) *Whether any extension for financial year or AGM granted o Yes o No</p>
+                <p>(e) If yes, due date of AGM after grant of extension (DD/MM/YYYY)</p>
+                <p>6. *Whether Schedule III of the Companies Act, 2013 is applicable o Yes o No</p>
+                <p>7. *Type of Industry</p>
+                <p>8. *Whether consolidated Financial Statements Required or Not o Yes o No</p>
+                <p>9. (a) In case of a government company, whether Comptroller and Auditor General of India (CAG of India) has commented upon or</p>
+                <p>supplemented the audit report under <ref href="/akn/in/act/2013/18/~sec_143">section 143 of the Companies Act, 2013</ref> o Yes o No</p>
+                <p>(b) Provide details of comment(s) or supplement(s) received from CAG of India</p>
+                <p>(c) Director's reply(s) on comments received from CAG of India</p>
+                <p>(d ) Whether CAG of India has conducted supplementary or test audit under <ref href="/akn/in/act/2013/18/~sec_143">section 143</ref> o Yes o No</p>
+                <p>10. *Whether Secretarial Audit is applicable. o Yes o No</p>
+                <p>11. *Whether detailed disclosure with respect to Director’s report under <ref href="/akn/in/act/2013/18/~sec_134__subsec_3">section 134(3)</ref> is attached o Yes o No</p>
+                <p>Attachments</p>
+                <p>List of attachment(s)</p>
+                <p>1.* XBRL financial statements duly authenticated as per <ref href="/akn/in/act/2013/18/~sec_134">section 134</ref>
+                </p>
+                <p>(including Board’s report, auditors’ report and other documents) Attach</p>
+                <p>2. XBRL document in respect of Consolidated financial statement Attach</p>
+                <p>3. Statement of subsidiaries as per section 129-Form AOC-1</p>
+                <p>(To be attached in respect of Foreign subsidiaries) Attach</p>
+                <p>4. Statement of the fact and reasons for not adopting balance sheet in Attach</p>
+                <p>the annual general meeting (AGM)</p>
+                <p>Attach</p>
+                <p>5. Statement of the fact and reasons for not holding the AGM</p>
+                <p>Attach</p>
+                <p>6. Approval letter of extension of financial year or AGM</p>
+                <p>7. Supplementary or test audit report under <ref href="/akn/in/act/2013/18/~sec_143">section 143</ref> Attach</p>
+                <p>Attach</p>
+                <p>8. Details of comments of CAG of India</p>
+                <p>Attach</p>
+                <p>9. Optional attachments (s)- if any</p>
+                <p>Remove attachment</p>
+                <p>Declaration</p>
+                <p>I am authorized by the Board of Directors of the Company vide *resolution number *dated to sign</p>
+                <p>this form and declare that all the requirements of Companies Act, 2013 and the rules made thereunder in respect of the</p>
+                <p>subject matter of this form and matters incidental thereto have been complied with. I further declare that:</p>
+                <p>1. Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information</p>
+                <p>material to the subject matter of this form has been suppressed or concealed and is as per the original records</p>
+                <p>maintained by the company.</p>
+                <p>2. It is confirmed that the attached XBRL document(s) are the XBRL converted copy(s) of the duly signed Financial</p>
+                <p>Statements and all other documents which are required to be annexed or attached to the Financial Statements as</p>
+                <p>required under <ref href="/akn/in/act/2013/18/~sec_137">Section 137 of the Companies Act, 2013</ref>. It is further confirmed that such document(s) have been</p>
+                <p>prepared using the XBRL taxonomy as notified under Companies (Filing of documents and forms in Extensible</p>
+                <p>Business Reporting Language) Rules, 2015</p>
+                <p>3. All the required attachments have been completely and legibly attached to this form.</p>
+                <p>*To be digitally signed by DSC BOX</p>
+                <p>*Designation</p>
+                <p>*Director identification number of the director; or</p>
+                <p>PAN of the manager or CEO or CFO; or</p>
+                <p>Membership number of the secretary</p>
+                <p>Certificate by practicing professional</p>
+                <p>I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I have</p>
+                <p>gone through the provisions of the Companies Act, 2013 and Rules thereunder for the subject matter of this form and</p>
+                <p>matters incidental thereto and I have verified the above particulars (including attachment(s)) from the original/certified</p>
+                <p>records maintained by the Company/applicant which is subject matter of this form and found them to be true, correct</p>
+                <p>and complete and no information material to this form has been suppressed. I further certify that:</p>
+                <p>1. The said records have been properly prepared, signed by the required officers of the Company and maintained</p>
+                <p>as per the relevant provisions of the Companies Act, 2013 and were found to be in order;</p>
+                <p>2. It is further certified that the attached XBRL document(s) fairly present, in all material respects, the audited</p>
+                <p>financial statements of the company, in accordance with the XBRL taxonomy as notified under Companies (Filing</p>
+                <p>of documents and forms in Extensible Business Reporting Language) Rules, 2015</p>
+                <p>3. All the required attachments have been completely and legibly attached to this form;</p>
+                <p>4. It is understood that I shall be liable for action under <ref href="/akn/in/act/2013/18/~sec_448">Section 448 of the Companies Act, 2013</ref> for wrong</p>
+                <p>certification, if any found at any stage.</p>
+                <p>Chartered accountant (in whole-time practice) or Cost accountant (in whole-time practice) or</p>
+                <p>Company secretary (in whole-time practice)</p>
+                <p>Whether associate or fellow Associate Fellow</p>
+                <p>Membership number</p>
+                <p>Certificate of practice number</p>
+                <p>Note: Attention is drawn to provisions of section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> which provide for punishment for false statement /</p>
+                <p>certificate and punishment for false evidence respectively.</p>
+                <p>Modify Check Form Prescrutiny Submit</p>
+                <p>For office use only: Affix filing details</p>
+                <p>eForm Service request number (SRN) eForm filing date (DD/MM/YYYY)</p>
+                <p>Digital signature of the authorising officer</p>
+                <p>This e-Form is hereby registered Confirm submission</p>
+                <p>Date of signing (DD/MM/YYYY)</p>
+                <p>OR</p>
+                <p>This eForm has been taken on file maintained by the registrar of companies through electronic mode and on the basis of</p>
+                <p>statement of correctness given by the filing company</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1__ver_20171107" wId="sched_1" period="#tg_6">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/!schedule_1_20171107" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E" />
+                <FRBRalias value="The Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2015: Annexure-I" name="title" />
+                <FRBRdate date="2015-09-10" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="692E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/eng@2025-07-14/!schedule_1_20171107" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/eng@2025-07-14/!schedule_1_20171107.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Annexure-I</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1__ver_20171107__wrap_1" name="printedText">
+              <content>
+                <p>(see <ref href="#rule_3">rule 3</ref>)</p>
+                <p>FORM NO. AOC- 4 XBRL Form for filing XBRL document in respect of</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_137">section 137</ref> of the Companies financial statement and other documents with</p>
+                <p>Act, 2013 and rule 12(2) of Companies the Registrar</p>
+                <p>(Accounts) Rules, 2014]</p>
+                <p>Language o English o Hindi</p>
+                <p>Refer the instruction kit for filing the form.</p>
+                <p>Note -All fields marked in * are to be mandatorily filled.</p>
+                <p>Authorised capital of the company as on the date of filing</p>
+                <p>Number of members of the company as on the date of filing</p>
+                <p>Pre-fill</p>
+                <p>1. (a) *Corporate identity number (CIN) of company</p>
+                <p>(b) Global location number (GLN) of company</p>
+                <p>2. (a) Name of the company</p>
+                <p>(b) Address of</p>
+                <p>registered office</p>
+                <p>of the company</p>
+                <p>(c) *e-mail id of the company</p>
+                <p>3. * Financial year to which financial statements relates</p>
+                <p>From (DD/MM/YYYY) To (DD/MM/YYYY)</p>
+                <p>4.(a)*Date of Board of Directors’ meeting in which financial statements are approved (DD/MM/YYYY)</p>
+                <p>(b) (i) *Nature of financial statements</p>
+                <p>(ii) Nature of revision o Financial statement o Directors Report o Both</p>
+                <p>(iii) Whether provisional financial statements filed earlier o Yes o No o Not applicable</p>
+                <p>(iv) Whether adopted in adjourned AGM o Yes o No o Not applicable</p>
+                <p>(v) Date of adjourned AGM in which financial statements were adopted</p>
+                <p>(vi) SRN of form INC-28</p>
+                <p>(vii) SRN of form AOC-4/AOC-4 XBRL</p>
+                <p>(viii) Date of order of competent authority (DD/MM/YYYY)</p>
+                <p>5.(a) Whether Annual General Meeting (AGM) is held o Yes o No o Not applicable</p>
+                <p>(b) If yes, date of AGM (DD/MM/YYYY)</p>
+                <p>(c) *Due Date, of AGM (DD/MM/YYYY)</p>
+                <p>(d) *Whether any extension for financial year or AGM granted o Yes o No</p>
+                <p>(e) If yes, due date of AGM after grant of extension (DD/MM/YYYY)</p>
+                <p>6. (a) *Whether Schedule III of the Companies Act, 2013 is applicable o Yes o No</p>
+                <p>(b) *Whether financial statements have been drawn on the basis of o AS Taxonomy o Ind-AS Taxonomy</p>
+                <p>7. *Type of Industry</p>
+                <p>8. *Whether consolidated Financial Statements Required or Not o Yes o No</p>
+                <p>9. (a) In case of a government company, whether Comptroller and Auditor General of India (CAG of India) has commented</p>
+                <p>upon or supplemented the audit report under <ref href="/akn/in/act/2013/18/~sec_143">section 143 of the Companies Act, 2013</ref> o Yes o No</p>
+                <p>(b) Provide details of comment(s) or supplement(s) received from CAG of India</p>
+                <p>(c) Director's reply(s) on comments received from CAG of India</p>
+                <p>(d ) Whether CAG of India has conducted supplementary or test audit under <ref href="/akn/in/act/2013/18/~sec_143">section 143</ref> o Yes o No</p>
+                <p>10. *Whether Secretarial Audit is applicable. o Yes o No</p>
+                <p>11. *Whether detailed disclosure with respect to Director’s report under <ref href="/akn/in/act/2013/18/~sec_134__subsec_3">section 134(3)</ref> is attached o Yes o No</p>
+                <p>12(a) *Details of Specified Bank Notes (SBN) held and transacted during the period from 8th November, 2016 to</p>
+                <p>30th December, 2016 as provided in the Table below :-</p>
+                <p>Particulars SBNs Other denomination Total</p>
+                <p>notes</p>
+                <p>Closing cash in hand as on 08.11.2016</p>
+                <p>(+) Permitted receipts</p>
+                <p>(-) Permitted payments</p>
+                <p>(-) Amount deposited in Banks</p>
+                <p>Closing cash in hand as on 30.12.2016</p>
+                <p>12(b) *Whether the auditors have reported as to whether company had provided requisite disclosures in its financial</p>
+                <p>statements as to holdings as well as dealings in Specified Bank Notes during the period from 8th November, 2016 to 30th</p>
+                <p>December, 2016 and if so, whether these are in accordance with the books of accounts maintained by the company</p>
+                <p>o Yes o No</p>
+                <p>Attachments</p>
+                <p>List of attachment(s)</p>
+                <p>1.* XBRL financial statements duly authenticated as per <ref href="/akn/in/act/2013/18/~sec_134">section 134</ref>
+                </p>
+                <p>Attach</p>
+                <p>(including Board’s report, auditors’ report and other documents)</p>
+                <p>2. XBRL document in respect of Consolidated financial statement Attach</p>
+                <p>3. Statement of subsidiaries as per section 129-Form AOC-1</p>
+                <p>Attach</p>
+                <p>(To be attached in respect of Foreign subsidiaries)</p>
+                <p>4. Statement of the fact and reasons for not adopting balance sheet in Attach</p>
+                <p>the annual general meeting (AGM)</p>
+                <p>5. Statement of the fact and reasons for not holding the AGM</p>
+                <p>Attach</p>
+                <p>6. Approval letter of extension of financial year or AGM</p>
+                <p>Attach</p>
+                <p>7. Supplementary or test audit report under <ref href="/akn/in/act/2013/18/~sec_143">section 143</ref>
+                </p>
+                <p>Attach</p>
+                <p>Remove attachment</p>
+                <p>8. Details of comments of CAG of India</p>
+                <p>Attach</p>
+                <p>9. Optional attachments (s)- if any</p>
+                <p>Attach</p>
+                <p>Declaration</p>
+                <p>I am authorized by the Board of Directors of the Company vide *resolution number *dated to sign this</p>
+                <p>form and declare that all the requirements of Companies Act, 2013 and the rules made thereunder in respect of the subject</p>
+                <p>matter of this form and matters incidental thereto have been complied with. I further declare that:</p>
+                <p>1. Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information material</p>
+                <p>to the subject matter of this form has been suppressed or concealed and is as per the original records maintained by the</p>
+                <p>company.</p>
+                <p>2. It is confirmed that the attached XBRL document(s) are the XBRL converted copy(s) of the duly signed Financial</p>
+                <p>Statements and all other documents which are required to be annexed or attached to the Financial Statements as</p>
+                <p>required under <ref href="/akn/in/act/2013/18/~sec_137">Section 137 of the Companies Act, 2013</ref>. It is further confirmed that such document(s) have been</p>
+                <p>prepared using the XBRL taxonomy as notified under Companies (Filing of documents and forms in Extensible</p>
+                <p>Business Reporting Language) Rules, 2015</p>
+                <p>3. All the required attachments have been completely and legibly attached to this form.</p>
+                <p>*To be digitally signed by</p>
+                <p>DSC</p>
+                <p>*Designation</p>
+                <p>*Director identification number of the director; or</p>
+                <p>PAN of the manager or CEO or CFO; or</p>
+                <p>Membership number of the secretary</p>
+                <p>Certificate by practicing professional</p>
+                <p>I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I have gone</p>
+                <p>through the provisions of the Companies Act, 2013 and Rules thereunder for the subject matter of this form and matters</p>
+                <p>incidental thereto and I have verified the above particulars (including attachment(s)) from the original/certified records</p>
+                <p>maintained by the Company/applicant which is subject matter of this form and found them to be true, correct and</p>
+                <p>complete and no information material to this form has been suppressed. I further certify that:</p>
+                <p>1. The said records have been properly prepared, signed by the required officers of the Company and maintained as</p>
+                <p>per the relevant provisions of the Companies Act, 2013 and were found to be in order;</p>
+                <p>2. It is further certified that the attached XBRL document(s) fairly present, in all material respects, the audited</p>
+                <p>financial statements of the company, in accordance with the XBRL taxonomy as notified under Companies</p>
+                <p>(Filing of documents and forms in Extensible Business Reporting Language) Rules, 2015</p>
+                <p>3. All the required attachments have been completely and legibly attached to this form;</p>
+                <p>4. It is understood that I shall be liable for action under <ref href="/akn/in/act/2013/18/~sec_448">Section 448 of the Companies Act, 2013</ref> for wrong</p>
+                <p>certification, if any found at any stage.</p>
+                <p>Chartered accountant (in whole-time practice) or Cost accountant (in whole-time practice) or</p>
+                <p>Company secretary (in whole-time practice)</p>
+                <p>Whether associate or fellow Associate Fellow</p>
+                <p>Membership number</p>
+                <p>Certificate of practice number</p>
+                <p>___________________________________________________________________________________________________</p>
+                <p>___________Note: Attention is drawn to provisions of section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> which provide for punishment for false</p>
+                <p>statement / certificate and punishment for false evidence respectively.</p>
+                <p>----------------------------------------------------------------------------------------------------------------------------</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN) eForm filing date (DD/MM/YYYY)</p>
+                <p>Digital signature of the authorising officer</p>
+                <p>This e-Form is hereby registered</p>
+                <p>Date of signing (DD/MM/YYYY)</p>
+                <p>OR</p>
+                <p>This eForm has been taken on file maintained by the registrar of companies through electronic mode and on the basis of</p>
+                <p>statement of correctness given by the filing company</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E" />
+                <FRBRalias value="The Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2015: Annexure-I" name="title" />
+                <FRBRdate date="2015-09-10" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="692E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/eng@2025-07-14/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/eng@2025-07-14/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Annexure-I</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1__wrap_1" name="printedText">
+              <content>
+                <p>(see <ref href="#rule_3">rule 3</ref>)</p>
+                <p>Form No. AOC-4 XBRL Form language</p>
+                <p>English Hindi</p>
+                <p>Form for filing XBRL document in respect of financial</p>
+                <p>statement and other documents with the Registrar</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_137">section 137 of the Companies Act, 2013</ref>
+                </p>
+                <p>And rule 12(2) of the Companies (Accounts)</p>
+                <p>Rules,2014]</p>
+                <p>Refer instruction kit for filing the form</p>
+                <p>All fields marked in * are mandatory</p>
+                <p>Company Information</p>
+                <p>1 (a)*Corporate Identity Number (CIN)</p>
+                <p>(b)*Authorized capital of the company as on the date of filing (in Rs.)</p>
+                <p>(c)*Number of members of the company as on the date of filing</p>
+                <p>2 (a)*Name of the company</p>
+                <p>(b)*Address of registered office of the company</p>
+                <p>(c)*Email id of the company</p>
+                <p>3 Financial year to which financial statements relates</p>
+                <p>*From (DD/MM/YYYY)</p>
+                <p>*To (DD/MM/YYYY)</p>
+                <p>General Information</p>
+                <p>4 (a)*Date of Board of Directors’ meeting in which financial statements are</p>
+                <p>approved (DD/MM/YYYY)</p>
+                <p>(b)(i)*Nature of financial statements</p>
+                <p>(Provisional unadopted Financial statements/Adopted Financial statements/</p>
+                <p>Revised Financial statements u/s 130/Revised financial statements u/s 131)</p>
+                <p>(ii) Nature of revision</p>
+                <p>Financial statement Directors' Report Both</p>
+                <p>(iii) Whether provisional financial statements filed earlier</p>
+                <p>Yes No Not applicable</p>
+                <p>(iv) Whether adopted in adjourned AGM</p>
+                <p>Yes No Not applicable</p>
+                <p>(v) Specify the fact and reasons for not adopting balance sheet</p>
+                <p>in the annual general meeting (AGM)</p>
+                <p>(vi)Date of adjourned AGM in which financial statements were</p>
+                <p>adopted (DD/MM/YYYY)</p>
+                <p>(vii) SRN of form INC-28</p>
+                <p>(viii) SRN of form AOC-4/ AOC-4 XBRL</p>
+                <p>(ix) Date of order of competent authority (DD/MM/YYYY)</p>
+                <p>AGM details</p>
+                <p>5 (a) Whether annual general meeting (AGM) held</p>
+                <p>Yes No Not applicable</p>
+                <p>(b) If yes, date of AGM (DD/MM/YYYY)</p>
+                <p>(c) If no, specify the fact and reasons for not holding the AGM</p>
+                <p>(d) Due date of AGM (DD/MM/YYYY)</p>
+                <p>(e) Whether any extension for AGM granted Yes No</p>
+                <p>(f) SRN of form GNL-1</p>
+                <p>(g) If yes, due date of AGM after grant of extension (DD/MM/YYYY)</p>
+                <p>Financial details</p>
+                <p>6 (a) * Type of Industry</p>
+                <p>(Commercial &amp; Industrial/Banking Company/Insurance Company/</p>
+                <p>Power Company/Non-banking Financial Company (NBFC) registered with RBI)</p>
+                <p>(b)*Whether Schedule III of the Companies Act, 2013 is applicable Yes</p>
+                <p>No</p>
+                <p>(c) Whether financial statements have been drawn on the basis of AS taxonomy Ind AS taxonomy</p>
+                <p>7 Whether consolidated Financial Statements are also being filed Yes No</p>
+                <p>8 (a) In case of a government company, whether Comptroller and Auditor Yes No</p>
+                <p>General of India (CAG of India) has commented upon or supplemented</p>
+                <p>the audit report under <ref href="/akn/in/act/2013/18/~sec_143">section 143 of the Companies Act, 2013</ref>
+                </p>
+                <p>(b) Provide details of comment(s) or supplement(s) received from CAG of India</p>
+                <p>(c) Director's reply(s) on comments received from CAG of India</p>
+                <p>(d) Whether CAG of India has conducted supplementary or test audit under <ref href="/akn/in/act/2013/18/~sec_143">section 143</ref> Yes No</p>
+                <p>Secretarial audit</p>
+                <p>9 * Whether Secretarial Audit is applicable Yes No</p>
+                <p>10 * Whether detailed disclosure with respect to Director’s report Sec 134(3) is attached Yes No</p>
+                <p>11 Describe of state of company's affairs (in brief)</p>
+                <p>SBN details</p>
+                <p>12 (a) Details of Specified Bank Notes (SBN) held and transacted during the period from 8th November, 2016 to 30th</p>
+                <p>December, 2016 as provided in the Table below :-</p>
+                <p>Particulars SBNs Other denomination Total</p>
+                <p>notes</p>
+                <p>i Closing cash in hand as on 08.11.2016</p>
+                <p>ii (+) Permitted receipts</p>
+                <p>iii (-) Permitted payments</p>
+                <p>iv (-) Amount deposited in Banks</p>
+                <p>v Closing cash in hand as on 30.12.2016</p>
+                <p>(b) Whether the auditors have reported as to whether company had provided Yes No</p>
+                <p>requisite disclosures in its financial statements as to holdings as well as</p>
+                <p>dealings in Specified Bank Notes during the period from 8th November, 2016</p>
+                <p>to 30th December 2016 and if so, whether these are in accordance with</p>
+                <p>the books of accounts maintained by the company</p>
+                <p>13 REPORTING OF CORPORATE SOCIAL RESPONSIBILITY</p>
+                <p>1 CSR applicability pursuant to</p>
+                <p>(<ref href="/akn/in/act/2013/18/~sec_135">Section 135</ref>/Report for unspent CSR amount/Not applicable)</p>
+                <p>Attachment(s)</p>
+                <p>(a)*XBRL financial statements duly authenticated as per Choose Remove Download</p>
+                <p>
+                  <ref href="/akn/in/act/2013/18/~sec_134">section 134</ref> (including Board’s report, auditors’ report</p>
+                <p>and other documents)</p>
+                <p>(b) XBRL document in respect Consolidated financial</p>
+                <p>Choose Remove Download</p>
+                <p>Statement</p>
+                <p>(c) *Copy of financial statements duly authenticated as per</p>
+                <p>
+                  <ref href="/akn/in/act/2013/18/~sec_134">section 134</ref> (including auditors’ report and other documents) Choose Remove Download</p>
+                <p>( d) Copy of consolidated financial statements duly authenticated</p>
+                <p>as per <ref href="/akn/in/act/2013/18/~sec_134">section 134</ref> (including auditors’ report and other Choose Remove Download</p>
+                <p>documents)</p>
+                <p>(e)Supplementary or test audit report under <ref href="/akn/in/act/2013/18/~sec_143">section 143</ref> Choose Remove Download</p>
+                <p>Choose Remove Download</p>
+                <p>(f)Details of comments of CAG if India</p>
+                <p>Choose Remove Download</p>
+                <p>(g)Optional attachments (s) – if any</p>
+                <p>Declaration</p>
+                <p>I am authorised by the Board of Directors of the Company vide resolution number *</p>
+                <p>Dated* to sign this form and declare that all the requirements of Companies Act,</p>
+                <p>2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have</p>
+                <p>been complied with. I further declare that:</p>
+                <p>(1) Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information</p>
+                <p>material to the subject matter of this form has been suppressed or concealed and is as per the original records</p>
+                <p>maintained by the company</p>
+                <p>(2) It is confirmed that the attached XBRL document(s) are the XBRL converted copy(s) of the duly signed Financial</p>
+                <p>Statements and all other documents which are required to be annexed or attached to the Financial Statements as</p>
+                <p>required under <ref href="/akn/in/act/2013/18/~sec_137">Section 137 of the Companies Act, 2013</ref>. It is further confirmed that such document(s) have been</p>
+                <p>prepared using the XBRL taxonomy as notified under Companies (Filing of documents and forms in Extensible</p>
+                <p>Business Reporting Language) Rules, 2015.</p>
+                <p>(3) All the required attachments have been completely and legibly attached to this form.</p>
+                <p>*To be digitally signed by DSC BOX</p>
+                <p>* Designation</p>
+                <p>(Director/Manager/Secretary/CEO/CFO/Liquidator/Interim Resolution Professional</p>
+                <p>(IRP)/ Resolution Professional (RP))</p>
+                <p>*Director identification number of the director; or PAN of the manager or CEO or</p>
+                <p>CFO or Interim Resolution Professional (IRP) or Resolution Professional (RP) or</p>
+                <p>Liquidator; or Membership number of the secretary</p>
+                <p>Certificate by practicing professional</p>
+                <p>I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I have</p>
+                <p>gone through the provisions of the Companies Act, 2013 and Rules thereunder for the subject matter of this form and</p>
+                <p>matters incidental thereto and I have verified the above particulars (including attachment(s)) from the</p>
+                <p>original/certified record maintained by the Company/applicant which is subject matter of this form and found them to</p>
+                <p>be true, correct and complete and no information material to this form has been suppressed. I further certify that:</p>
+                <p>(1) The said records have been properly prepared, signed by the required officers of the Company and maintained as</p>
+                <p>per the relevant provisions of the Companies Act, 2013 and were found to be in order;</p>
+                <p>(2) It is further certified that the attached XBRL document(s) fairly present, in all material respects, the audited</p>
+                <p>financial statements of the company, in accordance with the XBRL taxonomy as notified under Companies (Filing of</p>
+                <p>documents and forms in Extensible Business Reporting Language) Rules, 2015</p>
+                <p>(3) All the required attachments have been completely and legibly attached to this form;</p>
+                <p>(4) It is understood that I shall be liable for action under <ref href="/akn/in/act/2013/18/~sec_448">Section 448 of the Companies Act, 2013</ref> for wrong</p>
+                <p>certification, if any found at any stage.</p>
+                <p>*To be digitally signed by DSC BOX</p>
+                <p>Chartered accountant (in whole-time practice)</p>
+                <p>Cost accountant (in whole-time practice)</p>
+                <p>Company Secretary (in whole-time practice)</p>
+                <p>* Whether associate or fellow</p>
+                <p>Associate Fellow</p>
+                <p>Membership number</p>
+                <p>Certificate of Practice number</p>
+                <p>Save Submit</p>
+                <p>Note: Attention is drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> of the Companies Act, 2013 which provide for</p>
+                <p>punishment for false statement / certificate and punishment for false evidence respectively.</p>
+                <p>OR</p>
+                <p>This eForm has been taken on file maintained by the Registrar of Companies through electronic mode and on</p>
+                <p>the basis of statement of correctness given by the company</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date (DD/MM/YYYY)</p>
+                <p>This eForm is hereby registered</p>
+                <p>Digital signature of the authorising officer DSC BOX</p>
+                <p>Date of signing (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E" />
+                <FRBRalias value="The Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2015: Annexure-II" name="title" />
+                <FRBRdate date="2015-09-10" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="692E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/eng@2025-07-14/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/eng@2025-07-14/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Annexure-II</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_2__wrap_1" name="notReproduced">
+              <content>
+                <p>
+                  <noteRef href="#note_gap_2" marker="2" placement="bottom" />
+                </p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2A" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/!schedule_2A" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E" />
+                <FRBRalias value="The Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2015: Annexure- II A" name="title" />
+                <FRBRdate date="2015-09-10" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="692E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/eng@2025-07-14/!schedule_2A" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/eng@2025-07-14/!schedule_2A.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Annexure- II A</p>
+            <p class="reference">(see Rule 3)</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_2A__wrap_1" name="notReproduced">
+              <content>
+                <p>
+                  <noteRef href="#note_gap_2A" marker="2A" placement="bottom" />
+                </p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E" />
+                <FRBRalias value="The Companies (Filing of Documents and Forms in Extensible Business Reporting Language) Rules, 2015: Annexure-III" name="title" />
+                <FRBRdate date="2015-09-10" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="692E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/eng@2025-07-14/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E/eng@2025-07-14" />
+                <FRBRdate date="2025-07-14" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2015/692E/eng@2025-07-14/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2015/692E/eng@2025-07-14.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Annexure-III</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_3__wrap_1" name="notReproduced">
+              <content>
+                <p>
+                  <noteRef href="#note_gap_3" marker="3" placement="bottom" />
+                </p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

@@ -1,0 +1,1652 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="regulation" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG011/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG011" />
+          <FRBRalias value="The Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017" name="title" />
+          <FRBRalias value="IBBI/2017-18/GN/REG011" name="notificationNumber" />
+          <FRBRdate date="2017-06-14" name="publication" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="REG011" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG011/eng@2026-06-02/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG011/eng@2026-06-02" />
+          <FRBRdate date="2026-06-02" name="version" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG011/eng@2026-06-02/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG011/eng@2026-06-02.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2017-06-14" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="239" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2017-06-14" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20170614_1" date="2017-06-14" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20220614_2" date="2022-06-14" source="#ibbi_inspection_a22" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20220614_8" date="2022-06-14" source="#ibbi_inspection_a22" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20240813_4" date="2024-08-13" source="#ibbi_inspection_a24" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20240813_9" date="2024-08-13" source="#ibbi_inspection_a24" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20250129_5" date="2025-01-29" source="#ibbi_inspection_a25" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20250129_6" date="2025-01-29" source="#ibbi_inspection_a25" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20260602_3" date="2026-06-02" source="#ibbi_inspection_a26" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20260602_7" date="2026-06-02" source="#ibbi_inspection_a26" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20260602_10" date="2026-06-02" source="#ibbi_inspection_a26" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_2__subrule_1__cl_i" />
+            <force period="#tg_12" />
+            <old href="#rule_2__subrule_1__cl_i__ver_20170614">
+              <h:p>“section” means section of the Code; and</h:p>
+            </old>
+            <new href="#rule_2__subrule_1__cl_i">
+              <h:p>“section” means section of the Code;</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_2__subrule_1__cl_j__ver_20220614" />
+            <force period="#tg_12" />
+            <old href="#rule_2__subrule_1__cl_j__ver_20170614">
+              <h:p>“service provider” means insolvency professional agency, insolvency professional, insolvency professional entity or information utility.</h:p>
+            </old>
+            <new href="#rule_2__subrule_1__cl_j__ver_20220614">
+              <h:p>“service provider” means insolvency professional agency, insolvency professional, insolvency professional entity or information utility; and</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_3" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_2__subrule_1__cl_k" />
+            <force period="#tg_12" />
+            <new>
+              <h:p>(k) “stakeholder” means a stakeholder as defined in clause (j) of sub-regulation (1) of regulation 2 of the Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) Regulations, 2017.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_3__subrule_4__cl_e" />
+            <force period="#tg_12" />
+            <old href="#rule_3__subrule_4__cl_e__ver_20170614">
+              <h:p>to inquire into the complaints received from clients or any other person on any matter having a bearing on the activities of a service provider; and</h:p>
+            </old>
+            <new href="#rule_3__subrule_4__cl_e">
+              <h:p>to inquire into the complaints received from stakeholders or any other person on any matter having a bearing on the activities of a service provider; and</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_12__subrule_2__cl_b__subcl_ii" />
+            <force period="#tg_12" />
+            <old href="#rule_12__subrule_2__cl_b__subcl_ii__ver_20170614">
+              <h:p>loss caused, or likely to be caused, to clients or any other person as a result of the alleged contravention; and</h:p>
+            </old>
+            <new href="#rule_12__subrule_2__cl_b__subcl_ii">
+              <h:p>loss caused, or likely to be caused, to stakeholders or any other person as a result of the alleged contravention; and</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_10__subrule_1" />
+            <force period="#tg_12" />
+            <old href="#rule_10__subrule_1__ver_20170614">
+              <h:p>The Investigating Authority shall submit a copy of the draft investigation report to the Board.</h:p>
+            </old>
+            <new href="#rule_10__subrule_1">
+              <h:p>The Investigating Authority shall submit the investigation report to the Board.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_7" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_10__subrule_2" />
+            <force period="#tg_12" />
+            <old href="#rule_10__subrule_2__ver_20170614">
+              <h:p>The Board shall examine the draft investigation report as to whether investigation is complete and satisfactory or requires further investigation and advise the Investigating Authority accordingly within 15 days of receipt of the draft investigation report.</h:p>
+            </old>
+            <new href="#rule_10__subrule_2">
+              <h:p>The Board shall examine the investigation report as to whether investigation is complete and satisfactory or requires further investigation and advise the Investigating Authority accordingly within 15 days of receipt of the investigation report.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_8" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#chp_III-A" />
+            <force period="#tg_12" />
+            <new>
+              <h:p>CHAPTER III-A INVESTIGATION DURING DISPOSAL OF COMPLAINT OR GRIEVANCE 10A. Investigation during disposal of complaint or grievance Notwithstanding anything contained in Chapter III, the processing of a complaint or grievance or material available on record under the Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) Regulations, 2017, shall mean investigation under this regulation and in such case the processing papers shall mean the investigation report under regulation 10: Provided that nothing in this regulation shall restrict the Board to appoint an inspecting authority under Chapter-II or an investigating authority under Chapter-III.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_9" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_10A" />
+            <force period="#tg_12" />
+            <new>
+              <h:p>10A. Investigation during disposal of complaint or grievance Notwithstanding anything contained in Chapter III, the processing of a complaint or grievance or material available on record under the Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) Regulations, 2017, shall mean investigation under this regulation and in such case the processing papers shall mean the investigation report under regulation 10: Provided that nothing in this regulation shall restrict the Board to appoint an inspecting authority under Chapter-II or an investigating authority under Chapter-III.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_10" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#chp_III-B" />
+            <force period="#tg_12" />
+            <new>
+              <h:p>CHAPTER III-B INTERIM ORDER ON MATERIAL AVAILABLE ON RECORD 10B. Interim order on material available on record (1) If based on material available on record, the Board is satisfied that prima facie, there is a violation of the provisions of the Code or the rules or regulations made thereunder by the service provider, and an immediate action under sub-section (2) of section 220 is warranted, the Board shall refer the matter to the Disciplinary Committee for an appropriate action. (2) On consideration of the matter referred under sub-regulation (1), the Disciplinary Committee may pass an interim order with appropriate directions. (3) The interim order referred to sub-regulation (2) shall lapse on expiry of ninety days from the date of the order.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_11" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_10B" />
+            <force period="#tg_12" />
+            <new>
+              <h:p>10B. Interim order on material available on record (1) If based on material available on record, the Board is satisfied that prima facie, there is a violation of the provisions of the Code or the rules or regulations made thereunder by the service provider, and an immediate action under sub-section (2) of section 220 is warranted, the Board shall refer the matter to the Disciplinary Committee for an appropriate action. (2) On consideration of the matter referred under sub-regulation (1), the Disciplinary Committee may pass an interim order with appropriate directions. (3) The interim order referred to sub-regulation (2) shall lapse on expiry of ninety days from the date of the order.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_12" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_11__subrule_2" />
+            <force period="#tg_12" />
+            <old href="#rule_11__subrule_2__ver_20170614">
+              <h:p>If the Board, after consideration of the report under sub-regulation (1), is of the prima facie opinion that sufficient cause exists to take actions under section 220 or sub-section (2) of section 236, it shall issue a show-cause notice in accordance with regulation 12 to the service provider or an associated person and in any other case, close the inspection or investigation, as the case may be.</h:p>
+            </old>
+            <new href="#rule_11__subrule_2">
+              <h:p>If the Board, after consideration of the report under sub-regulation (1), or on the basis of material otherwise available on record is of the prima facie opinion that sufficient cause exists to take actions under section 220 or sub-section (2) of section 236, it shall issue a show-cause notice in accordance with regulation 12 to the service provider or an associated person and in any other case, close the inspection or investigation, as the case may be.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_13" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_12__subrule_1__cl_d" />
+            <force period="#tg_12" />
+            <old href="#rule_12__subrule_1__cl_d__ver_20170614">
+              <h:p>(d) the provisions of the Code, or the rules, regulations or guidelines made thereunder, allegedly violated;</h:p>
+            </old>
+            <new href="#rule_12__subrule_1__cl_d">
+              <h:p>(d) the provisions of the Code, rules, regulations and guidelines thereunder allegedly violated, or the manner in which the public interest is allegedly affected;</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_14" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_12__subrule_1__cl_e" />
+            <force period="#tg_12" />
+            <old href="#rule_12__subrule_1__cl_e__ver_20170614">
+              <h:p>the actions or directions that the Board proposes to take or issue, if the allegations are established; and</h:p>
+            </old>
+            <new href="#rule_12__subrule_1__cl_e">
+              <h:p>the actions or directions that the Board proposes to take or issue, if the allegations are established;</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_15" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_12__subrule_1__cl_g" />
+            <force period="#tg_12" />
+            <new>
+              <h:p>(g) the manner in which service provider is required to respond to the show cause notice; and</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_16" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_12__subrule_1__cl_h" />
+            <force period="#tg_12" />
+            <new>
+              <h:p>(h) consequences of failure to respond to the show-cause notice.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_17" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_12__subrule_3" />
+            <force period="#tg_12" />
+            <old href="#rule_12__subrule_3__ver_20170614">
+              <h:p>The show-cause notice shall provide at least 21 days to the noticee to make a written submission.</h:p>
+            </old>
+            <new href="#rule_12__subrule_3">
+              <h:p>The show-cause notice shall provide fifteen days to the noticee to make a written submission.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_18" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_12__subrule_6" />
+            <force period="#tg_12" />
+            <old href="#rule_12__subrule_6__ver_20170614">
+              <h:p>(6) A show-cause notice issued shall be served on the noticee- (a) by sending it to the noticee at its registered office, by registered post with acknowledgement due; and (b) by an appropriate electronic form to the email address provided by the service provider to the Board.</h:p>
+            </old>
+            <new href="#rule_12__subrule_6">
+              <h:p>(6) A show-cause notice shall be served on the service provider in electronic form at the email address provided by the service provider to the Board and a copy shall also be sent by registered post.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_19" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_13__subrule_2__ver_20220614" />
+            <force period="#tg_12" />
+            <old href="#rule_13__subrule_2__ver_20170614">
+              <h:p>(2) The Disciplinary Committee shall dispose of the show-cause notice within a period of 180 days of the issue of the show-cause notice.</h:p>
+            </old>
+            <new href="#rule_13__subrule_2__ver_20220614">
+              <h:p>(2) The Disciplinary Committee shall endeavour to dispose of the show-cause notice within a period of thirty-five days of the date of the issuance of the show-cause notice.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_20" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_13__subrule_3__cl_ba" />
+            <force period="#tg_12" />
+            <new>
+              <h:p>(ba) suspension or cancellation of authorisation for assignment of an insolvency professional;</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_21" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_13__subrule_5" />
+            <force period="#tg_12" />
+            <old href="#rule_13__subrule_5__ver_20170614">
+              <h:p>(5) The order under sub-regulation (1) shall be issued to the noticee immediately, and be published on the website of the Board.</h:p>
+            </old>
+            <new href="#rule_13__subrule_5">
+              <h:p>(5) The order passed under sub-regulation (1) shall be served upon the service provider in an electronic form and be published on the website of the Board: Provided that where the service provider is an insolvency professional, a copy of the order shall be sent to the insolvency professional agency of which he is a professional member.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_22" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_13__subrule_6" />
+            <force period="#tg_12" />
+            <old href="#rule_13__subrule_6__ver_20170614">
+              <h:p>(6) If the order under sub-regulation (1) suspends or cancels the registration of a service provider, the Disciplinary Committee may, if it considers fit, require the service provider to- (a) discharge pending obligations, if any; (b) continue its functions till such time as may be directed, only to enable clients to shift to another service provider; and (c) comply with any other directions.</h:p>
+            </old>
+            <new href="#rule_13__subrule_6">
+              <h:p>(6) The Disciplinary Committee shall in the order passed under sub-regulation (1) require the service provider- (a) to discharge pending obligations, if any; (b) to continue its functions till such time as may be directed, only to enable stakeholders to shift to another service provider; and (c) to comply with any other directions.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_23" bnl:basis="stated">
+            <source href="#ibbi_inspection_a22" />
+            <destination href="#rule_13__subrule_7" />
+            <force period="#tg_12" />
+            <new>
+              <h:p>(7) In case where the service provider is an insolvency professional, the Board shall intimate the order to all the members of committee of creditors of the insolvency resolution processes in which he is acting as an interim resolution professional or resolution professional, as the case may be, and to the Adjudicating Authority.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_24" bnl:basis="stated">
+            <source href="#ibbi_inspection_a24" />
+            <destination href="#rule_13__subrule_2" />
+            <force period="#tg_13" />
+            <old href="#rule_13__subrule_2__ver_20220614">
+              <h:p>The Disciplinary Committee shall endeavour to dispose of the show-cause notice within a period of thirty-five days of the date of the issuance of the show-cause notice.</h:p>
+            </old>
+            <new href="#rule_13__subrule_2">
+              <h:p>The Disciplinary Committee shall endeavour to dispose of the show-cause notice within a period of sixty days from the due date for receipt of reply to the show-cause notice.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_25" bnl:basis="stated">
+            <source href="#ibbi_inspection_a25" />
+            <destination href="#rule_2__subrule_1__cl_c__hcontainer_1" />
+            <force period="#tg_14" />
+            <new>
+              <h:p>Explanation: It is hereby clarified that “associated” shall mean involvement in the conduct of investigation or inspection or consideration of the investigation or inspection report or issuance of show cause notice;</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_26" bnl:basis="stated">
+            <source href="#ibbi_inspection_a26" />
+            <destination href="#rule_2__subrule_1__cl_c" />
+            <force period="#tg_15" />
+            <old href="#rule_2__subrule_1__cl_c__ver_20250129">
+              <h:p>“Disciplinary Committee” means a committee of whole time member(s) constituted by the Board under sub-section (1) of section 220 of the Code:</h:p>
+            </old>
+            <new href="#rule_2__subrule_1__cl_c">
+              <h:p>“Disciplinary Committee” means a committee consisting of one or more persons as provided under sub-section (1) of section 220 of the Code:</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_27" bnl:basis="stated">
+            <source href="#ibbi_inspection_a26" />
+            <destination href="#rule_2__subrule_1__cl_c__proviso_1" />
+            <force period="#tg_15" />
+            <old href="#rule_2__subrule_1__cl_c__proviso_1__ver_20170614">
+              <h:p>Provided that the whole time member(s) in the Disciplinary Committee shall not be associated with the investigation or inspection;</h:p>
+            </old>
+            <new href="#rule_2__subrule_1__cl_c__proviso_1">
+              <h:p>Provided that the person(s) in the Disciplinary Committee shall not be associated with the investigation or inspection;</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_28" bnl:basis="stated">
+            <source href="#ibbi_inspection_a26" />
+            <destination href="#rule_2__subrule_1__cl_j" />
+            <force period="#tg_15" />
+            <old href="#rule_2__subrule_1__cl_j__ver_20220614">
+              <h:p>“service provider” means insolvency professional agency, insolvency professional, insolvency professional entity or information utility; and</h:p>
+            </old>
+            <new href="#rule_2__subrule_1__cl_j">
+              <h:p>“service provider” shall have the same meaning as assigned in clause (31A) of section 3 of the Code; and</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_29" bnl:basis="stated">
+            <source href="#ibbi_inspection_a26" />
+            <destination href="#rule_13__subrule_3__cl_c" />
+            <force period="#tg_15" />
+            <old href="#rule_13__subrule_3__cl_c__ver_20170614">
+              <h:p>any of the actions under sub-sections (2), (3) and (4) of section 220;</h:p>
+            </old>
+            <new href="#rule_13__subrule_3__cl_c">
+              <h:p>any of the actions or directions under sub-sections (2), (3) and (4) of section 220;</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_30" bnl:basis="stated">
+            <source href="#ibbi_inspection_a26" />
+            <destination href="#rule_14__subrule_1" />
+            <force period="#tg_15" />
+            <old href="#rule_14__subrule_1__ver_20170614">
+              <h:p>Where a direction has been issued, to any person to disgorge the amount under sub-section (4) of section 220, the Board shall endeavour to realize the amount of disgorgement expeditiously.</h:p>
+            </old>
+            <new href="#rule_14__subrule_1">
+              <h:p>Where a direction has been issued by the Disciplinary Committee, to any person to disgorge the amount under sub-section (4) of section 220, the Board shall endeavour to realize the amount of disgorgement expeditiously.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_31" bnl:basis="stated">
+            <source href="#ibbi_inspection_a26" />
+            <destination href="#rule_14__subrule_3" />
+            <force period="#tg_15" />
+            <old href="#rule_14__subrule_3__ver_20170614">
+              <h:p>The persons referred to in sub-regulation (2) shall submit claims in Form A within 30 days of the public announcement.</h:p>
+            </old>
+            <new href="#rule_14__subrule_3">
+              <h:p>The persons referred to in sub-regulation (2) shall submit claims in such format as notified by the Board within 30 days of the public announcement.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_32" bnl:basis="stated">
+            <source href="#ibbi_inspection_a26" />
+            <destination href="#sched_1" />
+            <force period="#tg_16" />
+            <old href="#sched_1__ver_20170614">
+              <h:p>FORM A (Under Regulation 14(3) of the Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017) Claim under Order No… dated ………. under section 220(4) of the Code Sl. No. Description Particulars 1. Name and Address of the Claimant 2. Identity of the Claimant (a) Aadhaar No. (b) PAN (c) Bank account no, name of the bank, branch to which money is to be remitted and IFSC code 3. Please explain how you have lost money on account of contravention as mentioned under section 220(4) 4. Please show computation of loss suffered by you Verification I hereby verify and affirm that the contents as stated above are true and correct to the best of my knowledge and belief and no material fact has been concealed. (Signature of the Claimant) Note: If the amount of claim exceeds Rs. 10,000, this verification shall be done before a Notary for the purpose of submission of claim.</h:p>
+            </old>
+            <new href="#sched_1" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_196" />
+            <source href="/akn/in/act/2016/31/~sec_217" />
+            <source href="/akn/in/act/2016/31/~sec_218" />
+            <source href="/akn/in/act/2016/31/~sec_219" />
+            <source href="/akn/in/act/2016/31/~sec_220" />
+            <source href="/akn/in/act/2016/31/~sec_240" />
+            <destination href="/akn/in/act/regulation/ibbi/2017/REG011" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20170614_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20220614_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20260602_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20240813_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20250129_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20170614_1" end="#e_amendment_20250129_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20250129_5" end="#e_amendment_20260602_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_commencement_20170614_1" end="#e_amendment_20260602_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_commencement_20170614_1" end="#e_amendment_20220614_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_commencement_20220614_2" end="#e_amendment_20260602_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_commencement_20220614_2" end="#e_amendment_20240813_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_amendment_20220614_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_amendment_20240813_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_amendment_20250129_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_15">
+          <timeInterval start="#e_amendment_20260602_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_16">
+          <timeInterval start="#e_omission_20260602_10" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/ibbi/2017/REG011/eng@2017-06-14" showAs="The Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017" />
+        <passiveRef eId="ibbi_inspection_a22" href="/akn/in/act/regulation/ibbi/2022/REG087" showAs="Insolvency and Bankruptcy Board of India (Inspection and Investigation) (Amendment) Regulations, 2022 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 305) is dated Tuesday 14 June 2022 (the notification is dated 14 June 2022); publication = the date of the Gazette issue (corpus rule))" />
+        <passiveRef eId="ibbi_inspection_a24" href="/akn/in/act/regulation/ibbi/2024/REG115" showAs="Insolvency and Bankruptcy Board of India (Inspection and Investigation) (Amendment) Regulations, 2024 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 617) is dated Tuesday 13 August 2024 (the notification is dated 13 August 2024); publication = the date of the Gazette issue (corpus rule))" />
+        <passiveRef eId="ibbi_inspection_a25" href="/akn/in/act/regulation/ibbi/2025/REG118" showAs="Insolvency and Bankruptcy Board of India (Inspection and Investigation) (Amendment) Regulations, 2025 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 79) is dated Wednesday 29 January 2025 (the notification is dated 28 January 2025); publication = the date of the Gazette issue (corpus rule))" />
+        <passiveRef eId="ibbi_inspection_a26" href="/akn/in/act/regulation/ibbi/2026/REG145" showAs="Insolvency and Bankruptcy Board of India (Inspection and Investigation) (Amendment) Regulations, 2026 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 364) is dated Tuesday 2 June 2026 (the notification is dated 1 June 2026); publication = the date of the Gazette issue (corpus rule))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="ibbi" href="/ontology/organization/in/ibbi" showAs="Insolvency and Bankruptcy Board of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docProponent">INSOLVENCY AND BANKRUPTCY BOARD OF INDIA</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2017-06-12">New Delhi, the 12th June, 2017</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>No. IBBI/2017-18/GN/REG011.—In exercise of the powers conferred under sections 196, 217, 218, 219, 220 read with section 240 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016), the Insolvency and Bankruptcy Board of India hereby makes the following regulations, namely-</p>
+    </preamble>
+    <body>
+      <chapter eId="chp_I">
+        <num>CHAPTER I</num>
+        <heading>PRELIMINARY</heading>
+        <rule eId="rule_1" period="#tg_1">
+          <num>1.</num>
+          <heading>Short title, commencement and application</heading>
+          <subrule eId="rule_1__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>These regulations may be called the Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_1__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>These regulations shall come into force on the date of their publication in the Official Gazette.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_1__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>These regulations shall apply to inspection and investigation of service providers.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_2" period="#tg_1">
+          <num>2.</num>
+          <heading>Definitions</heading>
+          <subrule eId="rule_2__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>In these regulations, unless the context otherwise requires –</p>
+            </intro>
+            <clause eId="rule_2__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>“associated person” means a proprietor, partner, director, officer, or an employee of a service provider, a professional or a valuer engaged by a service provider or any other person acting for or on behalf of a service provider under inspection or investigation;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>“Code” means the Insolvency and Bankruptcy Code, 2016 (31 of 2016);</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_c__ver_20170614" wId="rule_2__subrule_1__cl_c" period="#tg_6">
+              <num>(c)</num>
+              <intro>
+                <p>“Disciplinary Committee” means a committee of whole time member(s) constituted by the Board under sub-section (1) of section 220 of the Code:</p>
+              </intro>
+              <proviso eId="rule_2__subrule_1__cl_c__ver_20170614__proviso_1">
+                <content>
+                  <p>Provided that the whole time member(s) in the Disciplinary Committee shall not be associated with the investigation or inspection;</p>
+                </content>
+              </proviso>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_c__ver_20250129" wId="rule_2__subrule_1__cl_c" period="#tg_7">
+              <num>(c)</num>
+              <intro>
+                <p>“Disciplinary Committee” means a committee of whole time member(s) constituted by the Board under sub-section (1) of section 220 of the Code:</p>
+              </intro>
+              <proviso eId="rule_2__subrule_1__cl_c__ver_20250129__proviso_1">
+                <content>
+                  <p>Provided that the whole time member(s) in the Disciplinary Committee shall not be associated with the investigation or inspection;</p>
+                </content>
+              </proviso>
+              <hcontainer eId="rule_2__subrule_1__cl_c__ver_20250129__hcontainer_1" name="explanation">
+                <num>Explanation:</num>
+                <content>
+                  <p>It is hereby clarified that “associated” shall mean involvement in the conduct of investigation or inspection or consideration of the investigation or inspection report or issuance of show cause notice;</p>
+                </content>
+              </hcontainer>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_c" wId="rule_2__subrule_1__cl_c" period="#tg_3">
+              <num>(c)</num>
+              <intro>
+                <p>“Disciplinary Committee” means a committee consisting of one or more persons as provided under sub-section (1) of section 220 of the Code:</p>
+              </intro>
+              <proviso eId="rule_2__subrule_1__cl_c__proviso_1__ver_20170614" wId="rule_2__subrule_1__cl_c__proviso_1" period="#tg_8">
+                <content>
+                  <p>Provided that the whole time member(s) in the Disciplinary Committee shall not be associated with the investigation or inspection;</p>
+                </content>
+              </proviso>
+              <proviso eId="rule_2__subrule_1__cl_c__proviso_1" wId="rule_2__subrule_1__cl_c__proviso_1" period="#tg_3">
+                <content>
+                  <p>Provided that the person(s) in the Disciplinary Committee shall not be associated with the investigation or inspection;</p>
+                </content>
+              </proviso>
+              <hcontainer eId="rule_2__subrule_1__cl_c__hcontainer_1" name="explanation" period="#tg_5">
+                <num>Explanation:</num>
+                <content>
+                  <p>It is hereby clarified that “associated” shall mean involvement in the conduct of investigation or inspection or consideration of the investigation or inspection report or issuance of show cause notice;</p>
+                </content>
+              </hcontainer>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>“electronic form” shall have the same meaning as assigned to it in clause (r) of section 2 of the Information Technology Act, 2000 (21 of 2000);</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>“Investigating Authority” means an officer or a team of officers of the Board, which has been directed by the Board, to conduct the investigation of a service provider;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>“Inspecting Authority” means an officer or a team of officers of the Board, which has been directed by the Board, to conduct the inspection of a service provider;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_g">
+              <num>(g)</num>
+              <content>
+                <p>“noticee” means a service provider or an associated person who is alleged to have contravened any provision of the Code, or the rules, regulations or guidelines made thereunder;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_h">
+              <num>(h)</num>
+              <content>
+                <p>“record” means the books of accounts, registers, documents, call records and other records, whether maintained in electronic form or otherwise, of a service provider and its associated person;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_i__ver_20170614" wId="rule_2__subrule_1__cl_i" period="#tg_9">
+              <num>(i)</num>
+              <content>
+                <p>“section” means section of the Code; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_i" wId="rule_2__subrule_1__cl_i" period="#tg_2">
+              <num>(i)</num>
+              <content>
+                <p>“section” means section of the Code;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_j__ver_20170614" wId="rule_2__subrule_1__cl_j" period="#tg_9">
+              <num>(j)</num>
+              <content>
+                <p>“service provider” means insolvency professional agency, insolvency professional, insolvency professional entity or information utility.</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_j__ver_20220614" wId="rule_2__subrule_1__cl_j" period="#tg_10">
+              <num>(j)</num>
+              <content>
+                <p>“service provider” means insolvency professional agency, insolvency professional, insolvency professional entity or information utility; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_j" wId="rule_2__subrule_1__cl_j" period="#tg_3">
+              <num>(j)</num>
+              <content>
+                <p>“service provider” shall have the same meaning as assigned in clause (31A) of section 3 of the Code; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_k" period="#tg_2">
+              <num>(k)</num>
+              <content>
+                <p>“stakeholder” means a stakeholder as defined in <ref href="/akn/in/act/regulation/ibbi/2017/REG021/~rule_2__subrule_1__cl_j">clause (j) of sub-regulation (1) of regulation 2</ref> of the <ref href="/akn/in/act/regulation/ibbi/2017/REG021">Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) Regulations, 2017</ref>.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_2__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The words and expressions used and not defined in these regulations, but defined in the Code, shall have the same meaning assigned to them in the Code.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_II">
+        <num>CHAPTER II</num>
+        <heading>INSPECTION</heading>
+        <rule eId="rule_3" period="#tg_1">
+          <num>3.</num>
+          <heading>Inspection by the Board</heading>
+          <subrule eId="rule_3__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Board shall conduct inspection of such number of service providers every year, as may be decided by the Board from time to time.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_3__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>Without prejudice to provisions of <ref href="#rule_3__subrule_1">sub-regulation (1)</ref>, the Board may conduct inspection of a service provider under section 218.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_3__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The Board may, for the purposes of this regulation, by an order, direct an Inspecting Authority to conduct an inspection of records of a service provider for purposes specified under <ref href="#rule_3__subrule_4">sub-regulation (4)</ref>.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_3__subrule_4">
+            <num>(4)</num>
+            <intro>
+              <p>The purposes under <ref href="#rule_3__subrule_3">sub-regulation (3)</ref> include -</p>
+            </intro>
+            <clause eId="rule_3__subrule_4__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>to ensure that the records are being maintained by a service provider in the manner required under the relevant regulations;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_4__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>to ascertain whether adequate internal control systems, procedures and safeguards have been established and are being followed by a service provider to fulfill its obligations under the relevant regulations;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_4__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>to ascertain whether any circumstance exists which would render a service provider unfit or ineligible;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_4__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>to ascertain whether the provisions of the Code, or the rules, regulations and guidelines made thereunder and the directions issued by the Board, if any, are being complied with;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_4__cl_e__ver_20170614" wId="rule_3__subrule_4__cl_e" period="#tg_9">
+              <num>(e)</num>
+              <content>
+                <p>to inquire into the complaints received from clients or any other person on any matter having a bearing on the activities of a service provider; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_4__cl_e" wId="rule_3__subrule_4__cl_e" period="#tg_2">
+              <num>(e)</num>
+              <content>
+                <p>to inquire into the complaints received from stakeholders or any other person on any matter having a bearing on the activities of a service provider; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_4__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>such other purpose as may be deemed fit by the Board in furtherance of the objectives of the Code.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_3__subrule_5">
+            <num>(5)</num>
+            <intro>
+              <p>The order referred to in <ref href="#rule_3__subrule_3">sub-regulation (3)</ref> shall contain-</p>
+            </intro>
+            <clause eId="rule_3__subrule_5__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>scope of inspection;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_5__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>composition of Inspecting Authority;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_5__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>timelines for conducting the inspection;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_5__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>reporting of progress in inspection;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_5__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>submission of interim inspection report, if any; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_5__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>submission of inspection report.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_3__subrule_6">
+            <num>(6)</num>
+            <content>
+              <p>The Board and the Inspecting Authority shall make every effort to keep the inspection confidential and to cause the least burden on, or disruption to, the business of the service provider under inspection.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_4" period="#tg_1">
+          <num>4.</num>
+          <heading>Conduct of Inspection</heading>
+          <subrule eId="rule_4__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>The Inspecting Authority shall serve a notice of inspection to the service provider at least 10 days before the commencement of inspection:</p>
+            </intro>
+            <proviso eId="rule_4__subrule_1__proviso_1">
+              <content>
+                <p>Provided that where the Inspecting Authority is satisfied that the notice will cause undue delay in inspection or there is an apprehension that records of the service provider may be destroyed, mutilated, altered, falsified or secreted, after the notice is served, it may, for reasons to be recorded in writing, dispense with such notice.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_4__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Inspecting Authority may require the service provider or an associated person to submit records, as may be required, before the commencement of inspection.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The Inspecting Authority may visit the offices of the service provider for conducting the on-site inspection.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>It shall be the duty of the service provider and an associated person to produce before the Inspecting Authority such records in his custody or control and furnish to the Inspecting Authority such statements and information relating to its activities within such time as the Inspecting Authority may require.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The service provider shall allow the Inspecting Authority to have access to the premises occupied by such service provider or by any other person on its behalf and extend facility for examination of any records in the possession of the service provider or any such other person and provide copies of records or other material which in the opinion of the Inspecting Authority are relevant for the inspection.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_6">
+            <num>(6)</num>
+            <content>
+              <p>The Inspecting Authority shall, in the course of inspection, may examine and record statements of any associated person of the service provider in relation to the affairs of his business.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_7">
+            <num>(7)</num>
+            <content>
+              <p>It shall be the duty of the service provider and an associated person to give to the Inspecting Authority all assistance which the Inspecting Authority may reasonably require in connection with the inspection.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_5" period="#tg_1">
+          <num>5.</num>
+          <heading>Interim Inspection Report</heading>
+          <subrule eId="rule_5__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Inspecting Authority may submit an interim inspection report to the Board, if it considers appropriate, keeping in view the nature and progress of inspection.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_5__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Inspecting Authority shall submit an interim inspection report, if required by the Board.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_5__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>If the Board is satisfied from the interim inspection report that there is a gross violation of the provisions of the Code, or the rules, regulations made thereunder, by the service provider and an immediate action under sub-section (2) of section 220 is warranted, the Board shall refer the matter to the Disciplinary Committee for an appropriate action.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_5__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>On consideration of the interim inspection report, the Disciplinary Committee may pass an interim order with appropriate directions to the service provider.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_5__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The interim order referred to <ref href="#rule_5__subrule_4">sub-regulation (4)</ref> shall lapse on expiry of 90 days.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_6" period="#tg_1">
+          <num>6.</num>
+          <heading>Inspection Report</heading>
+          <subrule eId="rule_6__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Inspecting Authority shall send a copy of the draft inspection report to the service provider requiring comments of the service provider within 15 days from receipt of the draft inspection report.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Inspecting Authority shall submit a copy of the draft inspection report to the Board.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The Board shall examine the draft inspection report as to whether inspection is complete and satisfactory or requires further inspection and advise the Inspecting Authority accordingly within 15 days of receipt of draft inspection report.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>After considering the comments of the service provider and taking into account advice of the Board, the Inspecting Authority shall prepare the inspection report and submit it to the Board.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_III">
+        <num>CHAPTER III</num>
+        <heading>INVESTIGATION</heading>
+        <rule eId="rule_7" period="#tg_1">
+          <num>7.</num>
+          <heading>Investigation by the Board</heading>
+          <subrule eId="rule_7__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Board may conduct investigation of a service provider under section 218.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Board may, for the purposes of this regulation, by an order, direct an Investigating Authority to conduct an investigation of the affairs of the service provider and to report thereon to the Board.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_3">
+            <num>(3)</num>
+            <intro>
+              <p>The order referred to in <ref href="#rule_7__subrule_2">sub-regulation (2)</ref> shall contain the following particulars: -</p>
+            </intro>
+            <clause eId="rule_7__subrule_3__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>scope of investigation in terms of records, activities, places, and persons;</p>
+              </content>
+            </clause>
+            <clause eId="rule_7__subrule_3__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>composition of Investigating Authority;</p>
+              </content>
+            </clause>
+            <clause eId="rule_7__subrule_3__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>timelines for conducting investigation;</p>
+              </content>
+            </clause>
+            <clause eId="rule_7__subrule_3__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>reporting of progress in investigation;</p>
+              </content>
+            </clause>
+            <clause eId="rule_7__subrule_3__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>submission of interim investigation report, if any; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_7__subrule_3__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>submission of investigation report.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_7__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The Board and the Investigating Authority shall make every effort to keep investigation confidential and to cause the least burden on, or disruption to, the business of the service provider under investigation.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The Board may, at any time, modify the order referred to under <ref href="#rule_7__subrule_2">sub-regulation (2)</ref> to enlarge the scope of investigation or other terms of investigation, for reasons to be recorded in writing.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_8" period="#tg_1">
+          <num>8.</num>
+          <heading>Conduct of Investigation</heading>
+          <subrule eId="rule_8__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>The Investigating Authority shall serve a notice of investigation to the service provider at least 10 days before the commencement of investigation:</p>
+            </intro>
+            <proviso eId="rule_8__subrule_1__proviso_1">
+              <content>
+                <p>Provided that where the Investigating Authority is satisfied that the notice will cause undue delay in investigation or there is an apprehension that records of the service provider may be destroyed, mutilated, altered, falsified or secreted, after the notice is served, it may, for reasons to be recorded in writing, dispense with such notice.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_8__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Investigating Authority may require the service provider or an associated person to submit records as may be required, before the commencement of investigation.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The Investigating Authority may visit the offices of the service provider for conducting the on-site investigation.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>It shall be the duty of the service provider and an associated person to produce before the Investigating Authority such records in his custody or control and furnish to the Investigating Authority such statements and information relating to its activities within such time as the Investigating Authority may require.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The service provider shall allow the Investigating Authority to have access to the premises occupied by such service provider or by any other person on its behalf and extend facility for examination of any records in the possession of the service provider or any such other person and provide copies of records or other material which in the opinion of the Investigating Authority are relevant for the investigation.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__subrule_6">
+            <num>(6)</num>
+            <content>
+              <p>The Investigating Authority shall, in the course of investigation, may examine and record statements of any associated person of the service provider in relation to the affairs of his business and for that purpose may require any of those persons to appear before it personally.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__subrule_7">
+            <num>(7)</num>
+            <content>
+              <p>Notes of any examination referred to in <ref href="#rule_8__subrule_6">sub-regulation (6)</ref> shall be recorded and shall be read over to, or by, and signed by, the person examined.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__subrule_8">
+            <num>(8)</num>
+            <content>
+              <p>It shall be the duty of the service provider and an associated person to give to the Investigating Authority all assistance which the Investigating Authority may reasonably require in connection with the investigation.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__subrule_9">
+            <num>(9)</num>
+            <intro>
+              <p>The Investigating Authority may keep in its custody any record produced to it up to six months and thereafter shall return the same to the person by whom or on whose behalf the records were produced:</p>
+            </intro>
+            <proviso eId="rule_8__subrule_9__proviso_1">
+              <content>
+                <p>Provided that it may call for these records again if it considers necessary and shall give certified copies of these to the person by whom or on whose behalf these were produced, if required by him.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_8__subrule_10">
+            <num>(10)</num>
+            <content>
+              <p>Where in the course of investigation, the Investigating Authority has reasonable grounds to believe that the records of, or relating to, a service provider or an associated person in any manner, may be destroyed, mutilated, altered, falsified or secreted, the Investigating Authority may make an application to the competent court having jurisdiction for an order for the seizure of such records.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__subrule_11">
+            <num>(11)</num>
+            <intro>
+              <p>After considering the application under <ref href="#rule_8__subrule_10">sub-regulation (10)</ref> and hearing the Investigating Authority, if necessary, the competent court may, by order, authorise the Investigating Authority –</p>
+            </intro>
+            <clause eId="rule_8__subrule_11__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>to enter, with such assistance, as may be required, the place or places where such records are kept;</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__subrule_11__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>to search that place or those places in the manner specified in the order; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_8__subrule_11__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>to seize records, it considers necessary, for the purposes of the investigation.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_8__subrule_12">
+            <num>(12)</num>
+            <content>
+              <p>The Investigating Authority may requisition the services of any police officer or any officer of the Central Government, or of both to assist him in search and seizure under the order under <ref href="#rule_8__subrule_11">sub-regulation (11)</ref> and it shall be the duty of every such officer to comply with such requisition.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_8__subrule_13">
+            <num>(13)</num>
+            <content>
+              <p>Every search or seizure shall be carried out in accordance with the provisions of the <ref href="/akn/in/act/1974/2" bnl:deemed="/akn/in/act/2023/46" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Code of Criminal Procedure, 1973</ref> (2 of 1974) relating to searches or seizures made under that Code.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_9" period="#tg_1">
+          <num>9.</num>
+          <heading>Interim Investigation Report</heading>
+          <subrule eId="rule_9__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Investigating Authority may submit an interim investigation report to the Board, if it considers appropriate, keeping in view the nature and progress of investigation.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_9__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Investigating Authority shall submit an interim investigation report, if required by the Board.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_9__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>If the Board is satisfied from the interim investigation report that prima facie, there is a gross violation of the provisions of the Code, or the rules or regulations made thereunder, by the service provider and an immediate action under sub-section (2) of section 220 is warranted, the Board shall refer the matter to the Disciplinary Committee for an appropriate action.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_9__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>On consideration of the interim investigation report, the Disciplinary Committee may pass an interim order with appropriate directions to the service provider.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_9__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The interim order referred to <ref href="#rule_9__subrule_4">sub-regulation (4)</ref> shall lapse on expiry of 90 days.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_10" period="#tg_1">
+          <num>10.</num>
+          <heading>Investigation Report</heading>
+          <subrule eId="rule_10__subrule_1__ver_20170614" wId="rule_10__subrule_1" period="#tg_9">
+            <num>(1)</num>
+            <content>
+              <p>The Investigating Authority shall submit a copy of the draft investigation report to the Board.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_10__subrule_1" wId="rule_10__subrule_1" period="#tg_2">
+            <num>(1)</num>
+            <content>
+              <p>The Investigating Authority shall submit the investigation report to the Board.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_10__subrule_2__ver_20170614" wId="rule_10__subrule_2" period="#tg_9">
+            <num>(2)</num>
+            <content>
+              <p>The Board shall examine the draft investigation report as to whether investigation is complete and satisfactory or requires further investigation and advise the Investigating Authority accordingly within 15 days of receipt of the draft investigation report.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_10__subrule_2" wId="rule_10__subrule_2" period="#tg_2">
+            <num>(2)</num>
+            <content>
+              <p>The Board shall examine the investigation report as to whether investigation is complete and satisfactory or requires further investigation and advise the Investigating Authority accordingly within 15 days of receipt of the investigation report.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_10__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>After taking into account advice of the Board, the Investigating Authority shall prepare the investigation report and submit it to the Board.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_III-A" period="#tg_2">
+        <num>CHAPTER III-A</num>
+        <heading>INVESTIGATION DURING DISPOSAL OF COMPLAINT OR GRIEVANCE</heading>
+        <rule eId="rule_10A" period="#tg_2">
+          <num>10A.</num>
+          <heading>Investigation during disposal of complaint or grievance</heading>
+          <intro>
+            <p>Notwithstanding anything contained in Chapter III, the processing of a complaint or grievance or material available on record under the <ref href="/akn/in/act/regulation/ibbi/2017/REG021">Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) Regulations, 2017</ref>, shall mean investigation under this regulation and in such case the processing papers shall mean the investigation report under <ref href="#rule_10">regulation 10</ref>:</p>
+          </intro>
+          <proviso eId="rule_10A__proviso_1">
+            <content>
+              <p>Provided that nothing in this regulation shall restrict the Board to appoint an inspecting authority under Chapter-II or an investigating authority under Chapter-III.</p>
+            </content>
+          </proviso>
+        </rule>
+      </chapter>
+      <chapter eId="chp_III-B" period="#tg_2">
+        <num>CHAPTER III-B</num>
+        <heading>INTERIM ORDER ON MATERIAL AVAILABLE ON RECORD</heading>
+        <rule eId="rule_10B" period="#tg_2">
+          <num>10B.</num>
+          <heading>Interim order on material available on record</heading>
+          <subrule eId="rule_10B__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>If based on material available on record, the Board is satisfied that prima facie, there is a violation of the provisions of the Code or the rules or regulations made thereunder by the service provider, and an immediate action under sub-section (2) of section 220 is warranted, the Board shall refer the matter to the Disciplinary Committee for an appropriate action.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_10B__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>On consideration of the matter referred under <ref href="#rule_10B__subrule_1">sub-regulation (1)</ref>, the Disciplinary Committee may pass an interim order with appropriate directions.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_10B__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The interim order referred to <ref href="#rule_10B__subrule_2">sub-regulation (2)</ref> shall lapse on expiry of ninety days from the date of the order.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_IV">
+        <num>CHAPTER IV</num>
+        <heading>CONSIDERATION OF REPORT</heading>
+        <rule eId="rule_11" period="#tg_1">
+          <num>11.</num>
+          <heading>Consideration of Report</heading>
+          <subrule eId="rule_11__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Board shall consider the inspection report received under <ref href="#rule_6">regulation 6</ref> or investigation report received under <ref href="#rule_10">regulation 10</ref>, as the case may be, expeditiously.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_11__subrule_2__ver_20170614" wId="rule_11__subrule_2" period="#tg_9">
+            <num>(2)</num>
+            <content>
+              <p>If the Board, after consideration of the report under <ref href="#rule_11__subrule_1">sub-regulation (1)</ref>, is of the prima facie opinion that sufficient cause exists to take actions under section 220 or sub-section (2) of section 236, it shall issue a show-cause notice in accordance with <ref href="#rule_12">regulation 12</ref> to the service provider or an associated person and in any other case, close the inspection or investigation, as the case may be.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_11__subrule_2" wId="rule_11__subrule_2" period="#tg_2">
+            <num>(2)</num>
+            <content>
+              <p>If the Board, after consideration of the report under <ref href="#rule_11__subrule_1">sub-regulation (1)</ref>, or on the basis of material otherwise available on record is of the prima facie opinion that sufficient cause exists to take actions under section 220 or sub-section (2) of section 236, it shall issue a show-cause notice in accordance with <ref href="#rule_12">regulation 12</ref> to the service provider or an associated person and in any other case, close the inspection or investigation, as the case may be.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_12" period="#tg_1">
+          <num>12.</num>
+          <heading>Show-cause notice</heading>
+          <subrule eId="rule_12__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>The show-cause notice shall be in writing and shall state-</p>
+            </intro>
+            <clause eId="rule_12__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the provisions of the Code under which it has been issued;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the details of the alleged facts;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>the details of the evidence in support of the alleged facts;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_d__ver_20170614" wId="rule_12__subrule_1__cl_d" period="#tg_9">
+              <num>(d)</num>
+              <content>
+                <p>the provisions of the Code, or the rules, regulations or guidelines made thereunder, allegedly violated;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_d" wId="rule_12__subrule_1__cl_d" period="#tg_2">
+              <num>(d)</num>
+              <content>
+                <p>the provisions of the Code, rules, regulations and guidelines thereunder allegedly violated, or the manner in which the public interest is allegedly affected;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_e__ver_20170614" wId="rule_12__subrule_1__cl_e" period="#tg_9">
+              <num>(e)</num>
+              <content>
+                <p>the actions or directions that the Board proposes to take or issue, if the allegations are established; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_e" wId="rule_12__subrule_1__cl_e" period="#tg_2">
+              <num>(e)</num>
+              <content>
+                <p>the actions or directions that the Board proposes to take or issue, if the allegations are established;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>the time within which the noticee may make written submission.</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_g" period="#tg_2">
+              <num>(g)</num>
+              <content>
+                <p>the manner in which service provider is required to respond to the show cause notice; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_1__cl_h" period="#tg_2">
+              <num>(h)</num>
+              <content>
+                <p>consequences of failure to respond to the show-cause notice.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_12__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>For the purposes of <ref href="#rule_12__subrule_1__cl_e">clause (e) of sub-regulation (1)</ref>, the Board shall take into account, but not limited to, the following factors: -</p>
+            </intro>
+            <clause eId="rule_12__subrule_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the nature and seriousness of the alleged contraventions, including whether it was deliberate, reckless or negligent on the part of the noticee;</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_2__cl_b">
+              <num>(b)</num>
+              <intro>
+                <p>the consequences and impact of the alleged contravention, including -</p>
+              </intro>
+              <subclause eId="rule_12__subrule_2__cl_b__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>unfair advantage gained by the noticee as a result of the alleged contravention;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_12__subrule_2__cl_b__subcl_ii__ver_20170614" wId="rule_12__subrule_2__cl_b__subcl_ii" period="#tg_9">
+                <num>(ii)</num>
+                <content>
+                  <p>loss caused, or likely to be caused, to clients or any other person as a result of the alleged contravention; and</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_12__subrule_2__cl_b__subcl_ii" wId="rule_12__subrule_2__cl_b__subcl_ii" period="#tg_2">
+                <num>(ii)</num>
+                <content>
+                  <p>loss caused, or likely to be caused, to stakeholders or any other person as a result of the alleged contravention; and</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_12__subrule_2__cl_b__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>the conduct of the noticee after the occurrence of the alleged contravention, and prior to the alleged contraventions.</p>
+                </content>
+              </subclause>
+            </clause>
+          </subrule>
+          <subrule eId="rule_12__subrule_3__ver_20170614" wId="rule_12__subrule_3" period="#tg_9">
+            <num>(3)</num>
+            <content>
+              <p>The show-cause notice shall provide at least 21 days to the noticee to make a written submission.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_12__subrule_3" wId="rule_12__subrule_3" period="#tg_2">
+            <num>(3)</num>
+            <content>
+              <p>The show-cause notice shall provide fifteen days to the noticee to make a written submission.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_12__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The show-cause notice shall state, if a noticee fails to respond under <ref href="#rule_12__subrule_3">sub-regulation (3)</ref> within the given time, it shall be disposed of based on the material available on record.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_12__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The show-cause notice shall enclose copies of relevant documents and extracts of relevant portions from the report of investigation or inspection, or other records.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_12__subrule_6__ver_20170614" wId="rule_12__subrule_6" period="#tg_9">
+            <num>(6)</num>
+            <intro>
+              <p>A show-cause notice issued shall be served on the noticee-</p>
+            </intro>
+            <clause eId="rule_12__subrule_6__ver_20170614__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>by sending it to the noticee at its registered office, by registered post with acknowledgement due; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_12__subrule_6__ver_20170614__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>by an appropriate electronic form to the email address provided by the service provider to the Board.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_12__subrule_6" wId="rule_12__subrule_6" period="#tg_2">
+            <num>(6)</num>
+            <content>
+              <p>A show-cause notice shall be served on the service provider in electronic form at the email address provided by the service provider to the Board and a copy shall also be sent by registered post.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_12__subrule_7">
+            <num>(7)</num>
+            <content>
+              <p>The Board shall refer the show-cause notice to the Disciplinary Committee alongwith all the relevant records including the written submissions, if any, made by the noticee in the matter.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_13" period="#tg_1">
+          <num>13.</num>
+          <heading>Disposal of Show-cause notice</heading>
+          <subrule eId="rule_13__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Disciplinary Committee, after providing an opportunity of being heard to the noticee, shall dispose of the show-cause notice by a reasoned order.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_13__subrule_2__ver_20170614" wId="rule_13__subrule_2" period="#tg_9">
+            <num>(2)</num>
+            <content>
+              <p>The Disciplinary Committee shall dispose of the show-cause notice within a period of 180 days of the issue of the show-cause notice.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_13__subrule_2__ver_20220614" wId="rule_13__subrule_2" period="#tg_11">
+            <num>(2)</num>
+            <content>
+              <p>The Disciplinary Committee shall endeavour to dispose of the show-cause notice within a period of thirty-five days of the date of the issuance of the show-cause notice.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_13__subrule_2" wId="rule_13__subrule_2" period="#tg_4">
+            <num>(2)</num>
+            <content>
+              <p>The Disciplinary Committee shall endeavour to dispose of the show-cause notice within a period of sixty days from the due date for receipt of reply to the show-cause notice.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_13__subrule_3">
+            <num>(3)</num>
+            <intro>
+              <p>The order under <ref href="#rule_13__subrule_1">sub-regulation (1)</ref> may provide for-</p>
+            </intro>
+            <clause eId="rule_13__subrule_3__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>closure of show-cause notice without any direction;</p>
+              </content>
+            </clause>
+            <clause eId="rule_13__subrule_3__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>warning;</p>
+              </content>
+            </clause>
+            <clause eId="rule_13__subrule_3__cl_ba" period="#tg_2">
+              <num>(ba)</num>
+              <content>
+                <p>suspension or cancellation of authorisation for assignment of an insolvency professional;</p>
+              </content>
+            </clause>
+            <clause eId="rule_13__subrule_3__cl_c__ver_20170614" wId="rule_13__subrule_3__cl_c" period="#tg_8">
+              <num>(c)</num>
+              <content>
+                <p>any of the actions under sub-sections (2), (3) and (4) of section 220;</p>
+              </content>
+            </clause>
+            <clause eId="rule_13__subrule_3__cl_c" wId="rule_13__subrule_3__cl_c" period="#tg_3">
+              <num>(c)</num>
+              <content>
+                <p>any of the actions or directions under sub-sections (2), (3) and (4) of section 220;</p>
+              </content>
+            </clause>
+            <clause eId="rule_13__subrule_3__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>a reference to the Board to take any action under sub-section (5) of section 220 or sub-section (2) of section 236; or</p>
+              </content>
+            </clause>
+            <clause eId="rule_13__subrule_3__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>any other action or direction as may be considered appropriate.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_13__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The order under <ref href="#rule_13__subrule_1">sub-regulation (1)</ref> shall not become effective until thirty days have elapsed from the date of issue of the order, unless the Disciplinary Committee states otherwise in the order along with the reasons for the same.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_13__subrule_5__ver_20170614" wId="rule_13__subrule_5" period="#tg_9">
+            <num>(5)</num>
+            <content>
+              <p>The order under <ref href="#rule_13__subrule_1">sub-regulation (1)</ref> shall be issued to the noticee immediately, and be published on the website of the Board.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_13__subrule_5" wId="rule_13__subrule_5" period="#tg_2">
+            <num>(5)</num>
+            <intro>
+              <p>The order passed under <ref href="#rule_13__subrule_1">sub-regulation (1)</ref> shall be served upon the service provider in an electronic form and be published on the website of the Board:</p>
+            </intro>
+            <proviso eId="rule_13__subrule_5__proviso_1">
+              <content>
+                <p>Provided that where the service provider is an insolvency professional, a copy of the order shall be sent to the insolvency professional agency of which he is a professional member.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_13__subrule_6__ver_20170614" wId="rule_13__subrule_6" period="#tg_9">
+            <num>(6)</num>
+            <intro>
+              <p>If the order under <ref href="#rule_13__subrule_1">sub-regulation (1)</ref> suspends or cancels the registration of a service provider, the Disciplinary Committee may, if it considers fit, require the service provider to-</p>
+            </intro>
+            <clause eId="rule_13__subrule_6__ver_20170614__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>discharge pending obligations, if any;</p>
+              </content>
+            </clause>
+            <clause eId="rule_13__subrule_6__ver_20170614__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>continue its functions till such time as may be directed, only to enable clients to shift to another service provider; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_13__subrule_6__ver_20170614__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>comply with any other directions.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_13__subrule_6" wId="rule_13__subrule_6" period="#tg_2">
+            <num>(6)</num>
+            <intro>
+              <p>The Disciplinary Committee shall in the order passed under <ref href="#rule_13__subrule_1">sub-regulation (1)</ref> require the service provider-</p>
+            </intro>
+            <clause eId="rule_13__subrule_6__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>to discharge pending obligations, if any;</p>
+              </content>
+            </clause>
+            <clause eId="rule_13__subrule_6__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>to continue its functions till such time as may be directed, only to enable stakeholders to shift to another service provider; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_13__subrule_6__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>to comply with any other directions.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_13__subrule_7" period="#tg_2">
+            <num>(7)</num>
+            <content>
+              <p>In case where the service provider is an insolvency professional, the Board shall intimate the order to all the members of committee of creditors of the insolvency resolution processes in which he is acting as an interim resolution professional or resolution professional, as the case may be, and to the Adjudicating Authority.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_V">
+        <num>CHAPTER V</num>
+        <heading>RESTITUTION</heading>
+        <rule eId="rule_14" period="#tg_1">
+          <num>14.</num>
+          <heading>Restitution</heading>
+          <subrule eId="rule_14__subrule_1__ver_20170614" wId="rule_14__subrule_1" period="#tg_8">
+            <num>(1)</num>
+            <content>
+              <p>Where a direction has been issued, to any person to disgorge the amount under sub-section (4) of section 220, the Board shall endeavour to realize the amount of disgorgement expeditiously.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_14__subrule_1" wId="rule_14__subrule_1" period="#tg_3">
+            <num>(1)</num>
+            <content>
+              <p>Where a direction has been issued by the Disciplinary Committee, to any person to disgorge the amount under sub-section (4) of section 220, the Board shall endeavour to realize the amount of disgorgement expeditiously.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_14__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Board shall, as soon as after the realization of the amount of disgorgement, invite claims by a public announcement from persons, who have suffered loss on account of the contravention underlying the direction under sub-section (4) of section 220, seeking restitution from the disgorged amount.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_14__subrule_3__ver_20170614" wId="rule_14__subrule_3" period="#tg_8">
+            <num>(3)</num>
+            <content>
+              <p>The persons referred to in <ref href="#rule_14__subrule_2">sub-regulation (2)</ref> shall submit claims in Form A within 30 days of the public announcement.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_14__subrule_3" wId="rule_14__subrule_3" period="#tg_3">
+            <num>(3)</num>
+            <content>
+              <p>The persons referred to in <ref href="#rule_14__subrule_2">sub-regulation (2)</ref> shall submit claims in such format as notified by the Board within 30 days of the public announcement.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_14__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The Board shall scrutinise the claims and prepare a list of valid claims within 30 days of the last date for receipt of claims.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_14__subrule_5">
+            <num>(5)</num>
+            <content>
+              <p>The Board shall disburse such amount proportionately among the claimants within 30 days of preparation of the list of valid claims.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+    </body>
+    <conclusions>
+      <p>Dr. M. S. SAHOO, Chairperson</p>
+      <p>[ADVT.-III/4/Exty./103/17]</p>
+    </conclusions>
+    <attachments>
+      <attachment eId="sched_1__ver_20170614" wId="sched_1" period="#tg_8">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG011/!schedule_1_20170614" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG011" />
+                <FRBRalias value="The Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017: FORM A" name="title" />
+                <FRBRdate date="2017-06-14" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG011" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG011/eng@2026-06-02/!schedule_1_20170614" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG011/eng@2026-06-02" />
+                <FRBRdate date="2026-06-02" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG011/eng@2026-06-02/!schedule_1_20170614.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG011/eng@2026-06-02.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM A</p>
+            <p class="reference">(Under Regulation 14(3) of the Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017)</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__ver_20170614__intro">
+              <content>
+                <p>Claim under Order No… dated ………. under section 220(4) of the Code</p>
+                <p>Sl. No. Description Particulars</p>
+                <p>1. Name and Address of the Claimant</p>
+                <p>2. Identity of the Claimant</p>
+                <p>(a) Aadhaar No.</p>
+                <p>(b) PAN</p>
+                <p>(c) Bank account no, name of the bank, branch to which money is to be remitted and IFSC code</p>
+                <p>3. Please explain how you have lost money on account of contravention as mentioned under section 220(4)</p>
+                <p>4. Please show computation of loss suffered by you</p>
+                <p>Verification</p>
+                <p>I hereby verify and affirm that the contents as stated above are true and correct to the best of my knowledge and belief and no material fact has been concealed.</p>
+                <p>(Signature of the Claimant)</p>
+                <p>Note: If the amount of claim exceeds Rs. 10,000, this verification shall be done before a Notary for the purpose of submission of claim.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_3" status="removed">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG011/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG011" />
+                <FRBRalias value="The Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017: FORM A" name="title" />
+                <FRBRdate date="2017-06-14" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG011" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG011/eng@2026-06-02/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG011/eng@2026-06-02" />
+                <FRBRdate date="2026-06-02" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG011/eng@2026-06-02/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG011/eng@2026-06-02.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM A</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p />
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

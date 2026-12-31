@@ -1,0 +1,232 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2018/422E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2018/422E" />
+          <FRBRalias value="The Insolvency and Bankruptcy Board of India (Annual Report) Rules, 2018" name="title" />
+          <FRBRdate date="2018-05-03" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="422E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2018/422E/eng@2020-09-16/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2018/422E/eng@2020-09-16" />
+          <FRBRdate date="2020-09-16" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2018/422E/eng@2020-09-16/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2018/422E/eng@2020-09-16.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2018-05-03" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="286" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2018-05-03" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20180503_1" date="2018-05-03" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20200916_2" date="2020-09-16" source="#gsr_2020_563E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20200916_3" date="2020-09-16" source="#gsr_2020_563E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2020_563E" />
+            <destination href="#rule_4" />
+            <force period="#tg_4" />
+            <old href="#rule_4__ver_20180503" />
+            <new href="#rule_4">
+              <h:p>(4) Time Schedule for submission of annual report.- The dates for submission of the annual report referred to in rule 3 of annual accounts for audit leading to the issue of Audit Certificate by the Comptroller and Auditor General of India and for submission to the Ministry of Corporate Affairs for timely submission to the Parliament are listed below:- (i) approved and authenticated annual accounts to be made available by the Insolvency and Bankruptcy Board of India to the concerned Audit Office and commencement of audit of annual accounts- 30th June; (ii) issue of the final Separate Audit Report (SAR) in English with Audit Certificate to Insolvency and Bankruptcy Board of India-31st October; (iii) submission of the annual report and audited accounts to the Ministry of Corporate Affairs for it to be laid on the Table of the Parliament- 31st December.</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_2__cl_zm" />
+            <source href="/akn/in/act/2016/31/~sec_229__subsec_1" />
+            <destination href="/akn/in/act/gsr/2018/422E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20180503_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20200916_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20180503_1" end="#e_amendment_20200916_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_amendment_20200916_3" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2018/422E/eng@2018-05-03" showAs="The Insolvency and Bankruptcy Board of India (Annual Report) Rules, 2018" />
+        <passiveRef eId="gsr_2020_563E" href="/akn/in/act/gsr/2020/563E" showAs="The Insolvency and Bankruptcy Board of India (Annual Report) Amendment Rules, 2020 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 457) is dated Wednesday 16 September 2020 (the notification is dated 10 September 2020); publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2018-05-01">New Delhi, the 1st May, 2018</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 422(E).—In exercise of the powers conferred by clause (zm) of sub-section (2) of section 239 read with sub-section (1) of section 229 of the Insolvency and Bankruptcy Code, 2016 (No. 31 of 2016), the Central Government hereby makes the following rules, namely:—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Insolvency and Bankruptcy Board of India (Annual Report) Rules, 2018.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num bnl:basis="inferred" bnl:printed="(I)">(1)<authorialNote eId="rule_2__subrule_1__note_num" marker="*" placement="side">
+              <p>Printed “(I)”, an evident slip for “(1)” (the Hindi text prints “(1)”; there is no other sub-rule): read as sub-rule (1) (corpus rule, batch 16).</p>
+            </authorialNote>
+          </num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires, —</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>"Code" means the Insolvency and Bankruptcy Code, 2016 (31 of 2016);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>words and expressions used in these rules but not defined, and defined in the Code shall have the meanings respectively assigned to them in the Code.</p>
+            </content>
+          </clause>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Form of Annual Report</heading>
+        <content>
+          <p>The Board shall prepare its annual report, giving a true and full accounts of its activities, policies and programmes, during the previous financial year in the Form annexed to these rules.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4__ver_20180503" wId="rule_4" period="#tg_3">
+        <num>4.</num>
+        <heading>Time of furnishing of the Annual Report</heading>
+        <content>
+          <p>The Board shall submit a copy of the annual report referred to in <ref href="#rule_3">rule 3</ref> to the Central Government within ninety days of the end of the financial year.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" wId="rule_4" period="#tg_2">
+        <num>(4)</num>
+        <heading>Time Schedule for submission of annual report</heading>
+        <intro>
+          <p>The dates for submission of the annual report referred to in <ref href="#rule_3">rule 3</ref> of annual accounts for audit leading to the issue of Audit Certificate by the Comptroller and Auditor General of India and for submission to the Ministry of Corporate Affairs for timely submission to the Parliament are listed below:-</p>
+        </intro>
+        <subclause eId="rule_4__subcl_i">
+          <num>(i)</num>
+          <content>
+            <p>approved and authenticated annual accounts to be made available by the Insolvency and Bankruptcy Board of India to the concerned Audit Office and commencement of audit of annual accounts- 30th June;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_4__subcl_ii">
+          <num>(ii)</num>
+          <content>
+            <p>issue of the final Separate Audit Report (SAR) in English with Audit Certificate to Insolvency and Bankruptcy Board of India-31st October;</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_4__subcl_iii">
+          <num>(iii)</num>
+          <content>
+            <p>submission of the annual report and audited accounts to the Ministry of Corporate Affairs for it to be laid on the Table of the Parliament- 31st December.</p>
+          </content>
+        </subclause>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/422E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2018/422E" />
+                <FRBRalias value="The Insolvency and Bankruptcy Board of India (Annual Report) Rules, 2018: Form of the Annual Report" name="title" />
+                <FRBRdate date="2018-05-03" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="422E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/422E/eng@2020-09-16/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2018/422E/eng@2020-09-16" />
+                <FRBRdate date="2020-09-16" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/422E/eng@2020-09-16/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/422E/eng@2020-09-16.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form of the Annual Report</p>
+            <p class="reference">[see rule 3]</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>(A) Chairperson's statement:</p>
+                <p>(B) The year in review:</p>
+                <p>(C) A true and full account of policies, programmes and activities of the Board in respect of-</p>
+                <p>(i) Service Providers, namely, Insolvency Professionals, Insolvency Professional Agencies, and Information Utilities:</p>
+                <p>(ii) Transactions, namely, Corporate Insolvency Resolution, Corporate Liquidation, Individual Insolvency Resolution and Individual Bankruptcy:</p>
+                <p>(iii) Advocacy and Awareness:</p>
+                <p>(iv) Research:</p>
+                <p>(D) A review of the quasi-legislative, executive and quasi-judicial functions of the Board:</p>
+                <p>(E) An analysis of outcomes in terms of transactions and transactional efficiencies:</p>
+                <p>(F) Summary data - time series or cross section - as may be relevant and available, about the outcomes that may facilitate appreciation of the working of the Code and the Board and promote research:</p>
+                <p>(G) Impact of the Code on credit market, resource recycling and the economy:</p>
+                <p>(H) An assessment of the effectiveness and the efficiency of the Board in terms of its objectives and mandate keeping in view its resources, duties and powers:</p>
+                <p>(I) An assessment of performance of the Governing Board and its vision, policies and programmes for the following year:</p>
+                <p>(J) A summary of financial performance of the Board;</p>
+                <p>(K) A statement of non-compliance, if any, with statutory obligations by the Board and the reason for the same;</p>
+                <p>(L) Organisational Matters, including Human Resources, Finance and Accounts, Audit Committee, Right to Information and Transparency:</p>
+                <p>(M) Such other details as would enable the stakeholders to review and appreciate the performance of the Board:</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

@@ -23,15 +23,15 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2025/846E/eng@2025-12-10/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2025/846E/eng@2025-12-10.akn" />
-          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRdate date="2026-12-31" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
       <publication date="2025-11-13" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="CG-DL-E-14112025-267650" number="760" refersTo="#CG-DL-E-14112025-267650" />
       <lifecycle source="#lex-kernel">
         <eventRef eId="e_original" date="2025-11-13" source="#original" type="generation" />
-        <eventRef eId="e_corrigendum" date="2025-12-10" source="#gsr_892E" type="amendment" refersTo="#corrigendum" />
         <eventRef eId="e_commence_1" date="2025-11-13" source="#rule_1_commencement" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_corrigendum" date="2025-12-10" source="#gsr_892E" type="amendment" refersTo="#corrigendum" />
         <eventRef eId="e_commence_2" date="2026-11-13" source="#rule_1_commencement" type="generation" refersTo="#commencement" />
         <eventRef eId="e_commence_3" date="2027-05-13" source="#rule_1_commencement" type="generation" refersTo="#commencement" />
       </lifecycle>
@@ -285,7 +285,7 @@
       <p>G.S.R. 846(E).––– Whereas draft of the Digital Personal Data Protection Rules, 2025 were published, as required under <ref href="/akn/in/act/2023/22/~sec_40__subsec_1">sub-section (1) of section 40</ref> of the of the Digital Personal Data Protection Act, 2023 (22 of 2023), vide notification of the Government of India in the Ministry of Electronics and Information Technology vide number G.S.R. 02 (E), dated the 3rd January, 2025, in the Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i), dated the 3rd January, 2025, inviting objections and suggestions from all persons likely to be affected thereby, before the expiry of the period of forty-five days from the date on which copies of the Official Gazette containing the said notification were made available to public;</p>
       <p>And whereas copies of the said Official Gazette were made available to the public on the 3rd January, 2025;</p>
       <p>And whereas objections and suggestions were received from the public in respect of the said draft rules have been considered by the Central Government;</p>
-      <p>Now, therefore in exercise of powers conferred by sub-sections (1) and (2) of section 40 of the Digital Personal Data Protection Act, 2023 (22 of 2023), the Central Government hereby makes the following rules, namely: —</p>
+      <p>Now, therefore in exercise of powers conferred by sub-sections <ref href="/akn/in/act/2023/22/~sec_40__subsec_1">(1)</ref> and <ref href="/akn/in/act/2023/22/~sec_40__subsec_2">(2)</ref> of section 40 of the Digital Personal Data Protection Act, 2023 (22 of 2023), the Central Government hereby makes the following rules, namely: —</p>
     </preamble>
     <body>
       <rule eId="rule_1" period="#tg_1">
@@ -306,7 +306,8 @@
         <subrule eId="rule_1__subrule_3">
           <num>(3)</num>
           <content>
-            <p>Rule 4 shall come into force one year after the date of publication in the Official Gazette.</p>
+            <p>
+              <ref href="#rule_4">Rule 4</ref> shall come into force one year after the date of publication in the Official Gazette.</p>
           </content>
         </subrule>
         <subrule eId="rule_1__subrule_4">
@@ -1165,7 +1166,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2025/846E/eng@2025-12-10/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2025/846E/eng@2025-12-10.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -1470,7 +1471,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2025/846E/eng@2025-12-10/!schedule_2.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2025/846E/eng@2025-12-10.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -1579,7 +1580,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2025/846E/eng@2025-12-10/!schedule_3.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2025/846E/eng@2025-12-10.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -1740,7 +1741,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2025/846E/eng@2025-12-10/!schedule_4.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2025/846E/eng@2025-12-10.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -2012,7 +2013,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2025/846E/eng@2025-12-10/!schedule_5.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2025/846E/eng@2025-12-10.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -2226,7 +2227,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2025/846E/eng@2025-12-10/!schedule_6.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2025/846E/eng@2025-12-10.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -2346,7 +2347,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2025/846E/eng@2025-12-10/!schedule_7.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2025/846E/eng@2025-12-10.akn" />
-                <FRBRdate date="2026-12-07" name="transform" />
+                <FRBRdate date="2026-12-31" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

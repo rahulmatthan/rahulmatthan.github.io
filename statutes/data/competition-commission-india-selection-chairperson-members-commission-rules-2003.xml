@@ -1,0 +1,231 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2003/303E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2003/303E" />
+          <FRBRalias value="The Competition Commission of India (Selection of Chairperson and other Members of the Commission) Rules, 2003" name="title" />
+          <FRBRdate date="2003-04-04" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="303E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2003/303E/eng@2008-02-27/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2003/303E/eng@2008-02-27" />
+          <FRBRdate date="2008-02-27" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2003/303E/eng@2008-02-27/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2003/303E/eng@2008-02-27.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2003-04-04" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="166" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2003-04-04" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20030404_1" date="2003-04-04" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_omission_20080227_2" date="2008-02-27" source="#gsr_2008_111E" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="repeal" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2008_111E" />
+            <destination href="#rule_1" />
+            <destination href="#rule_2" />
+            <destination href="#rule_3" />
+            <destination href="#rule_4" />
+            <destination href="#rule_5" />
+            <force period="#tg_2" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_a" />
+            <source href="/akn/in/act/2003/12/~sec_9" />
+            <destination href="/akn/in/act/gsr/2003/303E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20030404_1" end="#e_omission_20080227_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_omission_20080227_2" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2003/303E/eng@2003-04-04" showAs="The Competition Commission of India (Selection of Chairperson and other Members of the Commission) Rules, 2003" />
+        <passiveRef eId="gsr_2008_111E" href="/akn/in/act/gsr/2008/111E" showAs="The Competition Commission of India (Term of the Selection Committee and the manner of selection of panel of names) Rules, 2008, G.S.R. 111(E) (opening words: “in supersession of the Competition Commission of India (Selection of Chairperson and other Members of the Commission) Rules, 2003”)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2003-04-04">New Delhi, the 4th April, 2003</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 303(E).—In exercise of the powers conferred by clause (a) of sub-section (2) of Section 63 read with Section 9, of the Competition Act, 2002 (12 of 2003), the Central Government hereby makes the following rules, namely :—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Competition Commission of India (Selection of Chairperson and other Members of the Commission) Rules, 2003.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,—</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>‘Act’ means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>‘Commission’ means the Competition Commission of India established under Sub-section (1) of Section 7 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>‘Committee’ means the committee constituted under <ref href="#rule_3__subrule_1">Sub-rule (1) of rule 3</ref>.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used but not defined in these rules and defined in the Competition Act, 2002 (12 of 2003) shall have the same meaning assigned to them in that Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Constitution of committee</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Central Government shall constitute a Committee for the selection of Chairperson and other Members of the Commission.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The Committee shall consist of,—</p>
+          </intro>
+          <clause eId="rule_3__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>a person, who has been a retired judge of the Supreme Court or a High Court or a retired Chairperson of a Tribunal established or constituted under an Act of Parliament or a distinguished jurist or a Senior Advocate for five years or more; .......... Member,</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>a person who has special knowledge of, and professional experience of twenty-five years or more in international trade, economics, business, commerce or industry; .......... Member,</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>a person who has special knowledge of, and professional experience of twenty-five years or more in accountancy, management, finance, public affairs or administration; .......... Member,</p>
+            </content>
+          </clause>
+          <wrapUp>
+            <p>to be nominated by the Central Government.</p>
+          </wrapUp>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Central Government shall nominate one of the Members of the committee to act as the Chairperson of the committee.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The Joint Secretary in the Ministry of Finance and Company Affairs (Department of Company Affairs) dealing with the Competition Act, 2002 (12 of 2003) shall be the Convenor of the committee.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The term of the committee constituted under <ref href="#rule_3__subrule_1">sub-rule (1)</ref> shall be for a period of one hundred and twenty days from the date of its constitution.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Functions of Committee</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>As and when vacancies of Chairperson or a member in the Commission exist or arise, or are likely to arise, the Central Government may make a reference to the committee in respect of the vacancies to be filled.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The committee shall devise its own procedure for purpose of the selection of the Chairperson or a Member of the Commission.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The committee shall recommend a person, or a panel of not more than three persons in order of priority, as the committee may think fit, in respect of each vacancy that has been referred to the committee.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The committee shall make its recommendations to the Central Government, within a period not exceeding ninety days.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>If the members of the committee differ in making its recommendation, the recommendation of selection of the Chairperson or a member of the Competition Commission of India shall be decided by the majority of the members of the committee.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Vacancy, etc., not to invalidate proceedings of the Committee</heading>
+        <content>
+          <p>No act or procedure of the committee shall be invalid merely by reason of any vacancy in the committee.</p>
+        </content>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

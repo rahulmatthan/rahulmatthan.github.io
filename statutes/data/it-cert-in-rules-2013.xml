@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2014/20E/eng@2014-01-16/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2014/20E/eng@2014-01-16.akn" />
-          <FRBRdate date="2026-12-07" name="transform" />
+          <FRBRdate date="2026-12-31" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -62,7 +62,7 @@
       </p>
     </preface>
     <preamble>
-      <p>G.S.R 20(E).- In exercise of the powers conferred by <ref href="/akn/in/act/2000/21/~sec_87__subsec_2__cl_zf">clause (zf) of sub-section (2) of section 87</ref>, read with sub-section (5) of section 70B of the Information Technology Act, 2000 (21 of 2000), the Central Government hereby makes the following rules, namely :—</p>
+      <p>G.S.R 20(E).- In exercise of the powers conferred by <ref href="/akn/in/act/2000/21/~sec_87__subsec_2__cl_zf">clause (zf) of sub-section (2) of section 87</ref>, read with <ref href="/akn/in/act/2000/21/~sec_70B__subsec_5">sub-section (5) of section 70B of the Information Technology Act, 2000</ref> (21 of 2000), the Central Government hereby makes the following rules, namely :—</p>
     </preamble>
     <body>
       <rule eId="rule_1" period="#tg_1">
@@ -110,7 +110,7 @@
           <clause eId="rule_2__subrule_1__cl_d">
             <num>(d)</num>
             <content>
-              <p>“Computer resource” means computer resource as defined in <ref href="/akn/in/act/2000/21/~sec_2">section 2</ref>(1)(k) of the Information Technology Act, 2000;</p>
+              <p>“Computer resource” means computer resource as defined in <ref href="/akn/in/act/2000/21/~sec_2__subsec_1__cl_k">section 2(1)(k) of the Information Technology Act, 2000</ref>;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_e">
@@ -122,7 +122,7 @@
           <clause eId="rule_2__subrule_1__cl_f">
             <num>(f)</num>
             <content>
-              <p>“Cyber security” means cyber security as defined in <ref href="/akn/in/act/2000/21/~sec_2">section 2</ref>(1)(nb) of the Information Technology Act, 2000;</p>
+              <p>“Cyber security” means cyber security as defined in <ref href="/akn/in/act/2000/21/~sec_2__subsec_1__cl_nb">section 2(1)(nb) of the Information Technology Act, 2000</ref>;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_g">
@@ -157,13 +157,13 @@
           <clause eId="rule_2__subrule_1__cl_k">
             <num>(k)</num>
             <content>
-              <p>“Indian Computer Emergency Response Team” means the Indian Computer Emergency Response Team set up under <ref href="/akn/in/act/2000/21/~sec_70__subsec_1">sub-section (1) of section 70</ref>(B) of the Act;</p>
+              <p>“Indian Computer Emergency Response Team” means the Indian Computer Emergency Response Team set up under <ref href="/akn/in/act/2000/21/~sec_70B__subsec_1">sub-section (1) of section 70(B) of the Act</ref>;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_l">
             <num>(l)</num>
             <content>
-              <p>“Information” means information as defined in <ref href="/akn/in/act/2000/21/~sec_2">section 2</ref>(1)(v) of the Information Technology Act, 2000;</p>
+              <p>“Information” means information as defined in <ref href="/akn/in/act/2000/21/~sec_2__subsec_1__cl_v">section 2(1)(v) of the Information Technology Act, 2000</ref>;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_m">
@@ -175,7 +175,7 @@
           <clause eId="rule_2__subrule_1__cl_n">
             <num>(n)</num>
             <content>
-              <p>“National Critical Information Infrastructure Protection Centre” means the national nodal agency for protection of Critical Information Infrastructure set up under sub- <ref href="/akn/in/act/2000/21/~sec_1">section (1)</ref> of Section 70(B) of the Act;</p>
+              <p>“National Critical Information Infrastructure Protection Centre” means the national nodal agency for protection of Critical Information Infrastructure set up under <ref href="/akn/in/act/2000/21/~sec_70B__subsec_1">sub- section (1) of Section 70(B) of the Act</ref>;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_o">
@@ -276,19 +276,9 @@
         <subclause eId="rule_6__subcl_ix">
           <num>(ix)</num>
           <content>
-            <p>Representative of an Indian Industry Association, selected by yearly rotation amongst different Indian Industry Associations, without reappointment from</p>
+            <p>Representative of an Indian Industry Association, selected by yearly rotation amongst different Indian Industry Associations, without reappointment from the same Industry Association having a representative on the Council in the immediately preceding year .Member;</p>
           </content>
         </subclause>
-        <hcontainer name="continuation" eId="rule_6__wrap_1">
-          <content>
-            <p>18662/14-4 14 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)]</p>
-          </content>
-        </hcontainer>
-        <hcontainer name="continuation" eId="rule_6__wrap_2">
-          <content>
-            <p>the same Industry Association having a representative on the Council in the immediately preceding year .Member;</p>
-          </content>
-        </hcontainer>
         <subclause eId="rule_6__subcl_x">
           <num>(x)</num>
           <content>
@@ -332,7 +322,7 @@
           <p>• analysis and forensics of cyber security incidents;</p>
           <p>• information security assurance and audits;</p>
           <p>• awareness and technology exposition in the area of cyber security;</p>
-          <p>• training or upgrade of technical know-how for the entities covered under Rule 10 and sub-rule(2) of Rule11;</p>
+          <p>• training or upgrade of technical know-how for the entities covered under <ref href="#rule_10">Rule 10</ref> and sub-rule(2) of Rule11;</p>
           <p>• scanning of cyber space with respect to cyber security vulnerabilities, breaches and malicious activities.</p>
         </content>
       </rule>
@@ -554,13 +544,13 @@
         <subrule eId="rule_14__subrule_1">
           <num>(1)</num>
           <content>
-            <p>Authority.— Any officer of CERT-In, not below the rank of Deputy Secretary to the Government of India may seek information from service providers, intermediaries, data centres, body corporate and any other person for carrying out the functions provided in <ref href="/akn/in/act/2000/21/~sec_70__subsec_4">sub-section (4) of section 70</ref>(B) of the Act.</p>
+            <p>Authority.— Any officer of CERT-In, not below the rank of Deputy Secretary to the Government of India may seek information from service providers, intermediaries, data centres, body corporate and any other person for carrying out the functions provided in <ref href="/akn/in/act/2000/21/~sec_70B__subsec_4">sub-section (4) of section 70(B) of the Act</ref>.</p>
           </content>
         </subrule>
         <subrule eId="rule_14__subrule_2">
           <num>(2)</num>
           <content>
-            <p>For cyber security, CERT-In may take recourse for monitoring and collection of traffic data in accordance with the provisions of section 69B of the Information Technology Act, 2000 and Rules notified thereunder.</p>
+            <p>For cyber security, CERT-In may take recourse for monitoring and collection of traffic data in accordance with the provisions of <ref href="/akn/in/act/2000/21/~sec_69B">section 69B of the Information Technology Act, 2000</ref> and Rules notified thereunder.</p>
           </content>
         </subrule>
         <subrule eId="rule_14__subrule_3">
@@ -572,8 +562,7 @@
         <subrule eId="rule_14__subrule_4">
           <num>(4)</num>
           <content>
-            <p>Manner of seeking and submission of information.— CERT-In may seek the information through digitally signed email, fax or registered postal mail. The information shall be submitted to CERT-In through any suitable 16 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(i)]</p>
-            <p>communication channel such as digitally signed email, fax, registered postal letters, Read only Compact Disc or Read only Digital Versatile Disc, depending upon the volume of information and as specified by CERT-In. CERT-In may also provide a secure upload facility on their server to the individual Point of Contact as defined in Rule 17.</p>
+            <p>Manner of seeking and submission of information.— CERT-In may seek the information through digitally signed email, fax or registered postal mail. The information shall be submitted to CERT-In through any suitable communication channel such as digitally signed email, fax, registered postal letters, Read only Compact Disc or Read only Digital Versatile Disc, depending upon the volume of information and as specified by CERT-In. CERT-In may also provide a secure upload facility on their server to the individual Point of Contact as defined in <ref href="#rule_17">Rule 17</ref>.</p>
           </content>
         </subrule>
       </rule>
@@ -581,7 +570,7 @@
         <num>15.</num>
         <heading>Directions for compliance</heading>
         <content>
-          <p>In pursuance of its mandated roles and functions as provided in sub-section(4) of <ref href="/akn/in/act/2000/21/~sec_70">section 70</ref>(B) of the Act and with a view to enhancing cyber security of the information infrastructure in the country, Director General, CERT-In shall designate, an officer not below the rank of Director to the Government of India, to issue directions or advisory to service providers, intermediaries, data centres, body corporate and any other person. Such directions or advisory for compliance shall be issued by email signed with electronic signature, fax or registered postal mail. The service providers, intermediaries, data centres, body corporate and any other person shall comply with such directions or advisories and also report to CERT-In, within the time period and the manner as provided in the direction or advisory,</p>
+          <p>In pursuance of its mandated roles and functions as provided in sub-section(4) of <ref href="/akn/in/act/2000/21/~sec_70B">section 70(B) of the Act</ref> and with a view to enhancing cyber security of the information infrastructure in the country, Director General, CERT-In shall designate, an officer not below the rank of Director to the Government of India, to issue directions or advisory to service providers, intermediaries, data centres, body corporate and any other person. Such directions or advisory for compliance shall be issued by email signed with electronic signature, fax or registered postal mail. The service providers, intermediaries, data centres, body corporate and any other person shall comply with such directions or advisories and also report to CERT-In, within the time period and the manner as provided in the direction or advisory,</p>
         </content>
       </rule>
       <rule eId="rule_16" period="#tg_1">
@@ -602,7 +591,7 @@
         <num>18.</num>
         <heading>Dealing with non-compliance</heading>
         <content>
-          <p>All cases of non-compliance with respect to the communications seeking information under Rule 14 and directions issued for compliance under Rule 15 shall be submitted to the Review Committee constituted under Rule 19.</p>
+          <p>All cases of non-compliance with respect to the communications seeking information under <ref href="#rule_14">Rule 14</ref> and directions issued for compliance under <ref href="#rule_15">Rule 15</ref> shall be submitted to the Review Committee constituted under <ref href="#rule_19">Rule 19</ref>.</p>
         </content>
       </rule>
       <rule eId="rule_19" period="#tg_1">
@@ -616,19 +605,19 @@
           <clause eId="rule_19__subrule_1__cl_a">
             <num>(a)</num>
             <content>
-              <p>non-compliance of the communication, seeking information under Rule 14, issued to the service providers, intermediaries, data centres, body corporate and any other person;</p>
+              <p>non-compliance of the communication, seeking information under <ref href="#rule_14">Rule 14</ref>, issued to the service providers, intermediaries, data centres, body corporate and any other person;</p>
             </content>
           </clause>
           <clause eId="rule_19__subrule_1__cl_b">
             <num>(b)</num>
             <content>
-              <p>non-compliance of the directions issued to the service providers, intermediaries, data centres, body corporate and any other person under Rule 15;</p>
+              <p>non-compliance of the directions issued to the service providers, intermediaries, data centres, body corporate and any other person under <ref href="#rule_15">Rule 15</ref>;</p>
             </content>
           </clause>
           <clause eId="rule_19__subrule_1__cl_c">
             <num>(c)</num>
             <content>
-              <p>terming non-compliance of directions within the time period specified under Rule 15 by any such named service providers, intermediaries, data centres, body corporate and any other person as an offence under <ref href="/akn/in/act/2000/21/~sec_70B__subsec_7">sub-section (7) of section 70B of the Act</ref>.</p>
+              <p>terming non-compliance of directions within the time period specified under <ref href="#rule_15">Rule 15</ref> by any such named service providers, intermediaries, data centres, body corporate and any other person as an offence under <ref href="/akn/in/act/2000/21/~sec_70B__subsec_7">sub-section (7) of section 70B of the Act</ref>.</p>
             </content>
           </clause>
         </subrule>
@@ -675,7 +664,7 @@
         <num>20.</num>
         <heading>Action for non-compliance of direction</heading>
         <content>
-          <p>Based on the non-compliance report as submitted by the concerned aforesaid officer under Rule 16 and such direction of the Review Committee under Rule 19, the Director General shall authorise an officer of CERT-In to file a complaint before the court as provided under sub-section (8) <ref href="/akn/in/act/2000/21/~sec_70B">section 70B of the Act</ref>
+          <p>Based on the non-compliance report as submitted by the concerned aforesaid officer under <ref href="#rule_16">Rule 16</ref> and such direction of the Review Committee under <ref href="#rule_19">Rule 19</ref>, the Director General shall authorise an officer of CERT-In to file a complaint before the court as provided under sub-section (8) <ref href="/akn/in/act/2000/21/~sec_70B">section 70B of the Act</ref>
           </p>
         </content>
       </rule>

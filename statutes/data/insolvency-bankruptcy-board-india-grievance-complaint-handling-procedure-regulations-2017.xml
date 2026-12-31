@@ -1,0 +1,1056 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="regulation" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG021/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG021" />
+          <FRBRalias value="The Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) Regulations, 2017" name="title" />
+          <FRBRalias value="IBBI/2017-18/GN/REG/21" name="notificationNumber" />
+          <FRBRdate date="2017-12-07" name="publication" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="REG021" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG021/eng@2026-06-03/!main" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG021/eng@2026-06-03" />
+          <FRBRdate date="2026-06-03" name="version" />
+          <FRBRauthor href="#ibbi" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG021/eng@2026-06-03/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG021/eng@2026-06-03.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2017-12-07" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="461" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2017-12-07" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20171207_1" date="2017-12-07" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20220614_2" date="2022-06-14" source="#ibbi_grievance_a22" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20220614_7" date="2022-06-14" source="#ibbi_grievance_a22" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20250129_4" date="2025-01-29" source="#ibbi_grievance_a25" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20250129_6" date="2025-01-29" source="#ibbi_grievance_a25" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20260603_3" date="2026-06-03" source="#ibbi_grievance_a26" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20260603_5" date="2026-06-03" source="#ibbi_grievance_a26" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20260603_8" date="2026-06-03" source="#ibbi_grievance_a26" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#ibbi_grievance_a22" />
+            <destination href="#rule_3__subrule_5" />
+            <force period="#tg_8" />
+            <old href="#rule_3__subrule_5__ver_20171207">
+              <h:p>(5) A grievance or a complaint shall be filed with the Board online: Provided that a grievance or complaint shall be filed by mail at complaintsandgrievances@ibbi.gov.in or by post or hand delivery at the Office of the Board, until the Board provides a facility for online filing of grievances and complaints.</h:p>
+            </old>
+            <new href="#rule_3__subrule_5">
+              <h:p>(5) A grievance or a complaint shall be filed with the Board on its dedicated portal www.ibbi.gov.in.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#ibbi_grievance_a22" />
+            <destination href="#rule_6__heading" />
+            <force period="#tg_8" />
+            <old href="#rule_6__heading__ver_20171207">
+              <h:p>Disposal of grievance</h:p>
+            </old>
+            <new href="#rule_6__heading">
+              <h:p>Disposal of grievance by the Board</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#ibbi_grievance_a22" />
+            <destination href="#rule_6__subrule_2" />
+            <force period="#tg_8" />
+            <old href="#rule_6__subrule_2__ver_20171207">
+              <h:p>The aggrieved and the service provider shall submit the information and records sought under sub-regulation (1) within fifteen days thereof.</h:p>
+            </old>
+            <new href="#rule_6__subrule_2">
+              <h:p>The aggrieved and the service provider shall submit the information and records sought under sub-regulation (1) within seven days thereof.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_4" bnl:basis="stated">
+            <source href="#ibbi_grievance_a22" />
+            <destination href="#rule_6__subrule_2__proviso_1" />
+            <force period="#tg_8" />
+            <new>
+              <h:p>Provided that an additional time not exceeding seven days may be granted by the Board for submitting the information and records sought under sub-regulation (2) on the request of the service provider.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
+            <source href="#ibbi_grievance_a22" />
+            <destination href="#rule_6__subrule_3" />
+            <force period="#tg_8" />
+            <old href="#rule_6__subrule_3__ver_20171207">
+              <h:p>The Board shall close the grievance within forty-five days of its receipt if it does not require any redress.</h:p>
+            </old>
+            <new href="#rule_6__subrule_3">
+              <h:p>The Board shall close the grievance within thirty days of its receipt if it does not require any redress.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#ibbi_grievance_a22" />
+            <destination href="#rule_6__subrule_4" />
+            <force period="#tg_8" />
+            <old href="#rule_6__subrule_4__ver_20171207">
+              <h:p>The Board shall direct the service provider to redress the grievance within forty-five days of its receipt if it requires any redress.</h:p>
+            </old>
+            <new href="#rule_6__subrule_4">
+              <h:p>The Board shall direct the service provider to redress the grievance within thirty days of its receipt if it requires any redress.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_7" bnl:basis="stated">
+            <source href="#ibbi_grievance_a22" />
+            <destination href="#rule_6A" />
+            <force period="#tg_8" />
+            <new>
+              <h:p>6A. Disposal of grievance by Insolvency Professional Agency (1) Notwithstanding anything contained in regulation 6, the Board may forward a grievance against an insolvency professional for disposal by the insolvency professional agency of which he is a professional member. (2) On receipt of the grievance under sub-regulation (1), the insolvency professional agency shall dispose of the grievance in accordance with its bye-laws and intimate the Board within thirty days of receipt of grievance.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_8" bnl:basis="stated">
+            <source href="#ibbi_grievance_a22" />
+            <destination href="#rule_7__subrule_2" />
+            <force period="#tg_8" />
+            <old href="#rule_7__subrule_2__ver_20171207">
+              <h:p>The complainant and the service provider shall submit the information and records sought under sub-regulation (1) within fifteen days thereof.</h:p>
+            </old>
+            <new href="#rule_7__subrule_2">
+              <h:p>The complainant and the service provider shall submit the information and records sought under sub-regulation (1) within seven days thereof.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_9" bnl:basis="stated">
+            <source href="#ibbi_grievance_a22" />
+            <destination href="#rule_7__subrule_2__proviso_1" />
+            <force period="#tg_8" />
+            <new>
+              <h:p>Provided that an additional time, not exceeding seven days, may be granted by the Board on request of the service provider.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_10" bnl:basis="stated">
+            <source href="#ibbi_grievance_a22" />
+            <destination href="#rule_7__subrule_3" />
+            <force period="#tg_8" />
+            <old href="#rule_7__subrule_3__ver_20171207">
+              <h:p>(3) The Board shall form an opinion whether there exists a prima facie case within forty-five days of the receipt of the complaint.</h:p>
+            </old>
+            <new href="#rule_7__subrule_3">
+              <h:p>(3) The Board shall investigate the information and records and form an opinion whether there exists a prima facie case within thirty days of the receipt of the complaint.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_11" bnl:basis="stated">
+            <source href="#ibbi_grievance_a22" />
+            <destination href="#rule_7__subrule_5" />
+            <force period="#tg_8" />
+            <old href="#rule_7__subrule_5__ver_20171207">
+              <h:p>If the complainant is not satisfied with the decision of the Board under sub-regulation (4), he may request a review of such decision.</h:p>
+            </old>
+            <new href="#rule_7__subrule_5">
+              <h:p>If the complainant is not satisfied with the decision of the Board under sub-regulation (4), he may request a review of such decision within thirty days.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_12" bnl:basis="stated">
+            <source href="#ibbi_grievance_a22" />
+            <destination href="#rule_7__subrule_7" />
+            <force period="#tg_8" />
+            <old href="#rule_7__subrule_7__ver_20171207">
+              <h:p>(7) Where the Board is of the opinion under this regulation that there exists a prima facie case, it may order an inspection under sub-regulation (3) of regulation 3, order an investigation under sub-regulation (2) of regulation 7 or issue a show cause notice under sub-regulation (2) of regulation 11 of the Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017, as may be warranted.</h:p>
+            </old>
+            <new href="#rule_7__subrule_7">
+              <h:p>(7) Where the Board is of the opinion that there exists a prima facie case, it may issue a show cause notice under regulation 11 of the Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017 or order an investigation under Chapter III of Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_13" bnl:basis="stated">
+            <source href="#ibbi_grievance_a25" />
+            <destination href="#rule_3__subrule_4__proviso_1" />
+            <force period="#tg_9" />
+            <old href="#rule_3__subrule_4__proviso_1__ver_20171207">
+              <h:p>Provided that a grievance or a complaint may be filed after the aforesaid period, if there are sufficient reasons justifying the delay, but such period shall not exceed 30 days.</h:p>
+            </old>
+            <new href="#rule_3__subrule_4__proviso_1">
+              <h:p>Provided that a grievance or a complaint may be filed after the aforesaid period, if there are sufficient reasons justifying the delay, but such period shall not exceed thirty days from the date of closure of all proceedings related to the process under the Code before the Adjudicating Authority, the Appellate Authority, the High Court, or the Supreme Court, as the case may be.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_14" bnl:basis="stated">
+            <source href="#ibbi_grievance_a26" />
+            <destination href="#rule_2__subrule_1__cl_i" />
+            <force period="#tg_10" />
+            <old href="#rule_2__subrule_1__cl_i__ver_20171207">
+              <h:p>“service provider” means an insolvency professional agency, an insolvency professional, an insolvency professional entity or an information utility;</h:p>
+            </old>
+            <new href="#rule_2__subrule_1__cl_i">
+              <h:p>“service provider” shall have the same meaning as assigned in clause (31A) of section 3 of the Code;</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_15" bnl:basis="inferred">
+            <source href="#ibbi_grievance_a26" />
+            <destination href="#rule_3__subrule_3" />
+            <force period="#tg_10" />
+            <old href="#rule_3__subrule_3__ver_20171207">
+              <h:p>A stakeholder, who wishes to file a complaint, shall file it with the Board in Form A along with a demand draft for two thousand and five hundred rupees drawn in favour of the Insolvency and Bankruptcy Board of India payable at New Delhi or an online acknowledgement of two thousand and five hundred rupees paid to the credit of the Board towards fee.</h:p>
+            </old>
+            <new href="#rule_3__subrule_3">
+              <h:p>A stakeholder, who wishes to file a complaint, shall file it with the Board in such format as notified by the Board along with a demand draft for two thousand and five hundred rupees drawn in favour of the Insolvency and Bankruptcy Board of India payable at New Delhi or an online acknowledgement of two thousand and five hundred rupees paid to the credit of the Board towards fee.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_16" bnl:basis="stated">
+            <source href="#ibbi_grievance_a26" />
+            <destination href="#sched_1" />
+            <force period="#tg_11" />
+            <old href="#sched_1__ver_20171207">
+              <h:p>Form A [Under sub-regulation (3) of regulation (3) of the Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) Regulations, 2017] Date ………. To Insolvency and Bankruptcy Board of India (Write here the address of the Board) Dear Madam / Sir, Subject: Complaint against [name of the service provider / associated person] I, hereby submit a complaint against [name of the service provider / associated person]. The details of the same are set out as under: Sl. No. Particulars Description 1 Name of the complainant 2 Identity of the complainant Aadhaar No / CIN 3 Name of the authorised representative, if complaint is filed on behalf of the complainant 4 Identity of the authorised representative Aadhaar No. 5 Complete address for correspondence with complainant / authorised representative: (Along with Email ID &amp; Phone No.) 6 Name of the service provider / its associated persons complained against 7 Identity of the service provider Aadhaar No / CIN (If known) 8 Complete address of the service provider (Along with Email ID &amp; Phone No) 9 Details of the alleged contravention of any provision of the Code or rules, regulations, or guidelines made thereunder or circulars or directions issued by the Board by a service provider or its associated persons. Please quote the exact section, sub-section, rules, regulation, or clause, as the case may be. 10 Details of alleged conduct or activity of the service provider or its associated persons, along with date and place of such conduct or activity, which contravenes the provision of the law. Please narrate details. 11 Details of suffering, whether pecuniary or otherwise, the complainant has undergone. 12 How the conduct or activity of the service provider or its associated persons has caused the suffering of the complainant or to any other stakeholder. 13 Details of evidence in support of alleged contravention. 14 Does the complainant have a grievance? If so, how it may be redressed? 15 Is complaint being filed within forty-five days of the occurrence of the cause of action for the complaint? If not explain the reasons for delay. 16 Whether the fee of Rs.2500 has been paid Yes / No 17 The Bank account No. and details of the complainant to which the fee can be refunded 18 Whether the complainant wishes to keep its identity confidential Yes / No. 19 List of documents attached in support of the complaint: a. Authorisation, if it is filed by an authorised representative; b. Demand draft for Rs.2500 / Online acknowledgement of credit of Rs.2500 to the account of the Board; c. d. . . m. n. 20 Any other details in support of the complaint. Yours faithfully Signature Name of the Complainant / Authorised Representative Verification I, ………………………………., the complainant / authorised representative of the complainant do hereby declare that what is stated above is true to the best of my knowledge and belief. Verified today, the ……………………. day of ………………, 20xx, at …………………… Signature Name of the Complainant / Authorised Representative Date: Place:</h:p>
+            </old>
+            <new href="#sched_1" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_196" />
+            <source href="/akn/in/act/2016/31/~sec_217" />
+            <source href="/akn/in/act/2016/31/~sec_240" />
+            <destination href="/akn/in/act/regulation/ibbi/2017/REG021" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20171207_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20220614_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20260603_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20250129_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20171207_1" end="#e_amendment_20260603_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20171207_1" end="#e_amendment_20250129_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20171207_1" end="#e_amendment_20220614_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_amendment_20220614_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_amendment_20250129_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_amendment_20260603_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_omission_20260603_8" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/ibbi/2017/REG021/eng@2017-12-07" showAs="The Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) Regulations, 2017" />
+        <passiveRef eId="ibbi_grievance_a22" href="/akn/in/act/regulation/ibbi/2022/REG086" showAs="Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) (Amendment) Regulations, 2022 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 304) is dated Tuesday 14 June 2022 (the notification is dated 14 June 2022); publication = the date of the Gazette issue (corpus rule))" />
+        <passiveRef eId="ibbi_grievance_a25" href="/akn/in/act/regulation/ibbi/2025/REG119" showAs="Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) (Amendment) Regulations, 2025 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 80) is dated Wednesday 29 January 2025 (the notification is dated 28 January 2025); publication = the date of the Gazette issue (corpus rule))" />
+        <passiveRef eId="ibbi_grievance_a26" href="/akn/in/act/regulation/ibbi/2026/REG144" showAs="Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) (Amendment) Regulations, 2026 (regulation 1(2): “They shall come into force on the date of their publication in the Official Gazette.” The Gazette issue (Extraordinary, Part III, Section 4, No. 374) is dated Wednesday 3 June 2026 (the notification is dated 1 June 2026); publication = the date of the Gazette issue (corpus rule))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="ibbi" href="/ontology/organization/in/ibbi" showAs="Insolvency and Bankruptcy Board of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docProponent">INSOLVENCY AND BANKRUPTCY BOARD OF INDIA</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2017-12-06">New Delhi, the 6th December, 2017</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>No. IBBI/2017-18/GN/REG/21.—In exercise of the powers conferred under sections 196, 217, read with section 240 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016), the Insolvency and Bankruptcy Board of India hereby makes the following Regulations, namely :—</p>
+    </preamble>
+    <body>
+      <chapter eId="chp_I">
+        <num>CHAPTER I</num>
+        <heading>PRELIMINARY</heading>
+        <rule eId="rule_1" period="#tg_1">
+          <num>1.</num>
+          <heading>Short title, commencement and application</heading>
+          <subrule eId="rule_1__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>These regulations may be called the Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) Regulations, 2017.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_1__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>These regulations shall come into force on the date of their publication in the Official Gazette.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_1__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>These regulations shall apply to grievances and complaints against service providers.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_2" period="#tg_1">
+          <num>2.</num>
+          <heading>Definitions</heading>
+          <subrule eId="rule_2__subrule_1">
+            <num>(1)</num>
+            <intro>
+              <p>Unless the context otherwise requires-</p>
+            </intro>
+            <clause eId="rule_2__subrule_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>“aggrieved” means a stakeholder who has filed a grievance with the Board on failing to get his grievance redressed from the concerned service provider;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>“associated person” means a proprietor, partner, director, officer, or an employee of a service provider, a professional or a valuer engaged by a service provider or any other person acting for or on behalf of a service provider;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>“Board” means the Insolvency and Bankruptcy Board of India established under sub-section (1) of section 188 of the Code;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>“Code” means the Insolvency and Bankruptcy Code, 2016 (31 of 2016);</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>“complaint” means a written expression by a stakeholder alleging contravention of any provision of the Code or rules, regulations, or guidelines made thereunder or circulars or directions issued by the Board by a service provider or any of its associated persons and includes a complaint-cum-grievance;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>“complaint-cum-grievance” means a complaint and grievance in the same matter.</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_g">
+              <num>(g)</num>
+              <content>
+                <p>“complainant” means a stakeholder who has filed a complaint or a complaint-cum-grievance with the Board;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_h">
+              <num>(h)</num>
+              <content>
+                <p>“grievance” means a written expression by a stakeholder of his suffering on account of conduct of a service provider or its associated persons;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_i__ver_20171207" wId="rule_2__subrule_1__cl_i" period="#tg_5">
+              <num>(i)</num>
+              <content>
+                <p>“service provider” means an insolvency professional agency, an insolvency professional, an insolvency professional entity or an information utility;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_i" wId="rule_2__subrule_1__cl_i" period="#tg_3">
+              <num>(i)</num>
+              <content>
+                <p>“service provider” shall have the same meaning as assigned in clause (31A) of section 3 of the Code;</p>
+              </content>
+            </clause>
+            <clause eId="rule_2__subrule_1__cl_j">
+              <num>(j)</num>
+              <content>
+                <p>“stakeholder” means a debtor, a creditor, a claimant, a service provider, a resolution applicant and any other person having an interest in the insolvency, liquidation, voluntary liquidation, or bankruptcy transaction under the Code.</p>
+              </content>
+            </clause>
+          </subrule>
+          <subrule eId="rule_2__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The words and expressions used and not defined in these regulations, but defined in the Code, shall have the same meaning as assigned to them in the Code.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_II">
+        <num>CHAPTER II</num>
+        <heading>FILING OF GRIEVANCE AND COMPLAINT</heading>
+        <rule eId="rule_3" period="#tg_1">
+          <num>3.</num>
+          <heading>Filing of grievance and complaint</heading>
+          <subrule eId="rule_3__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>A stakeholder, who wishes to file a grievance, shall file it with the Board.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_3__subrule_2">
+            <num>(2)</num>
+            <intro>
+              <p>A grievance shall state:-</p>
+            </intro>
+            <subclause eId="rule_3__subrule_2__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>details of identity of the aggrieved;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>details of identity of the service provider;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>details of the conduct of the service provider that has caused the suffering to the aggrieved;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>details of suffering, whether pecuniary or otherwise, the aggrieved has undergone;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__subcl_v">
+              <num>(v)</num>
+              <content>
+                <p>how the conduct of the service provider has caused the suffering of the aggrieved;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__subcl_vi">
+              <num>(vi)</num>
+              <content>
+                <p>details of his efforts to get the grievance redressed from the service provider and why the response, if any, of the service provider is not satisfactory; and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_2__subcl_vii">
+              <num>(vii)</num>
+              <content>
+                <p>how the grievance may be redressed.</p>
+              </content>
+            </subclause>
+          </subrule>
+          <subrule eId="rule_3__subrule_3__ver_20171207" wId="rule_3__subrule_3" period="#tg_5">
+            <num>(3)</num>
+            <content>
+              <p>A stakeholder, who wishes to file a complaint, shall file it with the Board in Form A along with a demand draft for two thousand and five hundred rupees drawn in favour of the Insolvency and Bankruptcy Board of India payable at New Delhi or an online acknowledgement of two thousand and five hundred rupees paid to the credit of the Board towards fee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_3__subrule_3" wId="rule_3__subrule_3" period="#tg_3">
+            <num>(3)</num>
+            <content>
+              <p>A stakeholder, who wishes to file a complaint, shall file it with the Board in such format as notified by the Board along with a demand draft for two thousand and five hundred rupees drawn in favour of the Insolvency and Bankruptcy Board of India payable at New Delhi or an online acknowledgement of two thousand and five hundred rupees paid to the credit of the Board towards fee.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_3__subrule_4">
+            <num>(4)</num>
+            <intro>
+              <p>A grievance or a complaint, as the case may be, shall be filed within forty-five days of the occurrence of the cause of action for the grievance or the complaint:</p>
+            </intro>
+            <proviso eId="rule_3__subrule_4__proviso_1__ver_20171207" wId="rule_3__subrule_4__proviso_1" period="#tg_6">
+              <content>
+                <p>Provided that a grievance or a complaint may be filed after the aforesaid period, if there are sufficient reasons justifying the delay, but such period shall not exceed 30 days.</p>
+              </content>
+            </proviso>
+            <proviso eId="rule_3__subrule_4__proviso_1" wId="rule_3__subrule_4__proviso_1" period="#tg_4">
+              <content>
+                <p>Provided that a grievance or a complaint may be filed after the aforesaid period, if there are sufficient reasons justifying the delay, but such period shall not exceed thirty days from the date of closure of all proceedings related to the process under the Code before the Adjudicating Authority, the Appellate Authority, the High Court, or the Supreme Court, as the case may be.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_3__subrule_5__ver_20171207" wId="rule_3__subrule_5" period="#tg_7">
+            <num>(5)</num>
+            <intro>
+              <p>A grievance or a complaint shall be filed with the Board online:</p>
+            </intro>
+            <proviso eId="rule_3__subrule_5__ver_20171207__proviso_1">
+              <content>
+                <p>Provided that a grievance or complaint shall be filed by mail at complaintsandgrievances@ibbi.gov.in or by post or hand delivery at the Office of the Board, until the Board provides a facility for online filing of grievances and complaints.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_3__subrule_5" wId="rule_3__subrule_5" period="#tg_2">
+            <num>(5)</num>
+            <content>
+              <p>A grievance or a complaint shall be filed with the Board on its dedicated portal www.ibbi.gov.in.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_4" period="#tg_1">
+          <num>4.</num>
+          <heading>Identity of the stakeholder</heading>
+          <subrule eId="rule_4__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>A stakeholder filing a grievance, or a complaint shall disclose its identity in the grievance or the complaint, as the case may be, and also the identity of the authorised representative, who is authorised to file it.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_4__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>A stakeholder filing a grievance or a complaint, as the case may be, may request the Board to keep its identity confidential and in that case the Board shall keep it confidential unless its disclosure is necessary for processing the grievance or complaint or under any law.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_5" period="#tg_1">
+          <num>5.</num>
+          <heading>Registration number</heading>
+          <subrule eId="rule_5__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Where the Board is in receipt of more than one grievance or more than one complaint in the same matter, it may club such grievances or such complaints together for their disposal.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_5__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>The Board shall assign a unique registration number to every grievance and every complaint and communicate the said registration number to the aggrieved or the complainant within a week of its receipt.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_5__subrule_3">
+            <num>(3)</num>
+            <content>
+              <p>The Board shall not take any cognizance of any anonymous grievance or complaint.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_III">
+        <num>CHAPTER III</num>
+        <heading>DISPOSAL OF GRIEVANCE</heading>
+        <rule eId="rule_6" period="#tg_1">
+          <num>6.</num>
+          <heading>
+            <span eId="rule_6__heading__ver_20171207" period="#tg_7">Disposal of grievance</span>
+            <span eId="rule_6__heading" period="#tg_2">Disposal of grievance by the Board</span>
+          </heading>
+          <subrule eId="rule_6__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Board may seek additional information and records from the aggrieved and information and records from the concerned service provider to decide if the grievance requires any redress by the service provider.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_2__ver_20171207" wId="rule_6__subrule_2" period="#tg_7">
+            <num>(2)</num>
+            <content>
+              <p>The aggrieved and the service provider shall submit the information and records sought under <ref href="#rule_6__subrule_1">sub-regulation (1)</ref> within fifteen days thereof.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_2" wId="rule_6__subrule_2" period="#tg_2">
+            <num>(2)</num>
+            <intro>
+              <p>The aggrieved and the service provider shall submit the information and records sought under <ref href="#rule_6__subrule_1">sub-regulation (1)</ref> within seven days thereof.</p>
+            </intro>
+            <proviso eId="rule_6__subrule_2__proviso_1" period="#tg_2">
+              <content>
+                <p>Provided that an additional time not exceeding seven days may be granted by the Board for submitting the information and records sought under <ref href="#rule_6__subrule_1" bnl:basis="inferred">sub-regulation (2)</ref> on the request of the service provider.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_6__subrule_3__ver_20171207" wId="rule_6__subrule_3" period="#tg_7">
+            <num>(3)</num>
+            <content>
+              <p>The Board shall close the grievance within forty-five days of its receipt if it does not require any redress.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_3" wId="rule_6__subrule_3" period="#tg_2">
+            <num>(3)</num>
+            <content>
+              <p>The Board shall close the grievance within thirty days of its receipt if it does not require any redress.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_4__ver_20171207" wId="rule_6__subrule_4" period="#tg_7">
+            <num>(4)</num>
+            <content>
+              <p>The Board shall direct the service provider to redress the grievance within forty-five days of its receipt if it requires any redress.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6__subrule_4" wId="rule_6__subrule_4" period="#tg_2">
+            <num>(4)</num>
+            <content>
+              <p>The Board shall direct the service provider to redress the grievance within thirty days of its receipt if it requires any redress.</p>
+            </content>
+          </subrule>
+        </rule>
+        <rule eId="rule_6A" period="#tg_2">
+          <num>6A.</num>
+          <heading>Disposal of grievance by Insolvency Professional Agency</heading>
+          <subrule eId="rule_6A__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>Notwithstanding anything contained in <ref href="#rule_6">regulation 6</ref>, the Board may forward a grievance against an insolvency professional for disposal by the insolvency professional agency of which he is a professional member.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_6A__subrule_2">
+            <num>(2)</num>
+            <content>
+              <p>On receipt of the grievance under <ref href="#rule_6A__subrule_1">sub-regulation (1)</ref>, the insolvency professional agency shall dispose of the grievance in accordance with its bye-laws and intimate the Board within thirty days of receipt of grievance.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_IV">
+        <num>CHAPTER IV</num>
+        <heading>DISPOSAL OF COMPLAINT</heading>
+        <rule eId="rule_7" period="#tg_1">
+          <num>7.</num>
+          <heading>Disposal of complaint</heading>
+          <subrule eId="rule_7__subrule_1">
+            <num>(1)</num>
+            <content>
+              <p>The Board may seek additional information and records from the complainant and information and records from the concerned service provider to form a prima facie view whether the contravention alleged in the complaint is correct.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_2__ver_20171207" wId="rule_7__subrule_2" period="#tg_7">
+            <num>(2)</num>
+            <content>
+              <p>The complainant and the service provider shall submit the information and records sought under <ref href="#rule_7__subrule_1">sub-regulation (1)</ref> within fifteen days thereof.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_2" wId="rule_7__subrule_2" period="#tg_2">
+            <num>(2)</num>
+            <intro>
+              <p>The complainant and the service provider shall submit the information and records sought under <ref href="#rule_7__subrule_1">sub-regulation (1)</ref> within seven days thereof.</p>
+            </intro>
+            <proviso eId="rule_7__subrule_2__proviso_1" period="#tg_2">
+              <content>
+                <p>Provided that an additional time, not exceeding seven days, may be granted by the Board on request of the service provider.</p>
+              </content>
+            </proviso>
+          </subrule>
+          <subrule eId="rule_7__subrule_3__ver_20171207" wId="rule_7__subrule_3" period="#tg_7">
+            <num>(3)</num>
+            <content>
+              <p>The Board shall form an opinion whether there exists a prima facie case within forty-five days of the receipt of the complaint.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_3" wId="rule_7__subrule_3" period="#tg_2">
+            <num>(3)</num>
+            <content>
+              <p>The Board shall investigate the information and records and form an opinion whether there exists a prima facie case within thirty days of the receipt of the complaint.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_4">
+            <num>(4)</num>
+            <content>
+              <p>The Board shall close the complaint where it is of the opinion under <ref href="#rule_7__subrule_3">sub-regulation (3)</ref> that there does not exist a prima facie case and communicate the same to the complainant.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_5__ver_20171207" wId="rule_7__subrule_5" period="#tg_7">
+            <num>(5)</num>
+            <content>
+              <p>If the complainant is not satisfied with the decision of the Board under <ref href="#rule_7__subrule_4">sub-regulation (4)</ref>, he may request a review of such decision.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_5" wId="rule_7__subrule_5" period="#tg_2">
+            <num>(5)</num>
+            <content>
+              <p>If the complainant is not satisfied with the decision of the Board under <ref href="#rule_7__subrule_4">sub-regulation (4)</ref>, he may request a review of such decision within thirty days.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_6">
+            <num>(6)</num>
+            <content>
+              <p>The Board shall dispose of the review under <ref href="#rule_7__subrule_5">sub-regulation (5)</ref> within thirty days of the receipt of the request for review by an order with an opinion whether there exists a prima facie case.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_7__ver_20171207" wId="rule_7__subrule_7" period="#tg_7">
+            <num>(7)</num>
+            <content>
+              <p>Where the Board is of the opinion under this regulation that there exists a prima facie case, it may order an inspection under <ref href="/akn/in/act/regulation/ibbi/2017/REG011/~rule_3" bnl:basis="inferred">sub-regulation (3) of regulation 3</ref>, order an investigation under <ref href="/akn/in/act/regulation/ibbi/2017/REG011/~rule_7" bnl:basis="inferred">sub-regulation (2) of regulation 7</ref> or issue a show cause notice under sub-regulation (2) of <ref href="/akn/in/act/regulation/ibbi/2017/REG011/~rule_11">regulation 11</ref> of the <ref href="/akn/in/act/regulation/ibbi/2017/REG011">Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017</ref>, as may be warranted.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_7" wId="rule_7__subrule_7" period="#tg_2">
+            <num>(7)</num>
+            <content>
+              <p>Where the Board is of the opinion that there exists a prima facie case, it may issue a show cause notice under <ref href="/akn/in/act/regulation/ibbi/2017/REG011/~rule_11">regulation 11</ref> of the <ref href="/akn/in/act/regulation/ibbi/2017/REG011">Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017</ref> or order an investigation under Chapter III of <ref href="/akn/in/act/regulation/ibbi/2017/REG011">Insolvency and Bankruptcy Board of India (Inspection and Investigation) Regulations, 2017</ref>.</p>
+            </content>
+          </subrule>
+          <subrule eId="rule_7__subrule_8">
+            <num>(8)</num>
+            <content>
+              <p>Where the Board is of the opinion that the complaint is not frivolous, it shall refund the fee of two thousand five hundred rupees received under <ref href="#rule_3__subrule_3">sub-regulation (3) of regulation 3</ref>.</p>
+            </content>
+          </subrule>
+        </rule>
+      </chapter>
+      <chapter eId="chp_V">
+        <num>CHAPTER V</num>
+        <heading>STATISTICS</heading>
+        <rule eId="rule_8" period="#tg_1">
+          <num>8.</num>
+          <content>
+            <p>The Board shall periodically disclose summary statistics about receipt and disposal of grievances and complaints on its web site.</p>
+          </content>
+        </rule>
+      </chapter>
+    </body>
+    <conclusions>
+      <p>Dr. M. S. SAHOO, Chairperson</p>
+      <p>[ADVT.-III/4/Exty./330/17/(482)]</p>
+    </conclusions>
+    <attachments>
+      <attachment eId="sched_1__ver_20171207" wId="sched_1" period="#tg_5">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG021/!schedule_1_20171207" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG021" />
+                <FRBRalias value="The Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) Regulations, 2017: Form A" name="title" />
+                <FRBRdate date="2017-12-07" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG021" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG021/eng@2026-06-03/!schedule_1_20171207" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG021/eng@2026-06-03" />
+                <FRBRdate date="2026-06-03" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG021/eng@2026-06-03/!schedule_1_20171207.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG021/eng@2026-06-03.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form A</p>
+            <p class="reference">[Under sub-regulation (3) of regulation (3) of the Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) Regulations, 2017]</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__ver_20171207__intro">
+              <content>
+                <p>Date ……….</p>
+                <p>To</p>
+                <p>Insolvency and Bankruptcy Board of India</p>
+                <p>(Write here the address of the Board)</p>
+                <p>Dear Madam / Sir,</p>
+                <p>Subject: Complaint against [name of the service provider / associated person]</p>
+                <p>I, hereby submit a complaint against [name of the service provider / associated person]. The details of the same are set out as under:</p>
+              </content>
+            </hcontainer>
+            <hcontainer name="table" eId="sched_1__ver_20171207__table_1">
+              <content>
+                <table eId="sched_1__ver_20171207__table_1__table_1">
+                  <tr>
+                    <th>
+                      <p>Sl. No.</p>
+                    </th>
+                    <th>
+                      <p>Particulars</p>
+                    </th>
+                    <th>
+                      <p>Description</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>1</p>
+                    </td>
+                    <td>
+                      <p>Name of the complainant</p>
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>2</p>
+                    </td>
+                    <td>
+                      <p>Identity of the complainant</p>
+                    </td>
+                    <td>
+                      <p>Aadhaar No / CIN</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>3</p>
+                    </td>
+                    <td>
+                      <p>Name of the authorised representative, if complaint is filed on behalf of the complainant</p>
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>4</p>
+                    </td>
+                    <td>
+                      <p>Identity of the authorised representative</p>
+                    </td>
+                    <td>
+                      <p>Aadhaar No.</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>5</p>
+                    </td>
+                    <td>
+                      <p>Complete address for correspondence with complainant / authorised representative: (Along with Email ID &amp; Phone No.)</p>
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>6</p>
+                    </td>
+                    <td>
+                      <p>Name of the service provider / its associated persons complained against</p>
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>7</p>
+                    </td>
+                    <td>
+                      <p>Identity of the service provider</p>
+                    </td>
+                    <td>
+                      <p>Aadhaar No / CIN (If known)</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>8</p>
+                    </td>
+                    <td>
+                      <p>Complete address of the service provider (Along with Email ID &amp; Phone No)</p>
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>9</p>
+                    </td>
+                    <td>
+                      <p>Details of the alleged contravention of any provision of the Code or rules, regulations, or guidelines made thereunder or circulars or directions issued by the Board by a service provider or its associated persons.</p>
+                    </td>
+                    <td>
+                      <p>Please quote the exact section, sub-section, rules, regulation, or clause, as the case may be.</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>10</p>
+                    </td>
+                    <td>
+                      <p>Details of alleged conduct or activity of the service provider or its associated persons, along with date and place of such conduct or activity, which contravenes the provision of the law.</p>
+                    </td>
+                    <td>
+                      <p>Please narrate details.</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>11</p>
+                    </td>
+                    <td>
+                      <p>Details of suffering, whether pecuniary or otherwise, the complainant has undergone.</p>
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>12</p>
+                    </td>
+                    <td>
+                      <p>How the conduct or activity of the service provider or its associated persons has caused the suffering of the complainant or to any other stakeholder.</p>
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>13</p>
+                    </td>
+                    <td>
+                      <p>Details of evidence in support of alleged contravention.</p>
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>14</p>
+                    </td>
+                    <td>
+                      <p>Does the complainant have a grievance? If so, how it may be redressed?</p>
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>15</p>
+                    </td>
+                    <td>
+                      <p>Is complaint being filed within forty-five days of the occurrence of the cause of action for the complaint? If not explain the reasons for delay.</p>
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>16</p>
+                    </td>
+                    <td>
+                      <p>Whether the fee of Rs.2500 has been paid</p>
+                    </td>
+                    <td>
+                      <p>Yes / No</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>17</p>
+                    </td>
+                    <td>
+                      <p>The Bank account No. and details of the complainant to which the fee can be refunded</p>
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>18</p>
+                    </td>
+                    <td>
+                      <p>Whether the complainant wishes to keep its identity confidential</p>
+                    </td>
+                    <td>
+                      <p>Yes / No.</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>19</p>
+                    </td>
+                    <td>
+                      <p>List of documents attached in support of the complaint:</p>
+                    </td>
+                    <td>
+                      <p>a. Authorisation, if it is filed by an authorised representative;</p>
+                      <p>b. Demand draft for Rs.2500 / Online acknowledgement of credit of Rs.2500 to the account of the Board;</p>
+                      <p>c.</p>
+                      <p>d.</p>
+                      <p>.</p>
+                      <p>.</p>
+                      <p>m.</p>
+                      <p>n.</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>20</p>
+                    </td>
+                    <td>
+                      <p>Any other details in support of the complaint.</p>
+                    </td>
+                    <td>
+                      <p />
+                    </td>
+                  </tr>
+                </table>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_1__ver_20171207__para_1">
+              <content>
+                <p>Yours faithfully</p>
+                <p>Signature</p>
+                <p>Name of the Complainant / Authorised Representative</p>
+                <p>Verification</p>
+                <p>I, ………………………………., the complainant / authorised representative of the complainant do hereby declare that what is stated above is true to the best of my knowledge and belief.</p>
+                <p>Verified today, the ……………………. day of ………………, 20xx, at ……………………</p>
+                <p>Signature</p>
+                <p>Name of the Complainant / Authorised Representative</p>
+                <p>Date:</p>
+                <p>Place:</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_3" status="removed">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG021/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG021" />
+                <FRBRalias value="The Insolvency and Bankruptcy Board of India (Grievance and Complaint Handling Procedure) Regulations, 2017: Form A" name="title" />
+                <FRBRdate date="2017-12-07" name="publication" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="REG021" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG021/eng@2026-06-03/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG021/eng@2026-06-03" />
+                <FRBRdate date="2026-06-03" name="version" />
+                <FRBRauthor href="#ibbi" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/ibbi/2017/REG021/eng@2026-06-03/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/regulation/ibbi/2017/REG021/eng@2026-06-03.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form A</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p />
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

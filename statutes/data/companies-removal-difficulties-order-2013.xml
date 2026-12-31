@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="so" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/so/2013/2821E/!main" />
+          <FRBRuri value="/akn/in/act/so/2013/2821E" />
+          <FRBRalias value="The Companies (Removal of Difficulties) Order, 2013" name="title" />
+          <FRBRdate date="2013-09-20" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="so" />
+          <FRBRnumber value="2821E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/so/2013/2821E/eng@2016-06-01/!main" />
+          <FRBRuri value="/akn/in/act/so/2013/2821E/eng@2016-06-01" />
+          <FRBRdate date="2016-06-01" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/so/2013/2821E/eng@2016-06-01/!main.xml" />
+          <FRBRuri value="/akn/in/act/so/2013/2821E/eng@2016-06-01.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2013-09-20" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii)" showAs="Gazette of India" number="2197" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2013-09-20" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20130920_1" date="2013-09-20" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_omission_20160601_2" date="2016-06-01" source="#so_2016_1936E" type="repeal" refersTo="#omission" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="repeal" eId="mod_1" bnl:basis="inferred">
+            <source href="#so_2016_1936E" />
+            <destination href="#para_1" />
+            <destination href="#para_2" />
+            <force period="#tg_2" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_470__subsec_1" />
+            <destination href="/akn/in/act/so/2013/2821E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20130920_1" end="#e_omission_20160601_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_omission_20160601_2" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/so/2013/2821E/eng@2013-09-20" showAs="The Companies (Removal of Difficulties) Order, 2013" />
+        <passiveRef eId="so_2016_1936E" href="/akn/in/act/so/2016/1936E" showAs="S.O. 1936(E), 1 June 2016, under s.434(1)(a): matters pending before the Company Law Board stand transferred to the Tribunal from 1 June 2016 (Gazette of India, Extraordinary, No. 1341)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docAuthority">MINISTRY OF CORPORATE AFFAIRS</p>
+      <p class="docType">ORDER</p>
+      <p>
+        <docDate date="2013-09-20">New Delhi, the 20th September, 2013.</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>S.O. 2821(E).—Whereas the Companies Act, 2013 (18 of 2013) (hereinafter referred to as the said Act) received the assent of the President on 29th August, 2013 and <ref href="/akn/in/act/2013/18/~sec_1">section 1</ref> thereof came into force on the same date;</p>
+      <p>And whereas the provisions contained in <ref href="/akn/in/act/2013/18/~sec_24">section 24</ref>, <ref href="/akn/in/act/2013/18/~sec_58">section 58</ref> and <ref href="/akn/in/act/2013/18/~sec_59">section 59 of the said Act</ref> have come into force on the 12th day of September, 2013;</p>
+      <p>And whereas <ref href="/akn/in/act/2013/18/~sec_24">section 24</ref> provides for exercise of certain powers regarding prospectus, return of allotment, redemption of preference shares and other matters specifically provided in the said Act by the Central Government, Tribunal or the Registrar;</p>
+      <p>And whereas <ref href="/akn/in/act/2013/18/~sec_58">section 58</ref> and <ref href="/akn/in/act/2013/18/~sec_59">section 59 of the said Act</ref> provide for certain powers of the Tribunal which deal with hearing of an appeal against the refusal of registration or rectification of name of members in the register of members of a company respectively;</p>
+      <p>And whereas the constitution of the Tribunal after following the procedure specified under Chapter XXVII of the said Act is likely to take some time;</p>
+      <p>And whereas the provisions of section 55A, <ref href="/akn/in/act/1956/1/~sec_111" bnl:basis="inferred">section 111</ref> and section 111A of the Companies Act, 1956 (1 of 1956) which correspond to <ref href="/akn/in/act/2013/18/~sec_24">section 24</ref>, <ref href="/akn/in/act/2013/18/~sec_58">section 58</ref> and <ref href="/akn/in/act/2013/18/~sec_59">section 59 of the said Act</ref> confer abovesaid powers on the Company Law Board constituted under the Companies Act, 1956;</p>
+      <p>And whereas difficulties have arisen regarding compliance with the provisions of <ref href="/akn/in/act/2013/18/~sec_24">section 24</ref>, <ref href="/akn/in/act/2013/18/~sec_58">section 58</ref> and <ref href="/akn/in/act/2013/18/~sec_59">section 59 of the said Act</ref> in so far as they relate to exercise of certain powers by the Tribunal during the period it is duly constituted under the said Act;</p>
+      <p>Now, therefore, in exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_470__subsec_1">sub-section (1) of section 470 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following Order to remove the above said difficulties, namely:-</p>
+    </preamble>
+    <body>
+      <paragraph eId="para_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subparagraph eId="para_1__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>This Order may be called the Companies (Removal of Difficulties) Order, 2013.</p>
+          </content>
+        </subparagraph>
+        <subparagraph eId="para_1__subpara_2">
+          <num>(2)</num>
+          <content>
+            <p>It shall come into force on the date of its publication in the Official Gazette.</p>
+          </content>
+        </subparagraph>
+      </paragraph>
+      <paragraph eId="para_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Continuance of matters, proceedings or cases before the Company Law Board until their transfer to the Tribunal under <ref href="/akn/in/act/2013/18/~sec_434">section 434</ref>
+        </heading>
+        <content>
+          <p>It is hereby clarified that until a date is notified by the Central Government under <ref href="/akn/in/act/2013/18/~sec_434__subsec_1">sub-section (1) of section 434 of the Companies Act, 2013</ref> (18 of 2013) for transfer of all matters, proceedings or cases to the Tribunal constituted under Chapter XXVII of the said Act, the Board of Company Law Administration shall exercise the powers of the Tribunal under sections <ref href="/akn/in/act/2013/18/~sec_24">24</ref>, <ref href="/akn/in/act/2013/18/~sec_58">58</ref> and <ref href="/akn/in/act/2013/18/~sec_59">section 59</ref> in pursuance of the second proviso to <ref href="/akn/in/act/2013/18/~sec_465__subsec_1">sub-section (1) of section 465 of the said Act</ref>.</p>
+        </content>
+      </paragraph>
+    </body>
+  </act>
+</akomaNtoso>

@@ -1,0 +1,332 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="so" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/so/2019/368E/!main" />
+          <FRBRuri value="/akn/in/act/so/2019/368E" />
+          <FRBRalias value="The Specified Companies (Furnishing of information about payment to micro and small enterprise suppliers) Order, 2019" name="title" />
+          <FRBRdate date="2019-01-22" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="so" />
+          <FRBRnumber value="368E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/so/2019/368E/eng@2024-07-15/!main" />
+          <FRBRuri value="/akn/in/act/so/2019/368E/eng@2024-07-15" />
+          <FRBRdate date="2024-07-15" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/so/2019/368E/eng@2024-07-15/!main.xml" />
+          <FRBRuri value="/akn/in/act/so/2019/368E/eng@2024-07-15.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2019-01-22" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii)" showAs="Gazette of India" number="260" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2019-01-22" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20190122_1" date="2019-01-22" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20240715_2" date="2024-07-15" source="#so_2024_2751E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20240715_3" date="2024-07-15" source="#so_2024_2751E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="insertion" eId="mod_1" bnl:basis="stated">
+            <source href="#so_2024_2751E" />
+            <destination href="#para_3__proviso_1" />
+            <force period="#tg_4" />
+            <new>
+              <h:p>Provided that only those specified companies which are having payments pending to any micro or small enterprises for more than 45 days from the date of acceptance or the date of deemed acceptance of the goods or services under section 9 of the Micro, Small and Medium Enterprises Development Act, 2006 (27 of 2006) shall furnish the information in MSME Form-1.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#so_2024_2751E" />
+            <destination href="#sched_1" />
+            <force period="#tg_4" />
+            <old href="#sched_1__ver_20190122" />
+            <new href="#sched_1" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_405" />
+            <destination href="/akn/in/act/so/2019/368E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20190122_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20240715_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20190122_1" end="#e_amendment_20240715_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_amendment_20240715_3" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/so/2019/368E/eng@2019-01-22" showAs="The Specified Companies (Furnishing of information about payment to micro and small enterprise suppliers) Order, 2019" />
+        <passiveRef eId="so_2024_2751E" href="/akn/in/act/so/2024/2751E" showAs="The Specified Companies (Furnishing of information about payment to micro and small enterprise suppliers) Amendment Order, 2024 (paragraph 1(2): “It shall come into force on the date of its publication in the Official Gazette”; the notification and the Gazette issue (Extraordinary No. 2615) are both dated 15 July 2024)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+      <notes source="#lex-kernel">
+        <note eId="note_L1" marker="L1">
+          <p>Not built: MCA lists General Circular 01/2019 of 21 February 2019 as an extension of the last date for filing the initial return in MSME Form 1, the return this paragraph requires within thirty days. No copy of the circular is held, so its terms are not stated here; the text of this paragraph does not change with it.</p>
+        </note>
+      </notes>
+    </meta>
+    <preface>
+      <p class="docAuthority">MINISTRY OF CORPORATE AFFAIRS</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2019-01-22">New Delhi, the 22nd January, 2019</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>S.O. 368(E).—Whereas, the Central Government vide notification number S.O. 5622(E), dated the 2nd November, 2018 has directed that all companies, who get supplies of goods or services from micro and small enterprises and whose payments to micro and small enterprise suppliers exceed forty five days from the date of acceptance or the date of deemed acceptance of the goods or services as per the provisions of section 9 of the Micro, Small and Medium Enterprises Development Act, 2006 (27 of 2006) (hereafter referred to as “Specified Companies”), shall submit a half yearly return to the Ministry of Corporate Affairs stating the following:</p>
+      <p>(a) the amount of payment due; and</p>
+      <p>(b) the reasons of the delay;</p>
+      <p>And whereas, in exercise of power under <ref href="/akn/in/act/2013/18/~sec_405">section 405 of the Companies Act, 2013</ref>, (18 of 2013) the Central Government, considers it necessary to require “Specified Companies” to furnish above information under said section of the Act.</p>
+      <p>Now, therefore, in exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_405">section 405 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following Order, namely:-</p>
+    </preamble>
+    <body>
+      <paragraph eId="para_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subparagraph eId="para_1__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>This Order may be called the Specified Companies (Furnishing of information about payment to micro and small enterprise suppliers) Order, 2019.</p>
+          </content>
+        </subparagraph>
+        <subparagraph eId="para_1__subpara_2">
+          <num>(2)</num>
+          <content>
+            <p>It shall come into force from the date of its publication in the Official Gazette.</p>
+          </content>
+        </subparagraph>
+      </paragraph>
+      <paragraph eId="para_2" period="#tg_1">
+        <num>2.</num>
+        <content>
+          <p>Every specified company shall file in MSME Form I details of all outstanding dues to Micro or small enterprises suppliers existing on the date of notification of this order within thirty days from the date of publication of this notification.<noteRef href="#note_L1" marker="L1" placement="bottom" />
+          </p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_3" period="#tg_1">
+        <num>3.</num>
+        <intro>
+          <p>Every specified company shall file a return as per MSME Form I annexed to this Order, by 31st October for the period from April to September and by 30th April for the period from October to March.</p>
+        </intro>
+        <proviso eId="para_3__proviso_1" period="#tg_2">
+          <content>
+            <p>Provided that only those specified companies which are having payments pending to any micro or small enterprises for more than 45 days from the date of acceptance or the date of deemed acceptance of the goods or services under section 9 of the Micro, Small and Medium Enterprises Development Act, 2006 (27 of 2006) shall furnish the information in MSME Form-1.</p>
+          </content>
+        </proviso>
+      </paragraph>
+    </body>
+    <attachments>
+      <attachment eId="sched_1__ver_20190122" wId="sched_1" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/so/2019/368E/!schedule_1_20190122" />
+                <FRBRuri value="/akn/in/act/so/2019/368E" />
+                <FRBRalias value="The Specified Companies (Furnishing of information about payment to micro and small enterprise suppliers) Order, 2019: MSME FORM I" name="title" />
+                <FRBRdate date="2019-01-22" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="so" />
+                <FRBRnumber value="368E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/so/2019/368E/eng@2024-07-15/!schedule_1_20190122" />
+                <FRBRuri value="/akn/in/act/so/2019/368E/eng@2024-07-15" />
+                <FRBRdate date="2024-07-15" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/so/2019/368E/eng@2024-07-15/!schedule_1_20190122.xml" />
+                <FRBRuri value="/akn/in/act/so/2019/368E/eng@2024-07-15.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">MSME FORM I</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__ver_20190122__intro">
+              <content>
+                <p>(see <ref href="#para_2" bnl:basis="inferred">Order 2</ref>
+                  <ref href="#para_3" bnl:basis="inferred">and 3</ref>)</p>
+                <p>Form for furnishing half yearly return with</p>
+                <p>FORM NO.</p>
+                <p>the registrar in respect of outstanding</p>
+                <p>[Pursuant to Order dated 22 January, 2019 issued</p>
+                <p>payments to Micro or Small Enterprises.</p>
+                <p>under <ref href="/akn/in/act/2013/18/~sec_405">Section 405 of the Companies Act, 2013</ref>]</p>
+                <p>Note – All fields marked in * are to be mandatorily filed.</p>
+                <p>Form language English Hindi</p>
+                <p>Initial return regular half yearly return</p>
+                <p>1. (a) * Corporate Identity Number (CIN) of company</p>
+                <p>(b) Global location number (GLN) of company</p>
+                <p>(c) * Permanent Account Number (PAN) of company</p>
+                <p>2. (a) Name of the Company</p>
+                <p>(b) Address of the registered</p>
+                <p>Office of the company</p>
+                <p>(c) *email id of the company</p>
+                <p>3. Initial return of outstanding dues to Micro or Small Enterprises Suppliers.</p>
+                <p>(a)* Total outstanding amount due as on date of notification of this order</p>
+                <p>(b).* Particulars of the name of suppliers and amount of payments due</p>
+                <p>Financial Years/Particulars Name of Suppliers PAN of Amount Due Specify the date</p>
+                <p>Suppliers from which</p>
+                <p>amount is due</p>
+                <p>4. REGULAR RETURN OF OUTSTANDING DUES TO MICRO AND SMALL ENTERPIRSES</p>
+                <p>I. total outstanding amount during April to September</p>
+                <p>Particulars of the name of suppliers and amount of payments due</p>
+                <p>Financial Years/Particulars Name of Suppliers PAN of Amount Due Specify the date</p>
+                <p>Suppliers from which</p>
+                <p>amount is due</p>
+                <p>II. total outstanding amount during October to March</p>
+                <p>Particulars of the name of suppliers and amount of payments due</p>
+                <p>Financial Years/Particulars Name of Suppliers PAN of Amount Due Specify the date</p>
+                <p>Suppliers from which</p>
+                <p>amount is due</p>
+                <p>5. *Reasons for Delay in amount of payments due</p>
+                <p>6. Attachments (if any)</p>
+                <p>Remove Attachment</p>
+                <p>Declaration</p>
+                <p>It is hereby declared that the information given in the form and attachments are true and correct with</p>
+                <p>the best of my knowledge.</p>
+                <p>* To be digitally signed by</p>
+                <p>* Designation</p>
+                <p>* DIN of the director; or PAN of</p>
+                <p>the manager of CEO or CEO; or</p>
+                <p>membership number of the company secretary</p>
+                <p>Note: Attention is drawn to provision of <ref href="/akn/in/act/2013/18/~sec_405__subsec_4">sub section 4 of section 405</ref> of Companies Act, which provide</p>
+                <p>for punishment for any information statists which is incorrect or incomplete in any material respect.</p>
+                <p>Modify Check Form Prescrutiny Submit</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/so/2019/368E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/so/2019/368E" />
+                <FRBRalias value="The Specified Companies (Furnishing of information about payment to micro and small enterprise suppliers) Order, 2019: MSME Form I" name="title" />
+                <FRBRdate date="2019-01-22" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="so" />
+                <FRBRnumber value="368E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/so/2019/368E/eng@2024-07-15/!schedule_1" />
+                <FRBRuri value="/akn/in/act/so/2019/368E/eng@2024-07-15" />
+                <FRBRdate date="2024-07-15" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/so/2019/368E/eng@2024-07-15/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/so/2019/368E/eng@2024-07-15.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">MSME Form I</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>Form language</p>
+                <p>English Hindi</p>
+                <p>Form for furnishing half yearly return with the registrar in respect of</p>
+                <p>outstanding payments to Micro or Small Enterprises</p>
+                <p>[Pursuant to <ref href="#para_2" bnl:basis="inferred">Order 2</ref>
+                  <ref href="#para_3" bnl:basis="inferred">and 3</ref> dated 22 January, 2019 issued under</p>
+                <p>
+                  <ref href="/akn/in/act/2013/18/~sec_405">Section 405 of the Companies Act, 2013</ref>]</p>
+                <p>Refer instruction kit for filing the form</p>
+                <p>All fields marked in * are mandatory</p>
+                <p>Company Information</p>
+                <p>1 (a) *Corporate Identity Number (CIN)/ Foreign Company Registration Number (FCRN)</p>
+                <p>(b) *Name of the Company</p>
+                <p>(c) *Address of the registered office of the company</p>
+                <p>(d) *Email ID of the company</p>
+                <p>(e) *Permanent Account Number (PAN) of the company</p>
+                <p>Return Details</p>
+                <p>2 (a) *Type of Return Periodic Half-yearly return</p>
+                <p>(b) *Period</p>
+                <p>Start Date (DD/MM/YYYY)</p>
+                <p>End Date (DD/MM/YYYY)</p>
+                <p>3 Regular half yearly return of outstanding dues (more than 45 days) to Micro or Small Enterprises Suppliers.</p>
+                <p>Note - Please report all outstanding amount that are due for more than 45 days or were liquidated after 45 days of acceptance of</p>
+                <p>goods/service</p>
+                <p>Particulars of the name of (MSEs) suppliers and amount of payments due:</p>
+                <p>(a) (b) (c) (d) (e) (f) (g) (h)</p>
+                <p>S.No. Name</p>
+                <p>PAN of Paid within 45 days Paid after 45 Outstanding Outstanding Reason for</p>
+                <p>of MSE</p>
+                <p>the days for 45 days or for more than delay in</p>
+                <p>Supplier</p>
+                <p>Supplier less 45 days payment /</p>
+                <p>amount</p>
+                <p>Through Other mode No. Amount No. Amount No. Amount outstanding</p>
+                <p>TReDS of payments (Rs.) (Rs.) (Rs.)</p>
+                <p>(ii)</p>
+                <p>(i)</p>
+                <p>No. Amount No. Amount</p>
+                <p>(Rs.) (Rs.)</p>
+                <p>Total</p>
+                <p>Download excel Template Import from Excel</p>
+                <p>Attachments</p>
+                <p>Max 2 MB Choose File Remove Download</p>
+                <p>Optional attachment(s) - if any</p>
+                <p>Declaration</p>
+                <p>It is hereby declared that the information given in the form and attachments are true and correct with the best of my knowledge.</p>
+                <p>*To be digitally signed by DSC BOX</p>
+                <p>*Designation</p>
+                <p>(Director/Managing Director/Manager/Company Secretory/CFO/ CEO/Authorized Representative)</p>
+                <p>*Director identification number of the director or managing director; OR DIN or PAN of the</p>
+                <p>manager or CEO or CFO or authorized representative; or membership number of the</p>
+                <p>company secretary</p>
+                <p>Save Submit</p>
+                <p>Note: Attention is drawn to provision of <ref href="/akn/in/act/2013/18/~sec_405__subsec_4">sub section 4 of section 405 of the Companies Act, 2013</ref> which provide for punishment</p>
+                <p>for any information or statistics which is incorrect or incomplete in any material respect.</p>
+                <p>This eForm has been taken on file maintained by the registrar of companies through electronic mode and on the basis of</p>
+                <p>statement of correctness given by the company.</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

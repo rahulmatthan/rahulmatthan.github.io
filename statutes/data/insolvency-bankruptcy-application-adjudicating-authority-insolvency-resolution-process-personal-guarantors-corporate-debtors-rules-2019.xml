@@ -1,0 +1,954 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2019/854E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2019/854E" />
+          <FRBRalias value="The Insolvency and Bankruptcy (Application to Adjudicating Authority for Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Rules, 2019" name="title" />
+          <FRBRdate date="2019-11-15" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="854E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2019/854E/eng@2019-12-01/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2019/854E/eng@2019-12-01" />
+          <FRBRdate date="2019-12-01" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2019/854E/eng@2019-12-01/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2019/854E/eng@2019-12-01.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2019-11-15" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="672" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2019-11-15" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20191201_1" date="2019-12-01" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_1" />
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_2__cl_g" />
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_2__cl_h" />
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_2__cl_i" />
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_2__cl_m" />
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_2__cl_n" />
+            <source href="/akn/in/act/2016/31/~sec_239__subsec_2__cl_o" />
+            <source href="/akn/in/act/2016/31/~sec_2__cl_e" />
+            <source href="/akn/in/act/2016/31/~sec_79__subsec_2" />
+            <source href="/akn/in/act/2016/31/~sec_79__subsec_14__cl_c" />
+            <source href="/akn/in/act/2016/31/~sec_79__subsec_14__cl_e" />
+            <source href="/akn/in/act/2016/31/~sec_79__subsec_15__cl_e" />
+            <destination href="/akn/in/act/gsr/2019/854E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20191201_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2019/854E/eng@2019-12-01" showAs="The Insolvency and Bankruptcy (Application to Adjudicating Authority for Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Rules, 2019" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docProponent">MINISTRY OF CORPORATE AFFAIRS</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2019-11-15">New Delhi, the 15th November, 2019</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 854(E).—In exercise of the powers conferred by sub-section (1), clauses (g), (h), (i), (m), (n) and (o) of sub-section (2) of section 239 read with clause (e) of section 2 and sub-section (2), clauses (c) and (e) of sub-section (14) and clause (e) of sub-section (15) of section 79 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016), the Central Government hereby makes the following rules, namely:—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Insolvency and Bankruptcy (Application to Adjudicating Authority for Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Rules, 2019.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force from the 1st day of December, 2019.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Application</heading>
+        <content>
+          <p>These rules shall apply to insolvency resolution process for personal guarantors to corporate debtors.</p>
+        </content>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires, -</p>
+          </intro>
+          <clause eId="rule_3__subrule_1__cl_a">
+            <num>(a)</num>
+            <intro>
+              <p>“Adjudicating Authority” means-</p>
+            </intro>
+            <subclause eId="rule_3__subrule_1__cl_a__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>for the purpose of section 60, the National Company Law Tribunal constituted under <ref href="/akn/in/act/2013/18/~sec_408">section 408 of the Companies Act, 2013</ref> (18 of 2013); or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__cl_a__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>in cases other than <ref href="#rule_3__subrule_1__cl_a__subcl_i">sub-clause (i)</ref>, the Debt Recovery Tribunal established under sub-section (1A) of section 3 of the Recovery of Debts and Bankruptcy Act, 1993 (51 of 1993);</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Code” means the Insolvency and Bankruptcy Code, 2016 (31 of 2016);</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“electronic form” shall have the meaning assigned to it in clause (r) of section 2 of the Information Technology Act, 2000 (21 of 2000);</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“form” means a form appended to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“guarantor” means a debtor who is a personal guarantor to a corporate debtor and in respect of whom guarantee has been invoked by the creditor and remains unpaid in full or part;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“section” means section of the Code;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_g">
+            <num>(g)</num>
+            <intro>
+              <p>“serve” means sending any communication by any means, including registered post, speed post, courier or electronic form, which is capable of producing or generating an acknowledgement of receipt of such communication:</p>
+            </intro>
+            <proviso eId="rule_3__subrule_1__cl_g__proviso_1">
+              <content>
+                <p>Provided that where a document cannot be served in any of the modes, it shall be affixed at the outer door or some other conspicuous part of the house or building in which the addressee ordinarily resides or carries on business or personally works for gain;</p>
+              </content>
+            </proviso>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used and not defined in these rules but defined in the Code shall have the meanings respectively assigned to them in the Code.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Relatives</heading>
+        <content>
+          <p>For the purposes of clause (ii) of Explanation to sub-section (2) of section 79, the manner of relationship shall mean the manner as provided in the Explanation to clause (24A) of section 5.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Excluded assets</heading>
+        <intro>
+          <p>For the purposes of sub-section (14) of section 79,―</p>
+        </intro>
+        <clause eId="rule_5__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>the value of unencumbered personal ornaments under clause (c) of the said sub-section shall not exceed one lakh rupees;</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_b">
+          <num>(b)</num>
+          <intro>
+            <p>the value of unencumbered single dwelling unit owned by the debtor under clause (e) of the said sub-section shall not exceed,-</p>
+          </intro>
+          <subclause eId="rule_5__cl_b__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>in the case of dwelling unit in an urban area, twenty lakh rupees;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_5__cl_b__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>in the case of dwelling unit in rural area, ten lakh rupees.</p>
+            </content>
+          </subclause>
+        </clause>
+        <hcontainer eId="rule_5__hcontainer_1" name="explanation">
+          <num>Explanation.—</num>
+          <intro>
+            <p>For the purposes of this rule,-</p>
+          </intro>
+          <clause eId="rule_5__hcontainer_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“rural area” shall have the same meaning as assigned to it in clause (o) of section 2 of the National Rural Employment Guarantee Act, 2005 (42 of 2005);</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__hcontainer_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“urban area” means any area other than rural area.</p>
+            </content>
+          </clause>
+        </hcontainer>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Application by guarantor</heading>
+        <subrule eId="rule_6__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The application under sub-section (1) of section 94 shall be submitted in Form A, along with an application fee of two thousand rupees.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The guarantor shall serve forthwith a copy of the application referred to in <ref href="#rule_6__subrule_1">sub-rule (1)</ref> to every financial creditor and the corporate debtor for whom the guarantor is a personal guarantor.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Application by creditor</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>A demand notice under clause (b) of sub-section (4) of section 95 shall be served on the guarantor demanding payment of the amount of default, in Form B.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The application under sub-section (1) of section 95 shall be submitted in Form C, along with a fee of two thousand rupees.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The creditor shall serve forthwith a copy of the application referred to in <ref href="#rule_7__subrule_2">sub-rule (2)</ref> to the guarantor and the corporate debtor for whom the guarantor is a personal guarantor.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>In case of a joint application, the creditors may nominate one amongst themselves to act on behalf of all the creditors.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Confirmation or nomination of insolvency professional</heading>
+        <subrule eId="rule_8__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>For the purposes of sub-section (2) of section 97 and sub-section (5) of section 98, the Board may share the database of the insolvency professionals, including information about disciplinary proceedings against them, with the Adjudicating Authority from time to time.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>For the purposes of sub-section (4) of section 97 and sub-section (3) of section 98, the Board may share a panel of insolvency professionals, who may be appointed as resolution professionals, with the Adjudicating Authority.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Copy of application</heading>
+        <content>
+          <p>The applicant shall provide a copy of the application filed under sub-section (1) of section 94 or sub-section (1) of section 95, as the case may be, if not provided earlier, to the resolution professional within three days of his appointment under sub-section (5) of section 97, and to the Board for its record.</p>
+        </content>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Filing of application and documents</heading>
+        <subrule eId="rule_10__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Till such time, rules of procedure for conduct of proceedings under the Code are notified, the applications under rules <ref href="#rule_6">6</ref> and <ref href="#rule_7">7</ref> shall be filed and dealt with by the Adjudicating Authority in accordance with ―</p>
+          </intro>
+          <clause eId="rule_10__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>rules 20, 21, 22, 23, 24 and 26 of Part III of the <ref href="/akn/in/act/gsr/2016/716E">National Company Law Tribunal Rules, 2016</ref> made under <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref> (18 of 2013); or</p>
+            </content>
+          </clause>
+          <clause eId="rule_10__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>rule 3 of the Debt Recovery Tribunal (Procedure) Rules, 1993 made under section 36 of the Recovery of Debts and Bankruptcy Act, 1993 (51 of 1993) and regulations 3, 4, 5 and 11 of the Debt Recovery Tribunal Regulations, 2015 made under section 22 of the Recovery of Debts and Bankruptcy Act, 1993,</p>
+            </content>
+          </clause>
+          <wrapUp>
+            <p>as the case may be.</p>
+          </wrapUp>
+        </subrule>
+        <subrule eId="rule_10__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The application and accompanying documents shall be filed in electronic form, as and when such facility is made available and as directed by the Adjudicating Authority:</p>
+          </intro>
+          <proviso eId="rule_10__subrule_2__proviso_1">
+            <content>
+              <p>Provided that till such facility is made available, the applicant may submit accompanying documents, and wherever they are bulky, in electronic form, in scanned, legible portable document format in a data storage device such as compact disc or a USB flash drive acceptable to the Adjudicating Authority.</p>
+            </content>
+          </proviso>
+        </subrule>
+      </rule>
+      <rule eId="rule_11" period="#tg_1">
+        <num>11.</num>
+        <heading>Withdrawal of application</heading>
+        <subrule eId="rule_11__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The Adjudicating Authority may permit withdrawal of the application submitted under <ref href="#rule_6">rule 6</ref> or <ref href="#rule_7">rule 7</ref>, as the case may be,-</p>
+          </intro>
+          <clause eId="rule_11__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>before its admission, on a request made by the applicant;</p>
+            </content>
+          </clause>
+          <clause eId="rule_11__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>after its admission, on the request made by the applicant, if ninety per cent. of the creditors agree to such withdrawal.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_11__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>An application for withdrawal under <ref href="#rule_11__subrule_1__cl_b">clause (b) of sub-rule (1)</ref> shall be in Form D.</p>
+          </content>
+        </subrule>
+      </rule>
+    </body>
+    <conclusions>
+      <p>[F. No. 30/21/2018-Insolvency Section]</p>
+      <p>GYANESHWAR KUMAR SINGH, Jt. Secy.</p>
+    </conclusions>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2019/854E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2019/854E" />
+                <FRBRalias value="The Insolvency and Bankruptcy (Application to Adjudicating Authority for Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Rules, 2019: FORM A" name="title" />
+                <FRBRdate date="2019-11-15" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="854E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2019/854E/eng@2019-12-01/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2019/854E/eng@2019-12-01" />
+                <FRBRdate date="2019-12-01" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2019/854E/eng@2019-12-01/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2019/854E/eng@2019-12-01.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM A</p>
+            <p class="reference">[See rule 6(1)]</p>
+            <p class="heading">APPLICATION BY GUARANTOR TO INITIATE INSOLVENCY RESOLUTION PROCESS</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>[Under <ref href="#rule_6">rule 6 of the Insolvency and Bankruptcy (Application to Adjudicating Authority for Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Rules, 2019</ref>]</p>
+                <p>[Date]</p>
+                <p>To</p>
+                <p>The Adjudicating Authority</p>
+                <p>[Address]</p>
+                <p>From</p>
+                <p>[Name and address of the guarantor]</p>
+                <p>In the matter of [name of the guarantor]</p>
+                <p>Subject: Application to initiate insolvency resolution process in respect of [name of the guarantor].</p>
+                <p>Madam/Sir,</p>
+                <p>I/We hereby submit this application to initiate an insolvency resolution process in respect of [name of guarantor]. The details for the purpose of this application are set out below-</p>
+                <p>Part-I</p>
+                <p>PARTICULARS OF THE GUARANTOR</p>
+                <p>1. Title and full name</p>
+                <p>2. Date of birth and e-mail address</p>
+                <p>3. Any other name, if any, by which the guarantor is or has</p>
+                <p>been known</p>
+                <p>4. Address:</p>
+                <p>(i) Present</p>
+                <p>(ii) Permanent</p>
+                <p>(iii) Business</p>
+                <p>5. Occupation/ Business/ Profession</p>
+                <p>6. Annual income in the preceding financial year (in Rs.)</p>
+                <p>7. List of associates of the guarantor, including relatives, who Name Age Address</p>
+                <p>are its creditors</p>
+                <p>8. Bank account details (Joint and Several) Account IFSC code Name of Bank and</p>
+                <p>number Branch address</p>
+                <p>9. Identification number Aadhaar Passport PAN GSTIN</p>
+                <p>number number</p>
+                <p>10. Contact No.(s) Home Mobile Business</p>
+                <p>11. List of assets of guarantor and immediate family as on the Immovable Description Estimated Excluded</p>
+                <p>application date. value asset or not</p>
+                <p>Note: This will include all assets of guarantor, irrespective</p>
+                <p>of them being excluded assets. Please mention which</p>
+                <p>Movable Description Estimated Excluded</p>
+                <p>assets may be excluded assets.</p>
+                <p>value asset or not</p>
+                <p>Vehicles</p>
+                <p>Shares in</p>
+                <p>listed</p>
+                <p>companies</p>
+                <p>Shares in</p>
+                <p>other</p>
+                <p>companies</p>
+                <p>Life insurance</p>
+                <p>policy</p>
+                <p>Jewellery</p>
+                <p>Pension</p>
+                <p>policy</p>
+                <p>Investment in</p>
+                <p>mutual funds</p>
+                <p>Investment in</p>
+                <p>other funds</p>
+                <p>Investment in</p>
+                <p>partnerships</p>
+                <p>and other</p>
+                <p>business</p>
+                <p>concerns</p>
+                <p>Any other</p>
+                <p>movable</p>
+                <p>property</p>
+                <p>12. Number of directorships held in the last three preceding</p>
+                <p>years (along with name of company in which directorship</p>
+                <p>is held) and CIN of such companies</p>
+                <p>13. Marital status (single, married, divorced, widowed, co-</p>
+                <p>habiting, separated, or specify if any other)</p>
+                <p>14. Details regarding guarantee(s) given by guarantor (in addition to information in serial numbers 1-13 of this part)-</p>
+                <p>Name of corporate debtor for which guarantee is given</p>
+                <p>Any current or past position held in the corporate debtor</p>
+                <p>Identification number of corporate debtor</p>
+                <p>Whether corporate debtor is an associate</p>
+                <p>Any securities held in corporate debtor for whom</p>
+                <p>guarantee is given</p>
+                <p>Whether the guarantee has been invoked and proof thereof.</p>
+                <p>15. Where the guarantor is not a resident in India, the name</p>
+                <p>and address of the person authorised to accept the service</p>
+                <p>of process on guarantor’s behalf, along with the authority</p>
+                <p>letter.</p>
+                <p>Part – II</p>
+                <p>[Please complete this part if you have been self-employed, or a partner in a firm. If not, go to part III]</p>
+                <p>BUSINESS PARTICULARS OF GUARANTOR</p>
+                <p>1. Name of business and form of business</p>
+                <p>2. Details of registration, if any</p>
+                <p>3. Description of business</p>
+                <p>4. Business address</p>
+                <p>5. Annual income of guarantor</p>
+                <p>6. If business organisation is a firm, mention the details below.</p>
+                <p>(i) Date of joining firm</p>
+                <p>(ii) Capital subscription as per latest balance sheet</p>
+                <p>(iii) Profit sharing as per latest balance sheet</p>
+                <p>(iv) Name, address and authority of person submitting application on behalf</p>
+                <p>of the firm</p>
+                <p>Part - III</p>
+                <p>PARTICULARS OF DEBT [CREDITOR WISE, AS APPLICABLE]</p>
+                <p>1. Name(s) of creditor(s)</p>
+                <p>2. Address Present Permanent Business</p>
+                <p>3. Total debt (including any interest or penalties)</p>
+                <p>4. Amount of debt in default</p>
+                <p>5. Interest or penalties, if any</p>
+                <p>6. Date when the debt was due</p>
+                <p>7. Date when the default occurred</p>
+                <p>8. Nature of the debt</p>
+                <p>9. Name, address and other particulars of corporate debtor</p>
+                <p>10. Secured debt including particulars of security held, the date</p>
+                <p>of its creation, estimated value of security as per the creditor</p>
+                <p>and details of security</p>
+                <p>11. Unsecured debt</p>
+                <p>12. Details of retention of title arrangements (if any) in respect</p>
+                <p>of goods to which the debt refers</p>
+                <p>13. Record of default with the information utility, if any</p>
+                <p>14. List of documents attached to this application in order to</p>
+                <p>prove the existence of debt and the amount in default</p>
+                <p>15. Statement by guarantor in respect of excluded debts I [guarantor] hereby state that the debt(s) for</p>
+                <p>which the insolvency resolution process application is filed does not include any-</p>
+                <p>(i) liability to pay fine imposed by a court or tribunal;</p>
+                <p>(ii) liability to pay damages for</p>
+                <p>negligence, nuisance or breach of a statutory, contractual or other legal obligation;</p>
+                <p>(iii) liability to pay maintenance to any person under any law for the time being in force;</p>
+                <p>(iv) liability in relation to a student loan;</p>
+                <p>(v) any other debt prescribed under section 79(15)(e) of the Code.</p>
+                <p>Part IV</p>
+                <p>PARTICULARS OF &amp; DECLARATION BY RESOLUTION PROFESSIONAL (IF APPLICATION FILED THROUGH RESOLUTION PROFESSIONAL)</p>
+                <p>1. Title and full name</p>
+                <p>2. Address Present Permanent Business</p>
+                <p>3. E-mail address(es)</p>
+                <p>4. Contact number Home Mobile Business</p>
+                <p>5. Declaration by resolution professional I, [name of insolvency professional], an insolvency professional enrolled with [name of insolvency professional agency] having registration number [registration number] have been proposed as the resolution professional by [name of applicant guarantor] in connection with the proposed insolvency resolution process of [name of the guarantor].</p>
+                <p>I hereby:</p>
+                <p>(i) agree to accept appointment as the resolution professional if an order of appointment is passed by the Adjudicating Authority;</p>
+                <p>(ii) state that the registration number allotted to me by the Board is [insert registration number] and that I am currently qualified to practice as an insolvency professional;</p>
+                <p>(iii) disclose that I am currently serving as an insolvency professional / resolution professional / liquidator/ bankruptcy trustee in [insert number and details of the proceedings];</p>
+                <p>(iv) certify that there are no disciplinary proceedings pending against me with the Board or [name of the insolvency professional agency he is a member of];</p>
+                <p>(v) affirm that I am eligible to be appointed as a resolution professional in respect of the guarantor in accordance with the <ref href="/akn/in/act/regulation/ibbi/2019/REG050">Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019</ref>;</p>
+                <p>(vi) make the following disclosures in accordance with the code of conduct for insolvency professionals as set out in the <ref href="/akn/in/act/regulation/ibbi/2016/REG003">Insolvency and Bankruptcy Board of India (Insolvency Professionals) Regulations, 2016</ref> [insert disclosures, if any].</p>
+                <p>(Signature of the insolvency professional)</p>
+                <p>(Name in block letters)</p>
+                <p>[Name of the guarantor] has paid the requisite fee for this application through [state means of payment] on [date].</p>
+                <p>Yours sincerely,</p>
+                <p>DECLARATION</p>
+                <p>Signature of guarantor / person authorised to act on behalf of the guarantor [Please enclose the authorisation document if this application is being submitted on behalf of the guarantor]</p>
+                <p>Name in block letters</p>
+                <p>Address of person signing</p>
+                <p>I, [Name of applicant], currently residing at [insert address], hereby declare and state as follows:--</p>
+                <p>1. In respect of this application for insolvency resolution process, I have relied on the documents specified below: [Please list the documents relied on].</p>
+                <p>2. The contents of the said application along with the said documents are true, valid and genuine to the best of my knowledge, information and belief and nothing material facts have been concealed therefrom.</p>
+                <p>Date:</p>
+                <p>Place:</p>
+                <p>(Signature of the applicant)</p>
+                <p>VERIFICATION</p>
+                <p>I, [name of applicant], do hereby verify that the contents of this application are true and correct to my knowledge and belief. Nothing is false and no material has been concealed therefrom.</p>
+                <p>Verified at ______ on this ______ day of ______ 201__</p>
+                <p>________</p>
+                <p>(Signature of the Applicant)</p>
+                <p>ATTACHMENTS: List of documents to be appended to the application:</p>
+                <p>1. All documents mentioned in serial number 14 of Part III of this form.</p>
+                <p>2. Copy of the income tax returns with detailed computation of the income of the guarantor, or the firm, as the case may be, for the previous three years.</p>
+                <p>3. Copy of the personal guarantee contract.</p>
+                <p>4. Copies of entries in a bankers’ book in accordance with the Bankers Books Evidence Act, 1891 (18 of 1891)</p>
+                <p>5. The latest and complete copy of the financial contract reflecting all amendments and waivers to date.</p>
+                <p>6. Copies of relevant ownership and title documents for all assets.</p>
+                <p>7. Copy of the authorisation, wherever required under this form.</p>
+                <p>8. Proof that the application fee has been paid.</p>
+                <p>9. Documentary evidence of all information sought in each entry for each Part of the form.</p>
+                <p>10. A statement of affairs of the guarantor made up to a date not earlier than seven days from the date of the application including the following information and supporting documents, namely:-</p>
+                <p>(i) guarantor’s assets (inclusive of assets which may be excluded assets) and liabilities for the previous three years;</p>
+                <p>(ii) secured and unsecured debts (inclusive of excluded debts mentioned in serial number 15 of Part III of the form) with names of the creditors, and all requisite details for the previous three years;</p>
+                <p>(iii) particulars of debt owed by guarantor to associates of the corporate debtor for the previous three years;</p>
+                <p>(iv) guarantees given in relation to any of the debts of the corporate debtor, and if any of the guarantors is an associate of the corporate debtor;</p>
+                <p>(v) financial statements with all annexures and schedules for the business owned by the guarantor, or of the firm in which the guarantor is a partner, as the case may be, for the previous three years, if applicable;</p>
+                <p>(vi) wealth tax statements, if any, filed by the guarantor, for the previous five years;</p>
+                <p>(vii) income statement of the guarantor, for the previous three years;</p>
+                <p>(viii) payment of indirect taxes including GST for the previous three years.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2019/854E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2019/854E" />
+                <FRBRalias value="The Insolvency and Bankruptcy (Application to Adjudicating Authority for Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Rules, 2019: FORM B" name="title" />
+                <FRBRdate date="2019-11-15" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="854E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2019/854E/eng@2019-12-01/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2019/854E/eng@2019-12-01" />
+                <FRBRdate date="2019-12-01" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2019/854E/eng@2019-12-01/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2019/854E/eng@2019-12-01.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM B</p>
+            <p class="reference">[See rule 7(1)]</p>
+            <p class="heading">FORM OF DEMAND NOTICE</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>[Under <ref href="#rule_7__subrule_1" bnl:basis="inferred">rule 7(1)</ref> of the Insolvency and Bankruptcy (Application to Adjudicating Authority for Insolvency Resolution Process of Personal Guarantors to Corporate Debtors) Rules, 2019]</p>
+                <p>[Date]</p>
+                <p>To</p>
+                <p>[Name and address of the guarantor]</p>
+                <p>From</p>
+                <p>[Name and address of the creditor]</p>
+                <p>Subject: Demand notice in respect of unpaid debt in default due from [corporate debtor] under the Code.</p>
+                <p>Madam/Sir,</p>
+                <p>1. This letter is a demand notice of unpaid debt in default due from [name of corporate debtor].</p>
+                <p>2. Please find particulars of the unpaid debt in default below:</p>
+                <p>PARTICULARS OF DEBT</p>
+                <p>1. Total outstanding debt (including any interest or penalties)</p>
+                <p>2. Amount of debt in default</p>
+                <p>3. Date when the debt was due</p>
+                <p>4. Date when the default occurred</p>
+                <p>5. Nature of the debt</p>
+                <p>6. Secured debt including particulars of security held, the date of its</p>
+                <p>creation, its estimated value as per the creditor (as applicable), and</p>
+                <p>details of securities</p>
+                <p>7. Unsecured debt (as applicable)</p>
+                <p>8. Details of retention of title arrangements (if any) in respect of goods to</p>
+                <p>which the debt refers (attach a copy)</p>
+                <p>9. Particulars of an order of a court, tribunal or arbitral panel adjudicating</p>
+                <p>on the default, if any (attach a copy of the order)</p>
+                <p>10. Record of default with the information utility, if any (attach a copy)</p>
+                <p>11. Details of succession certificate, or probate of a WILL, or letter of</p>
+                <p>administration, or court decree (as may be applicable), under the</p>
+                <p>Indian Succession Act, 1925 (10 of 1925)</p>
+                <p>(attach a copy)</p>
+                <p>12. Provision of law, contract or other document under which debt has</p>
+                <p>become due (attach a copy)</p>
+                <p>13. A statement of bank account where deposits are made or credits</p>
+                <p>received normally by the creditor in respect of the debt of the</p>
+                <p>corporate debtor, from the date on which the debt was incurred</p>
+                <p>14. List of documents attached to this notice in order to prove the</p>
+                <p>existence of debt and the amount in default</p>
+                <p>3. If you believe that the debt has been repaid before the receipt of this notice, please demonstrate such repayment by sending to us, within fourteen days of receipt of this notice, the following:--</p>
+                <p>(a) an attested copy of the record of electronic transfer of the unpaid amount from the bank account of the guarantor; or</p>
+                <p>(b) evidence of encashment of cheque for the unpaid amount issued by the guarantor; or</p>
+                <p>(c) an attested copy of any record that [name of the creditor] has received the payment.</p>
+                <p>4. The undersigned request you to unconditionally pay the unpaid debt in default in full within fourteen days from the receipt of this letter failing which insolvency resolution process, under the Code, shall be initiated against you</p>
+                <p>Yours sincerely,</p>
+                <p>Signature of creditor/person authorised to act on behalf of the creditor [Please enclose the authorisation document if this notice is being issued on behalf of the creditor]</p>
+                <p>Name in block letters</p>
+                <p>Address of person signing</p>
+                <p>Instructions</p>
+                <p>1. Please serve a copy of this notice on the guarantor, fourteen days in advance of filing an application under section 95 of the Code.</p>
+                <p>2. Please attach a copy of such served notice with the application made by the creditor to the Adjudicating Authority.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2019/854E/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2019/854E" />
+                <FRBRalias value="The Insolvency and Bankruptcy (Application to Adjudicating Authority for Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Rules, 2019: FORM C" name="title" />
+                <FRBRdate date="2019-11-15" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="854E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2019/854E/eng@2019-12-01/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2019/854E/eng@2019-12-01" />
+                <FRBRdate date="2019-12-01" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2019/854E/eng@2019-12-01/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2019/854E/eng@2019-12-01.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM C</p>
+            <p class="reference">[See rule 7(2)]</p>
+            <p class="heading">APPLICATION BY CREDITOR TO INITIATE INSOLVENCY RESOLUTION PROCESS</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__intro">
+              <content>
+                <p>[Under <ref href="#rule_7__subrule_2">rule 7(2) of the Insolvency and Bankruptcy (Application to Adjudicating Authority for Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Rules, 2019</ref>]</p>
+                <p>[Date]</p>
+                <p>To</p>
+                <p>The Adjudicating Authority</p>
+                <p>[Address]</p>
+                <p>From</p>
+                <p>[Name and address of the creditor]</p>
+                <p>In the matter of [name of the guarantor]</p>
+                <p>Subject: Application to initiate insolvency resolution process in respect of [name of the guarantor] under the Code.</p>
+                <p>Madam/Sir,</p>
+                <p>[Name of the creditor], hereby submits this application to initiate an insolvency resolution process in the case of [name of guarantor].</p>
+                <p>The details for the purpose of this application are set out below:</p>
+                <p>Part - I</p>
+                <p>PARTICULARS OF APPLICANT</p>
+                <p>1. Title and full name</p>
+                <p>2. Date of birth and e-mail address</p>
+                <p>3. Contact number(s) Home Mobile Business</p>
+                <p>4. Identification number Aadhaar number CIN PAN GSTIN</p>
+                <p>5. Address Present Permanent Business</p>
+                <p>6. Bank Account details (Joint and Several) Account IFSC Code Name of the Bank</p>
+                <p>number and Branch</p>
+                <p>Address</p>
+                <p>Part – II</p>
+                <p>PARTICULARS OF THE GUARANTOR</p>
+                <p>1. Title and full name</p>
+                <p>2. Date of birth and e-mail address (to the extent</p>
+                <p>known)</p>
+                <p>3. Any other name by which the guarantor is or has</p>
+                <p>been known (as applicable) (to the extent known)</p>
+                <p>4. Address Present Permanent Business</p>
+                <p>5. Occupation/ Business/ Profession</p>
+                <p>6. Annual income (to the extent known)</p>
+                <p>7. List of associates of the guarantor, including Name Age Address</p>
+                <p>relatives, who may be creditors (to the extent</p>
+                <p>known)</p>
+                <p>8. Bank account details (Joint and Several) Account IFSC Code Name of the bank</p>
+                <p>number and Branch</p>
+                <p>address</p>
+                <p>9. Identification number Aadhaar Passport PAN GSTIN</p>
+                <p>number number</p>
+                <p>10. Contact number(s) Home Mobile Business</p>
+                <p>11. List of assets of guarantor as on the application date (to the extent known)</p>
+                <p>Note: this will include all assets of guarantor, irrespective of them being excluded assets.</p>
+                <p>Immovable Description Estimated value Excluded asset or not</p>
+                <p>Movable Description Estimated value Excluded asset or not</p>
+                <p>Vehicles</p>
+                <p>Shares in</p>
+                <p>listed</p>
+                <p>companies</p>
+                <p>Shares in</p>
+                <p>other</p>
+                <p>companies</p>
+                <p>Life</p>
+                <p>insurance</p>
+                <p>policy</p>
+                <p>Jewellery</p>
+                <p>Pension</p>
+                <p>policy</p>
+                <p>Investment</p>
+                <p>in mutual</p>
+                <p>funds</p>
+                <p>Investment</p>
+                <p>in other</p>
+                <p>funds</p>
+                <p>Investment</p>
+                <p>in</p>
+                <p>partnerships</p>
+                <p>and other</p>
+                <p>business</p>
+                <p>concerns</p>
+                <p>Any other</p>
+                <p>movable</p>
+                <p>property</p>
+                <p>12. Number of directorships held in the preceding three</p>
+                <p>years (along with name of company in which</p>
+                <p>directorship is held) and CIN of such companies</p>
+                <p>13. Marital status (single, married, divorced, widowed,</p>
+                <p>co-habiting, separated, or specify any other) (to the</p>
+                <p>extent known)</p>
+                <p>14. Details regarding personal guarantor (in addition to information in serial numbers 1-13 of this part) -</p>
+                <p>Name of corporate debtor for which guarantee is</p>
+                <p>given</p>
+                <p>Any current or past position held in the corporate</p>
+                <p>debtor (to the extent known)</p>
+                <p>Identification number of the corporate debtor</p>
+                <p>Whether corporate debtor is an associate (to the</p>
+                <p>extent known)</p>
+                <p>Any securities held in corporate debtor for whom</p>
+                <p>guarantee is given</p>
+                <p>15. Where the guarantor is not resident in India, the</p>
+                <p>name and address of person resident in India</p>
+                <p>authorised to accept the service of process on</p>
+                <p>guarantor’s behalf</p>
+                <p>Part-III</p>
+                <p>PARTICULARS OF DEBT</p>
+                <p>1. Total debt (including any interest or penalties)</p>
+                <p>2. Amount in default</p>
+                <p>3. Date on which debt was due</p>
+                <p>4. Date on which default occurred</p>
+                <p>5. Nature of the debt</p>
+                <p>6. Secured debt including particulars of security</p>
+                <p>held, the date of its creation, its estimated value</p>
+                <p>as per the creditor (as applicable)</p>
+                <p>7. Unsecured debt (as applicable)</p>
+                <p>8. Details of retention of title arrangements (if</p>
+                <p>any) in respect of goods to which the debt</p>
+                <p>refers (attach a copy)</p>
+                <p>9. Details of any mutual credit, mutual debts, or</p>
+                <p>other mutual dealings between the guarantor</p>
+                <p>and the creditor, which may be set-off against</p>
+                <p>the claim (attach proof)</p>
+                <p>10. Particulars of an order of a court, tribunal or</p>
+                <p>arbitral panel adjudicating on the default, if</p>
+                <p>any (attach a copy of the order)</p>
+                <p>11. Record of default with the information utility,</p>
+                <p>if any (attach a copy)</p>
+                <p>12. Details of succession certificate, or probate of</p>
+                <p>a will, or letter of administration, or court</p>
+                <p>decree (as may be applicable), under the Indian</p>
+                <p>Succession Act, 1925 (10 of 1925)</p>
+                <p>(attach a copy)</p>
+                <p>13. Provision of law, contract or other document</p>
+                <p>under which debt has become due (attach a</p>
+                <p>copy)</p>
+                <p>14. A statement of bank account where deposits</p>
+                <p>are made or credits received normally by the</p>
+                <p>creditor in respect of the debt of the corporate</p>
+                <p>debtor, from the date on which the debt was</p>
+                <p>incurred (attach a copy)</p>
+                <p>15. List of documents attached to this application</p>
+                <p>in order to prove the existence of debt and the</p>
+                <p>amount in default</p>
+                <p>16. Statement by creditor in respect of excluded debts</p>
+                <p>I [creditor] hereby state that the debt(s) for which the insolvency resolution process application is filed does not include any-</p>
+                <p>(i) liability to pay fine imposed by a court or tribunal;</p>
+                <p>(ii) liability to pay damages for negligence, nuisance or breach of a statutory, contractual or other legal obligation;</p>
+                <p>(iii) liability to pay maintenance to any person under any law for the time being in force;</p>
+                <p>(iv) liability in relation to a student loan;</p>
+                <p>(v) any other debt prescribed under section 79(15)(e) of the Code.</p>
+                <p>17. If you are a secured creditor, tick the applicable box in the right column relating to forfeiture of right to enforce security during the period of the repayment plan, which will determine the voting share as per section 110 of the Code</p>
+                <p>□ I agree to forfeit my right to enforce my security [insert description] during the period of the repayment plan.</p>
+                <p>□ I do not agree to forfeit my right to enforce my security [insert description] during the period of the repayment plan.</p>
+                <p>Part-IV</p>
+                <p>PARTICULARS OF &amp; DECLARATION BY INSOLVENCY PROFESSIONAL (IF APPLICATION FILED THROUGH INSOLVENCY PROFESSIONAL)</p>
+                <p>1. Title and full name</p>
+                <p>2. Address Present Permanent Business</p>
+                <p>3. E-mail address(es)</p>
+                <p>4. Contact number Home Mobile Business</p>
+                <p>5. Declaration by insolvency professional</p>
+                <p>I, [name of insolvency professional], an insolvency professional enrolled with [name of insolvency professional agency] having registration number [registration number.] have been proposed as the resolution professional by [name of applicant guarantor] in connection with the proposed insolvency resolution process of [name of the guarantor].</p>
+                <p>I hereby:</p>
+                <p>(i) agree to accept appointment as the resolution professional if an order of appointment is passed by the Adjudicating Authority;</p>
+                <p>(ii) state that the registration number allotted to me by the Board is [insert registration number] and that I am currently qualified to practice as an insolvency professional;</p>
+                <p>(iii) disclose that I am currently serving as an interim resolution professional / resolution professional / authorized representative / liquidator/ bankruptcy trustee in [insert number and details of the proceedings];</p>
+                <p>(iv) certify that there are no disciplinary proceedings pending against me with the Board or [name of the insolvency professional agency he is a member of];</p>
+                <p>(v) affirm that I am eligible to be appointed as a resolution professional in respect of the guarantor in accordance with the <ref href="/akn/in/act/regulation/ibbi/2019/REG050">Insolvency and Bankruptcy Board of India (Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Regulations, 2019</ref>;</p>
+                <p>(vi) make the following disclosures in accordance with the code of conduct for insolvency professionals as set out in the <ref href="/akn/in/act/regulation/ibbi/2016/REG003">Insolvency and Bankruptcy Board of India (Insolvency Professionals) Regulations, 2016</ref> [insert disclosures, if any].</p>
+                <p>(Signature of the insolvency professional)</p>
+                <p>[Name of the creditor] has paid the requisite fee for this application through [state means of payment] on [date].</p>
+                <p>Yours sincerely,</p>
+                <p>Signature of creditor/ person authorised to act on behalf of the creditor [Please enclose the authorisation document if this application is being submitted on behalf of the creditor]</p>
+                <p>Name in block letters</p>
+                <p>Address of person signing</p>
+                <p>List of documents to be attached to the application:</p>
+                <p>1. All documents mentioned in serial number. 15 of Part III of this form.</p>
+                <p>2. Copy of the demand notice served on the guarantor in Form B.</p>
+                <p>3. Copy of the income tax returns with detailed computation of the income of the guarantor, or the firm, as the case may be, for the previous three years, if available.</p>
+                <p>4. Copy of the personal guarantee contract.</p>
+                <p>5. Copy of the authorisation, wherever required under this form.</p>
+                <p>6. Proof that the application fee has been paid.</p>
+                <p>7. Documents evidencing the debt and the default in relation to the debt, as may have been provided by the guarantor at any point in time, if available.</p>
+                <p>8. Documents evidencing the assets, liabilities, income and any other relevant information as may have been provided by the guarantor at any point in time, if available.</p>
+                <p>9. Documentary evidence of all information sought in each entry for each Part of the form.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2019/854E/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2019/854E" />
+                <FRBRalias value="The Insolvency and Bankruptcy (Application to Adjudicating Authority for Insolvency Resolution Process for Personal Guarantors to Corporate Debtors) Rules, 2019: Form D" name="title" />
+                <FRBRdate date="2019-11-15" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="854E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2019/854E/eng@2019-12-01/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2019/854E/eng@2019-12-01" />
+                <FRBRdate date="2019-12-01" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2019/854E/eng@2019-12-01/!schedule_4.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2019/854E/eng@2019-12-01.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form D</p>
+            <p class="reference">[See rule 11(2)]</p>
+            <p class="heading">APPLICATION FOR WITHDRAWAL OF INSOLVENCY RESOLUTION PROCESS</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_4__wrap_1" name="formTitle">
+              <content>
+                <p>[Under <ref href="#rule_11__subrule_2" bnl:basis="inferred">rule 11</ref> (2) of the Insolvency and Bankruptcy (Application to Adjudicating Authority for Insolvency Resolution Process for Personal Guarantors) Rules, 2019]</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_2" name="form">
+              <content>
+                <p>[Date]</p>
+                <p>To</p>
+                <p>The Adjudicating Authority</p>
+                <p>[Address]</p>
+                <p>From</p>
+                <p>[Name and address of applicant]</p>
+                <p>In the matter of [name of guarantor]</p>
+                <p>Subject: Withdrawal of application for insolvency resolution process of [name of guarantor] admitted on …….</p>
+                <p>1. [Name of applicant], had filed an application bearing [particulars of application, i.e, diary number/ case number] on [date of filing] before the Adjudicating Authority under [Section 94/ Section 95] of the Code. The said application was admitted by the Adjudicating Authority on [date] bearing [case number].</p>
+                <p>2. I hereby withdraw the application bearing [particulars of application i.e, diary number/ case number] filed by[ name of applicant] before the Adjudicating Authority under [Section 94/ Section 95] of the Code.</p>
+                <p>3. The creditor(s) have approved the request for withdrawal of the application under <ref href="#rule_11">rule 11</ref>.</p>
+                <p>4. I have been authorised by the applicant to file this application of withdrawal with the Adjudicating Authority.(strike out if not applicable)</p>
+                <p>5. The required bank guarantee towards estimated cost incurred in the process by the resolution professional is attached.</p>
+                <p>(Signature of the applicant or person authorised by the applicant)</p>
+                <p>Date:</p>
+                <p>Place:</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

@@ -1,0 +1,1537 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="regulation" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/regulation/cci/2024/7/!main" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2024/7" />
+          <FRBRalias value="The Competition Commission of India (Combinations) Regulations, 2024" name="title" />
+          <FRBRalias value="CCI/CD/Comb. Regl./2024" name="notificationNumber" />
+          <FRBRdate date="2024-09-09" name="publication" />
+          <FRBRauthor href="#cci" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="regulation" />
+          <FRBRnumber value="7" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10/!main" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10" />
+          <FRBRdate date="2024-09-10" name="version" />
+          <FRBRauthor href="#cci" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10/!main.xml" />
+          <FRBRuri value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2024-09-09" name="Gazette of India, Extraordinary, Part III, Section 4" showAs="Gazette of India" number="703" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2024-09-09" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20240910_1" date="2024-09-10" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_64__subsec_1" />
+            <source href="/akn/in/act/2003/12/~sec_64__subsec_2__cl_b" />
+            <source href="/akn/in/act/2003/12/~sec_64__subsec_2__cl_c" />
+            <source href="/akn/in/act/2003/12/~sec_64__subsec_2__cl_ca" />
+            <source href="/akn/in/act/2003/12/~sec_64__subsec_2__cl_cb" />
+            <source href="/akn/in/act/2003/12/~sec_64__subsec_2__cl_cc" />
+            <source href="/akn/in/act/2003/12/~sec_64__subsec_2__cl_f" />
+            <source href="/akn/in/act/2003/12/~sec_64__subsec_2__cl_fc" />
+            <source href="/akn/in/act/2003/12/~sec_6__subsec_2" />
+            <source href="/akn/in/act/2003/12/~sec_6__subsec_4" />
+            <source href="/akn/in/act/2003/12/~sec_6A" />
+            <source href="/akn/in/act/2003/12/~sec_29A__subsec_2" />
+            <destination href="/akn/in/act/regulation/cci/2024/7" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20240910_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10" showAs="The Competition Commission of India (Combinations) Regulations, 2024" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCOrganization eId="cci" href="/ontology/organization/in/cci" showAs="Competition Commission of India" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docProponent">THE COMPETITION COMMISSION OF INDIA</p>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2024-09-09">New Delhi, the 9th September, 2024</docDate>
+      </p>
+      <p class="docTitle">The Competition Commission of India (Combinations) Regulations, 2024</p>
+      <p>
+        <docNumber>(No. 07 of 2024)</docNumber>
+      </p>
+    </preface>
+    <preamble>
+      <p>F.No.CCI/CD/Comb. Regl./2024-- In exercise of the powers conferred by sub-section (1) and clauses (b), (c), (ca), (cb), (cc), (f) and (fc) of sub-section (2) of section 64 read with sub-sections (2) and (4) of section 6, section 6A and sub-section (2) of section 29A of the Competition Act, 2002 (12 of 2003), the Competition Commission of India hereby makes the following regulations, namely: -</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num bnl:basis="inferred" bnl:printed="1. 1.">1.<authorialNote eId="rule_1__note_num" marker="*" placement="side">
+            <p>Printed “1. 1. Short title and commencement.”: the number is printed twice.</p>
+          </authorialNote>
+        </num>
+        <heading>Short title and commencement.</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These regulations may be called the Competition Commission of India (Combinations) Regulations, 2024.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on 10th day of September, 2024.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions.</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these regulations, unless the context otherwise requires, —</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Competition Act, 2002 (12 of 2003) as amended from time to time;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Parties to the combination” means persons or enterprises entering into the combination and shall include the combined entity if the combination has come into effect;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Relevant date” means the date on which the approval of the proposal relating to merger or amalgamation is accorded by board of directors or the date of execution of agreement or the date of such other document for acquisition or acquiring of control referred to in sub-section (2) of Section 6 of the Act.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>For the purposes of these regulations, reference to “days” shall mean calendar days unless otherwise specified in these regulations or the Act.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_2__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Words and expressions used but not defined in these regulations shall have the same meaning respectively as assigned to them in the Act or the rules or regulations framed thereunder or in the Companies Act, 2013 (18 of 2013).</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Power to determine procedure in certain circumstances.</heading>
+        <content>
+          <p>In a situation not provided for in these regulations or the <ref href="/akn/in/act/regulation/cci/2024/8">Competition Commission of India (General) Regulations, 2024</ref>, the Commission may determine the procedure, in such matters, if so required.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Value of transaction and substantial business operations in India.</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The value of transaction for the purpose of clause (d) of section 5 of the Act shall include every valuable consideration, whether direct or indirect, immediate or deferred, cash or otherwise, including but not limited to the consideration, —</p>
+          </intro>
+          <clause eId="rule_4__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>for any covenant, undertaking, obligations or restrictions imposed on seller or any other person, if such consideration is agreed separately;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>for all inter-connected steps and transactions, as provided in sub-regulation <ref href="#rule_9__subrule_4">(4)</ref> and <ref href="#rule_9__subrule_5">(5)</ref> of regulation 9 of these regulations;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>payable during two years from the date on which the transaction would come into effect for arrangement(s) entered into as a part of the transaction or incidental thereto including but not limited to technology assistance, licensing of intellectual property rights, usage rights of any product, service or facility, supply of raw materials or finished goods, branding and marketing;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>for call option and shares to be acquired thereof assuming full exercise of such option;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>payable, as per best estimates, based on the future outcome specified under the transaction documents.</p>
+            </content>
+          </clause>
+          <hcontainer eId="rule_4__subrule_1__hcontainer_1" name="explanation">
+            <num>Explanation. ─</num>
+            <intro>
+              <p>For the purpose of this sub-regulation,</p>
+            </intro>
+            <clause eId="rule_4__subrule_1__hcontainer_1__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the value of future payments shall not be discounted to present value;</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_1__hcontainer_1__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>the rate of conversion of foreign currency into Indian Rupees shall be average spot rate for last six months quoted by the Reserve Bank of India from the relevant date;</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_1__hcontainer_1__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>value of transaction shall include consideration for any acquisition by one of the parties or its group entity in the enterprise being acquired or merged or amalgamated in the transaction, anytime during the period of two years before the relevant date;</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_1__hcontainer_1__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>in case of implementation of an open offer under the regulations issued by Securities and Exchange Board of India or any other law for the time being in force, the person required to give notice shall assume full subscription to the offer for the purpose of computation of value of transaction;</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_1__hcontainer_1__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>the value of transaction does not include transaction costs such as fees payable for legal advice, to investment banks, to regulators, to statutory authorities, etc.;</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_1__hcontainer_1__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>In case of merger or amalgamation or where true and complete value of the transaction is not recorded in transaction documents, the value of that transaction or component thereof shall be the same as considered by the board of directors or any other approving authority of the person obligated to file notice under these regulations;</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_1__hcontainer_1__cl_g">
+              <num>(g)</num>
+              <content>
+                <p>if value of transaction cannot be established with reasonable certainty, by the board of directors or any other approving authority of the person obligated to file notice under these regulations, the value of the transaction may be considered as exceeding the amount specified in clause (d) of section 5 of the Act;</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_1__hcontainer_1__cl_h">
+              <num>(h)</num>
+              <content>
+                <p>the best estimate shall be the estimate of the board of directors or any other approving authority of the person obligated to file notice under these regulations recorded by it in its approval. If the estimate is not recorded by the board of directors or any other approving authority of the person obligated to file notice in its approval, the maximum payable amount shall be considered as the best estimate.</p>
+              </content>
+            </clause>
+          </hcontainer>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>For the purpose of proviso to clause (d) of section 5 of the Act, the enterprise referred therein shall be deemed to have substantial business operations in India, if:</p>
+          </intro>
+          <clause eId="rule_4__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>for digital services provided, the number of its business users or end users in India is 10% or more of its total global number of such users; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_b">
+            <num>(b)</num>
+            <intro>
+              <p>its gross merchandise value for the period of twelve months preceding the relevant date in India is:</p>
+            </intro>
+            <subclause eId="rule_4__subrule_2__cl_b__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>10% or more of its total global gross merchandise value, and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_4__subrule_2__cl_b__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>more than rupees five hundred crores; or</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_c">
+            <num>(c)</num>
+            <intro>
+              <p>its turnover during the preceding financial year in India is:</p>
+            </intro>
+            <subclause eId="rule_4__subrule_2__cl_c__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>10% or more of its total global turnover derived from all the products and services, and</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_4__subrule_2__cl_c__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>more than rupees five hundred crores.</p>
+              </content>
+            </subclause>
+          </clause>
+          <hcontainer eId="rule_4__subrule_2__hcontainer_1" name="explanation">
+            <num>Explanation 1.─</num>
+            <content>
+              <p>
+                <ref href="#rule_4__subrule_2__cl_b__subcl_ii">Sub-clause (ii) of clause (b)</ref> and <ref href="#rule_4__subrule_2__cl_c__subcl_ii">sub-clause (ii) of clause (c)</ref> of this sub-regulation shall not apply to digital services.</p>
+            </content>
+          </hcontainer>
+          <hcontainer eId="rule_4__subrule_2__hcontainer_2" name="explanation">
+            <num>Explanation 2.─</num>
+            <intro>
+              <p>For the purpose of this sub-regulation,</p>
+            </intro>
+            <clause eId="rule_4__subrule_2__hcontainer_2__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>“gross merchandise value” means cash, receivables, or other consideration either for or facilitating, sale of goods and/ or provision of services, by an enterprise, on its own or as an agent or otherwise;</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_2__hcontainer_2__cl_b">
+              <num>(b)</num>
+              <content>
+                <p>where a portion of an enterprise or division or business is being acquired, taken control of, merged or amalgamated, the number of its business users or end users, gross merchandise value or turnover, as may be applicable, of the said portion or division or business attributable to it, shall be relevant business users or end users, gross merchandise value or turnover;</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_2__hcontainer_2__cl_c">
+              <num>(c)</num>
+              <content>
+                <p>proportion of business users or end users, shall be computed on the basis of average number of such users, for three hundred and sixty five days preceding the relevant date;</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_2__hcontainer_2__cl_d">
+              <num>(d)</num>
+              <content>
+                <p>Digital service means the provision of a service or one or more pieces of digital content, or any other activity by means of an internet whether for consideration or otherwise to the end user or business user, as the case may be;</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_2__hcontainer_2__cl_e">
+              <num>(e)</num>
+              <content>
+                <p>Business user means any natural or legal person supplying or providing goods or services, including through the use of digital services;</p>
+              </content>
+            </clause>
+            <clause eId="rule_4__subrule_2__hcontainer_2__cl_f">
+              <num>(f)</num>
+              <content>
+                <p>End user means any natural or legal person using digital services other than as a business user, for informational or transactional purpose.</p>
+              </content>
+            </clause>
+          </hcontainer>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Form of notice for the proposed combination.</heading>
+        <subrule eId="rule_5__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The notice under sub-section (2) of section 6 of the Act or clause (a) of section 6A of the Act, shall ordinarily be filed in Form I as specified in <ref href="#sched_1">schedule I</ref> to these regulations, duly filled in and accompanied by evidence of payment of requisite fee.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>Notwithstanding anything contained in <ref href="#rule_5__subrule_1">sub-regulation (1)</ref>, the person required to give notice may, at their option, give notice in Form II, as specified in <ref href="#sched_1">schedule I</ref> to these regulations, preferably in the instances where -</p>
+          </intro>
+          <clause eId="rule_5__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the parties to the combination are engaged in production, supply, distribution, storage, sale or trade of similar or identical or substitutable goods or provision of similar or identical or substitutable services and the combined market share of the parties to the combination after such combination is more than fifteen percent (15%) in any of the relevant markets;</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the parties to the combination are engaged at different stages or levels of the production chain in different markets, in respect of production, supply, distribution, storage, sale or trade in goods or provision of services, and their individual or combined market share is more than twenty five percent (25%) in any of the relevant markets.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_5__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The person required to give notice shall give notice in Form I or Form II, as specified in <ref href="#sched_1">schedule I</ref> to these regulations, as the case may be, in accordance with the notes to Form I and Form II issued by the Commission and published on its official website, from time to time.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>A notice under clause (a) of section 6A of the Act read with sub-regulation <ref href="#rule_5__subrule_1">(1)</ref> or <ref href="#rule_5__subrule_2">(2)</ref> of this regulation shall be given within thirty days from the date of first acquisition of shares pursuant to the implementation of an open offer or an acquisition of shares or securities convertible into other securities from various sellers, through a series of transactions on a regulated stock exchange, along with the declaration specified in <ref href="#sched_2">schedule II</ref> to these regulations and accompanied by evidence of payment of requisite fee.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The notice under sub-section (4) of section 6 of the Act shall be filed in Form I as specified in <ref href="#sched_1">schedule I</ref> to these regulations, duly filled in along with the declaration specified in <ref href="#sched_3">schedule III</ref> to these regulations, and accompanied by evidence of payment of requisite fee by the parties to the combination.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_6">
+          <num>(6)</num>
+          <intro>
+            <p>Having due regard to the provisions of <ref href="#rule_5__subrule_1">sub-regulation (1)</ref>, in cases where the notice is given in Form I and the Commission requires information in Form II to form prima facie opinion whether the combination is likely to cause or has caused appreciable adverse effect on competition within the relevant market, it shall direct the person required to give notice to file notice in Form II as specified in <ref href="#sched_1">schedule I</ref> to these regulations:</p>
+          </intro>
+          <proviso eId="rule_5__subrule_6__proviso_1">
+            <content>
+              <p>Provided that the fee already paid while giving notice in Form I shall be adjusted against the fee payable for giving notice in Form II if such notice is given within a period of forty-five days from the date of communication of the decision of the Commission.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_5__subrule_7">
+          <num>(7)</num>
+          <intro>
+            <p>The reference to the “board of directors” in clause (a) of sub-section (2) of section 6 of the Act, shall mean and include,—</p>
+          </intro>
+          <clause eId="rule_5__subrule_7__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the individual himself or herself including a sole proprietor of a proprietorship firm;</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_7__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the karta in case of a Hindu Undivided Family (HUF);</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_7__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>the board of directors in case of a company;</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_7__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>in case of a corporation established by or under any Central, State or Provincial Act or an association of persons or a body of individuals, whether incorporated or not, in India or outside India or any body corporate incorporated by or under the laws of a country outside India or a cooperative society registered under any law relating to cooperative societies or a local authority, the person or the body so empowered by the legal instrument that created the said bodies;</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_7__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>in the case of a firm, the partner(s) so authorized;</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_7__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>in the case of any other artificial juridical person not falling within any of the preceding sub-clauses, by that person or by some other person competent to act on his behalf.</p>
+            </content>
+          </clause>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Exercise of rights in case of open offer and acquisitions on stock exchanges.</heading>
+        <intro>
+          <p>In case of an acquisition in respect of which notice under clause (a) of section 6A of the Act is required to be given, the acquirer could, —</p>
+        </intro>
+        <clause eId="rule_6__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>avail economic benefits such as dividend or any other distribution, subscription to rights issue, bonus shares, stock-splits and buy-back of securities;</p>
+          </content>
+        </clause>
+        <clause eId="rule_6__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>exercise voting rights only in matters relating to liquidation and/or insolvency proceedings:</p>
+          </content>
+        </clause>
+        <proviso eId="rule_6__proviso_1">
+          <content>
+            <p>Provided that the acquirer, its group entities and other entities forming part of the same group including their affiliates shall not, directly or indirectly, influence the enterprise whose shares or securities are being acquired or any of its affiliate(s), in any manner whatsoever.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Request for confidentiality.</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Any request for confidentiality of information or documents submitted during the inquiry shall be duly considered by the Commission having due regard to the procedure laid down in the <ref href="/akn/in/act/regulation/cci/2024/8">Competition Commission of India (General) Regulations, 2024</ref>, as amended from time to time.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The request under <ref href="#rule_7__subrule_1">sub-regulation (1)</ref> shall clearly state the reasons, justification and implications for the business of the parties to the combination so that all relevant factors may be considered by the Commission while taking decision in the matter.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Failure to file notice.</heading>
+        <subrule eId="rule_8__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Where the parties to a combination fail to file notice under sub-section (2) or (4) of section 6 of the Act or clause (a) of section 6A of the Act or proviso to section 43A of the Act, the Commission may under sub-section (1) of section 20 of the Act, upon its own knowledge or information relating to such combination, inquire into whether such a combination has caused or is likely to cause an appreciable adverse effect on competition within India.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Where the Commission decides to commence an inquiry, referred to in <ref href="#rule_8__subrule_1">sub-regulation (1)</ref>, the Commission, without prejudice to any penalty which may be imposed or any prosecution which may be initiated under this Act, shall direct the person required to give notice to file notice in Form I or Form II as specified in <ref href="#sched_1">schedule I</ref> to these regulations, as decided by the Commission.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The notice, referred to in <ref href="#rule_8__subrule_2">sub-regulation (2)</ref>, shall be filed, within thirty days of receipt of communication from the Commission.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Obligation to file the notice.</heading>
+        <subrule eId="rule_9__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In case of an acquisition or acquiring of control of enterprise(s), the acquirer shall file the notice in Form I or Form II as specified in <ref href="#sched_1">schedule I</ref> to these regulations, as the case may be, which shall be duly signed by the person(s) as specified under <ref href="/akn/in/act/regulation/cci/2024/8/~rule_11">regulation 11</ref> of the <ref href="/akn/in/act/regulation/cci/2024/8">Competition Commission of India (General) Regulations, 2024</ref>:</p>
+          </intro>
+          <proviso eId="rule_9__subrule_1__proviso_1">
+            <content>
+              <p>Provided that in case of a company, apart from the persons specified under clause (c) of sub-regulation (1) of <ref href="/akn/in/act/regulation/cci/2024/8/~rule_11">regulation 11</ref> of the <ref href="/akn/in/act/regulation/cci/2024/8">Competition Commission of India (General) Regulations, 2024</ref>, Form I or Form II may also be signed by any person duly authorised by the company.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_9__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>In case the enterprise is being acquired without its consent, the acquirer shall furnish such information as is available to him, in Form I or Form II as specified in <ref href="#sched_1">schedule I</ref> to these regulations, as the case may be, relating to the enterprise being acquired:</p>
+          </intro>
+          <proviso eId="rule_9__subrule_2__proviso_1">
+            <content>
+              <p>Provided that all information required to be filed, relating to the enterprise being acquired without its consent shall be filed with the Commission within ten days from filing of the notice and in case the acquirer is not in a position to furnish all the required information in Form I or Form II, as the case may be, relating to the enterprise being acquired, the Commission may direct the enterprise being acquired to furnish such information as it deems fit and the time taken by the parties to the combination or the acquired enterprise, as the case may be, in furnishing the required information including document(s) shall be excluded from the time period provided in sub-section (2A) of section 6; sub-section (1B) of section 29; and sub-section(6) of section 31 of the Act.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_9__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>In case of a merger or an amalgamation, parties to the combination shall jointly file the notice in Form I or Form II as specified in <ref href="#sched_1">schedule I</ref> to these regulations, as the case may be, duly signed by the person as specified under <ref href="/akn/in/act/regulation/cci/2024/8/~rule_11">regulation 11</ref> of the <ref href="/akn/in/act/regulation/cci/2024/8">Competition Commission of India (General) Regulations, 2024</ref>:</p>
+          </intro>
+          <proviso eId="rule_9__subrule_3__proviso_1">
+            <content>
+              <p>Provided that in case of a company, apart from the person specified under clause (c) of sub-regulation (1) of <ref href="/akn/in/act/regulation/cci/2024/8/~rule_11">regulation 11</ref> of the <ref href="/akn/in/act/regulation/cci/2024/8">Competition Commission of India (General) Regulations, 2024</ref>, Form I or Form II may also be signed by any person duly authorised by the company.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_9__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Where the ultimate intended effect of a business transaction is achieved by way of a series of steps or smaller individual transactions which are inter-connected, one or more of which may amount to a combination, a single notice, covering all these transactions, shall be filed.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_9__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The requirement of filing notice under <ref href="#rule_5">regulation 5</ref> of these regulations shall be determined with respect to the substance of the transaction and any structure of the transaction(s), comprising a combination, that has the effect of avoiding notice in respect of the whole or a part of the combination shall be disregarded.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Obligation to pay the fee.</heading>
+        <subrule eId="rule_10__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The person filing notice under <ref href="#rule_5">regulation 5</ref> or <ref href="#rule_8">regulation 8</ref> of these regulations shall pay the fee as specified under <ref href="#rule_11">regulation 11</ref> of these regulations.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Where the notice is filed jointly, the fee shall be payable jointly or severally.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_11" period="#tg_1">
+        <num>11.</num>
+        <heading>Amount of Fee.</heading>
+        <intro>
+          <p>The amount of fee payable along with the notice in Form I or Form II as specified in <ref href="#sched_1">schedule I</ref> to these regulations, as the case may be, shall be as under, —</p>
+        </intro>
+        <clause eId="rule_11__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>where the notice is filed in Form I, the fee payable shall be rupees thirty lakh only;</p>
+          </content>
+        </clause>
+        <clause eId="rule_11__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>where the notice is filed in Form II, the fee payable shall be rupees ninety lakh only.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_12" period="#tg_1">
+        <num>12.</num>
+        <heading>Mode of payment.</heading>
+        <content>
+          <p>The fee may be paid either by tendering demand draft or pay order or bankers’ cheque, payable in favour of the Competition Commission of India (Competition Fund), New Delhi or through Electronic Clearance Service (ECS) by direct remittance to the Competition Commission of India (Competition Fund), Account No. 1988002100187687 with “Punjab National Bank, Bhikaji Cama Place, New Delhi- 110066”.</p>
+        </content>
+      </rule>
+      <rule eId="rule_13" period="#tg_1">
+        <num>13.</num>
+        <heading>Procedure for filing notice.</heading>
+        <subrule eId="rule_13__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The duly filled in notice under <ref href="#rule_5">regulation 5</ref> or <ref href="#rule_8">regulation 8</ref> of these regulations along with one copy and an electronic version thereof shall be delivered to the Commission at the address published on its official website:</p>
+          </intro>
+          <proviso eId="rule_13__subrule_1__proviso_1">
+            <content>
+              <p>Provided that if the person required to give notice request for confidentiality of information or document(s) under <ref href="#rule_7__subrule_1">sub-regulation (1) of regulation 7</ref> of these regulations, such request may be filed as per the procedure laid down in the <ref href="/akn/in/act/regulation/cci/2024/8">Competition Commission of India (General) Regulations, 2024</ref>, along with a duly filled in public version of the notice and an electronic version thereof.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_13__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>A summary of the combination, not containing any confidential information, in not more than 1000 words, comprising details regarding: (a) name of the parties to the combination; (b) the nature and purpose of the combination; (c) the products, services and business(es) of the parties to the combination; and (d) the respective markets in which the parties to the combination operate, shall be filed for the purpose of publishing the same on the website of the Commission.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_13__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Secretary shall issue an acknowledgement of the receipt of notice given pursuant to <ref href="#rule_5">regulation 5</ref> or <ref href="#rule_8">regulation 8</ref> of these regulations.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_13__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>All responses or other documents required to be filed before the Commission consequent to the filing of the notice under <ref href="#rule_5">regulation 5</ref> or <ref href="#rule_8">regulation 8</ref> of these regulations shall also be filed as per the procedure contained in <ref href="#rule_13__subrule_1">sub-regulation (1)</ref>:</p>
+          </intro>
+          <proviso eId="rule_13__subrule_4__proviso_1">
+            <content>
+              <p>Provided that for the purposes of this regulation, the Secretary may through public announcement inform the procedure for electronic filing, increase or decrease the number of copies or vary the format in which the electronic version is to be filed.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_13__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The notice under sub-sections (2) and (4) of section 6 of the Act, clause (a) of section 6A of the Act, and <ref href="#rule_8__subrule_2">sub-regulation (2) of regulation 8</ref> of these regulations may be given electronically when the facility for the same is made available by the Commission.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_14" period="#tg_1">
+        <num>14.</num>
+        <heading>Scrutiny of notice and inquiry.</heading>
+        <subrule eId="rule_14__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The notice filed under <ref href="#rule_5">regulation 5</ref> or <ref href="#rule_8">regulation 8</ref> of these regulations shall not be valid unless it is complete and in conformity with these regulations.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_14__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>Where the information or document(s) contained in the notice under <ref href="#rule_5">regulation 5</ref> or <ref href="#rule_8">regulation 8</ref> of these regulations or any response filed pursuant to these regulations appears to be incomplete in any respect, the parties to the combination may be asked to remove such defect(s) or furnish the required information including document(s):</p>
+          </intro>
+          <proviso eId="rule_14__subrule_2__proviso_1">
+            <content>
+              <p>Provided that the defects in notice shall be communicated to the parties to the combination within ten working days of receipt of notice.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_14__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The parties shall comply with the directions as referred to in <ref href="#rule_14__subrule_2">sub-regulation (2)</ref> within the time specified by the Commission and the notice shall be deemed to have been given under <ref href="#rule_5">regulation 5</ref> or <ref href="#rule_8">regulation 8</ref> of these regulations only on the date of such compliance.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_14__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Where, it is found by the Commission that it requires additional information, the Commission may direct the parties to the combination to file such additional information.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_14__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The directions under <ref href="#rule_14__subrule_4">sub-regulation (4)</ref> shall be complied within the time specified by the Commission and in the case of the notice filed under <ref href="#rule_5">regulation 5</ref> of these regulations, the time taken to furnish the required information including document(s) shall be excluded from the period provided in sub-section (2A) of section 6; sub-section (1B) of Section 29; and sub-section (6) of section 31 of the Act.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_14__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>The Secretary shall place the proof of service of communications as referred to in sub-regulation <ref href="#rule_14__subrule_2">(2)</ref>, <ref href="#rule_14__subrule_3">(3)</ref> and <ref href="#rule_14__subrule_4">(4)</ref> on record.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_14__subrule_7">
+          <num>(7)</num>
+          <intro>
+            <p>In case of failure to remove the defects or failure to furnish the required information including documents(s), within the time specified, the notice given under <ref href="#rule_5">regulation 5</ref> or <ref href="#rule_8">regulation 8</ref> of these regulations shall not be treated as a valid notice:</p>
+          </intro>
+          <proviso eId="rule_14__subrule_7__proviso_1">
+            <content>
+              <p>Provided that the Commission may give an opportunity of being heard to the parties to the combination in accordance with <ref href="#rule_23">regulation 23</ref> of these regulations before deciding to invalidate a notice:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_14__subrule_7__proviso_2">
+            <content>
+              <p>Provided further that the Commission may, after recording reasons, invalidate a notice given under <ref href="#rule_5">regulation 5</ref> or <ref href="#rule_8">regulation 8</ref> of these regulations when it comes to the knowledge of the Commission that such notice is not valid as per <ref href="#rule_14__subrule_1">sub-regulation (1)</ref> and, in that case, the Secretary shall convey the decision of the Commission to person who has given notice within seven days of such decision of the Commission:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_14__subrule_7__proviso_3">
+            <content>
+              <p>Provided further that the period between the commencement of proceedings under this regulation till the decision of the Commission regarding validity of the notice, shall be excluded from the period specified in sub-section (2A) of section 6; sub-section (1B) of section 29, and sub-section (6) of section 31 of the Act:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_14__subrule_7__proviso_4">
+            <content>
+              <p>Provided further that where a notice is given again after invalidation, the fee already paid shall be adjusted against the fee to be paid in respect of the new notice if such notice is given within a period of forty-five days from the date of communication of the decision of the Commission.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_14__subrule_8">
+          <num>(8)</num>
+          <intro>
+            <p>Where the Commission deems it necessary, it may call for information from any other person as to whether a combination has caused or is likely to cause an appreciable adverse effect on competition in India:</p>
+          </intro>
+          <proviso eId="rule_14__subrule_8__proviso_1">
+            <content>
+              <p>Provided that the time taken in obtaining the information from such person(s) shall be excluded from the time provided in sub-section (2A) of section 6; sub-section (1B) of section 29, and sub-section (6) of section 31 of the Act:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_14__subrule_8__proviso_2">
+            <content>
+              <p>Provided further that where the Commission calls for information under this sub-regulation, the same shall be communicated by the Secretary to the person who has given notice.</p>
+            </content>
+          </proviso>
+        </subrule>
+      </rule>
+      <rule eId="rule_15" period="#tg_1">
+        <num>15.</num>
+        <heading>Intimation of any change.</heading>
+        <subrule eId="rule_15__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The person who has given notice under <ref href="#rule_5">regulation 5</ref> or <ref href="#rule_8">regulation 8</ref> of these regulations shall inform the Commission of any change in the information provided in the notice to the Commission within 10 working days from the date of issuance of acknowledgement by Secretary under <ref href="#rule_13__subrule_3">sub-regulation (3) of Regulation 13</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_15__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Secretary shall place the information relating to any change in the notice before the Commission.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_15__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Commission shall assess the significance of the information relating to that change and, if satisfied, take on record the information received.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_15__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Where the Commission is of the view that the change is likely to affect the factors for the determination of the appreciable adverse effect on competition significantly, it may after recording reasons, treat the notice already filed as not valid.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_15__subrule_5">
+          <num>(5)</num>
+          <intro>
+            <p>Where the Commission has held a notice to be not valid under <ref href="#rule_15__subrule_4">sub-regulation (4)</ref>, the Secretary shall convey the decision of the Commission to the person who has given notice within seven days of the decision of the Commission:</p>
+          </intro>
+          <proviso eId="rule_15__subrule_5__proviso_1">
+            <content>
+              <p>Provided that the fee already paid shall be adjusted against the fee to be paid in respect of the new notice if the notice is given within a period of forty-five days from the date of communication of the decision of the Commission.</p>
+            </content>
+          </proviso>
+        </subrule>
+      </rule>
+      <rule eId="rule_16" period="#tg_1">
+        <num>16.</num>
+        <heading>Withdrawal and re-filing of notice.</heading>
+        <subrule eId="rule_16__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>At any time prior to the issuance of notice under sub-section (1) of section 29 of the Act, the Commission may on the request of the person who has given notice allow withdrawal of the notice given under <ref href="#rule_5">regulation 5</ref> or <ref href="#rule_8">regulation 8</ref> of these regulations.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_16__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>In case of withdrawal of notice under <ref href="#rule_16__subrule_1">sub-regulation (1)</ref>, the fee already paid in respect of such notice shall be adjusted against the fee payable in respect of new notice provided the new notice is given within forty-five days from the date of withdrawal.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_17" period="#tg_1">
+        <num>17.</num>
+        <heading>Termination of proceedings.</heading>
+        <intro>
+          <p>The proceedings under this Act relating to the combinations shall be terminated upon, —</p>
+        </intro>
+        <clause eId="rule_17__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>receiving an intimation from the person(s) or enterprise(s) who filed the notice to the effect that the proposed combination will not take effect;</p>
+          </content>
+        </clause>
+        <clause eId="rule_17__cl_b">
+          <num>(b)</num>
+          <intro>
+            <p>passing of an order by the Commission under section 31 of the Act:</p>
+          </intro>
+          <proviso eId="rule_17__cl_b__proviso_1">
+            <content>
+              <p>Provided that if the approval of the Commission is conditional upon the parties to the combination carrying out modification to the combination, the proceedings shall terminate upon acceptance of the compliance report by the Commission under <ref href="#rule_26">regulation 26</ref> of these regulations.</p>
+            </content>
+          </proviso>
+        </clause>
+      </rule>
+      <rule eId="rule_18" period="#tg_1">
+        <num>18.</num>
+        <heading>Mode of service of notice(s), etc.</heading>
+        <content>
+          <p>Save as otherwise provided in the Act or in these regulations, the service of any communication or intimation to any person or enterprise under these regulations shall be effected in the manner as provided in <ref href="/akn/in/act/regulation/cci/2024/8/~rule_22">regulation 22</ref> of the <ref href="/akn/in/act/regulation/cci/2024/8">Competition Commission of India (General) Regulations, 2024</ref> or by electronic transmission as considered appropriate by the Commission.</p>
+        </content>
+      </rule>
+      <rule eId="rule_19" period="#tg_1">
+        <num>19.</num>
+        <heading>Calling for a report from the Director General.</heading>
+        <subrule eId="rule_19__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>After receipt of the response to the notice to show cause under sub-section (1) of section 29 of the Act, the Commission may decide to call for a report from the Director General under sub-section (1A) of section 29 of the Act within the time as specified by the Commission.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_19__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Secretary shall convey the direction of the Commission under <ref href="#rule_19__subrule_1">sub-regulation (1)</ref> to the Director General, along with copy of the notice with all other documents, materials, affidavits, statements, which have been filed or are otherwise available with the said notice and a copy of the show-cause notice issued under sub-section (1) of section 29 of the Act and response thereto.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_20" period="#tg_1">
+        <num>20.</num>
+        <heading>Report by the Director General.</heading>
+        <subrule eId="rule_20__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Director General shall include in his report the basis of having reached the conclusions therein together with all evidences or documents or statements collected during the investigation and analysis thereof.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_20__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>Two copies of the report of the Director General duly signed on each page by the Director General, or his authorized officer, along with an electronic version in document format, shall be forwarded to the Secretary within the time specified by the Commission:</p>
+          </intro>
+          <proviso eId="rule_20__subrule_2__proviso_1">
+            <content>
+              <p>Provided that the Secretary may increase or decrease the number of copies of the report and may permit electronic transmission of the same.</p>
+            </content>
+          </proviso>
+        </subrule>
+      </rule>
+      <rule eId="rule_21" period="#tg_1">
+        <num>21.</num>
+        <heading>Publication of the details of the combination.</heading>
+        <subrule eId="rule_21__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Where the Commission under sub-section (2) of section 29 of the Act is of the prima facie opinion that the combination has caused or is likely to cause appreciable adverse effect on competition within the relevant market in India, the Secretary shall convey the direction of the Commission to the person who has given notice, to publish the details of the combination within seven days of such direction.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_21__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The details of combination shall be published by the parties in Form III, as specified in <ref href="#sched_1">schedule I</ref> to these regulations.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_21__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The parties shall submit the details of combination to be published under <ref href="#rule_21__subrule_2">sub-regulation (2)</ref> to the Commission before its publication and the Commission may host the same on its official website.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_21__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The details of the combination to be published under <ref href="#rule_21__subrule_2">sub-regulation (2)</ref> shall, also be hosted by the parties on their websites not later than the time specified in <ref href="#rule_21__subrule_1">sub-regulation (1)</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_21__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The parties shall publish the details of the combination under <ref href="#rule_21__subrule_2">sub-regulation (2)</ref>, not later than the time specified in <ref href="#rule_21__subrule_1">sub-regulation (1)</ref>, in all India editions of four leading daily newspapers including at least two business newspapers.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_22" period="#tg_1">
+        <num>22.</num>
+        <heading>Proof of publication.</heading>
+        <content>
+          <p>The person who has given notice shall submit copies of publication, referred to in <ref href="#rule_21">regulation 21</ref> of these regulations, to the Secretary, not later than the two days from the date of publication of the details of the combination.</p>
+        </content>
+      </rule>
+      <rule eId="rule_23" period="#tg_1">
+        <num>23.</num>
+        <heading>Appearance of the parties before the Commission.</heading>
+        <intro>
+          <p>Where the Commission deems it necessary to give an opportunity of being heard to the parties to the combination at any time during its inquiry, the Secretary shall issue a notice conveying the directions of the Commission to the said parties, to appear before it on the date and time, as directed by the Commission:</p>
+        </intro>
+        <proviso eId="rule_23__proviso_1">
+          <content>
+            <p>Provided that the period between the date of issue of notice and the date of hearing scheduled therein, not exceeding ten days, shall be excluded from the period specified in sub-section (2A) of section 6; sub-section (1B) of section 29; and sub-section (6) of section 31 of the Act:</p>
+          </content>
+        </proviso>
+        <proviso eId="rule_23__proviso_2">
+          <content>
+            <p>Provided further that if the parties to the combination seek additional time to appear before the Commission, such time shall be excluded from the period specified in sub-section (2A) of section 6; sub-section (1B) of section 29; and sub-section (6) of section 31 of the Act.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_24" period="#tg_1">
+        <num>24.</num>
+        <heading>Statement of Objections.</heading>
+        <content>
+          <p>Upon completion of the process under section 29 of the Act, where the Commission is of the opinion that the combination has or is likely to have an appreciable adverse effect on competition and decides to issue statement of objections under subsection (1) of section 29A of the Act, the Secretary shall communicate the statement of objections to the person who has given notice within four days.</p>
+        </content>
+      </rule>
+      <rule eId="rule_25" period="#tg_1">
+        <num>25.</num>
+        <heading>Modification to the proposed combination.</heading>
+        <subrule eId="rule_25__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Where Commission decides to propose modification either under sub-section (7) of section 29 of the Act or under the proviso to sub-section (3) of section 29A of the Act, the Secretary shall communicate within seven days, the proposal of the Commission to the person who has given notice and such person shall submit its acceptance or non-acceptance, in writing, within five days of the receipt of the proposal of the Commission:</p>
+          </intro>
+          <proviso eId="rule_25__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the time taken in communication of the proposal of the Commission not exceeding seven days shall be excluded from the period provided in sub-section (1B) of section 29 of the Act:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_25__subrule_1__proviso_2">
+            <content>
+              <p>Provided further that the time taken by the person who has given the notice for such acceptance or non-acceptance shall be excluded from the period provided in sub-section (2A) of section 6, sub-section (1B) of section 29, and sub-section (6) of section 31 of the Act.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_25__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The modification offered by the parties to combination under sub-section (7) of 29 of the Act or sub-sections (2) or (3) of Section 29A shall be filed in Form IV as specified in <ref href="#sched_1">schedule I</ref> to these regulations.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_25__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The modification under sub-section (7) of Section 29 of the Act shall be offered within ten working days from the date of issuance of acknowledgement by Secretary under <ref href="#rule_13__subrule_3">sub-regulation (3) of Regulation 13</ref> or along with response to communication issued under <ref href="#rule_14__subrule_2">sub-regulation (2) of Regulation 14</ref> of these regulations, whichever is later.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_25__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The parties to the combination may offer modification in Form IV along with their response to the notice issued under sub-section (1) of section 29 of the Act, within fifteen days of the receipt of such notice, to address the prima facie concerns in the said notice and on that basis, the Commission may approve the proposed combination under sub-section (1) of section 31 of the Act.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_25__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>Where the Commission approves a combination under sub-section (3) of section 31 of the Act subject to modification, the parties to the combination shall carry out such modification as per the terms and conditions and within the period as may be specified by the Commission in its order.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_25__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>Where the Commission has approved a combination under sub-section (3) of section 31 of the Act subject to modification and the parties to the combination fail to carry out the modification within the period specified by the Commission, the Commission shall pass an order under sub-clause (b) of sub-section (5) of section 31 of the Act within time not exceeding thirty days from the date of determination by the Commission of the failure of the parties to carry out the modification.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_26" period="#tg_1">
+        <num>26.</num>
+        <heading>Compliance by the parties for carrying out modification.</heading>
+        <subrule eId="rule_26__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The parties to the combination shall, upon completion of modification, file a report along with an affidavit of compliance of the modification as per the terms and conditions of the order of the Commission under section 31 of the Act, before the Secretary within seven days of such completion.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_26__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Where the modification requires periodical compliance, the parties to the combination shall submit a report to the Commission as per the order of the Commission.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_26__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>In case the parties to the combination fail to file the report under sub- regulations <ref href="#rule_26__subrule_1">(1)</ref> or <ref href="#rule_26__subrule_2">(2)</ref> of this regulation, the Secretary shall place the matter of such non-compliance before the Commission for appropriate directions.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_27" period="#tg_1">
+        <num>27.</num>
+        <heading>Appointment of independent agencies to oversee modification.</heading>
+        <content>
+          <p>Where the Commission is of the opinion that the implementation of the modifications to the proposed combination needs supervision, it may appoint agencies to oversee such modifications, in terms of the <ref href="/akn/in/act/regulation/cci/2024/8">Competition Commission of India (General) Regulations, 2024</ref> and on such terms and conditions as may be specified by the Commission.</p>
+        </content>
+      </rule>
+      <rule eId="rule_28" period="#tg_1">
+        <num>28.</num>
+        <heading>Orders of the Commission.</heading>
+        <subrule eId="rule_28__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Where the Commission decides to pass an order under sub-sections (1) or (2) or (3) or (5) of section 31 of the Act, the Secretary shall communicate to the person who has given notice, the decision of the Commission within seven days of such decision.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_28__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Subject to the provisions of section 57 of the Act, and <ref href="#rule_31">regulation 31</ref> of these regulations, the orders passed by the Commission under section 31 of the Act shall be published on its website.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_29" period="#tg_1">
+        <num>29.</num>
+        <heading>Overriding effect.</heading>
+        <content>
+          <p>The provisions of these regulations shall have effect in all matters relating to combinations notwithstanding anything inconsistent therewith contained in any other regulations framed under the Act.</p>
+        </content>
+      </rule>
+      <rule eId="rule_30" period="#tg_1">
+        <num>30.</num>
+        <heading>Cooperation with other agencies or statutory authorities.</heading>
+        <content>
+          <p>Where the Commission deems fit, it may seek opinion of any other agency or statutory authority in relation to a combination.</p>
+        </content>
+      </rule>
+      <rule eId="rule_31" period="#tg_1">
+        <num>31.</num>
+        <heading>Removal of difficulty.</heading>
+        <content>
+          <p>In the matter of implementation of the provisions of these regulations, if any doubt or difficulty arises, the same shall be placed before the Commission and the decision of the Commission thereon shall be final and binding.</p>
+        </content>
+      </rule>
+      <rule eId="rule_32" period="#tg_1">
+        <num>32.</num>
+        <heading>Power to Issue directions.</heading>
+        <content>
+          <p>Having regard to the provisions of the Act, the Commission may, from time to time, in discharge of its duties, issue general or sector specific directions, guidelines, clarifications or circulars for regulation of combinations.</p>
+        </content>
+      </rule>
+      <rule eId="rule_33" period="#tg_1">
+        <num>33.</num>
+        <heading>Repeal and Savings.</heading>
+        <subrule eId="rule_33__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The <ref href="/akn/in/act/regulation/cci/2011/3">Competition Commission of India (Procedure in regard to the transactions of business relating to combinations) Regulations, 2011</ref> stands repealed from the date on which these regulations come into force:</p>
+          </intro>
+          <proviso eId="rule_33__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the provisions of the <ref href="/akn/in/act/regulation/cci/2011/3">Competition Commission of India (Procedure in regard to the transactions of business relating to combinations) Regulations, 2011</ref>, as they stood on the date immediately before these regulations come into force, shall continue to apply to the notice(s) given under sub-section (2) of section 6 of the Act before these regulations come into force.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_33__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>Notwithstanding such repeal, —</p>
+          </intro>
+          <clause eId="rule_33__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>anything done or any action taken or purported to have been done or taken including fees collected, any proceedings or decision, inquiry or investigation commenced or show-cause notice issued under the repealed regulations, prior to such repeal, shall remain unaffected as if the repealed regulations have never been repealed;</p>
+            </content>
+          </clause>
+          <clause eId="rule_33__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the operation of the repealed regulations or anything duly done or suffered thereunder, any right, privilege, obligation or liability acquired, accrued or incurred under the repealed regulations, or any investigation, legal proceeding or remedy shall remain unaffected as if the repealed regulations have never been repealed.</p>
+            </content>
+          </clause>
+        </subrule>
+      </rule>
+      <rule eId="rule_34" period="#tg_1">
+        <num>34.</num>
+        <heading>Transition Provision</heading>
+        <intro>
+          <p>Notwithstanding the relevant date, the provisions of sub-section (2) of section 6, sub-section (4) of section 6, and section 6A of the Act shall apply to an acquisition of control, shares, voting rights or assets of an enterprise, merger or amalgamation which comes into effect, wholly or partly, on or after the date on which these regulations come into force:</p>
+        </intro>
+        <proviso eId="rule_34__proviso_1">
+          <content>
+            <p>Provided that such acquisition, merger or amalgamation otherwise satisfies the provisions of section 5 of the Act and is not exempt under the provisions of Act or rules made thereunder as applicable on the date on which these regulations come into force, if the same previously did not require notice to the Commission.</p>
+          </content>
+        </proviso>
+        <proviso eId="rule_34__proviso_2">
+          <content>
+            <p>Provided further that the provisions of section 43A of the Act shall not apply in relation to any part of such acquisition, merger or amalgamation which has come into effect before these regulations come into force, if the same previously did not require notice to the Commission.</p>
+          </content>
+        </proviso>
+      </rule>
+    </body>
+    <conclusions>
+      <p>INDER PAL SINGH BINDRA, Secy.</p>
+      <p>[ADVT.-III/4/Exty./476/2024-25]</p>
+    </conclusions>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/7/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/7" />
+                <FRBRalias value="The Competition Commission of India (Combinations) Regulations, 2024: SCHEDULE I" name="title" />
+                <FRBRdate date="2024-09-09" name="publication" />
+                <FRBRauthor href="#cci" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="7" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10/!schedule_1" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10" />
+                <FRBRdate date="2024-09-10" name="version" />
+                <FRBRauthor href="#cci" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE I</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1__hcontainer_1" name="form">
+              <num>FORM I</num>
+              <content>
+                <p>[See <ref href="#rule_5__subrule_1">Regulation 5(1)</ref>]</p>
+                <p>Registration No: (to be assigned by the Competition Commission of India)</p>
+                <p>Information required to be filled in by the notifying party(ies)</p>
+                <p>Part I: Basic information</p>
+                <p>1. Information about each of the party to the combination:</p>
+                <p>1.1 Legal name of parties to the combination:</p>
+                <p>1.2 Legal status of the parties to the combination (Company/Firm/LLP/Trust, etc.):</p>
+                <p>1.3 Jurisdiction of incorporation/formation:</p>
+                <p>1.4 Registration number (if applicable):</p>
+                <p>1.5 Complete registered address / principal business address:</p>
+                <p>1.6 Name of the person signing on behalf of the parties to the combination and his contact details (email address, telephone no, mobile no, including country/city/area code):</p>
+                <p>1.7 Complete address and contact details in India:</p>
+                <p>1.8 Website address:</p>
+                <p>1.9 Relevant 4 - digit National Industrial Classification of the activities of the parties to the combination:</p>
+                <p>1.10 Date of pre-filing consultation, if any:</p>
+                <p>Part II: Proof of payment of fees</p>
+                <p>[See <ref href="#rule_11__cl_a">Clause (a) of Regulation 11</ref>]</p>
+                <p>2. Particulars of fee deposited</p>
+                <p>Part III: Authorization regarding communication</p>
+                <p>3. Name, complete address and contact details of individual(s) located in India who is authorized to receive communication(s) on behalf of each of the notifying party(ies).</p>
+                <p>Part IV: Meeting the thresholds</p>
+                <p>[See section 5 of the Act]</p>
+                <p>4. Financial details and Value of Transaction</p>
+                <p>4.1 Details of assets and turnover of the parties to the combination in the format given below:</p>
+                <p>Name of the Parties</p>
+                <p>Assets (as on )</p>
+                <p>Turnover (for FY ____)</p>
+                <p>In India (Rupees in crore)</p>
+                <p>Worldwide USD (million)</p>
+                <p>Rupees (crore)</p>
+                <p>In India (Rupees in crore)</p>
+                <p>Worldwide USD (million)</p>
+                <p>Rupees (crore)</p>
+                <p>Party 1</p>
+                <p>Party 2</p>
+                <p>Combined</p>
+                <p>4.2 Value of Transaction for combinations covered under section 5(d) of the Act and meeting of criteria prescribed under sub-regulation (2) of the <ref href="#rule_4__subrule_2" bnl:basis="inferred">regulation 4</ref> of these regulations;</p>
+                <p>Part V: Description of the combination</p>
+                <p>5. Describe the combination by providing information regarding the following:</p>
+                <p>5.1 Scope of the combination notified pursuant to sub-section (2) of section 6 or section 6A of the Act (with reference to relevant clause under the agreement(s), as applicable):</p>
+                <p>5.1.1 Details of acquisition or merger or amalgamation, as the case may be, with reference to relevant clause of Section 5;</p>
+                <p>5.1.2 Any other transaction(s) that is/are inter-connected, in terms of <ref href="#rule_9__subrule_4" bnl:basis="inferred">sub-regulation (4)</ref> and / or <ref href="#rule_9__subrule_5" bnl:basis="inferred">(5)</ref> of <ref href="#rule_9">regulation 9</ref> of these regulations; and</p>
+                <p>5.1.3 Right(s) acquired or arising out of or in connection with the transaction(s) referred to at 5.1.1 and 5.1.2 above.</p>
+                <p>5.2 Step(s) to give effect to the combination, along with timelines for each step(s) of the combination.</p>
+                <p>5.3 Economic and strategic purpose (including business objective and rationale for each of the parties to the combination and the manner in which they are intended to be achieved) of the combination.</p>
+                <p>5.4 Value of the proposed combination.</p>
+                <p>5.5 Foreign investment as a result of the combination (FDI, FPI, etc., if any, in rupees) and country(ies) of origin.</p>
+                <p>5.6 Filing requirements and its status in jurisdictions other than India</p>
+                <p>5.7 Any other relevant information related to the combination.</p>
+                <p>Part VI: Activities of parties to the combination and sector overview</p>
+                <p>6. Details about each of the parties to the combination:</p>
+                <p>6.1 Name of the group to which the parties to the combination belong.</p>
+                <p>6.2 For each of the parties to the combination, provide details regarding the following:</p>
+                <p>6.2.1 Entities in India and the presence in India (for example, sales office, factory, liaison office, branch office, franchise or through any entity from outside India, etc.);</p>
+                <p>6.2.2 Tradename(s), business name(s) and the brand name(s) used in India;</p>
+                <p>6.2. 3 Overview of activities worldwide and in India, as applicable.</p>
+                <p>6.3 List/details of the products (manufactured, supplied, distributed, and/or sold) and/or services provided by the parties to the combination.</p>
+                <p>6.4 Horizontal Overlaps – State as to whether the parties to the combination and/or their respective group entities, directly or indirectly, produce/provide similar or identical or substitutable products or services, considering all plausible alternative(s):</p>
+                <p>Yes No</p>
+                <p>If the answer is yes, furnish the following information [information shall be furnished for each of the plausible alternative relevant market]:</p>
+                <p>6.4.1 Details of the overlapping products/ services and the relevant product and relevant geographic market, considering all plausible alternative(s), along with explanation for accepting and rejecting each of the plausible alternative of relevant product and relevant geographic market;</p>
+                <p>6.4.2 Estimate, indicating the relevant source and the basis of estimate, the total size of the market for last three years, in terms of value of sales (in rupees) and volume (units);</p>
+                <p>6.4.3 Sales in value (in rupees) and volume (units) along with an estimate of the market share(s) of each of the parties to the combination (including their relevant group entities), for the last three years; and</p>
+                <p>6.4.4 Name and contact details of the five largest competitors (along with their market shares for last three years), customers and suppliers.</p>
+                <p>6.5 Vertical and Complementary Activities : State as to whether any of the parties to the combination and/or their respective group entities, directly or indirectly, are engaged in any activity relating to the production, supply, distribution, storage, sale and service or trade in products or provision of services which is at different stages or levels of the production chain in which any other party to the combination is involved, considering all plausible alternative(s); and/or any complementary activities:</p>
+                <p>Yes No</p>
+                <p>If the answer is yes, furnish the following information [information shall be furnished for each the plausible alternative relevant market]:</p>
+                <p>6.5.1 Details of the upstream and downstream activities or the complementary activities, as the case may be, and the relevant product and relevant geographic markets, considering all plausible alternative(s), along with explanation for accepting and rejecting each of the plausible alternative of relevant product and relevant geographic market;</p>
+                <p>6.5.2 Market size for the last three years for relevant product and/or services;</p>
+                <p>6.5.3 Market share of each of the parties to the combination (including their relevant group entities) for relevant product and/or services for the last three years;</p>
+                <p>6.5.4 Market share of five largest competitors for relevant product and services for the last three years; and</p>
+                <p>6.5.5 Existing supply arrangements between the parties to the combination along with volume and value of transactions, during the previous financial year and percentage of such sales/consumption of the respective parties in relation to the total sales/consumption in each of the market(s).</p>
+                <p>6.6 Whether any of the parties to the combination or any of their group entities has direct or indirect shareholding and/or control over another enterprise(s) engaged in: (a) production, distribution or trading of similar/ identical/ substitutable products or provision of similar/ identical/ substitutable services; and/or (b) any activity relating to the production, supply, distribution, storage, sale and service or trade in products or provision of services which is at different stages or levels of the production chain in which any other party to the combination is involved; and/or (c) complementary activities. If yes, provide details and necessary information as per Item 6.1 to 6.5 above.</p>
+                <p>6.7 Brief overview of the sector(s) in which the parties to the combination operate. If parties to the combination are engaged in identical, similar, supplementary or complementary businesses, also provide a brief description of the market structure; regulatory framework; recent entry and exit; and any other relevant information, relating to concerned businesses.</p>
+                <p>6.8 If any of the parties to the combination was a party to any proceeding before the Commission under or pursuance to any provision of the Act or before other competition authority(ies), during the last five years, provide details of said proceeding(s).</p>
+                <p>Part VII: Green Channel</p>
+                <p>7. Whether the notice for the proposed combination is under Green Channel:</p>
+                <p>Yes No</p>
+                <p>Part VIII: Attachments</p>
+                <p>8. Attach the following documents:</p>
+                <p>8.1 Authorisation for signing the notice (refer item 1.6 above).</p>
+                <p>8.2 Acknowledgement for payment of fees to the Commission (refer item 2 above).</p>
+                <p>8.3 Authorisation for receiving communication (refer item 3 above).</p>
+                <p>8.4 Annual report of the parties to the combination, for the preceding financial year.</p>
+                <p>8.5 Document(s) referred under explanation (f) and (h) to <ref href="#rule_4__subrule_1">sub-regulation (1) of regulation 4</ref>, if applicable.</p>
+                <p>8.6 Summary of the combination in terms of sub-regulation (2) of <ref href="#rule_13__subrule_2" bnl:basis="inferred">regulation13</ref> of these regulations.</p>
+                <p>8.7 Chart depicting shareholding/extent of ownership and voting right (if different from ownership pattern) along with details of control, prior to and after the combination, of: (a) the parties to the combination starting from their ultimate parent entity and controlling shareholder(s); and (b) for the enterprises, whose structure, ownership and control will be directly or indirectly affected by the combination.</p>
+                <p>8.8 Copy of approval or agreement/documents as referred to in sub-section (2) of section 6 read with <ref href="#rule_5">regulation 5</ref> of these regulations.</p>
+                <p>8.9 Documents, material (including reports, studies, plan, latest version of other documents), etc. considered by and/or presented to the board of directors and/or key managerial person of the parties to the combination and/or their relevant group entities, in relation to the proposed combination.</p>
+                <p>8.10 If the notice for the proposed combination is under Green Channel, declaration in terms of <ref href="#sched_3">Schedule III</ref>.</p>
+                <p>8.11 If the notice is under clause (a) of section 6A, declaration in terms of <ref href="#sched_2">Schedule II</ref>.</p>
+                <p>DECLARATION</p>
+                <p>The notifying party confirms that it has furnished all the information and documents as required in Form – I, read with notes thereto.</p>
+                <p>The notifying party confirms that all information given in this Form and all pages annexed hereto are true, correct and complete to the best of its knowledge and belief, and that all estimates are identified as such and are its best estimates based on the underlying facts.</p>
+                <p>Signed by or on behalf of the notifying party</p>
+                <p>Signature(s)</p>
+                <p>Name (in block letters):</p>
+                <p>Designation:</p>
+                <p>Date: ________________</p>
+                <p>[In case there are more than one notifying parties, each party may use the same format.]</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__hcontainer_2" name="form">
+              <num>FORM II</num>
+              <content>
+                <p>[See <ref href="#rule_5__subrule_2">regulation 5(2)</ref>]</p>
+                <p>Registration No: (to be assigned by the Competition Commission of India)</p>
+                <p>Information required to be filled in by the notifying party(ies)</p>
+                <p>Part I: Basic information</p>
+                <p>1. Information about each of the party to the combination:</p>
+                <p>1.1. Legal names of parties to the combination and their role:</p>
+                <p>1.2. Legal status of the parties to the combination (Company/Firm/LLP/Trust etc.):</p>
+                <p>1.3. Jurisdiction of incorporation/formation:</p>
+                <p>1.4. Registration number (if applicable):</p>
+                <p>1.5. Complete registered address / principal business address:</p>
+                <p>1.6. Name of the person signing on behalf of the parties to the combination and his contact details (email address, telephone number, mobile number, including country/city/area code):</p>
+                <p>1.7. Complete address and contact details in India:</p>
+                <p>1.8. Website address:</p>
+                <p>1.9. Relevant 4-digit National Industrial Classification of the activities of the parties to the combination:</p>
+                <p>1.10. Date of pre-filing consultation, if any:</p>
+                <p>Part II: Payment of fee</p>
+                <p>[See <ref href="#rule_11__cl_b">clause (b) of regulation 11</ref>]</p>
+                <p>2. Particulars of fee deposited.</p>
+                <p>Part III: Authorisation regarding communication</p>
+                <p>3. Name, complete address and contact details of Individual(s) in India who is authorised to receive communication(s) on behalf of the notifying party(ies).</p>
+                <p>Part IV: Meeting the thresholds</p>
+                <p>[See section 5 of the Act]</p>
+                <p>4. Financial details and Value of Transaction</p>
+                <p>4.1. Details of assets and turnover of the parties to the combination in the format given below:</p>
+                <p>Name of the Parties</p>
+                <p>Assets (as on )</p>
+                <p>Turnover (for FY ____)</p>
+                <p>In India (Rupees in crore)</p>
+                <p>Worldwide USD (million)</p>
+                <p>Rupees (crore)</p>
+                <p>In India (Rupees in crore)</p>
+                <p>Worldwide USD (million)</p>
+                <p>Rupees (crore)</p>
+                <p>Party 1</p>
+                <p>Party 2</p>
+                <p>Combined</p>
+                <p>4.2. Value of Transaction for combinations covered under section 5(d) of the Act and meeting of criteria prescribed under sub-regulation (2) of the <ref href="#rule_4__subrule_2" bnl:basis="inferred">regulation 4</ref> of this regulations;</p>
+                <p>Part V: Description of the combination</p>
+                <p>5. Describe the combination by providing information regarding the following:</p>
+                <p>5.1 Scope of the combination notified pursuant to sub-section (2) of section 6 or section 6A of the Act (with reference to relevant clause under the agreement(s), as applicable):</p>
+                <p>5.1.1 Details of acquisition or merger or amalgamation, as the case may be, with reference to relevant clause of section 5;</p>
+                <p>5.1.2 Any other transaction(s) that is/are inter-connected, in terms of <ref href="#rule_9__subrule_4" bnl:basis="inferred">sub-regulation (4)</ref> and / or <ref href="#rule_9__subrule_5" bnl:basis="inferred">(5)</ref> of <ref href="#rule_9">regulation 9</ref> of these regulations; and</p>
+                <p>5.1.3 Right(s) acquired or arising out of or in connection with the transaction(s) referred to at 5.1.1 and 5.1.2 above.</p>
+                <p>5.2 Step(s) to give effect to the combination, along with timelines for each step(s) of the combination.</p>
+                <p>5.3 Economic and strategic purpose (including business objective and rationale for each of the parties to the combination and the manner in which they are intended to be achieved) of the combination.</p>
+                <p>5.4 Value of the proposed combination.</p>
+                <p>5.5 Foreign investment as a result of the combination (FDI, FPI, etc., if any, in rupees) and country(ies) of origin.</p>
+                <p>5.6 Filing requirements and its status in jurisdictions other than India.</p>
+                <p>5.7 Any other relevant information related to the combination.</p>
+                <p>Part VI: Activities of parties to the combination and sector overview</p>
+                <p>6. Details about each of the parties to the combination:</p>
+                <p>6.1. Name of the group to which the parties to the combination belong.</p>
+                <p>6.2. For each of the parties to the combination, details regarding the following:</p>
+                <p>6.2.1. Entities in India and the presence in India (for example, sales office, factory, liaison office, branch office, franchise or through any entity from outside India, etc.);</p>
+                <p>6.2.2. CEO / CFO /directors /partners /trustees / person in charge / other key managerial person(s) during the last one year;</p>
+                <p>6.2.3. Trade name(s), business name(s) and the brand name(s) used in India; and</p>
+                <p>6.2.4. Overview of activities worldwide and in India, as applicable.</p>
+                <p>6.3. List/details of the products (manufactured, supplied, distributed, and/or sold) and/or services provided by the parties to the combination.</p>
+                <p>6.4. Horizontal Overlaps – State as to whether the parties to the combination and/or their respective group entities, directly or indirectly, produce/provide similar or identical or substitutable products or services, considering all plausible alternative(s):</p>
+                <p>Yes No</p>
+                <p>If the answer is yes, furnish the following information [information shall be furnished for each of the plausible alternative relevant market(s)]:</p>
+                <p>6.4.1. Details of the overlapping products/ services and the relevant product(s) and relevant geographic market(s), considering all plausible alternative(s), alongwith explanation for accepting and rejecting each of the plausible alternative of relevant product and relevant geographic market(s);</p>
+                <p>6.4.2. Estimate, indicating the relevant source and the basis of estimate, the total size of the market for last five years, in terms of value of sales (in rupees) and volume (units);</p>
+                <p>6.4.3. Sales in value (in rupees) and volume (units) along with an estimate of the market share(s) of each of the parties to the combination (including their relevant group entities), for the last five years;</p>
+                <p>6.4.4. Name and contact details of the largest competitors having market share of at least five percent (along with their market shares for last five years), customers (along with their individual shares in supplies made by the party for last five years) and suppliers (along with their individual shares in procurement made by the party for last five years) of each the party;</p>
+                <p>6.4.5. Details of structure of market and demand:</p>
+                <p>6.4.5.1. Level of concentration, in terms of number of enterprise CR4 Index, and HHI (Herfindahl - Hirschman Index), in the relevant market(s), pre and post the combination;</p>
+                <p>6.4.5.2. Nature and extent of competition in the relevant market(s), supported by market studies, forecast, surveys etc, (if any);</p>
+                <p>6.4.5.3. Extent and importance of product differentiation in terms of attributes, quality, price, intended use, user experience etc. and the degree to which the products or services of the parties to the combination are close substitutes;</p>
+                <p>6.4.5.4. Ease of switching and cost involved therein (in terms of time and expense) for switching from one supplier to another or one product to another;</p>
+                <p>6.4.5.5. Details of recent disruptions in the market, be it technological or any change in business models or any product or process innovation(s) or by any other means that have altered markets; and</p>
+                <p>6.4.5.6. Degree of competition constraint exerted by imports.</p>
+                <p>6.4.6. Details of legal and regulatory framework:</p>
+                <p>6.4.6.1. Regulations / laws / rules / procedures / official press notes / directions / notifications / tariff and non-tariff regulation, etc., which restrict production, supply, distribution of the similar or identical or substitutable products or services of the parties to the combination;</p>
+                <p>6.4.6.2. Local specifications prescribed by government / departments / authorities regarding similar or identical or substitutable products or services;</p>
+                <p>6.4.6.3. Licensing / registration requirements to set up facilities for production / supply of the similar or identical or substitutable products or services; and</p>
+                <p>6.4.6.4. Government procurement policies which offer special dispensation to the parties to combination or their competitors.</p>
+                <p>6.4.7. Research and Development (R&amp;D):</p>
+                <p>6.4.7.1. Importance of R&amp;D capabilities and possession of intellectual property rights to enable an enterprise to remain competitive or to survive in the relevant market(s);</p>
+                <p>6.4.7.2. Nature and extent of the R&amp;D activities, if any, carried out by the parties to the combination over last past five years and material intellectual property rights possessed by the parties to the combination;</p>
+                <p>6.4.7.3. Scheduled and / or intended R&amp;D activities of parties of the combination, with and without the combination. Effect of the combination on extent, nature and/or size of R&amp;D activities of the parties to the combination, and likely impact of such change on competition in the relevant market(s); and</p>
+                <p>6.4.7.4. Ease of procurement of relevant technologies including imports and off shelf purchases.</p>
+                <p>6.4.8. Entry into the relevant market(s):</p>
+                <p>6.4.8.1. Factors influencing entry into the relevant market(s);</p>
+                <p>6.4.8.2. Details of enterprise(s) that have entered or attempted to enter the relevant market(s) in the last five years;</p>
+                <p>6.4.8.3. Details of likelihood of entry of enterprise(s) of significant size in the relevant market(s) within next two years;</p>
+                <p>6.4.8.4. Details of entry or attempt to entry by any party to the combination in any geographic area in India for the relevant product(s)/service(s) during the last five years; and</p>
+                <p>6.4.8.5. Details of pipeline acquisitions in same relevant market(s) by the parties to the combination.</p>
+                <p>6.4.9. Exit from the relevant market(s):</p>
+                <p>6.4.9.1. Details of enterprise(s) that have exited or attempted to exit from the relevant market(s) in the last five years;</p>
+                <p>6.4.9.2. Details of likelihood of exit of enterprise(s) of significant size in the relevant market(s) within next two years;</p>
+                <p>6.4.9.3. Details of likely reduction in scope and/or change in nature/extent/volume of supply of identical, similar or substitutable product(s) and/or service(s) offered by the parties to the combination as a result of, in connection with or in furtherance of the combination;</p>
+                <p>6.4.9.4. Details of pipeline products or services, planned expansion (whether in terms of capacity or geographic area etc.) in same relevant market(s) by the parties to the combination, absent the combination, and likely impact of the combination on such product or services or expansion.</p>
+                <p>6.4.10. Details of imports;</p>
+                <p>6.4.11. Details of exports; and</p>
+                <p>6.4.12. Information with reference to factors given under sub-section (4) of section 20 of the Act.</p>
+                <p>6.5. Vertical and Complementary Activities : State as to whether any of the parties to the combination and/or their respective group entities, directly or indirectly, are engaged in any activity relating to the production, supply, distribution, storage, sale and service or trade in products or provision of services which is at different stages or levels of the production chain in which any other party to the combination is involved, considering all plausible alternative(s); and/or any complementary activities:</p>
+                <p>Yes No</p>
+                <p>If the answer is yes, furnish the following information [information shall be furnished for each the plausible alternative relevant market(s)]:</p>
+                <p>6.5.1. Details of the upstream and downstream activities or the complementary activities as the case may be, and the relevant product and relevant geographic market(s), considering all plausible alternative(s), along with explanation for accepting and rejecting each of the plausible alternative of relevant product and relevant geographic market(s);</p>
+                <p>6.5.2. Market size for the last five years for relevant product and/or services;</p>
+                <p>6.5.3. Market share of each of the parties to the combination (including their relevant group entities) for relevant product and/or services for the last five years;</p>
+                <p>6.5.4. Name and contact details of the largest competitors having market share of at least five percent (along with their market shares for the last five years) for relevant product and services;</p>
+                <p>6.5.5. Name and contact details of five largest customers of each of the parties having presence in upstream market along with individual share of such customers in supplies made by the party(ies) for last five years;</p>
+                <p>6.5.6. Name and contact details of five largest suppliers of each of the parties having presence in downstream market along with individual share of such suppliers in procurement made by the party(ies) for last five years;</p>
+                <p>6.5.7. Existing supply arrangements between the parties to the combination along with volume and value of transactions, during the previous financial year and percentage of such sales/consumption of the respective parties in relation to the total sales/consumption in each of the market(s);</p>
+                <p>6.5.8. Details of structure of market and demand:</p>
+                <p>6.5.8.1. Level of concentration, in terms of number of enterprise CR4 Index, and HHI (Herfindahl - Hirschman Index), in the relevant market(s), pre and post the combination;</p>
+                <p>6.5.8.2. Nature and extent of competition in the relevant market(s), supported by market studies, forecast, surveys etc, (if any);</p>
+                <p>6.5.8.3. Ease of switching and cost involved therein (in terms of time and expense) for customers for switching from one supplier to another or one product to another.</p>
+                <p>6.5.8.4. Details of recent disruptions in the market, be it technological or any change in business models or any product or process innovation (s) or by any other means that have altered markets; and</p>
+                <p>6.5.8.5. Degree of competition constraint exerted by imports;</p>
+                <p>6.5.9. Details of legal and regulatory framework:</p>
+                <p>6.5.9.1. Regulations / laws / rules / procedures / official press notes / directions / notifications, tariff and non-tariff regulations, etc., which restrict production, supply, distribution of the relevant products or services of the parties to the combination;</p>
+                <p>6.5.9.2. Local specifications prescribed by government / departments / authorities regarding relevant products or services;</p>
+                <p>6.5.9.3. Licensing / registration requirements to set up facilities for production / supply of the relevant products or services; and</p>
+                <p>6.5.9.4. Government procurement policies which offer special dispensation to the parties to combination or their competitors.</p>
+                <p>6.5.10. Research and Development (R&amp;D):</p>
+                <p>6.5.10.1. Importance of R&amp;D capabilities and possession of intellectual property rights to enable an enterprise to remain competitive or to survive in the relevant market(s); and</p>
+                <p>6.5.10.2. Nature and extent of the R&amp;D activities, if any, carried out by the parties to the combination over last past five years and material intellectual property rights possessed by the parties to the combination; and</p>
+                <p>6.5.10.3. Ease of procurement of relevant technologies including imports and off shelf purchases.</p>
+                <p>6.5.11. Entry into the relevant market(s):</p>
+                <p>6.5.11.1. Factors influencing entry into the relevant market(s);</p>
+                <p>6.5.11.2. Details of enterprise(s) that have entered or attempted to enter the relevant market(s) in the last five years;</p>
+                <p>6.5.11.3. Details of likelihood of entry of enterprise(s) of significant size in the relevant market(s) in the next two years;</p>
+                <p>6.5.11.4. Details of entry or attempt to entry by any party to the combination in relevant upstream or downstream markets during last five years;</p>
+                <p>6.5.11.5. Details of planned entry in any geographic area in India or expansion, whether in terms of capacity or geographic area etc., in relevant upstream product / service or downstream product / service; and</p>
+                <p>6.5.11.6. Details of pipeline acquisitions in same relevant upstream or downstream market by the parties to the combination.</p>
+                <p>6.5.12. Exit from the relevant market(s):</p>
+                <p>6.5.12.1. Details of enterprise(s) that have exited or attempted to exit from the relevant market(s) in the last five years; and</p>
+                <p>6.5.12.2. Details of likelihood of exit of enterprise(s) of significant size in the relevant market(s) within next two years.</p>
+                <p>6.5.13. Details of imports;</p>
+                <p>6.5.14. Details of exports; and</p>
+                <p>6.5.15. Information with reference to other factors given under sub-section (4) of section 20 of the Act.</p>
+                <p>6.6. Whether any of the parties to the combination or any of their group entities has direct or indirect shareholding and/or control over another enterprise(s) engaged in: (a) production, distribution or trading of similar/ identical/ substitutable products or provision of similar/ identical/ substitutable services; and/or (b) any activity relating to the production, supply, distribution, storage, sale and service or trade in products or provision of services which is at different stages or levels of the production chain in which any other party to the combination is involved; and/or (c) complementary activities. If yes, provide details and necessary information as per item 6.1 to 6.5 above along with a tabular presentation illustrating direct or indirect shareholding, right or ability to exercise any right (including any advantage of commercial nature with any of the party or its affiliates) that is not available to an ordinary shareholder and right or ability to nominate a director or observer in another enterprise (s);</p>
+                <p>6.7. Brief overview of the sector(s) in which the parties to the combination operate;</p>
+                <p>6.8. Likely impact of the Combination on the economy, market(s) and consumers; and</p>
+                <p>6.9. If any of the parties to the combination was a party to any proceeding before the Commission under or pursuance to any provision of the Act or before other competition authority(ies), during the last five years, provide details of said proceeding(s).</p>
+                <p>Part VII: Attachments</p>
+                <p>7. Attach the following documents:</p>
+                <p>7.1. Authorisation for signing the notice (refer item 1.6 above).</p>
+                <p>7.2. Acknowledgement for payment of fees to the Commission (refer paragraph 2 above).</p>
+                <p>7.3. Authorisation for receiving communication (refer paragraph 3 above).</p>
+                <p>7.4. Annual report of the parties to the combination, for the preceding financial year.</p>
+                <p>7.5. Document(s) referred under explanation (f) and (h) to <ref href="#rule_4__subrule_1">sub-regulation (1) of regulation 4</ref>, if applicable.</p>
+                <p>7.6. Summary of the combination in terms of <ref href="#rule_13__subrule_2">sub-regulation (2) of regulation 13</ref> of these regulations.</p>
+                <p>7.7. Executive summary of the proposed combination specifying: (a) the parties to the combination; (b) the nature of the combination; (c) the areas of activities of the parties to the combination; (d) the market(s) (including its structure and state of competition) in which the combination will have or is likely to have an impact; (e) information with reference to sub-section (4) of section 20 of the Act; and (f) expected timeframe for completion of various stages of the Combination.</p>
+                <p>7.8. Chart depicting shareholding/extent of ownership and voting right (if different from ownership pattern) along with details of control, prior to and after the combination, of: (a) the parties to the combination starting from their ultimate parent entity and controlling shareholder(s); and (b) for the enterprises, whose structure, ownership and control will be directly or indirectly affected by the combination.</p>
+                <p>7.9. Recent organisational chart of each of the parties to the combination.</p>
+                <p>7.10. Copy of approval or agreement/documents as referred to in sub-section (2) of section 6 of the Act read with <ref href="#rule_5">regulation 5</ref> of these regulations.</p>
+                <p>7.11. Documents, material (including reports, studies, plan, latest version of other documents), etc. considered by and/or presented to parties to the combination including their relevant group entities and/or their board of directors and/or key managerial person, in relation to the proposed combination.</p>
+                <p>7.12. If the notice is under clause (a) of section 6A, declaration in terms of <ref href="#sched_2">Schedule II</ref>.</p>
+                <p>DECLARATION</p>
+                <p>The notifying party confirms that it has furnished all the information and documents as required in Form II, read with notes thereto, if any.</p>
+                <p>The notifying party declares and confirms that all information given in this Form and all pages annexed hereto are true, correct and complete to the best of its knowledge and belief, and that all estimates are identified as such and are its best estimates based on the underlying facts.</p>
+                <p>Signed by or on behalf of the notifying party</p>
+                <p>Signature(s)</p>
+                <p>Name (in block letters):</p>
+                <p>Designation:</p>
+                <p>Date: ________________</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__hcontainer_3" name="form">
+              <num>FORM III</num>
+              <content>
+                <p>[See <ref href="#rule_21__subrule_2">regulation 21(2)</ref>]</p>
+                <p>Details of combination under subsection (2) of Section 29 of the Competition Act, 2002</p>
+                <p>1. The Competition Commission of India (“Commission”) is investigating into the combination between [●] (name and address) and [●] (name and address).</p>
+                <p>2. The details of the combination in form of the summary, as provided by the parties to the combination under column 1 of Form II are asunder:</p>
+                <p>3. In order to determine whether the combination has or is likely to have an appreciable adverse effect on competition in the relevant market in India, the Commission invites comments/ objections/ suggestions in writing, from any person(s) adversely affected or likely to be affected by the combination, to submit in writing, as provided under sub-section (3) of section 29 of the Act, to be addressed to the Secretary, Competition Commission of India, 10th Floor, NBCC Office Complex, Office Block – I, East Kidwai Nagar, New Delhi-110023, within ten days from the date of this publication.</p>
+                <p>4. The comments/objections/suggestions shall state:</p>
+                <p>a. name, address and contact details of the person(s) writing to the Commission, and</p>
+                <p>b. with supporting documents, how such a person(s) is adversely affected or is likely to be affected by the combination, keeping in view the relevant provisions of the Act/ factors provided under sub-section (4) of Section 20 of the Act.</p>
+                <p>The Commission is not likely to consider unsubstantiated objections.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__hcontainer_4" name="form">
+              <num>FORM IV</num>
+              <content>
+                <p>[See <ref href="#rule_25__subrule_3">regulation 25(3)</ref>]</p>
+                <p>1. Proposed Combination:</p>
+                <p>2. Likely Appreciable Adverse Effect on Competition (AAEC):</p>
+                <p>3. Summary of the Modification Offered:</p>
+                <p>4. Sufficiency of the Modifications to address the likely AAEC:</p>
+                <p>5. Divestment:</p>
+                <p>5.1. Divestment business: Description of the entities and/or businesses proposed to be divested along with the details of registered place of business, organizational structure, manufacturing facilities/ factories/ plants/ services centres/ sales offices, etc.</p>
+                <p>5.2. List of products and/or services offered through the divestment business.</p>
+                <p>5.3. Market share of the divestment business in the relevant market(s), during the preceding three financial years.</p>
+                <p>5.4. Scope of the divestment assets including the details of tangible and intangible assets/ intellectual properties; employees and other manpower; working capital, assets and liabilities; licenses; and supply contracts/ arrangements.</p>
+                <p>5.5. Measures to preserve viability, marketability and competitiveness of the divestment assets till completion of divestment. This could include hold separate arrangement, ring fencing of the divestment assets and transitional and supplementary arrangements.</p>
+                <p>5.6. Details of purchaser of the divestment assets and sale/transfer arrangements: (a) eligibility requirements of purchaser; (b) mode of selection; (c) due-diligence; and (d) negotiation and execution of sale/transfer agreements.</p>
+                <p>5.7. Time period for completion of divestment setting out key milestones: (a) time period within which divestment shall be completed - first divestment period (FDP); (b) appointment of divestiture agency after FDP; (c) second divestment period and authority of divestiture agency to modify the scope of assets to effect divestment; and (d) time line for completing other key events associated with the modification.</p>
+                <p>6. Other modifications:</p>
+                <p>6.1. Nature and scope of the modifications and reasons for not considering divestiture.</p>
+                <p>6.2. Terms and conditions including the duration for which the modification will be in effect.</p>
+                <p>7. Monitoring Arrangements.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/7/!schedule_2" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/7" />
+                <FRBRalias value="The Competition Commission of India (Combinations) Regulations, 2024: SCHEDULE II" name="title" />
+                <FRBRdate date="2024-09-09" name="publication" />
+                <FRBRauthor href="#cci" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="7" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10/!schedule_2" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10" />
+                <FRBRdate date="2024-09-10" name="version" />
+                <FRBRauthor href="#cci" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE II</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>[See <ref href="#rule_5__subrule_4">Regulation 5(4)</ref>]</p>
+                <p>DECLARATION</p>
+                <p>1. The notifying party confirms that it has furnished all information and documents as required in [Form I or Form II], specified in <ref href="#sched_1">Schedule I</ref>.</p>
+                <p>2. The notifying party confirms that it has not, directly or indirectly, exercised: (a) any ownership or beneficial right or interest in such shares or convertible securities, except as specified by regulations; (b) influenced the affairs of the enterprise whose shares are being acquired, and undertakes not to do such exercise till the approval of the combination, in terms of the provisions of the Act.</p>
+                <p>3. The notifying party further undertakes to furnish such information and documents, as may be required by the Commission and in its possession, for the purpose assessment of the combination notified to the Commission in Form I or Form II, as the case may be.</p>
+                <p>Signed by or on behalf of the notifying party</p>
+                <p>Signature(s) Name (in block letters):</p>
+                <p>Designation:</p>
+                <p>Date: ________________</p>
+                <p>Note: In case there are more than one notifying party, each party shall file this declaration.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/7/!schedule_3" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/7" />
+                <FRBRalias value="The Competition Commission of India (Combinations) Regulations, 2024: SCHEDULE III" name="title" />
+                <FRBRdate date="2024-09-09" name="publication" />
+                <FRBRauthor href="#cci" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="regulation" />
+                <FRBRnumber value="7" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10/!schedule_3" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10" />
+                <FRBRdate date="2024-09-10" name="version" />
+                <FRBRauthor href="#cci" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/regulation/cci/2024/7/eng@2024-09-10.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE III</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__intro">
+              <content>
+                <p>[See <ref href="#rule_5__subrule_5">Regulation 5(5)</ref>]</p>
+                <p>DECLARATION</p>
+                <p>1. The notifying party confirms that it has furnished all the information and documents as required in Form I, as specified in <ref href="#sched_1">Schedule I</ref>.</p>
+                <p>2. The notifying party confirms that the proposed combination falls under ___________ and is not likely to cause adverse effect on competition.</p>
+                <p>3. The notifying party confirms that it has not made any statement which is false in any material particular or knowing it to be false; or omitted to state any material particular knowing it to be material.</p>
+                <p>Signed by or on behalf of the notifying party</p>
+                <p>Signature(s)</p>
+                <p>Name (in block letters):</p>
+                <p>Designation:</p>
+                <p>Date: ________________</p>
+                <p>Note: In case there are more than one notifying party, each party shall file this declaration.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

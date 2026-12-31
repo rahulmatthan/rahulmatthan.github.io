@@ -1,0 +1,527 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2024/61E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2024/61E" />
+          <FRBRalias value="The Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024" name="title" />
+          <FRBRdate date="2024-01-24" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="61E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2024/61E/eng@2025-07-03/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2024/61E/eng@2025-07-03" />
+          <FRBRdate date="2025-07-03" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2024/61E/eng@2025-07-03/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2024/61E/eng@2025-07-03.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2024-01-24" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="55" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2024-01-24" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20240124_1" date="2024-01-24" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20250703_2" date="2025-07-03" source="#gsr_2025_443E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20250703_3" date="2025-07-03" source="#gsr_2025_443E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2025_443E" />
+            <destination href="#sched_2" />
+            <force period="#tg_4" />
+            <old href="#sched_2__ver_20240124" />
+            <new href="#sched_2" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_23__subsec_3" />
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <destination href="/akn/in/act/gsr/2024/61E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20240124_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20250703_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20240124_1" end="#e_amendment_20250703_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_amendment_20250703_3" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2024/61E/eng@2024-01-24" showAs="The Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024" />
+        <passiveRef eId="gsr_2025_443E" href="/akn/in/act/gsr/2025/443E" showAs="The Companies (Listing of equity shares in permissible jurisdictions) Amendment Rules, 2025 (rule 1(2): “They shall come into force from the date of their publication in the Official Gazette”; the notification and the Gazette issue (Extraordinary No. 400) are both dated 3 July 2025)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2024-01-24">New Delhi, the 24th January, 2024</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 61(E).— In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_23__subsec_3">sub-section (3) of section 23</ref> read with <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following rules, namely:-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,—</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Authority” means the International Financial Services Centres Authority established under section 4 of the International Financial Services Centres Authority Act, 2019 (50 of 2019);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“fees” means fees as specified under the Companies (Registration Offices and Fees) Rules, 2014;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“permissible jurisdiction” means a jurisdiction specified in <ref href="#sched_1">the First Schedule</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“Schedule” means <ref href="#sched_1">the Schedule</ref> annexed to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“Scheme” means the Direct Listing of Equity Shares of Companies Incorporated in India on International Exchanges Scheme made by the Central Government in the Ministry of Finance.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The words and expressions used herein and not defined in these rules but defined in the Act or in the Companies (Specification of Definitions Details) Rules, 2014 or the Scheme, shall have the meanings as respectively assigned to them in the Act, Rules or in the Scheme.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Application</heading>
+        <intro>
+          <p>The provisions of these rules shall apply to —</p>
+        </intro>
+        <clause eId="rule_3__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>unlisted public companies;</p>
+          </content>
+        </clause>
+        <clause eId="rule_3__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>listed public companies, so far as they are in accordance with regulations framed or directions issued in this regard by the Securities and Exchange Board or the Authority,</p>
+          </content>
+        </clause>
+        <wrapUp>
+          <p>which issue their securities for the purposes of listing on permitted stock exchanges in permissible jurisdictions.</p>
+        </wrapUp>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Listing on permitted stock exchanges in permissible jurisdictions</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>An unlisted public company, which does not fall under <ref href="#rule_5">rule 5</ref> and which has no partly paid-up shares, may issue equity shares for the purposes of listing on a stock exchange in a permissible jurisdiction.</p>
+          </intro>
+          <hcontainer eId="rule_4__subrule_1__hcontainer_1" name="explanation">
+            <num>Explanation. —</num>
+            <content>
+              <p>For the purposes of this sub-rule, issue of equity shares shall include, offer for sale of equity shares by existing shareholders of the unlisted public company for listing on a stock exchange in a permissible jurisdiction.</p>
+            </content>
+          </hcontainer>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The unlisted public company or its existing shareholders referred to in <ref href="#rule_4__subrule_1">sub-rule (1)</ref> shall also comply with the requirements of the Scheme.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Listing of equity shares on permitted stock exchanges in permissible jurisdiction by an unlisted public company which also intends to get its equity shares listed with any recognised stock exchange as defined under clause (f) of section 2 of the Securities Contracts (Regulation) Act, 1956 (42 of 1956) shall also be in compliance with such conditions as may be specified by the Securities and Exchange Board of India.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4">
+          <num bnl:basis="inferred" bnl:printed="4)">(4)<authorialNote eId="rule_4__subrule_4__note_num" marker="*" placement="side">
+              <p>Printed “4)”, the opening bracket missing: read as sub-rule (4) (the Hindi text prints “(4)”, and the Second Schedule cites rule 4(4)).</p>
+            </authorialNote>
+          </num>
+          <content>
+            <p>The unlisted public company shall file the prospectus in e-Form LEAP-1 specified in <ref href="#sched_2">the Second Schedule</ref> along with the fees within a period of seven days after the same has been finalised and filed in the permitted exchange.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>After the listing of the equity shares of a company on any of the stock exchanges in a permissible jurisdiction, the company shall comply with Indian Accounting Standards as specified in the Annexure to the Companies (Indian Accounting Standards) Rules, 2015 in preparation of their financial statements, in addition to any other accounting standard, which they may be required to comply for the preparation of the financial statements filed before the securities regulator concerned, or with the stock exchange concerned, as the case may be.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Certain companies not eligible</heading>
+        <intro>
+          <p>A company shall not be eligible for issuing its equity shares for listing in accordance with these rules, in case it —</p>
+        </intro>
+        <clause eId="rule_5__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>has been registered under <ref href="/akn/in/act/2013/18/~sec_8">section 8</ref> or declared as Nidhi under <ref href="/akn/in/act/2013/18/~sec_406">section 406 of the Act</ref>;</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>is a company limited by guarantee and also having share capital;</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>has any outstanding deposits accepted from the public as per Chapter V of the Act and rules made thereunder;</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_d">
+          <num>(d)</num>
+          <intro>
+            <p>has a negative net worth;</p>
+          </intro>
+          <hcontainer eId="rule_5__cl_d__hcontainer_1" name="explanation">
+            <num>Explanation.—</num>
+            <content>
+              <p>For the purposes of this clause, the expression “net worth” shall have the same meaning as assigned to it under <ref href="/akn/in/act/2013/18/~sec_2__cl_57">clause (57) of section 2 of the Act</ref>;</p>
+            </content>
+          </hcontainer>
+        </clause>
+        <clause eId="rule_5__cl_e">
+          <num>(e)</num>
+          <intro>
+            <p>has defaulted in payment of dues to any bank or public financial institution or non-convertible debenture holder or any other secured creditor:</p>
+          </intro>
+          <proviso eId="rule_5__cl_e__proviso_1">
+            <content>
+              <p>Provided that this clause shall not apply if the company had made good the default and a period of two years had lapsed since the date of making good the default;</p>
+            </content>
+          </proviso>
+        </clause>
+        <clause eId="rule_5__cl_f">
+          <num>(f)</num>
+          <content>
+            <p>has made any application for winding-up under the Act or for resolution or winding-up under the Insolvency and Bankruptcy Code, 2016 (31 of 2016) and in case any proceedings against the company for winding-up under the Act or for resolution or winding-up under the Insolvency and Bankruptcy Code, 2016 (31 of 2016) is pending;</p>
+          </content>
+        </clause>
+        <clause eId="rule_5__cl_g">
+          <num>(g)</num>
+          <content>
+            <p>has defaulted in filing of an annual return under <ref href="/akn/in/act/2013/18/~sec_92">section 92</ref> or financial statement under <ref href="/akn/in/act/2013/18/~sec_137">section 137 of the Act</ref> within the specified period.</p>
+          </content>
+        </clause>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2024/61E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2024/61E" />
+                <FRBRalias value="The Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024: The First Schedule" name="title" />
+                <FRBRdate date="2024-01-24" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="61E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2024/61E/eng@2025-07-03/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2024/61E/eng@2025-07-03" />
+                <FRBRdate date="2025-07-03" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2024/61E/eng@2025-07-03/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2024/61E/eng@2025-07-03.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">The First Schedule</p>
+            <p class="reference">[See rule 2 (1) (d) and (e)]</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="table" eId="sched_1__table_1">
+              <content>
+                <table eId="sched_1__table_1__table_1">
+                  <tr>
+                    <th>
+                      <p>(1)</p>
+                    </th>
+                    <th>
+                      <p>(2)</p>
+                    </th>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>Permissible Jurisdiction.</p>
+                    </td>
+                    <td>
+                      <p>Permitted Stock Exchange.</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <p>International Financial Services Centre in India.</p>
+                    </td>
+                    <td>
+                      <p>India International Exchange, NSE International Exchange.</p>
+                    </td>
+                  </tr>
+                </table>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2__ver_20240124" wId="sched_2" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2024/61E/!schedule_2_20240124" />
+                <FRBRuri value="/akn/in/act/gsr/2024/61E" />
+                <FRBRalias value="The Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024: The Second Schedule" name="title" />
+                <FRBRdate date="2024-01-24" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="61E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2024/61E/eng@2025-07-03/!schedule_2_20240124" />
+                <FRBRuri value="/akn/in/act/gsr/2024/61E/eng@2025-07-03" />
+                <FRBRdate date="2025-07-03" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2024/61E/eng@2025-07-03/!schedule_2_20240124.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2024/61E/eng@2025-07-03.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">The Second Schedule</p>
+            <p class="reference">[See rule 4(4)]</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__ver_20240124__intro">
+              <content>
+                <p>FORM NO. LEAP-1 Form for submission of Prospectus with the</p>
+                <p>(Listing of equity shares in permissible Registrar jurisdictions-1)</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_23__subsec_3">sub-section (3) of section 23 of the Companies Act, 2013</ref> and <ref href="#rule_4">rule 4 of the Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024</ref>]</p>
+                <p>Form language o English o Hindi</p>
+                <p>Refer the instruction kit for filing the form.</p>
+                <p>1. (a) *Corporate Identity Number (CIN) of company Pre-fill</p>
+                <p>2. (a) Name of the company</p>
+                <p>(b) Registered Office Address</p>
+                <p>(c) *email Id</p>
+                <p>3. * Purpose of application</p>
+                <p>O Filing of prospectus</p>
+                <p>(a) Date of approval of Securities regulator/ stock exchange (DD/MM/YYYY)</p>
+                <p>(b) Date of submission of prospectus with Securities regulator/ stock exchange (DD/MM/YYYY)</p>
+                <p>4. *Information with regard to pending inspection, investigation or inquiry:</p>
+                <p>(a) Whether an inspection has been ordered against the company under the Companies Act, 2013</p>
+                <p>O Yes O No</p>
+                <p>(b) Whether an investigation has been ordered against the company under the Companies Act, 2013</p>
+                <p>O Yes O No</p>
+                <p>(c) whether an Inquiry has been ordered against the company under the Companies Act, 2013</p>
+                <p>O Yes O No</p>
+                <p>List of Attachments:</p>
+                <p>1. * Copy of the approval of securities regulator/stock exchange</p>
+                <p>2. * Copy of acknowledgement of filing of prospectus</p>
+                <p>3. *Copy of the prospectus</p>
+                <p>4. Optional attachments, if any</p>
+                <p>Remove Attachment</p>
+                <p>Declaration</p>
+                <p>To the best of my knowledge and belief, the information given in this form and attachments is correct and complete. I have been authorized by board of directors’ resolution dated* (DD/MM/YYYY) to sign and submit this form.</p>
+                <p>It is further declared that the company has complied with all the provisions of these rules.</p>
+                <p>*To be digitally signed by DSC BOX</p>
+                <p>*Designation</p>
+                <p>*Director identification number of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of company secretary.</p>
+                <p>Certificate by Practicing Professional</p>
+                <p>It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder for the subject matter of this form and matters incidental thereto and I have verified the above particulars (including attachment(s)) from the original records maintained by the Company which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed.</p>
+                <p>*To be digitally signed by DSC BOX</p>
+                <p>O Chartered Accountant (in whole-time practice) or O Cost Accountant (in whole-time practice) or</p>
+                <p>O Company Secretary (in whole-time practice)</p>
+                <p>Whether Associate or Fellow O Associate O Fellow</p>
+                <p>Membership Number</p>
+                <p>Certificate of Practice Number</p>
+                <p>Note: Attention is also drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> which provide for punishment for false statement or false certification and punishment for false evidence respectively.</p>
+                <p>Modify Check form Prescrutiny Submit</p>
+                <p>This e-Form has been taken on file maintained by the Registrar of Companies through electronic mode and on the basis of statement of correctness given by the Director and professional.”</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" wId="sched_2" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2024/61E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2024/61E" />
+                <FRBRalias value="The Companies (Listing of equity shares in permissible jurisdictions) Rules, 2024: The Second Schedule" name="title" />
+                <FRBRdate date="2024-01-24" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="61E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2024/61E/eng@2025-07-03/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2024/61E/eng@2025-07-03" />
+                <FRBRdate date="2025-07-03" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2024/61E/eng@2025-07-03/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2024/61E/eng@2025-07-03.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">The Second Schedule</p>
+            <p class="reference">[See rule 4(4)]</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>Form No. LEAP-1</p>
+                <p>Form Language</p>
+                <p>Form for submission of Prospectus with the Registrar</p>
+                <p>(Listing of equity shares in permissible jurisdictions-1) English Hindi</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_23__subsec_3">sub-section (3) of section 23 of the Companies Act, 2013</ref> and <ref href="#rule_4">rule 4 of the Companies (Listing of Equity Shares in Permissible Jurisdictions) Rules, 2024</ref>]</p>
+                <p>Refer the instruction kit for filing the form</p>
+                <p>All fields marked in * are mandatory.</p>
+                <p>1. *Corporate Identity Number (CIN) of the company Pre-fill</p>
+                <p>2. (a) *Name of the company</p>
+                <p>(b) *Address of the Registered Office of the company</p>
+                <p>(c) *E-mail Id of the company</p>
+                <p>3. * Purpose of application</p>
+                <p>O Filing of prospectus</p>
+                <p>(a) Date of approval of Securities regulator/ stock exchange (DD/MM/YYYY)</p>
+                <p>(b) Date of submission of prospectus with Securities regulator/ stock exchange (DD/MM/YYYY)</p>
+                <p>4. * Information with regard to pending inspection, investigation or inquiry:</p>
+                <p>(a) Whether an inspection has been ordered against the company under the Companies Act, 2013</p>
+                <p>O Yes O No</p>
+                <p>(b) Whether an investigation has been ordered against the company under the Companies Act, 2013</p>
+                <p>O Yes O No</p>
+                <p>(c) Whether an Inquiry has been ordered against the company under the Companies Act, 2013</p>
+                <p>O Yes O No</p>
+                <p>Attachments:</p>
+                <p>1. * Copy of the approval of securities regulator/stock exchange Max 2 MB Choose File Download Remove</p>
+                <p>2. * Copy of acknowledgement of filing of prospectus Max 2 MB Choose File Download Remove</p>
+                <p>3. * Copy of the prospectus Max 2 MB Choose File Download Remove</p>
+                <p>4. Optional attachments, if any Max 2 MB Choose File Download Remove</p>
+                <p>Declaration</p>
+                <p>To the best of my knowledge and belief, the information given in this form and attachments is correct and complete. I have been authorized by Board of Directors’ resolution dated* (DD/MM/YYYY) to sign and submit this form.</p>
+                <p>It is further declared that the company has complied with all the provisions of these rules.</p>
+                <p>*To be digitally signed by DSC BOX</p>
+                <p>*Designation</p>
+                <p>(Director/Manager/Company Secretary/CEO/CFO)</p>
+                <p>*Director identification number of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of company secretary.</p>
+                <p>Certificate by Practicing Professional</p>
+                <p>It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder for the subject matter of this form and matters incidental thereto and I have verified the above particulars (including attachment(s)) from the original records maintained by the Company which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed.</p>
+                <p>*To be digitally signed by DSC BOX</p>
+                <p>O Chartered Accountant (in whole-time practice) or</p>
+                <p>O Cost Accountant (in whole-time practice) or</p>
+                <p>O Company Secretary (in whole-time practice)</p>
+                <p>Whether Associate or Fellow</p>
+                <p>O Associate O Fellow</p>
+                <p>Membership Number</p>
+                <p>Certificate of Practice Number</p>
+                <p>Save Submit</p>
+                <p>Note: Attention is drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> of the Companies Act, 2013 which provide for punishment for false statement or false certification and punishment for false evidence respectively.</p>
+                <p>This eForm has been taken on file maintained by the Registrar of Companies through electronic mode and on the basis of statement of correctness given by the filing company.</p>
+                <p>For office use only:</p>
+                <p>eForm Service request number (SRN)</p>
+                <p>eForm filing date (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

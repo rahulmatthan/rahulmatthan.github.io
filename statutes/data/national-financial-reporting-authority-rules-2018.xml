@@ -1,0 +1,1235 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2018/1111E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2018/1111E" />
+          <FRBRalias value="The National Financial Reporting Authority Rules, 2018" name="title" />
+          <FRBRdate date="2018-11-14" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="1111E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2018/1111E/eng@2022-06-17/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2018/1111E/eng@2022-06-17" />
+          <FRBRdate date="2022-06-17" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2018/1111E/eng@2022-06-17/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2018/1111E/eng@2022-06-17.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2018-11-14" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="812" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2018-11-14" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20181114_1" date="2018-11-14" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20190905_2" date="2019-09-05" source="#gsr_2019_636E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20190905_4" date="2019-09-05" source="#gsr_2019_636E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20220617_3" date="2022-06-17" source="#gsr_2022_456E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20220617_5" date="2022-06-17" source="#gsr_2022_456E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2019_636E" />
+            <destination href="#rule_2__subrule_1__cl_g" />
+            <force period="#tg_6" />
+            <old href="#rule_2__subrule_1__cl_g__ver_20181114">
+              <h:p>a division</h:p>
+            </old>
+            <new href="#rule_2__subrule_1__cl_g">
+              <h:p>a division including the one headed by the chairperson or a full-time member</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2019_636E" />
+            <destination href="#rule_3__subrule_1__hcontainer_1" />
+            <force period="#tg_6" />
+            <new>
+              <h:p>Explanation.- For the purpose of this clause, “banking company” includes ‘corresponding new bank’ as defined in clause (d) of section 2 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970) and clause (b) of section 2 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980) and ‘subsidiary bank’ as defined in clause (k) of section 2 of the State Bank of India (Subsidiary Bank) Act, 1959 (38 of 1959).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2019_636E" />
+            <destination href="#rule_5" />
+            <force period="#tg_6" />
+            <old href="#rule_5__ver_20181114">
+              <h:p>30th April every year in such form as may be specified by the Central Government</h:p>
+            </old>
+            <new href="#rule_5">
+              <h:p>30th November every year in Form NFRA-2</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2019_636E" />
+            <destination href="#rule_11__subrule_5__proviso_1" />
+            <destination href="#rule_11__subrule_5__proviso_2" />
+            <force period="#tg_6" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2022_456E" />
+            <destination href="#rule_13" />
+            <force period="#tg_7" />
+            <old href="#rule_13__ver_20181114">
+              <h:p>13. [Punishment in case of non-compliance] If a company or any officer of a company or an auditor or any other person contravenes any of the provisions of these rules, the company and every officer of the company who is in default or the auditor or such other person shall be punishable as per the provisions of section 450 of the Act.</h:p>
+            </old>
+            <new href="#rule_13">
+              <h:p>13. [Punishment in case of non-compliance] Whoever contravenes any of the provisions of these rules, shall be punishable with fine not exceeding five thousand rupees, and where the contravention is a continuing one, with a further fine not exceeding five hundred rupees for every day after the first during which the contravention continues.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2019_636E" />
+            <destination href="#sched_1A" />
+            <force period="#tg_6" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_132__subsec_2" />
+            <source href="/akn/in/act/2013/18/~sec_132__subsec_4" />
+            <source href="/akn/in/act/2013/18/~sec_139__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_1" />
+            <destination href="/akn/in/act/gsr/2018/1111E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20181114_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20190905_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20220617_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20181114_1" end="#e_amendment_20190905_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20181114_1" end="#e_amendment_20220617_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_amendment_20190905_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_amendment_20220617_5" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2018/1111E/eng@2018-11-14" showAs="The National Financial Reporting Authority Rules, 2018" />
+        <passiveRef eId="gsr_2019_636E" href="/akn/in/act/gsr/2019/636E" showAs="The National Financial Reporting Authority (Amendment) Rules, 2019 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the notification and the Gazette issue (Extraordinary No. 515) are both dated 5 September 2019)" />
+        <passiveRef eId="gsr_2022_456E" href="/akn/in/act/gsr/2022/456E" showAs="The National Financial Reporting Authority Amendment Rules, 2022 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the notification and the Gazette issue (Extraordinary No. 435) are both dated 17 June 2022)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2018-11-13">New Delhi, the 13th November, 2018</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 1111(E).—In exercise of the powers conferred under sub-sections <ref href="/akn/in/act/2013/18/~sec_132__subsec_2">(2)</ref> and <ref href="/akn/in/act/2013/18/~sec_132__subsec_4">(4)</ref> of section 132, <ref href="/akn/in/act/2013/18/~sec_139__subsec_1">sub-section (1) of section 139</ref> and <ref href="/akn/in/act/2013/18/~sec_469__subsec_1">sub-section (1) of section 469 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following rules, namely :-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short Title and Commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the National Financial Reporting Authority Rules, 2018.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,—</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“accounting standards” means the ‘accounting standards’ as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_2">clause (2) of section 2 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“auditing standards” means the ‘auditing standards’ as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_7">clause (7) of section 2 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“auditor” means an individual or a firm including a limited liability partnership incorporated under the Limited Liability Partnership Act, 2008 (6 of 2009) or any other Act for the time being in force, who has been appointed as an auditor of a company or a body corporate under <ref href="/akn/in/act/2013/18/~sec_139">section 139 of the Act</ref> or under any other Act for the time being in force;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“Authority” means the National Financial Reporting Authority constituted under <ref href="/akn/in/act/2013/18/~sec_132__subsec_1">sub-section (1) of section 132 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“chairperson” means the chairperson of the Authority;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_g__ver_20181114" wId="rule_2__subrule_1__cl_g" period="#tg_4">
+            <num>(g)</num>
+            <content>
+              <p>“Division” means a division established by the Authority for the purpose of organising and carrying out its functions and duties;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_g" wId="rule_2__subrule_1__cl_g" period="#tg_2">
+            <num>(g)</num>
+            <content>
+              <p>“Division” means a division including the one headed by the chairperson or a full-time member established by the Authority for the purpose of organising and carrying out its functions and duties;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_h">
+            <num>(h)</num>
+            <content>
+              <p>“Form” means the Form annexed to these Rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>“full-time member” means a member who has been appointed as such under <ref href="/akn/in/act/2013/18/~sec_132__subsec_3">sub-section (3) of section 132 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_j">
+            <num>(j)</num>
+            <content>
+              <p>“part-time member” means a member of the Authority other than a full-time member.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used and not defined in these rules but defined in the Act shall have the same meanings respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Classes of companies and bodies corporate governed by the Authority</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The Authority shall have power to monitor and enforce compliance with accounting standards and auditing standards, oversee the quality of service under <ref href="/akn/in/act/2013/18/~sec_132__subsec_2">sub-section (2) of section 132</ref> or undertake investigation under sub-section (4) of such section of the auditors of the following class of companies and bodies corporate, namely:-</p>
+          </intro>
+          <clause eId="rule_3__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>companies whose securities are listed on any stock exchange in India or outside India;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>unlisted public companies having paid-up capital of not less than rupees five hundred crores or having annual turnover of not less than rupees one thousand crores or having, in aggregate, outstanding loans, debentures and deposits of not less than rupees five hundred crores as on the 31st March of immediately preceding financial year;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>insurance companies, banking companies, companies engaged in the generation or supply of electricity, companies governed by any special Act for the time being in force or bodies corporate incorporated by an Act in accordance with clauses <ref href="/akn/in/act/2013/18/~sec_1__subsec_4__cl_b">(b)</ref>, <ref href="/akn/in/act/2013/18/~sec_1__subsec_4__cl_c">(c)</ref>, <ref href="/akn/in/act/2013/18/~sec_1__subsec_4__cl_d">(d)</ref>, <ref href="/akn/in/act/2013/18/~sec_1__subsec_4__cl_e">(e)</ref> and <ref href="/akn/in/act/2013/18/~sec_1__subsec_4__cl_f">(f)</ref> of sub-section (4) of section 1 of the Act;</p>
+            </content>
+          </clause>
+          <hcontainer eId="rule_3__subrule_1__hcontainer_1" name="explanation" period="#tg_2">
+            <num>Explanation.-</num>
+            <content>
+              <p>For the purpose of this clause, “banking company” includes ‘corresponding new bank’ as defined in clause (d) of section 2 of the Banking Companies (Acquisition and Transfer of Undertakings) Act,</p>
+              <p>1970 (5 of 1970) and clause (b) of section 2 of the Banking Companies (Acquisition and Transfer of</p>
+              <p>Undertakings) Act, 1980 (40 of 1980) and ‘subsidiary bank’ as defined in clause (k) of section 2 of the State</p>
+              <p>Bank of India (Subsidiary Bank) Act, 1959 (38 of 1959).</p>
+            </content>
+          </hcontainer>
+          <clause eId="rule_3__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>any body corporate or company or person, or any class of bodies corporate or companies or persons, on a reference made to the Authority by the Central Government in public interest; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>a body corporate incorporated or registered outside India, which is a subsidiary or associate company of any company or body corporate incorporated or registered in India as referred to in clauses <ref href="#rule_3__subrule_1__cl_a">(a)</ref> to <ref href="#rule_3__subrule_1__cl_d">(d)</ref>, if the income or networth of such subsidiary or associate company exceeds twenty per cent. of the consolidated income or consolidated networth of such company or the body corporate, as the case may be, referred to in clauses <ref href="#rule_3__subrule_1__cl_a">(a)</ref> to <ref href="#rule_3__subrule_1__cl_d">(d)</ref>.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Every existing body corporate other than a company governed by these rules, shall inform the Authority within thirty days of the commencement of these rules, in Form NFRA-1, the particulars of the auditor as on the date of commencement of these rules.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>Every body corporate, other than a company as defined in <ref href="/akn/in/act/2013/18/~sec_2__cl_20">clause (20) of section 2</ref>, formed in India and governed under this rule shall, within fifteen days of appointment of an auditor under <ref href="/akn/in/act/2013/18/~sec_139__subsec_1">sub-section (1) of section 139</ref>, inform the Authority in Form NFRA-1, the particulars of the auditor appointed by such body corporate:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_3__proviso_1">
+            <content>
+              <p>Provided that a body corporate governed under <ref href="#rule_3__subrule_1__cl_e">clause (e) of sub-rule (1)</ref> shall provide details of appointment of its auditor in Form NFRA-1.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>A company or a body corporate other than a company governed under this rule shall continue to be governed by the Authority for a period of three years after it ceases to be listed or its paid-up capital or turnover or aggregate of loans, debentures and deposits falls below the limit stated therein.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Functions and duties of the Authority</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Authority shall protect the public interest and the interests of investors, creditors and others associated with the companies or bodies corporate governed under <ref href="#rule_3">rule 3</ref> by establishing high quality standards of accounting and auditing and exercising effective oversight of accounting functions performed by the companies and bodies corporate and auditing functions performed by auditors.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>In particular, and without prejudice to the generality of the foregoing, the Authority shall:—</p>
+          </intro>
+          <clause eId="rule_4__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>maintain details of particulars of auditors appointed in the companies and bodies corporate specified in <ref href="#rule_3">rule 3</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>recommend accounting standards and auditing standards for approval by the Central Government;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>monitor and enforce compliance with accounting standards and auditing standards;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>oversee the quality of service of the professions associated with ensuring compliance with such standards and suggest measures for improvement in the quality of service;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>promote awareness in relation to the compliance of accounting standards and auditing standards;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>co-operate with national and international organisations of independent audit regulators in establishing and overseeing adherence to accounting standards and auditing standards; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>perform such other functions and duties as may be necessary or incidental to the aforesaid functions and duties.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Central Government may, by notification, and subject to such conditions, limitations and restrictions as may be specified therein delegate any of its powers or functions under the Act, other than the power to make rules, to the Authority.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5__ver_20181114" wId="rule_5" period="#tg_4">
+        <num>5.</num>
+        <content>
+          <p>Annual return. Every auditor referred to in <ref href="#rule_3">rule 3</ref> shall file a return with the Authority on or before 30th April every year in such form as may be specified by the Central Government.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" wId="rule_5" period="#tg_2">
+        <num>5.</num>
+        <content>
+          <p>Annual return. Every auditor referred to in <ref href="#rule_3">rule 3</ref> shall file a return with the Authority on or before 30th November every year in Form NFRA-2.</p>
+        </content>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Recommending accounting standards and auditing standards</heading>
+        <subrule eId="rule_6__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>For the purpose of recommending accounting standards or auditing standards for approval by the Central Government, the Authority—</p>
+          </intro>
+          <clause eId="rule_6__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>shall receive recommendations from the Institute of Chartered Accountants of India on proposals for new accounting standards or auditing standards or for amendments to existing accounting standards or auditing standards;</p>
+            </content>
+          </clause>
+          <clause eId="rule_6__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>may seek additional information from the Institute of Chartered Accountants of India on the recommendations received under <ref href="#rule_6__subrule_1__cl_a">clause (a)</ref>, if required.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_6__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Authority shall consider the recommendations and additional information in such manner as it deems fit before making recommendations to the Central Government.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Monitoring and enforcing compliance with accounting standards</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>For the purpose of monitoring and enforcing compliance with accounting standards under the Act by a company or a body corporate governed under <ref href="#rule_3">rule 3</ref>, the Authority may review the financial statements of such company or body corporate, as the case may be, and if so required, direct such company or body corporate or its auditor by a written notice, to provide further information or explanation or any relevant documents relating to such company or body corporate, within such reasonable time as may be specified in the notice.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Authority may require the personal presence of the officers of the company or body corporate and its auditor for seeking additional information or explanation in connection with the review of the financial statements of such company or body corporate.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Authority shall publish its findings relating to non-complainces on its website and in such other manner as it considers fit, unless it has reasons not to do so in the public interest and it records the reasons in writing.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Where the Authority finds or has reason to believe that any accounting standard has or may have been violated, it may decide on the further course of investigation or enforcement action through its concerned Division.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Monitoring and enforcing compliance with auditing standards</heading>
+        <subrule eId="rule_8__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>For the purpose of monitoring and enforcing compliance with auditing standards under the Act by a company or a body corporate governed under <ref href="#rule_3">rule 3</ref>, the Authority may: –</p>
+          </intro>
+          <clause eId="rule_8__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>review working papers (including audit plan and other audit documents) and communications related to the audit;</p>
+            </content>
+          </clause>
+          <clause eId="rule_8__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>evaluate the sufficiency of the quality control system of the auditor and the manner of documentation of the system by the auditor; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_8__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>perform such other testing of the audit, supervisory, and quality control procedures of the auditor as may be considered necessary or appropriate.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_8__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Authority may require an auditor to report on its governance practices and internal processes designed to promote audit quality, protect its reputation and reduce risks including risk of failure of the auditor and may take such action on the report as may be necessary.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Authority may seek additional information or may require the personal presence of the auditor for seeking additional information or explanation in connection with the conduct of an audit.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The Authority shall perform its monitoring and enforcement activities through its officers or experts with sufficient experience in audit of the relevant industry.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The Authority shall publish its findings relating to non-complainces on its website and in such other manner as it considers fit, unless it has reasons not to do so in the public interest and it records the reasons in writing.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>The Authority shall not publish proprietary or confidential information, unless it has reasons to do so in the public interest and it records the reasons in writing.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>The Authority may send a separate report containing proprietary or confidential information to the Central Government for its information.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_8__subrule_8">
+          <num>(8)</num>
+          <content>
+            <p>Where the Authority finds or has reason to believe that any law or professional or other standard has or may have been violated by an auditor, it may decide on the further course of investigation or enforcement action through its concerned Division.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Overseeing the quality of service and suggesting measures for improvement</heading>
+        <subrule eId="rule_9__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>On the basis of its review, the Authority may direct an auditor to take measures for improvement of audit quality including changes in their audit processes, quality control, and audit reports and specify a detailed plan with time-limits.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_9__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>It shall be the duty of the auditor to make the required improvements and send a report to the Authority explaining how it has complied with the directions made by the Authority.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_9__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Authority shall monitor the improvements made by the auditor and take such action as it deems fit depending on the progress made by the auditor.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_9__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The Authority may refer cases with regard to overseeing the quality of service of auditors of companies or bodies corporate referred to in <ref href="#rule_3">rule 3</ref> to the Quality Review Board constituted under the Chartered Accountants Act, 1949 (38 of 1949) or call for any report or information in respect of such auditors or companies or bodies corporate from such Board as it may deem appropriate.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_9__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The Authority may take the assistance of experts for its oversight and monitoring activities.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Power to investigate</heading>
+        <subrule eId="rule_10__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Where the Authority has-</p>
+          </intro>
+          <clause eId="rule_10__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>received any reference from the Central Government for investigation into any matter of professional or other misconduct under <ref href="/akn/in/act/2013/18/~sec_132__subsec_4">sub-section (4) of section 132 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_10__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>decided to undertake investigation into any matter on the basis of its compliance or oversight activities; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_10__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>decided to undertake suo motu investigation into any matter of professional or other misconduct, after recording reasons in writing for this purpose,</p>
+              <p>it shall forward the matter to its Division dealing with enforcement for carrying out investigation and other action.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_10__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>If, during the investigation, the Authority has evidence to believe that any company or body corporate has not complied with the requirements under the Act or rules which involves or may involve fraud amounting to rupees one crore or more, it shall report its findings to the Central Government.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_10__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>On the commencement of these rules-</p>
+          </intro>
+          <clause eId="rule_10__subrule_3__cl_a">
+            <num>(a)</num>
+            <intro>
+              <p>the action in respect of cases of professional or other misconduct against auditors of companies referred to in <ref href="#rule_3">rule 3</ref> shall be initiated by Authority and no other institute or body shall initiate any such proceedings against such auditors:</p>
+            </intro>
+            <proviso eId="rule_10__subrule_3__cl_a__proviso_1">
+              <content>
+                <p>Provided that no other institute or body shall initiate or continue any proceedings in such matters of misconduct where the Authority has initiated an investigation under this rule;</p>
+              </content>
+            </proviso>
+          </clause>
+          <clause eId="rule_10__subrule_3__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the action in respect of cases of professional or other misconduct against auditors of companies or bodies corporate other than those referred to in <ref href="#rule_3">rule 3</ref> shall continue to be proceeded with by the Institute of Chartered Accountants of India as per provisions of the Chartered Accountants Act, 1949 and the regulations made thereunder.</p>
+            </content>
+          </clause>
+        </subrule>
+      </rule>
+      <rule eId="rule_11" period="#tg_1">
+        <num>11.</num>
+        <heading>Disciplinary proceedings</heading>
+        <subrule eId="rule_11__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Based on the reference received from the Central Government or findings of its monitoring or enforcement or oversight activities, or on the basis of material otherwise available on record, if the Authority believes that sufficient cause exists to take actions permissible under <ref href="/akn/in/act/2013/18/~sec_132__subsec_4">sub-section (4) of section 132</ref>, it shall refer the matter to the concerned division, which shall cause a show-cause notice to be issued to the auditor.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The show-cause notice shall be in writing, and shall, inter alia, state-</p>
+          </intro>
+          <clause eId="rule_11__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>the provisions of the Act or rules under which it has been issued;</p>
+            </content>
+          </clause>
+          <clause eId="rule_11__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>the details of the alleged facts;</p>
+            </content>
+          </clause>
+          <clause eId="rule_11__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>the details of the evidence in support of the alleged facts;</p>
+            </content>
+          </clause>
+          <clause eId="rule_11__subrule_2__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>the provisions of the Act, rules or the accounting standards or auditing standards thereunder allegedly violated, or the manner in which the public interest is allegedly affected;</p>
+            </content>
+          </clause>
+          <clause eId="rule_11__subrule_2__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>the actions that the Authority proposes to take or the directions it proposes to issue if the allegations are established;</p>
+            </content>
+          </clause>
+          <clause eId="rule_11__subrule_2__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>the time limit and the manner in which the auditor is required to respond to the show-cause notice;</p>
+            </content>
+          </clause>
+          <clause eId="rule_11__subrule_2__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>the consequences of failure to respond to the show-cause notice; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_11__subrule_2__cl_h">
+            <num>(h)</num>
+            <content>
+              <p>the procedure to be followed for disposal of the show-cause notice.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_11__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The show-cause notice shall enclose copies of documents relied upon and extracts of relevant portions from the report of investigation or other records.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_4">
+          <num>(4)</num>
+          <intro>
+            <p>The show-cause notice shall be served on the auditor in the following manner, namely -</p>
+          </intro>
+          <clause eId="rule_11__subrule_4__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>by sending it to the auditor at the address provided by him or provided by the Institute of Chartered Accountants of India (if required by the Authority) by registered post with acknowledgement due; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_11__subrule_4__cl_b">
+            <num>(b)</num>
+            <intro>
+              <p>by an appropriate electronic means to the email address of the auditor provided by him or it or provided by the the Institute of Chartered Accountants of India (if required by the Authority):</p>
+            </intro>
+            <proviso eId="rule_11__subrule_4__cl_b__proviso_1">
+              <intro>
+                <p>Provided that where the auditor is a firm -</p>
+              </intro>
+              <clause eId="rule_11__subrule_4__cl_b__proviso_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>a notice to a firm shall be deemed to be a notice to all the partners or employees of that firm as on the date of service of notice;</p>
+                </content>
+              </clause>
+              <clause eId="rule_11__subrule_4__cl_b__proviso_1__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>the notice shall call upon the firm to disclose the name or names of the partner or partners concerned who shall be responsible for answering the allegations;</p>
+                </content>
+              </clause>
+              <clause eId="rule_11__subrule_4__cl_b__proviso_1__cl_c">
+                <num>(c)</num>
+                <content>
+                  <p>the partner whose name is disclosed by the firm shall be responsible for answering the notice against the firm, and if no partner, whether erstwhile or present, of the firm owns responsibility for the allegations made against the firm, then the firm as a whole shall be responsible for answering the allegations, and all the partners and employees of that firm as on the date of occurrence of alleged misconduct, shall be responsible for answering the allegations.</p>
+                </content>
+              </clause>
+            </proviso>
+          </clause>
+        </subrule>
+        <subrule eId="rule_11__subrule_5">
+          <num>(5)</num>
+          <intro>
+            <p>The Division shall dispose of the show-cause notice within a period of ninety days of the assignment through a summary procedure as may be specified by the Authority, by a reasoned order in adherence to the principles of natural justice including where necessary or appropriate an opportunity of being heard in person, and after considering the submissions, if any, made by the auditor, the relevant facts and circumstances, and the material on record.</p>
+          </intro>
+          <proviso eId="rule_11__subrule_5__proviso_1" period="#tg_2">
+            <content>
+              <p>Provided that where the disposal does not take place within the said period, the Division shall record the reasons for not disposing off the show-cause notice within the said period, and the chairperson, may, after taking into account the reasons so recorded, extend the aforesaid period by such additional period not exceeding ninety days as he may consider necessary:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_11__subrule_5__proviso_2" period="#tg_2">
+            <content>
+              <p>Provided further that the chairperson may, if he thinks fit, grant the said extension of period more than once.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_11__subrule_6">
+          <num>(6)</num>
+          <intro>
+            <p>The order disposing of a show-cause notice may provide for-</p>
+          </intro>
+          <clause eId="rule_11__subrule_6__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>no action;</p>
+            </content>
+          </clause>
+          <clause eId="rule_11__subrule_6__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>caution;</p>
+            </content>
+          </clause>
+          <clause eId="rule_11__subrule_6__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>action for imposing penalty against auditor under sub-clause (A) of clause (c) of sub-section (4) of section 132 or for debarring the auditor from engaging as such under sub-clause (B) of clause (c) of sub-section (4) of section 132 or both.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_11__subrule_7">
+          <num>(7)</num>
+          <content>
+            <p>The order passed under <ref href="#rule_11__subrule_6">sub-rule (6)</ref> shall not become effective until thirty days have elapsed from the date of issue of the order unless the Division states otherwise in the order along with the reason for the same.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_11__subrule_8">
+          <num>(8)</num>
+          <intro>
+            <p>The order passed under <ref href="#rule_11__subrule_6">sub-rule (6)</ref> shall be served on the auditor in the manner specified in <ref href="#rule_11__subrule_3">sub-rule (3)</ref> and a copy of the same shall be sent</p>
+          </intro>
+          <subclause eId="rule_11__subrule_8__subcl_i">
+            <num>(i)</num>
+            <intro>
+              <p>in all cases to -</p>
+            </intro>
+            <clause eId="rule_11__subrule_8__subcl_i__cl_a">
+              <num>(a)</num>
+              <content>
+                <p>the Central Government; and (b) the Institute of Chartered Accountants of India;</p>
+              </content>
+            </clause>
+          </subclause>
+          <subclause eId="rule_11__subrule_8__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>in the case of a company referred to in <ref href="/akn/in/act/2013/18/~sec_139__subsec_5">sub-section (5) of section 139</ref> to the Comptroller and Auditor General of India;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_11__subrule_8__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>in the case of a listed company to the Securities and Exchange Board of India; (iv) in the case of a bank or a non-banking finance company to the Reserve Bank of India;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_11__subrule_8__subcl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>in the case of a bank or a non-banking finance company to the Reserve Bank of India;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_11__subrule_8__subcl_v">
+            <num>(v)</num>
+            <content>
+              <p>in the case of an insurance company to the Insurance Regulatory and Development Authority of India;</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_11__subrule_8__subcl_vi">
+            <num>(vi)</num>
+            <content>
+              <p>in case the auditor is resident outside India to concerned regulator of such country;</p>
+              <p>and the same shall be published on the website of the Authority.</p>
+            </content>
+          </subclause>
+        </subrule>
+      </rule>
+      <rule eId="rule_12" period="#tg_1">
+        <num>12.</num>
+        <heading>Manner of enforcement of orders passed in disciplinary proceedings</heading>
+        <subrule eId="rule_12__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Where the order passed under <ref href="#rule_11">rule 11</ref> relates to imposition of a monetary penalty on any auditor, the auditor shall deposit the amount of penalty with the Authority within thirty days of the order:</p>
+          </intro>
+          <proviso eId="rule_12__subrule_1__proviso_1">
+            <content>
+              <p>Provided that where the auditor prefers an appeal against the order of the Authority, it shall deposit ten per cent. of the amount of the monetary penalty with the Appellate Tribunal.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_12__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>If, within thirty days of the order passed under <ref href="#rule_11">rule 11</ref>, the auditor neither pays the penalty nor appeals against the order, the Authority shall, without prejudice to any other action, inform about such non-compliance to every company or body corporate (including those not covered by <ref href="#rule_3">rule 3</ref>) in which the auditor is functioning as auditor and every such company or body corporate shall appoint a new auditor in accordance with the provisions of the Act.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Where the order passed under <ref href="#rule_11">rule 11</ref> imposes a penalty on the auditor or debars the auditor from practice, the order shall be sent to every company or body corporate in which the auditor is functioning as auditor.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_12__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>Where the order passed under <ref href="#rule_11">rule 11</ref> debars the auditor from practice or the order under <ref href="#rule_12__subrule_2">sub-rule (2)</ref> is passed, the order shall be sent to every company or body corporate (including those not covered by <ref href="#rule_3">rule 3</ref>) in which the auditor is functioning as auditor and every such company or body corporate shall appoint a new auditor in accordance with the provisions of the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_13__ver_20181114" wId="rule_13" period="#tg_5">
+        <num>13.</num>
+        <heading>Punishment in case of non-compliance</heading>
+        <content>
+          <p>If a company or any officer of a company or an auditor or any other person contravenes any of the provisions of these rules, the company and every officer of the company who is in default or the auditor or such other person shall be punishable as per the provisions of <ref href="/akn/in/act/2013/18/~sec_450">section 450 of the Act</ref>.</p>
+        </content>
+      </rule>
+      <rule eId="rule_13" wId="rule_13" period="#tg_3">
+        <num>13.</num>
+        <heading>Punishment in case of non-compliance:</heading>
+        <content>
+          <p>Whoever contravenes any of the provisions of these rules, shall be punishable with fine not exceeding five thousand rupees, and where the contravention is a continuing one, with a further fine not exceeding five hundred rupees for every day after the first during which the contravention continues.</p>
+        </content>
+      </rule>
+      <rule eId="rule_14" period="#tg_1">
+        <num>14.</num>
+        <heading>Role of chairperson and full-time members</heading>
+        <content>
+          <p>All matters related to, investigation, monitoring, enforcement and disciplinary proceedings shall be examined and decided by the chairperson or any one or more of the full-time members, acting through one of the Divisions.</p>
+        </content>
+      </rule>
+      <rule eId="rule_15" period="#tg_1">
+        <num>15.</num>
+        <heading>Advisory committees, study groups and task forces</heading>
+        <content>
+          <p>For the effective performance of its functions under the Act, the Authority may constitute advisory committees, study groups and task forces.</p>
+        </content>
+      </rule>
+      <rule eId="rule_16" period="#tg_1">
+        <num>16.</num>
+        <heading>Financial reporting advocacy and education</heading>
+        <content>
+          <p>The Authority shall take suitable measures for the promotion of awareness and significance of accounting standards, auditing standards, auditors’ responsibilities, audit quality and such other matters through education, training, seminars, workshops, conferences and publicity.</p>
+        </content>
+      </rule>
+      <rule eId="rule_17" period="#tg_1">
+        <num>17.</num>
+        <heading>Confidentiality and security of information</heading>
+        <subrule eId="rule_17__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Authority and all persons and organisations associated with it shall maintain complete confidentiality and security of the information provided to them for the purpose of the work of the Authority.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_17__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Authority may enter into such contractual arrangements as may be necessary in order to maintain complete confidentiality and security of the information.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_18" period="#tg_1">
+        <num>18.</num>
+        <heading>Avoidance of conflict of interest</heading>
+        <subrule eId="rule_18__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Authority shall not enter into any contract, arrangement or relationship or participate in any event that may, or is likely to be perceived to, interfere with its ability to perform its functions and duties in an effective, fair and reasonable manner.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_18__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>In particular the Authority or any person associated with it shall not receive any funds, assets, donations, favours, gifts or sponsorships from any source other than the Central Government and shall not enter into any liabilities, obligations or commitments except as permitted by the Central Government.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_19" period="#tg_1">
+        <num>19.</num>
+        <heading>International associations and international assistance</heading>
+        <subrule eId="rule_19__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Authority may become a member of regional or international associations of independent audit regulators and standard-setters on such terms as it deems fit.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_19__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Authority may provide assistance to, or receive assistance from, foreign independent audit regulators in investigation of an auditor in accordance with Indian laws on such terms as it deems fit.</p>
+          </content>
+        </subrule>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/1111E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2018/1111E" />
+                <FRBRalias value="The National Financial Reporting Authority Rules, 2018: FORM NFRA-1 Notice to the Authority by a body" name="title" />
+                <FRBRdate date="2018-11-14" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1111E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/1111E/eng@2022-06-17/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2018/1111E/eng@2022-06-17" />
+                <FRBRdate date="2022-06-17" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/1111E/eng@2022-06-17/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/1111E/eng@2022-06-17.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NFRA-1 Notice to the Authority by a body</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_132">section 132 of the Companies Act</ref>, corporate regarding its auditor 2013 and <ref href="#rule_3__subrule_2">Rule 3(2)</ref> and 3(3) of the National Financial Reporting Authority Rules, 2018]</p>
+                <p>Form language o English o Hindi Refer instruction kit for Filing the form. O Auditor of a body corporate functioning as on the date of commencement of the Rules O Auditor of a body corporate referred to in <ref href="#rule_3__subrule_3">rule 3(3)</ref> O Auditor of a foreign body corporate referred to in proviso to <ref href="#rule_3__subrule_3">rule 3(3)</ref>
+                </p>
+                <p>1.</p>
+                <p>(a) *Identity number of body corporate</p>
+                <p>(b) Global Location Number(GLN)</p>
+                <p>2.</p>
+                <p>(a) Name of the body corporate</p>
+                <p>(b) Address of the Registered Office</p>
+                <p>of the Body Corporate</p>
+                <p>(c) *email id of the body corporate</p>
+                <p>3. *Whether joint auditors have been appointed O Yes O No</p>
+                <p>*Number of auditor(s) appointed</p>
+                <p>I. (a) *Category of auditor O Individual O Auditor’s firm (b) *Income-tax permanent account number of auditor or auditor’s firm (c) *Name of the auditor or auditor’s firm (d) *Membership number of auditor or auditor’s firm registration number (e) *Address of the auditor or auditor’s firm</p>
+                <p>Line I</p>
+                <p>Line II *City</p>
+                <p>*State</p>
+                <p>Country</p>
+                <p>*Pin code</p>
+                <p>*e-mail ID of the auditor or auditor’s firm</p>
+                <p>(f) *Period of accounts for which appointed From (DD/MM/YYYY)</p>
+                <p>To (DD/MM/YYYY)</p>
+                <p>(g) *Number of financial year(s) to which appointment relates</p>
+                <p>(h) *Whether the appointment of auditor, if being appointed in India, is within the limits specified in section</p>
+                <p>141(3)(g) O Yes o No</p>
+                <p>(i) Specify the tenure of previous appointment(s) of the auditor or auditor’s firm or its member in the same</p>
+                <p>company in which audit was conducted.</p>
+                <p>*Number of financial year(s) S. No. Person appointed as auditor Financial year Financial year End</p>
+                <p>Start date date</p>
+                <p>4.</p>
+                <p>(a) *Whether auditor(s) have been appointed in Annual general meeting (AGM) O Yes O No (b) If yes, date of AGM (DD/MM/YYYY) 5. *Date of appointment (DD/MM/YYYY) 6. (a) *Whether auditor is appointed due to casual vacancy in the office of auditor</p>
+                <p>O Yes O No</p>
+                <p>(b) *Person vacated the office o Individual o Auditor’s firm</p>
+                <p>(c) *Mention the membership number of auditor or Registration number of auditor’s firm who has vacated the office</p>
+                <p>(d) *Mention the date of such vacancy (e) *Reasons of the casual vacancy</p>
+                <p>Attachments List of attachments</p>
+                <p>1. Copy of the intimation sent by body corporate</p>
+                <p>Attach</p>
+                <p>2. *Copy of written consent given by auditor; Attach</p>
+                <p>3. *Copy of resolution passed by the body corporate; Attach</p>
+                <p>4. Copy of the letter of appointment from C&amp;AG Attach Remove Attachments</p>
+                <p>5. Copy of the order of the Tribunal Attach</p>
+                <p>6. Optional attachments, if any. Attach</p>
+                <p>Declaration</p>
+                <p>I am authorized by the Board of Directors of the body corporate vide resolution number *</p>
+                <p>dated* to sign this form and declare that all the relevant requirements of Companies Act, 2013 and rules</p>
+                <p>made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I</p>
+                <p>also declare that all the information given herein above is true, correct and complete including the attachments to this</p>
+                <p>form and nothing material has been suppressed.</p>
+                <p>*To be digitally signed by DSC Box</p>
+                <p>*Designation</p>
+                <p>*Director identification number of the director; or</p>
+                <p>DIN or PAN of the manager/CEO/CFO; or</p>
+                <p>Membership number of the Company Secretary</p>
+                <p>Note: Attention is also drawn to provisions of <ref href="/akn/in/act/2013/18/~sec_448">Section 448 of the Companies Act</ref> which provide for punishment for</p>
+                <p>false statement. _________________________________________________________________________________________________</p>
+                <p>Modify Check Form Prescrutiny Submit</p>
+                <p>This eForm has been taken on file maintained by the registrar of companies through electronic mode and on the basis of statement of correctness given by the company</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1A" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/1111E/!schedule_1A" />
+                <FRBRuri value="/akn/in/act/gsr/2018/1111E" />
+                <FRBRalias value="The National Financial Reporting Authority Rules, 2018: FORM NFRA-2 Annual Return To Be Filed By Auditor" name="title" />
+                <FRBRdate date="2018-11-14" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1111E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/1111E/eng@2022-06-17/!schedule_1A" />
+                <FRBRuri value="/akn/in/act/gsr/2018/1111E/eng@2022-06-17" />
+                <FRBRdate date="2022-06-17" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/1111E/eng@2022-06-17/!schedule_1A.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/1111E/eng@2022-06-17.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NFRA-2 Annual Return To Be Filed By Auditor</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1A__intro">
+              <content>
+                <p>With The National Financial [Pursuant to section 132 of the Companies Reporting Authority Act, 2013 and <ref href="#rule_5">rule 5 of the National Financial Reporting Authority Rules, 2018</ref>]</p>
+                <p>1. IDENTITY OF THE AUDITOR AND CONTACT PERSONS</p>
+                <p>1.1 NAME AND CONTACT DETAILS OF THE AUDITOR (a) Category of auditor O Individual O Firm O Indian LLP</p>
+                <p>O Foreign LLP</p>
+                <p>(b) Limited Liability Partnership Identification Number (LLPIN) or any other registration number</p>
+                <p>(c) Name of the Auditor</p>
+                <p>(d) Income Tax PAN of Auditor</p>
+                <p>(e) Details of the Auditor’s registration number as under</p>
+                <p>(i) Assigned by: (Give name of regulator/agency who assigns such registration numbers in the jurisdiction of operations)</p>
+                <p>(ii) Country of registration</p>
+                <p>(iii) Registration number with the regulator/agency</p>
+                <p>(f) Registered address of the Auditor</p>
+                <p>(g) Mailing address (if different from the above)</p>
+                <p>(h) Telephone number of the Auditor’s registered office (incl. country and area codes)</p>
+                <p>(i) Website address of the Auditor, if any</p>
+                <p>2. REPORTING PERIOD</p>
+                <p>(a) Start of reporting period for annual return</p>
+                <p>(01/04/YYYY)</p>
+                <p>(b) End of reporting period for annual return</p>
+                <p>(31/03/YYYY)</p>
+                <p>3. GENERAL INFORMATION CONCERNING THE AUDITOR</p>
+                <p>3.1 JURISDICTIONAL INFORMATION</p>
+                <p>(a) Whether the Auditor of the body corporate specified in <ref href="#rule_3__subrule_1__cl_e">rule 3(1)(e)</ref> has been subjected to a review in the nature of a ‘quality control review’ concerning the audit and attestation services of the Auditor by a regulator/agency in the relevant jurisdiction.</p>
+                <p>O Yes O No</p>
+                <p>(i) Name of Regulator/agency</p>
+                <p>(ii) Date of such review</p>
+                <p>(iii) Validity period of such review</p>
+                <p>(iv) Rating (please provide the standard</p>
+                <p>rating scale followed)</p>
+                <p>(v) Any adverse remarks by the regulator/ agency providing such rating</p>
+                <p>(b) Whether the Auditor filing the annual return has been subjected to any other reviews by other regulators.</p>
+                <p>O Yes O No</p>
+                <p>(i) Name of Regulator</p>
+                <p>(ii) Date of such review</p>
+                <p>(iii) Validity period of such review (iv) Rating (please provide the standard rating scale followed)</p>
+                <p>(v) Any adverse remarks by the regulator providing such rating</p>
+                <p>4. AUDIT CLIENTS AND AUDIT REPORTS OF THE AUDITOR</p>
+                <p>(a) Number of entities specified in <ref href="#rule_3__subrule_1">rule 3(1)</ref> (a) to (d) for which the Auditor issued any audit report(s) during the reporting period:</p>
+                <p>I. Provide the following information concerning each entity specified in 4(a) above:</p>
+                <p>1. Name of company/body corporate</p>
+                <p>2. Corporate identity number (CIN) or PAN of body corporate</p>
+                <p>3. Global Location Number</p>
+                <p>4. Select the class(es) in which the company/ body corporate is governed:-O company whose securities are listed O unlisted companies covered under <ref href="#rule_3__subrule_1__cl_b">clause (b) of sub-rule (1) of rule 3</ref> O insurance company O banking company O company engaged in the generation or supply of electricity O company governed by a special Act Name of special Act</p>
+                <p>O body corporate incorporated by an Act in accordance with clause <ref href="/akn/in/act/2013/18/~sec_1__subsec_4__cl_b">(b)</ref>, <ref href="/akn/in/act/2013/18/~sec_1__subsec_4__cl_c">(c)</ref>, <ref href="/akn/in/act/2013/18/~sec_1__subsec_4__cl_d">(d)</ref>, <ref href="/akn/in/act/2013/18/~sec_1__subsec_4__cl_e">(e)</ref> and <ref href="/akn/in/act/2013/18/~sec_1__subsec_4__cl_f">(f)</ref> of sub-section (4) of section 1 of the Companies Act, 2013</p>
+                <p>O body corporate which has been referred by the Central Government (copy of the order</p>
+                <p>to be attached)</p>
+                <p>5. Registered address of the company/ body corporate</p>
+                <p>6. Date of the audit report (dd/mm/yyyy)</p>
+                <p>7.</p>
+                <p>(A) Name of Engagement Partner</p>
+                <p>(B) Registration Number 8. (A) Name of Engagement Quality</p>
+                <p>Review Partner</p>
+                <p>(B) Registration Number</p>
+                <p>9. Whether audit report has been modified.</p>
+                <p>O Yes O No</p>
+                <p>10. Total fees and expenses received by the Auditor from each company or body corporate referred to in Sl. No. 1 in Indian Rupees as under:-</p>
+                <p>(i) statutory audit services</p>
+                <p>(ii) tax audit and other taxation services</p>
+                <p>(iii) attestation and certification services</p>
+                <p>(iv) non-audit services</p>
+                <p>(v) out-of-pocket expenses</p>
+                <p>11. If fees not received in Indian Rupees,</p>
+                <p>rate of conversion used for</p>
+                <p>converting the same from any other currency to Indian Rupees</p>
+                <p>12. Any findings in the Auditor’s report which are unfavourable or qualified</p>
+                <p>O Yes O No</p>
+                <p>Details</p>
+                <p>13. Whether Auditor is unable to express any opinion on any specified matter in the Auditor’s report</p>
+                <p>O Yes O No</p>
+                <p>Details</p>
+                <p>(b) Number of entities specified in <ref href="#rule_3__subrule_1">rule 3(1)</ref> (e) for which the Auditor issued any audit report(s) during the reporting period I. Provide the following information concerning each entity specified in 4(b) above:</p>
+                <p>1. Name of body corporate</p>
+                <p>2. Foreign company registration number (FCRN) of the company or Identity number of body corporate</p>
+                <p>3. Global Location Number (GLN)</p>
+                <p>4. Registered address of the body corporate</p>
+                <p>5. Date of the audit report</p>
+                <p>6. Whether audit report has been modified.</p>
+                <p>O Yes O No</p>
+                <p>7. Fees and expenses received by the Auditor from each company or body corporate referred to in sl.no. 1 in Indian Rupees as under:-</p>
+                <p>(i) statutory audit services</p>
+                <p>(ii) tax audit and other taxation services</p>
+                <p>(iii) attestation and certification services</p>
+                <p>(iv) non-audit services</p>
+                <p>(v) out-of-pocket expenses</p>
+                <p>8. If fees not received in Indian Rupees, rate of conversion used for converting the same from any other currency to Indian Rupees.</p>
+                <p>9. Any findings in the Auditor’s report which are unfavourable or qualified</p>
+                <p>O Yes O No</p>
+                <p>Details</p>
+                <p>10. Whether Auditor is unable to express any opinion on any specified matter in the Auditor’s report</p>
+                <p>O Yes O No</p>
+                <p>Details</p>
+                <p>11. Whether Generally Accepted Auditing Standards (GAAS) have been followed</p>
+                <p>O Yes O No</p>
+                <p>(a) if no, then name of the auditing standard followed</p>
+                <p>12. Whether Generally Accepted Accounting Principles (GAAP) have been followed</p>
+                <p>O Yes O No</p>
+                <p>(a) if no, then name of the accounting standard followed</p>
+                <p>13. Period covered by the financial statements</p>
+                <p>that were the subject of the audit report</p>
+                <p>(dd/mm/yyyy) to (dd/mm/yyyy)</p>
+                <p>14. CIN or PAN of the company/</p>
+                <p>body corporate of which the</p>
+                <p>entity in Sl. No. 1 above is a subsidiary or associate company.</p>
+                <p>15. Name of the company/body corporate of which the entity in Sl. No.1 above is a subsidiary or associate company.</p>
+                <p>16. Consolidated income of the company/body corporate referred in Sl. No. 15 above</p>
+                <p>17. Consolidated net worth of the company/ body corporate referred in Sl. No. 15 above</p>
+                <p>18. Income of the subsidiary/associate referred in Sl. No. 1</p>
+                <p>19. Networth of subsidiary/associate</p>
+                <p>referred in Sl. No. 1</p>
+                <p>20. LLPIN/ Registration Number of the firm that issued the audit report(s) for the entity in Sl. No. 15 above</p>
+                <p>21. Name of the firm referred to in Sl. No. 20.</p>
+                <p>5. AUDIT-RELATED MEMBERSHIPS, AFFILIATIONS, OR SIMILAR ARRANGEMENTS OF THE AUDITOR (a) Membership or affiliation of the auditor with any network in connection with the provision of audit services oYes o No</p>
+                <p>(b) If the response to the above is Yes, identify the entity with which the Firm has such relationship:</p>
+                <p>1. Entity name</p>
+                <p>2. Entity address</p>
+                <p>3. Country</p>
+                <p>4. Provide a brief description of the relationship the Firm has with this entity</p>
+                <p>5. Whether such network is registered with ICAI</p>
+                <p>O Yes O No</p>
+                <p>If yes, provide the registration number</p>
+                <p>Note : Item 5(b) does not require information concerning every other entity that is part of the network,</p>
+                <p>but only information concerning the network, or the principal entity through which it operates.</p>
+                <p>6. PARTNERS AND EMPLOYEES OF THE AUDITOR 6.1 PARTNERS (a) Number of partners (b) Details of the partners</p>
+                <p>Name Registration Number assigned by Names of every firms of</p>
+                <p>the Regulator auditors in which the person is partner</p>
+                <p>6.2 EMPLOYEES</p>
+                <p>Provide the total number of Chartered Accountants or its equivalent (in any relevant jurisdiction) employed by the Auditor</p>
+                <p>7. DETAILS OF DISCIPLINARY OR OTHER PROCEEDINGS INITIATED AGAINST THE AUDITOR</p>
+                <p>(a) Total number of criminal, civil or disciplinary actions or proceedings against any partner or employee of the Auditor in connection with any audit in the past five years.</p>
+                <p>I. Provide the following details:-1. Nature O Criminal O Civil O Disciplinary</p>
+                <p>2. Person against whom proceedings have taken place O Partner O Employee</p>
+                <p>3. Name of partner/employee</p>
+                <p>4. Name of the regulator/agency that has initiated the disciplinary action</p>
+                <p>5. The date of the relevant proceedings</p>
+                <p>6. Brief description of the same</p>
+                <p>7. Whether a final order has been passed</p>
+                <p>O Yes O No</p>
+                <p>8. SPECIAL CIRCUMSTANCES 8.1 RESIGNATIONS 1. Whether the auditor has resigned from his post in any company/body corporate during the past three years:</p>
+                <p>O Yes O No</p>
+                <p>2. Number of companies/bodies corporate in which the auditor resigned during the past three years</p>
+                <p>CIN/PAN of the Name of the Reporting period for which the</p>
+                <p>company/body corporate company/body resignation was submitted</p>
+                <p>corporate (DD/MM/YYYY) to (DD/MM/YYYY)</p>
+                <p>8.2 WITHDRAWAL OF AN AUDIT REPORT</p>
+                <p>1. Whether the Auditor has withdrawn an audit report on financial statements, or withdrawn its consent to the use of its name in a report, document, or written communication in the past three reporting periods.</p>
+                <p>O Yes O No</p>
+                <p>2. Number of companies/bodies corporate in which such withdrawal took place during the past three years</p>
+                <p>CIN/PAN of the Name of the company/body Reporting period for</p>
+                <p>company/body corporate corporate which the withdrawal</p>
+                <p>took place</p>
+                <p>(DD/MM/YYYY) to (DD/MM/YYYY)</p>
+                <p>8. QUALITY CONTROL POLICIES OF THE AUDITOR</p>
+                <p>A statement of the quality control policies and procedures of the Auditor for its auditing practice during</p>
+                <p>the reporting period</p>
+                <p>10. CONSENT</p>
+                <p>The Firm has consented to co-operate and comply with any request for information or the production of</p>
+                <p>documents made by the National Financial Reporting Authority (NFRA) in furtherance of its powers and</p>
+                <p>responsibilities under the Companies Act, 2013 and the National Financial Reporting Authority Rules,</p>
+                <p>2018 as amended from time to time.</p>
+                <p>SIGNATURE OF PARTNER OR AUTHORISED OFFICER.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

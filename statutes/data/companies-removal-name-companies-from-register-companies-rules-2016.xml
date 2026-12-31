@@ -1,0 +1,1891 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2016/1174E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+          <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016" name="title" />
+          <FRBRdate date="2016-12-27" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="1174E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+          <FRBRdate date="2025-12-31" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2016-12-27" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="886" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2016-12-27" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20161227_1" date="2016-12-27" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20170413_6" date="2017-04-13" source="#gsr_2017_355E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20170413_12" date="2017-04-13" source="#gsr_2017_355E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20190510_5" date="2019-05-10" source="#gsr_2019_350E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20190510_11" date="2019-05-10" source="#gsr_2019_350E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20200629_4" date="2020-06-29" source="#gsr_2020_420E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20200629_13" date="2020-06-29" source="#gsr_2020_420E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20220609_2" date="2022-06-09" source="#gsr_2022_436E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20220609_10" date="2022-06-09" source="#gsr_2022_436E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_amendment_20220826_17" date="2022-08-26" source="#gsr_2022_658E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20230501_3" date="2023-05-01" source="#gsr_2023_298E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20230501_7" date="2023-05-01" source="#gsr_2023_298E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20230501_14" date="2023-05-01" source="#gsr_2023_298E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20230510_8" date="2023-05-10" source="#gsr_2023_354E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20230510_15" date="2023-05-10" source="#gsr_2023_354E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20251231_9" date="2025-12-31" source="#gsr_2025_940E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20251231_16" date="2025-12-31" source="#gsr_2025_940E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="insertion" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2017_355E" />
+            <destination href="#rule_7__subrule_1__proviso_2" />
+            <force period="#tg_14" />
+            <new>
+              <h:p>Provided further that the publication of notice under clause (iii) of this sub-rule, in respect of cases falling under sub-section (1) of section 248 shall be in Form No. STK 5A.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2019_350E" />
+            <destination href="#rule_4__subrule_1__ver_20190510" />
+            <force period="#tg_15" />
+            <old href="#rule_4__subrule_1__ver_20161227">
+              <h:p>five thousand rupees</h:p>
+            </old>
+            <new href="#rule_4__subrule_1__ver_20190510">
+              <h:p>ten thousand rupees: Provided that no application in Form No. STK-2 shall be filed by a company unless it has filed overdue returns in Form No. AOC-4 (Financial Statement) or AOC-4 XBRL, as the case may be, and Form No. MGT-7 (Annual Return), up to the end of the financial year in which the company ceased to carry its business operations: Provided further that in case a company intends to file Form No. STK-2 after the action under sub-section (1) of section 248 has been initiated by the Registrar, it shall file all pending overdue returns in Form No. AOC-4 (Financial Statement) or AOC-4 XBRL, as the case may be, and Form No. MGT-7 (Annual Return) before filing Form No. STK-2: Provided also that once notice in Form No. STK-7 has been issued by the Registrar pursuant to the action initiated under sub-section (1) of section 248, a company shall not be allowed to file an application in Form No. STK-2</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2019_350E" />
+            <destination href="#rule_4__subrule_3__cl_ii" />
+            <force period="#tg_15" />
+            <old href="#rule_4__subrule_3__cl_ii__ver_20161227">
+              <h:p>statement of accounts</h:p>
+            </old>
+            <new href="#rule_4__subrule_3__cl_ii">
+              <h:p>statement of accounts in Form No. STK-8</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2020_420E" />
+            <destination href="#rule_4__subrule_3__cl_i__proviso_1" />
+            <force period="#tg_16" />
+            <new>
+              <h:p>Provided that in case of a — (a) Government company in which the entire paid up share capital is held by the Central Government, or by any State Government or Governments or by the Central Government and one or more State Governments; or (b) subsidiary of a Government company, referred to in clause (a), in which the entire paid up share capital is held by that Government company, a duly notarised indemnity bond in Form STK-3A shall be given by an authorised representative, not below the rank of Under Secretary or its equivalent, in the administrative Ministry or Department of the Government of India or the State Government, as the case may be, on behalf of the company;</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2022_436E" />
+            <destination href="#rule_4__subrule_4" />
+            <force period="#tg_17" />
+            <new>
+              <h:p>(4) (a) Where the Registrar, on examining the application made in Form STK-2, finds that it is necessary to call for further information or finds such application or any document annexed therewith is defective or incomplete in any respect, he shall inform to the applicant to remove the defects and re-submit the complete Form within fifteen days from the date of such information, failing which the Registrar shall treat the Form as invalid in the electronic record, and shall inform the applicant, accordingly. (b) After the re-submission of the Form or document, if the Registrar finds that the Form or document is defective or incomplete in any respect, he shall give further time of fifteen days to remove such defects or complete the Form, failing which the Registrar shall treat the Form as invalid in the electronic record and shall inform the applicant, accordingly. (c) Any re-submission of the application in Form STK-2 made prior to the commencement of the Companies (Removal of Names of Companies from the Register of Companies) Amendment Rules, 2022 shall not be counted for the purposes of reckoning the maximum number of re-submissions of such Form.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2023_298E" />
+            <destination href="#rule_4__subrule_1" />
+            <force period="#tg_18" />
+            <old href="#rule_4__subrule_1__ver_20190510">
+              <h:p>(1) An application for removal of name of the company under sub-section (2) of section 248 shall be made in Form STK-2 along with the fee of ten thousand rupees: Provided that no application in Form No. STK-2 shall be filed by a company unless it has filed overdue returns in Form No. AOC-4 (Financial Statement) or AOC-4 XBRL, as the case may be, and Form No. MGT-7 (Annual Return), up to the end of the financial year in which the company ceased to carry its business operations: Provided further that in case a company intends to file Form No. STK-2 after the action under sub-section (1) of section 248 has been initiated by the Registrar, it shall file all pending overdue returns in Form No. AOC-4 (Financial Statement) or AOC-4 XBRL, as the case may be, and Form No. MGT-7 (Annual Return) before filing Form No. STK-2: Provided also that once notice in Form No. STK-7 has been issued by the Registrar pursuant to the action initiated under sub-section (1) of section 248, a company shall not be allowed to file an application in Form No. STK-2.</h:p>
+            </old>
+            <new href="#rule_4__subrule_1">
+              <h:p>(1) An application for removal of name of a company under sub-section (2) of section 248 shall be made to the Registrar, Centre for Processing Accelerated Corporate Exit in Form No. STK-2 along with fee of ten thousand rupees.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="repeal" eId="mod_7" bnl:basis="stated">
+            <source href="#gsr_2023_298E" />
+            <destination href="#rule_4__subrule_3__cl_iv" />
+            <force period="#tg_19" />
+            <old href="#rule_4__subrule_3__cl_iv__ver_20161227">
+              <h:p>(iv) a copy of the special resolution duly certified by each of the directors of the company or consent of seventy five per cent of the members of the company in terms of paid up share capital as on the date of application;</h:p>
+            </old>
+            <new href="#rule_4__subrule_3__cl_iv" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_8" bnl:basis="stated">
+            <source href="#gsr_2023_298E" />
+            <destination href="#rule_4__subrule_3A" />
+            <force period="#tg_18" />
+            <new>
+              <h:p>(3A) The Registrar, Centre for Processing Accelerated Corporate Exit established under sub-section (1) of section 396, shall be the Registrar of Companies for the purposes of exercising functional jurisdiction of processing and disposal of applications made in Form No. STK-2 and all matters related thereto under section 248 having territorial jurisdiction all over India.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_9" bnl:basis="stated">
+            <source href="#gsr_2023_354E" />
+            <destination href="#rule_4__subrule_1__proviso_1" />
+            <destination href="#rule_4__subrule_1__proviso_2" />
+            <destination href="#rule_4__subrule_1__proviso_3" />
+            <force period="#tg_20" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_10" bnl:basis="stated">
+            <source href="#gsr_2025_940E" />
+            <destination href="#rule_4__subrule_3__cl_i__proviso_2" />
+            <force period="#tg_21" />
+            <new>
+              <h:p>Provided further that in case of any other Government Company, including its subsidiaries, the indemnity bond in Form STK-3A, in respect of one or more directors appointed or nominated by the Central Government or State Government, shall be given by an authorised representative not below the rank of Under Secretary or equivalent, in the administrative Ministry or Department of the Government of India or the State Government, as the case may be, on behalf of the Company.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_11" bnl:basis="stated">
+            <source href="#gsr_2017_355E" />
+            <destination href="#sched_5A__ver_20170413" />
+            <force period="#tg_14" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_12" bnl:basis="stated">
+            <source href="#gsr_2019_350E" />
+            <destination href="#sched_8" />
+            <force period="#tg_15" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_13" bnl:basis="stated">
+            <source href="#gsr_2020_420E" />
+            <destination href="#sched_3A" />
+            <force period="#tg_16" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_14" bnl:basis="stated">
+            <source href="#gsr_2022_436E" />
+            <destination href="#sched_1" />
+            <force period="#tg_17" />
+            <old href="#sched_1__ver_20161227" />
+            <new href="#sched_1" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_15" bnl:basis="stated">
+            <source href="#gsr_2022_436E" />
+            <destination href="#sched_5" />
+            <force period="#tg_17" />
+            <old href="#sched_5__ver_20161227" />
+            <new href="#sched_5" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_16" bnl:basis="stated">
+            <source href="#gsr_2022_436E" />
+            <destination href="#sched_5A" />
+            <force period="#tg_17" />
+            <old href="#sched_5A__ver_20170413" />
+            <new href="#sched_5A" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_17" bnl:basis="stated">
+            <source href="#gsr_2023_298E" />
+            <destination href="#sched_2" />
+            <force period="#tg_18" />
+            <old href="#sched_2__ver_20161227" />
+            <new href="#sched_2" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_18" bnl:basis="stated">
+            <source href="#gsr_2023_298E" />
+            <destination href="#sched_6" />
+            <force period="#tg_18" />
+            <old href="#sched_6__ver_20161227" />
+            <new href="#sched_6" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_19" bnl:basis="stated">
+            <source href="#gsr_2023_298E" />
+            <destination href="#sched_7" />
+            <force period="#tg_18" />
+            <old href="#sched_7__ver_20161227" />
+            <new href="#sched_7" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_20" bnl:basis="stated">
+            <source href="#gsr_2019_350E" />
+            <destination href="#sched_4" />
+            <force period="#tg_15" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_21" bnl:basis="stated">
+            <source href="#gsr_2020_420E" />
+            <destination href="#sched_2__ver_20161227" />
+            <force period="#tg_16" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_22" bnl:basis="stated">
+            <source href="#gsr_2022_658E" />
+            <destination href="#sched_1" />
+            <force period="#tg_22" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_23" bnl:basis="stated">
+            <source href="#gsr_2022_658E" />
+            <destination href="#sched_5" />
+            <force period="#tg_22" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_24" bnl:basis="stated">
+            <source href="#gsr_2022_658E" />
+            <destination href="#sched_5A" />
+            <force period="#tg_22" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_248__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_248__subsec_2" />
+            <source href="/akn/in/act/2013/18/~sec_248__subsec_4" />
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <destination href="/akn/in/act/gsr/2016/1174E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20161227_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20220609_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20230501_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20200629_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20190510_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20170413_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20190510_5" end="#e_amendment_20230501_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_commencement_20230510_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_commencement_20251231_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_commencement_20170413_6" end="#e_amendment_20220609_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_commencement_20161227_1" end="#e_amendment_20190510_11" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_commencement_20161227_1" end="#e_amendment_20230501_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_commencement_20161227_1" end="#e_amendment_20220609_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_amendment_20170413_12" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_15">
+          <timeInterval start="#e_amendment_20190510_11" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_16">
+          <timeInterval start="#e_amendment_20200629_13" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_17">
+          <timeInterval start="#e_amendment_20220609_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_18">
+          <timeInterval start="#e_amendment_20230501_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_19">
+          <timeInterval start="#e_omission_20230501_14" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_20">
+          <timeInterval start="#e_amendment_20230510_15" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_21">
+          <timeInterval start="#e_amendment_20251231_16" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_22">
+          <timeInterval start="#e_amendment_20220826_17" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2016/1174E/eng@2016-12-27" showAs="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016" />
+        <passiveRef eId="gsr_2017_355E" href="/akn/in/act/gsr/2017/355E" showAs="The Companies (Removal of Names of Companies from the Register of Companies) Amendment Rules, 2017 (rule 1(2): “on the date of their publication in the Official Gazette” (Gazette No. 285 of 13 April 2017; the notification is dated 12 April))" />
+        <passiveRef eId="gsr_2019_350E" href="/akn/in/act/gsr/2019/350E" showAs="The Companies (Removal of Names of Companies from the Register of Companies) Amendment Rules, 2019 (rule 1(2): “They shall come into force with effect from 10th May, 2019”)" />
+        <passiveRef eId="gsr_2020_420E" href="/akn/in/act/gsr/2020/420E" showAs="The Companies (Removal of Names of Companies from the Register of Companies) Amendment Rules, 2020 (rule 1(2): “with effect from their publication in the Official Gazette” (Gazette No. 318 of 29 June 2020))" />
+        <passiveRef eId="gsr_2022_436E" href="/akn/in/act/gsr/2022/436E" showAs="The Companies (Removal of Names of Companies from the Register of Companies) Amendment Rules, 2022 (rule 1(2): “on the date of their publication in the Official Gazette” (Gazette No. 415 of 9 June 2022))" />
+        <passiveRef eId="gsr_2022_658E" href="/akn/in/act/gsr/2022/658E" showAs="The Companies (Removal of Names of Companies from the Register of Companies) Second Amendment Rules, 2022 (rule 1(2): “on the date of their publication in the Official Gazette” (Gazette No. 582 of 26 August 2022; the notification is dated 24 August))" />
+        <passiveRef eId="gsr_2023_298E" href="/akn/in/act/gsr/2023/298E" showAs="The Companies (Removal of Names of Companies from the Register of Companies) Amendment Rules, 2023 (rule 1(2): “They shall come into force on 01st May, 2023”)" />
+        <passiveRef eId="gsr_2023_354E" href="/akn/in/act/gsr/2023/354E" showAs="The Companies (Removal of Names of Companies from the Register of Companies) Second Amendment Rules, 2023 (rule 1(2): “on the date of their publication in the Official Gazette” (Gazette No. 282 of 10 May 2023))" />
+        <passiveRef eId="gsr_2025_940E" href="/akn/in/act/gsr/2025/940E" showAs="The Companies (Removal of Names of Companies from the Register of Companies) Amendment Rules, 2025 (rule 1(2): “on the date of their publication in the Official Gazette” (Gazette No. 854 of 31 December 2025))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2016-12-26">New Delhi, the 26th December, 2016</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 1174(E).—In exercise of the powers conferred by sub-sections <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">(1)</ref>, <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">(2)</ref> and <ref href="/akn/in/act/2013/18/~sec_248__subsec_4">(4)</ref> of section 248 read with <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref> (18 of 2013) and in supersession of the Companies (Central Government) General Rules and Forms, 1956 except as respects things done or omitted to be done before such supersession, the Central Government hereby makes the following rules, namely:-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires, -</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Form” or “e-Form” means a non-electronic form or an electronic form annexed to these rules.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used in these rules but not defined and defined in the Act or in the Companies (Specification of Definitions Details) Rules, 2014, shall have the same meanings respectively assigned to them in the Act or in the said rules.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Removal of name of company from the Register on suo-motu basis</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The Registrar of Companies may remove the name of a company from the register of companies in terms of <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1) of section 248 of the Act</ref>:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_1__proviso_1">
+            <intro>
+              <p>Provided that following categories of companies shall not be removed from the register of companies under this rule and <ref href="#rule_4">rule 4</ref>, namely:-</p>
+            </intro>
+            <clause eId="rule_3__subrule_1__proviso_1__cl_i">
+              <num>(i)</num>
+              <content>
+                <p>listed companies;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__proviso_1__cl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>companies that have been delisted due to non-compliance of listing regulations or listing agreement or any other statutory laws;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__proviso_1__cl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>vanishing companies;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__proviso_1__cl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>companies where inspection or investigation is ordered and being carried out or actions on such order are yet to be taken up or were completed but prosecutions arising out of such inspection or investigation are pending in the Court;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__proviso_1__cl_v">
+              <num>(v)</num>
+              <content>
+                <p>companies where notices under section 234 of the Companies Act, 1956 (1 of 1956) or <ref href="/akn/in/act/2013/18/~sec_206">section 206</ref> or <ref href="/akn/in/act/2013/18/~sec_207">section 207 of the Act</ref> have been issued by the Registrar or Inspector and reply thereto is pending or report under <ref href="/akn/in/act/2013/18/~sec_208">section 208</ref> has not yet been submitted or follow up of instructions on report under <ref href="/akn/in/act/2013/18/~sec_208">section 208</ref> is pending or where any prosecution arising out of such inquiry or scrutiny, if any, is pending with the Court;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__proviso_1__cl_vi">
+              <num>(vi)</num>
+              <content>
+                <p>companies against which any prosecution for an offence is pending in any court;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__proviso_1__cl_vii">
+              <num>(vii)</num>
+              <content>
+                <p>companies whose application for compounding is pending before the competent authority for compounding the offences committed by the company or any of its officers in default;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__proviso_1__cl_viii">
+              <num>(viii)</num>
+              <content>
+                <p>companies, which have accepted public deposits which are either outstanding or the company is in default in repayment of the same;</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__proviso_1__cl_ix">
+              <num>(ix)</num>
+              <content>
+                <p>companies having charges which are pending for satisfaction; and</p>
+              </content>
+            </clause>
+            <clause eId="rule_3__subrule_1__proviso_1__cl_x">
+              <num>(x)</num>
+              <content>
+                <p>companies registered under section 25 of the Companies Act, 1956 or <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Act</ref>.</p>
+              </content>
+            </clause>
+            <hcontainer eId="rule_3__subrule_1__proviso_1__hcontainer_1" name="explanation">
+              <num>Explanation.-</num>
+              <content>
+                <p>For the purposes of <ref href="#rule_3__subrule_1__proviso_1__cl_iii">clause (iii)</ref>, the expression “vanishing company” means a company, registered under the Act or previous company law or any other law for the time being in force and listed with Stock Exchange which has failed to file its returns with the Registrar of Companies and Stock Exchange for a consecutive period of two years, and is not maintaining its registered office at the address notified with the Registrar of Companies or Stock Exchange and none of its directors are traceable.</p>
+              </content>
+            </hcontainer>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>For the purpose of <ref href="#rule_3__subrule_1">sub-rule (1)</ref>, the Registrar shall give a notice in writing in Form STK 1 which shall be sent to all the directors of the company at the addresses available on record, by registered post with acknowledgement due or by speed post.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The notice shall contain the reasons on which the name of the company is to be removed from the register of companies and shall seek representations, if any, against the proposed action from the company and its Directors along with the copies of relevant documents, if any, within a period of thirty days from the date of the notice.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Application for removal of name of company</heading>
+        <subrule eId="rule_4__subrule_1__ver_20161227" wId="rule_4__subrule_1" period="#tg_11">
+          <num>(1)</num>
+          <content>
+            <p>An application for removal of name of the company under <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">sub-section (2) of section 248</ref> shall be made in Form STK-2 along with the fee of five thousand rupees.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_1__ver_20190510" wId="rule_4__subrule_1" period="#tg_7">
+          <num>(1)</num>
+          <intro>
+            <p>An application for removal of name of the company under <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">sub-section (2) of section 248</ref> shall be made in Form STK-2 along with the fee of ten thousand rupees:</p>
+          </intro>
+          <proviso eId="rule_4__subrule_1__ver_20190510__proviso_1">
+            <content>
+              <p>Provided that no application in Form No. STK-2 shall be filed by a company unless it has filed overdue returns in Form No. AOC-4 (Financial Statement) or AOC-4 XBRL, as the case may be, and Form No. MGT-7 (Annual Return), up to the end of the financial year in which the company ceased to carry its business operations:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_4__subrule_1__ver_20190510__proviso_2">
+            <content>
+              <p>Provided further that in case a company intends to file Form No. STK-2 after the action under <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1) of section 248</ref> has been initiated by the Registrar, it shall file all pending overdue returns in Form No. AOC-4 (Financial Statement) or AOC-4 XBRL, as the case may be, and Form No. MGT-7 (Annual Return) before filing Form No. STK-2:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_4__subrule_1__ver_20190510__proviso_3">
+            <content>
+              <p>Provided also that once notice in Form No. STK-7 has been issued by the Registrar pursuant to the action initiated under <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1) of section 248</ref>, a company shall not be allowed to file an application in Form No. STK-2.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__subrule_1" wId="rule_4__subrule_1" period="#tg_3">
+          <num>(1)</num>
+          <intro>
+            <p>An application for removal of name of a company under <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">sub-section (2) of section 248</ref> shall be made to the Registrar, Centre for Processing Accelerated Corporate Exit in Form No. STK-2 along with fee of ten thousand rupees.</p>
+          </intro>
+          <proviso eId="rule_4__subrule_1__proviso_1" period="#tg_8">
+            <content>
+              <p>Provided that the company shall not file an application unless it has filed overdue financial statements under <ref href="/akn/in/act/2013/18/~sec_137">section 137</ref> and overdue annual returns under <ref href="/akn/in/act/2013/18/~sec_92">section 92</ref>, up to the end of the financial year in which the company ceased to carry its business operations:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_4__subrule_1__proviso_2" period="#tg_8">
+            <content>
+              <p>Provided further that in case a company intends to file the application after the action under <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1) of section 248</ref> has been initiated by the Registrar, it shall file all pending financial statements under <ref href="/akn/in/act/2013/18/~sec_137">section 137</ref> and all pending annual returns under <ref href="/akn/in/act/2013/18/~sec_92">section 92</ref>, before filing the application:</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_4__subrule_1__proviso_3" period="#tg_8">
+            <content>
+              <p>Provided also that once notice under <ref href="/akn/in/act/2013/18/~sec_248__subsec_5">sub-section (5) of section 248</ref> has been issued by the Registrar for publication pursuant to the action initiated under <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1) of section 248</ref>, a company shall not be allowed to file the application under this sub-rule.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>Every application under <ref href="#rule_4__subrule_1">sub-rule (1)</ref> shall accompany a no objection certificate from appropriate Regulatory Authority concerned in respect of following companies, namely :-</p>
+          </intro>
+          <clause eId="rule_4__subrule_2__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>companies which have conducted or conducting non-banking financial and investment activities as referred to in the Reserve Bank of India Act, 1934 (2 of 1934) or rules and regulations thereunder;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>housing finance companies as referred to in the Housing Finance Companies (National Housing Bank) Directions, 2010 issued under the National Housing Bank Act, 1987 (53 of 1987);</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>insurance companies as referred to in the Insurance Act, 1938 (4 of 1938) or rules and regulations thereunder;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_iv">
+            <num>(iv)</num>
+            <content>
+              <p>companies in the business of capital market intermediaries as referred to in the Securities and Exchange Board of India Act, 1992 (15 of 1992) or rules and regulations thereunder;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_v">
+            <num>(v)</num>
+            <content>
+              <p>companies engaged in collective investment schemes as referred to in the Securities and Exchange Board of India Act, 1992 (15 of 1992) or rules and regulations thereunder;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_vi">
+            <num>(vi)</num>
+            <content>
+              <p>asset management companies as referred to in the Securities and Exchange Board of India Act, 1992 (15 of 1992) or rules and regulations thereunder;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_vii">
+            <num>(vii)</num>
+            <content>
+              <p>any other company which is regulated under any other law for the time being in force.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <intro>
+            <p>The application in Form STK 2 shall be accompanied by -</p>
+          </intro>
+          <clause eId="rule_4__subrule_3__cl_i">
+            <num>(i)</num>
+            <intro>
+              <p>indemnity bond duly notarised by every director in Form STK 3;</p>
+            </intro>
+            <proviso eId="rule_4__subrule_3__cl_i__proviso_1" period="#tg_4">
+              <intro>
+                <p>Provided that in case of a —</p>
+              </intro>
+              <clause eId="rule_4__subrule_3__cl_i__proviso_1__cl_a">
+                <num>(a)</num>
+                <content>
+                  <p>Government company in which the entire paid up share capital is held by the Central Government, or by any State Government or Governments or by the Central Government and one or more State Governments; or</p>
+                </content>
+              </clause>
+              <clause eId="rule_4__subrule_3__cl_i__proviso_1__cl_b">
+                <num>(b)</num>
+                <content>
+                  <p>subsidiary of a Government company, referred to in <ref href="#rule_4__subrule_3__cl_i__proviso_1__cl_a">clause (a)</ref>, in which the entire paid up share capital is held by that Government company,</p>
+                </content>
+              </clause>
+              <hcontainer eId="rule_4__subrule_3__cl_i__proviso_1__hcontainer_1" name="continuation">
+                <content>
+                  <p>a duly notarised indemnity bond in Form STK-3A shall be given by an authorised representative, not below the rank of Under Secretary or its equivalent, in the administrative Ministry or Department of the Government of India or the State Government, as the case may be, on behalf of the company;</p>
+                </content>
+              </hcontainer>
+            </proviso>
+            <proviso eId="rule_4__subrule_3__cl_i__proviso_2" period="#tg_9">
+              <content>
+                <p>Provided further that in case of any other Government Company, including its subsidiaries, the indemnity bond in Form STK-3A, in respect of one or more directors appointed or nominated by the Central Government or State Government, shall be given by an authorised representative not below the rank of Under Secretary or equivalent, in the administrative Ministry or Department of the Government of India or the State Government, as the case may be, on behalf of the Company.</p>
+              </content>
+            </proviso>
+          </clause>
+          <clause eId="rule_4__subrule_3__cl_ii__ver_20161227" wId="rule_4__subrule_3__cl_ii" period="#tg_11">
+            <num>(ii)</num>
+            <content>
+              <p>a statement of accounts containing assets and liabilities of the company made up to a day, not more than thirty days before the date of application and certified by a Chartered Accountant;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_3__cl_ii" wId="rule_4__subrule_3__cl_ii" period="#tg_5">
+            <num>(ii)</num>
+            <content>
+              <p>a statement of accounts in Form No. STK-8 containing assets and liabilities of the company made up to a day, not more than thirty days before the date of application and certified by a Chartered Accountant;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_3__cl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>An affidavit in Form STK 4 by every director of the company;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_3__cl_iv__ver_20161227" wId="rule_4__subrule_3__cl_iv" period="#tg_12">
+            <num>(iv)</num>
+            <content>
+              <p>a copy of the special resolution duly certified by each of the directors of the company or consent of seventy five per cent of the members of the company in terms of paid up share capital as on the date of application;</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_3__cl_iv" wId="rule_4__subrule_3__cl_iv" period="#tg_3" status="removed">
+            <num>(iv)</num>
+            <content>
+              <p />
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_3__cl_v">
+            <num>(v)</num>
+            <content>
+              <p>a statement regarding pending litigations, if any, involving the company.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_4__subrule_3A" period="#tg_3">
+          <num>(3A)</num>
+          <content>
+            <p>The Registrar, Centre for Processing Accelerated Corporate Exit established under <ref href="/akn/in/act/2013/18/~sec_396__subsec_1">sub-section (1) of section 396</ref>, shall be the Registrar of Companies for the purposes of exercising functional jurisdiction of processing and disposal of applications made in Form No. STK-2 and all matters related thereto under <ref href="/akn/in/act/2013/18/~sec_248">section 248</ref> having territorial jurisdiction all over India.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4" period="#tg_2">
+          <num>(4)</num>
+          <clause eId="rule_4__subrule_4__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>Where the Registrar, on examining the application made in Form STK-2, finds that it is necessary to call for further information or finds such application or any document annexed therewith is defective or incomplete in any respect, he shall inform to the applicant to remove the defects and re-submit the complete Form within fifteen days from the date of such information, failing which the Registrar shall treat the Form as invalid in the electronic record, and shall inform the applicant, accordingly.</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_4__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>After the re-submission of the Form or document, if the Registrar finds that the Form or document is defective or incomplete in any respect, he shall give further time of fifteen days to remove such defects or complete the Form, failing which the Registrar shall treat the Form as invalid in the electronic record and shall inform the applicant, accordingly.</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_4__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>Any re-submission of the application in Form STK-2 made prior to the commencement of the Companies (Removal of Names of Companies from the Register of Companies) Amendment Rules, 2022 shall not be counted for the purposes of reckoning the maximum number of re-submissions of such Form.</p>
+            </content>
+          </clause>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Manner of filing of application</heading>
+        <subrule eId="rule_5__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The application in Form STK 2 shall be signed by a director duly authorised by the Board in their behalf.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Where the director concerned does not have a registered digital signature certificate, a physical copy of the form duly filled in shall be signed manually by the director duly authorised in that behalf and shall be attached with the Form STK 2 while uploading the form.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Form to be certified</heading>
+        <content>
+          <p>The Form STK 2 shall be certified by a Chartered Accountant in whole time practice or Company Secretary in whole time Practice or Cost Accountant in whole time practice, as the case may be.</p>
+        </content>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Manner of publication of notice</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The notice under <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1)</ref> or <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">sub-section (2) of section 248</ref> shall be in Form STK 5 or STK 6, as the case may be, and be-</p>
+          </intro>
+          <clause eId="rule_7__subrule_1__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>placed on the official website of the Ministry of Corporate Affairs on a separate link established on such website in this regard;</p>
+            </content>
+          </clause>
+          <clause eId="rule_7__subrule_1__cl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>published in the Official Gazette;</p>
+            </content>
+          </clause>
+          <clause eId="rule_7__subrule_1__cl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>published in English language in a leading English newspaper and at least once in vernacular language in a leading vernacular language newspaper, both having wide circulation in the State in which the registered office of the company is situated.</p>
+            </content>
+          </clause>
+          <proviso eId="rule_7__subrule_1__proviso_1">
+            <content>
+              <p>Provided that in case of any application made under <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">sub-section (2) of section 248 of the Act</ref>, the company shall also place the application on its website, if any, till the disposal of the application.</p>
+            </content>
+          </proviso>
+          <proviso eId="rule_7__subrule_1__proviso_2" period="#tg_6">
+            <content>
+              <p>Provided further that the publication of notice under <ref href="#rule_7__subrule_1__cl_iii">clause (iii)</ref> of this sub-rule, in respect of cases falling under <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1) of section 248</ref> shall be in Form No. STK 5A.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Registrar of Companies shall, simultaneously intimate the concerned regulatory authorities regulating the company, viz, the Income-tax authorities, central excise authorities and service-tax authorities having jurisdiction over the company, about the proposed action of removal or striking off the names of such companies and seek objections, if any, to be furnished within a period of thirty days from the date of issue of the letter of intimation and if no objections are received within thirty days from the respective authority, it shall be presumed that they have no objections to the proposed action of striking off or removal of name.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Manner of notarisation, appostilisation or consularisation of indemnity bond and declaration in case of foreign nationals or non-resident Indians</heading>
+        <content>
+          <p>For the purposes of these rules, if the person is a foreign national or non-resident Indian, the indemnity bond, and declaration shall be notarised or appostilised or consularised.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Notice of striking off and dissolution of company</heading>
+        <content>
+          <p>The Registrar shall cause a notice under <ref href="/akn/in/act/2013/18/~sec_248__subsec_5">sub-section (5) of section 248</ref> of striking off the name of the company from the register of companies and its dissolution to be published in the Official Gazette in Form STK 7 and the same shall also be placed on the official website of the Ministry of Corporate Affairs.</p>
+        </content>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Applications or forms pending before Central Government</heading>
+        <content>
+          <p>Any application or pending proceeding for striking off or Form-FTE filed with the Registrar of Companies prior to the commencement of these rules but not disposed of by such authority for want of any information or document shall, on its submission, to the satisfaction of the authority, be disposed of in accordance with the rules made under the Companies Act, 1956 (1 of 1956).</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1__ver_20161227" wId="sched_1" period="#tg_13">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_1_20161227" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: Form No. STK 1" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_1_20161227" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_1_20161227.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. STK 1</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__ver_20161227__intro">
+              <content>
+                <p>Notice by Registrar for removal of name of a company from the register of companies</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1) of section 248 of the Companies Act, 2013</ref> and <ref href="#rule_3">rule 3</ref> of the Companies (Removal of</p>
+                <p>Names of Companies from the Register of Companies) Rules, 2016]</p>
+                <p>----------------------------------------------------------------------</p>
+                <p>GOVERNMENT OF INDIA</p>
+                <p>MINISTRY OF CORPORATE AFFAIRS</p>
+                <p>Office of the Registrar Of Companies, …….. (State)</p>
+                <p>(Address of ROC)</p>
+                <p>Letter No.--------------- Dated:-------------</p>
+                <p>Reference:</p>
+                <p>In the matter of M/s --------------------------------- In the matter of Companies Act, 2013</p>
+                <p>To,</p>
+                <p>………………</p>
+                <p>………………</p>
+                <p>(1) Pursuant to sub-sections <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">(1)</ref> and <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">(2)</ref> of Section 248 of the Companies Act, 2013, notice is hereby given that as per available record :-</p>
+                <p>the company has failed to commence its business within one year of its incorporation; or</p>
+                <p>the company is not carrying on any business or operation for a period of two immediately preceding financial years and has not made any application within such period for obtaining the status of a dormant company under <ref href="/akn/in/act/2013/18/~sec_455">section 455</ref>.</p>
+                <p>the company has filed an application under <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">sub-section (2) of section 248</ref> for removing the name from the register of companies on the grounds mentioned in <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1) of section 248</ref>.</p>
+                <p>(tick whichever is applicable)</p>
+                <p>(2) Therefore, on the basis of aforesaid ground(s), I intend to remove the name of company from the register of companies and request you to send your representation along with copies of the relevant documents, if any, within thirty days from the date of receipt of this notice.</p>
+                <p>(3) Unless a cause to the contrary is shown within the time period above mentioned, the name of the above mentioned company shall be liable to be removed from the register of companies. However, the directors of the company shall be liable for appropriate action under the Act.</p>
+                <p>Registrar of Companies</p>
+                <p>To</p>
+                <p>The Company/All Directors</p>
+                <p>Mailing address as per record available in Registrar of Companies Office</p>
+                <p>Copy to all directors : [in case the notice issued to the company only]</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: Form No. STK-1" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. STK-1</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>Notice by Registrar for removal of name of a company from the register of companies [Pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1) of section 248 of the Companies Act, 2013</ref> and <ref href="#rule_3">rule 3 of the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016</ref>]<authorialNote marker="L3" placement="bottom" eId="rule_10__authorialNote_1">
+                    <p>Not made here: an amendment to Form STK-1 by G.S.R. 658(E), in force from 26 August 2022 (paragraph 2(a)): in Form No. STK-1, in paragraph (1), for the brackets and words “(tick whichever is applicable)”, the following shall be substituted, namely: “the company is not carrying on any business or operations, as revealed after the physical verification carried out under sub-section (9) of section 12. (tick whichever is applicable)”. The Form as shown here does not contain this amendment.</p>
+                  </authorialNote>
+                </p>
+                <p>----------------------------------------------------------------------</p>
+                <p>GOVERNMENT OF INDIA</p>
+                <p>MINISTRY OF CORPORATE AFFAIRS</p>
+                <p>Office of the Registrar Of Companies, …….. (State)</p>
+                <p>(Address of ROC)</p>
+                <p>Letter No.--------------- Dated:------------</p>
+                <p>Reference:</p>
+                <p>In the matter of M/s____________________In the matter of Companies Act, 2013</p>
+                <p>To, …………………. ………………….</p>
+                <p>(1) Pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1) of section 248 of the Companies Act, 2013</ref>, notice is hereby given that as per available record,-</p>
+                <p>☐ the company has failed to commence its business within one year of its incorporation;</p>
+                <p>☐ the company is not carrying on any business or operation for a period of two immediately preceding financial</p>
+                <p>years and has not made any application within such period for obtaining the status of a dormant company under</p>
+                <p>
+                  <ref href="/akn/in/act/2013/18/~sec_455">section 455</ref>;</p>
+                <p>☐ the subscribers to the memorandum have not paid the subscription which they had undertaken to pay at the time</p>
+                <p>of incorporation of a company and a declaration to this effect has not been filed within one hundred and eighty</p>
+                <p>days of its incorporation under <ref href="/akn/in/act/2013/18/~sec_10A__subsec_1">sub-section (1) of section 10A</ref>.</p>
+                <p>(tick whichever is applicable)</p>
+                <p>(2) Therefore, on the basis of aforesaid ground(s), I intend to remove the name of company from the register of companies and request you to send your representation along with copies of the relevant documents, if any, within thirty days from the date of receipt of this notice.</p>
+                <p>(3) Unless a cause to the contrary is shown within the time period above mentioned, the name of the above mentioned company shall be liable to be removed from the register of companies. However, the directors of the company shall be liable for appropriate action under the Act.</p>
+                <p>Registrar of Companies</p>
+                <p>To The Company/All Directors Mailing address as per record available in Registrar of Companies Office Copy to all directors : [in case the notice issued to the company only]</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2__ver_20161227" wId="sched_2" period="#tg_12">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_2_20161227" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: FORM NO. STK-2" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_2_20161227" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_2_20161227.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM NO. STK-2</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__ver_20161227__intro">
+              <content>
+                <p>Application by company to ROC for removing its name from register of companies<authorialNote marker="L2" placement="bottom" eId="rule_10__authorialNote_2">
+                    <p>Not made here: an amendment to Form STK-2 by G.S.R. 420(E), in force from 29 June 2020 (paragraph 3): in Form STK 2, in the list of attachments, in serial number 4, at the end, the words “or by an authorised representative of administrative Ministry/Department in Form No. STK – 3A” shall be inserted. The Form as shown here does not contain this amendment. G.S.R. 298(E) substituted the whole Form from 1 May 2023.</p>
+                  </authorialNote>
+                </p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">Section 248(2) of Companies Act, 2013</ref> and <ref href="#rule_4__subrule_1">Rule 4(1) of the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016</ref>]</p>
+                <p>Form language o English o Hindi</p>
+                <p>Refer the instruction kit for filing the form</p>
+                <p>1. (a) *Corporate identity number (CIN) of the company Pre-fill</p>
+                <p>(b) Global location number (GLN) of the company</p>
+                <p>2. (a) Name of the company</p>
+                <p>(b) Address of registered office of the company</p>
+                <p>(c) email id of the company</p>
+                <p>(d) Date of incorporation of the company</p>
+                <p>3. (a) *Whether the company is listed or not o Yes o No</p>
+                <p>(b) *Whether the company has been delisted o Yes o No</p>
+                <p>(If yes, attach a copy of relevant order for delisting from the concerned stock exchange)</p>
+                <p>*4. Whether the company’s activities is/are regulated by a Sectoral Regulator like RBI, SEBI, IRDAI etc. under a special Act o Yes o No</p>
+                <p>(a) If Yes, specify Name of the regulator</p>
+                <p>(b) Registration Number</p>
+                <p>(c) Date of approval of regulatory body</p>
+                <p>5. *Whether special resolution is passed for removal of name o Yes o No</p>
+                <p>(a) *Specify the date of passing the resolution</p>
+                <p>( b) *If No, whether consent of seventy-five percent members in terms of paid- up share capital has been</p>
+                <p>obtained and attached o Yes o No</p>
+                <p>6. (a)*Brief description of main objects of the company as per Memorandum of Association (MOA)</p>
+                <p>(b) *Brief description of main business last carried out by the company</p>
+                <p>7. Details of director(s), Managing Director, manager, secretary, CEO or CFO of the company</p>
+                <p>*Number of director(s), Managing Director, manager, secretary, CEO or CFO (In case of director or Managing Director, enter Director identification number (DIN). Otherwise provide Income-tax permanent account number (Income-tax PAN) or passport number)</p>
+                <p>*o DIN or o Income-tax PAN o Passport number Pre-fill</p>
+                <p>*Designation</p>
+                <p>*Name</p>
+                <p>*Present residential address Line I</p>
+                <p>Line II</p>
+                <p>City State ISO country code</p>
+                <p>Country Pin code</p>
+                <p>8. (a)* Whether there are litigation(s) pending against or involving the company or any of its directors</p>
+                <p>o Yes o No</p>
+                <p>(b) *Details in respect of pending litigation</p>
+                <p>(In case of more than one litigation, attach a separate sheet giving particulars for all such litigations)</p>
+                <p>(i) Act under which litigation is pending</p>
+                <p>(ii) Name of the authority before which it is pending</p>
+                <p>(iii) Case number</p>
+                <p>(iv) Subject matter</p>
+                <p>9. I,* _________________________ son/daughter of ___________________________MD/Director of hereby</p>
+                <p>make this application for removing the name of the company from the register of companies under <ref href="/akn/in/act/2013/18/~sec_248">section 248</ref> of</p>
+                <p>the Act and declare that:</p>
+                <p>(i) I have been authorized by the Board of Directors’ resolution No*…………..dated*……… to sign and submit this application for removal of name of the company from the register of companies;</p>
+                <p>(ii) The application has been in accordance with the conditions mentioned under sub-section <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">(1)</ref> and <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">(2)</ref> of section 248 and <ref href="/akn/in/act/2013/18/~sec_249__subsec_1">sub-section (1) of section 249</ref>;</p>
+                <p>(iii) There is no inspection or investigation ordered and carried out or yet to be carried out or being carried out against the company and where inspection or investigation have been carried out, no prosecution is pending in any court arising out of such inspection or investigation;</p>
+                <p>(iv) The company is neither having any public deposits which are outstanding nor the company is in default in its repayment or interest thereon;</p>
+                <p>(v) The company does not have any outstanding loans, secured or unsecured;</p>
+                <p>(vi) The company does not have any dues towards income tax, VAT, excise duty, service tax or any other tax or duty, by whatever name called, payable to the Central or any State Government, statutory authority or local authority;</p>
+                <p>(vii) All the other liabilities of the company have been settled or discharged or extinguished;</p>
+                <p>(viii) All the requirements of the Act and rules made thereunder relating to removing the name of the company from the register of companies and matters incidental or supplemental thereto have been complied with;</p>
+                <p>(ix) To the best of my knowledge and belief, the information given in this application and its attachments is correct and complete;</p>
+                <p>(x) the requisite fee has been paid.</p>
+                <p>10 . I/We understand that I/We shall be liable for punishment as provided under <ref href="/akn/in/act/2013/18/~sec_251">section 251 of the Companies Act, 2013</ref> if the application is found to be fraudulent at any stage within the meaning of <ref href="/akn/in/act/2013/18/~sec_251">section 251</ref> read with sections <ref href="/akn/in/act/2013/18/~sec_248">248</ref> and <ref href="/akn/in/act/2013/18/~sec_249">249</ref> of the Companies Act, 2013.</p>
+                <p>Attachments</p>
+                <p>List of attachments</p>
+                <p>1. * A statement of accounts showing the assets and liabilities of the Company made up to a day, not more than Attach thirty days before the date of application and certified by a Chartered Accountant;</p>
+                <p>2. * Copy of Board resolution authorizing the filing of this</p>
+                <p>Attach</p>
+                <p>application;</p>
+                <p>3. * Copy of special resolution passed or copies of consent obtained under <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">sub-section (2) of section 248</ref>, as Attach applicable;</p>
+                <p>4. *Indemnity bonds [to be given individually or collectively by the director(s)] in Form No. STK-3; Attach</p>
+                <p>5. * Affidavit in Form No. STK-4</p>
+                <p>Attach</p>
+                <p>6. Copy of order of the concerned regulatory authority, if Attach any, approving the filing of this application;</p>
+                <p>7. Copy of relevant order for delisting, if any, from the</p>
+                <p>Attach</p>
+                <p>concerned Stock Exchange;</p>
+                <p>8. Other attachments as per applicable Rule; Attach</p>
+                <p>9 . Optional attachment(s), if any.</p>
+                <p>Attach</p>
+                <p>Remove</p>
+                <p>attachments</p>
+                <p>To be digitally signed by</p>
+                <p>DSC BOX</p>
+                <p>*Designation</p>
+                <p>*Director identification number of the director; or</p>
+                <p>DIN or PAN of the manager or CEO or CFO; or</p>
+                <p>Membership number of the Company secretary</p>
+                <p>Certificate by practicing professional</p>
+                <p>I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder relevant to this form and I have verified the above particulars (including attachment(s)) from the original records maintained by the Company/applicant which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed.</p>
+                <p>To be digitally signed by</p>
+                <p>☐ Chartered accountant (in whole-time practice) or DSC BOX ☐ Cost accountant (in whole-time practice) or ☐ Company secretary (in whole-time practice)</p>
+                <p>Whether associate or fellow o Associate o Fellow (Radio Button) Membership number Certificate of practice number</p>
+                <p>Note : Attention is also drawn to provision of <ref href="/akn/in/act/2013/18/~sec_448">section 448</ref> which provides for punishment for false statement and certification.</p>
+                <p>Modify Check Form Prescrutiny Submit</p>
+                <p>For office use only:</p>
+                <p>Affix filing details</p>
+                <p>eForm Service request number (SRN) eForm filing date (DD/MM/YYYY)</p>
+                <p>Digital signature of the authorising officer This e-Form is hereby approved</p>
+                <p>Confirm submission</p>
+                <p>This e-Form is hereby rejected</p>
+                <p>Date of signing</p>
+                <p>(DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" wId="sched_2" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: Form No. STK-2" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. STK-2</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_2__intro">
+              <content>
+                <p>Application by company to ROC for removing its</p>
+                <p>name from register of companies</p>
+                <p>Form language English Hindi</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">Section 248(2) of the Companies Act, 2013</ref> and <ref href="#rule_4__subrule_1">Rule 4(1)</ref> of the Companies (Removal of</p>
+                <p>Names of Companies from the Register of</p>
+                <p>Companies) Rules, 2016]</p>
+                <p>Refer instruction kit for filing the form</p>
+                <p>All fields marked in * are mandatory</p>
+                <p>Entity Details</p>
+                <p>1 *Corporate Identification Number (CIN)</p>
+                <p>2 (a) *Name of the company</p>
+                <p>(b) *Registered office address</p>
+                <p>(c) *Email id of the company</p>
+                <p>(d) *Whether notice has been received from Registrar in Form STK-1 Yes No</p>
+                <p>under <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">section 248(1)</ref>
+                </p>
+                <p>(e) Reasons for closure of the company</p>
+                <p>(Failed to commence business within one year of incorporation/ Not carrying on any business or operation for a period of two immediately preceding financial years and has not made any application within such period for obtaining the status of a dormant company under <ref href="/akn/in/act/2013/18/~sec_455">section 455</ref>/ The subscribers to the memorandum have not paid the subscription which they had undertaken to pay at the time of incorporation and a declaration to this effect has not been filed within one hundred and eighty days of incorporation under <ref href="/akn/in/act/2013/18/~sec_10A__subsec_1">sub-section (1) of section 10A</ref>/The company is not carrying on any business or operations as revealed after the physical verification carried out under subsection (9) of the <ref href="/akn/in/act/2013/18/~sec_12">section 12</ref>}</p>
+                <p>3 *Whether the company has been delisted Yes No</p>
+                <p>4 *Whether the company’s activities is/are regulated by a Sectoral Regulator Yes No</p>
+                <p>like RBI, SEBI, IRDAI etc. under a special Act</p>
+                <p>(a) If Yes, specify Name of the regulator</p>
+                <p>(Reserve Bank of India/ Securities and Exchange Board of India/Insurance Regulatory and</p>
+                <p>Development Authority/ Others)</p>
+                <p>If Others, please specify ___________</p>
+                <p>(b) Date of approval of regulatory body (DD/MM/YYYY)</p>
+                <p>5 *Whether special resolution is passed for removal of name Yes No</p>
+                <p>SRN of related Form No. MGT-14 (for filing of Special Resolution)</p>
+                <p>6 *Brief description of main objects of the company as per Memorandum of Association (MOA)</p>
+                <p>7 Details of director(s), Managing Director, Manager, Secretary, CEO or CFO of the company</p>
+                <p>*Number of director(s), Managing Director, manager, secretary, CEO or CFO (In case of director or Managing Director, enter Director Identification Number (DIN). Otherwise provide Income tax-permanent account number (Income tax- PAN) or passport number)</p>
+                <p>(a) *DIN or Income-tax PAN or Passport number DIN PAN Passport number</p>
+                <p>(b) *Name (Director(s)/ KMP(s) associated with the Company)</p>
+                <p>(c) *Designation</p>
+                <p>(d) Present residential address *Address Line I</p>
+                <p>Address Line II</p>
+                <p>*Country</p>
+                <p>*Pin code</p>
+                <p>*Area/Locality</p>
+                <p>*City</p>
+                <p>*District</p>
+                <p>*State</p>
+                <p>8 (a) *Whether there are any litigations pending against or involving the company Yes No or any of its directors</p>
+                <p>(b) Details in respect of pending litigation</p>
+                <p>Act under which Name of the authority litigation is pending before which it is pending Case number Subject matter I ii iii iv</p>
+                <p>Add Row Delete Row</p>
+                <p>Declaration</p>
+                <p>9 I, * son/daughter of * MD/Director of * hereby make this application for removing the name of the company from the register of companies under <ref href="/akn/in/act/2013/18/~sec_248">section 248 of the Act</ref> and declare that:</p>
+                <p>(i) I have been authorized by the Board of Directors’ resolution No. * dated * to sign and submit this application for removal of name of the company from the register of companies;</p>
+                <p>(ii) The application has been in accordance with the conditions mentioned under sub-section <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">(1)</ref> and <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">(2)</ref> of section 248 and <ref href="/akn/in/act/2013/18/~sec_249__subsec_1">sub-section (1) of section 249</ref>;</p>
+                <p>(iii) There is no inspection or investigation ordered and carried out or yet to be carried out or being carried out against the company and where inspection or investigation have been carried out, no prosecution is pending in any court arising out of such inspection or investigation;</p>
+                <p>(iv) The company is neither having any public deposits which are outstanding nor the company is in default in its repayment or interest thereon;</p>
+                <p>(v) The company does not have any outstanding loans, secured or unsecured;</p>
+                <p>(vi) The company does not have any dues towards income tax, VAT, excise duty, GST, service tax or any other tax or duty, by whatever name called, payable to the Central or any State Government, statutory authority or local authority.</p>
+                <p>(vii) All the other liabilities of the company have been settled or discharged or extinguished;</p>
+                <p>(viii) All the requirements of the Act and rules made there under relating to removing the name of the company from the register of companies and matters incidental or supplemental thereto have been complied with;</p>
+                <p>(ix) To the best of my knowledge and belief, the information given in this application and its attachments is correct and complete;</p>
+                <p>(x) The requisite fees would be paid;</p>
+                <p>(xi) Consent of seventy-five percent members in terms of paid-up share capital has been obtained.</p>
+                <p>I/we understand that I/We shall be liable for punishment as provided under <ref href="/akn/in/act/2013/18/~sec_251">section 251 of the Companies Act, 2013</ref> if the application is found to be fraudulent at any stage within the meaning of <ref href="/akn/in/act/2013/18/~sec_251">section 251</ref> read with sections <ref href="/akn/in/act/2013/18/~sec_248">248</ref> and <ref href="/akn/in/act/2013/18/~sec_249">249</ref> of the Companies Act, 2013.</p>
+                <p>Attachments</p>
+                <p>(a) *A statement of accounts showing the assets and liabilities of Max 2 MB Choose File Remove Download the Company made up to a day, not more than thirty day before the date of application in STK-8.</p>
+                <p>The statement of accounts showing the assets and liabilities of the Company attached to the form in excel is made up to a day, not more than thirty days before the date of application</p>
+                <p>*To be digitally signed by DSC BOX</p>
+                <p>*Name</p>
+                <p>*Designation</p>
+                <p>*Membership Number/Certificate of Practice Number</p>
+                <p>(b) *Indemnity bonds [to be given individually or collectively Max 2 MB Choose File Remove Download by the director(s)] in Form No. STK-3 or Indemnity bonds by an authorised representative of administrative Ministry /Department in Form No. STK - 3A (as applicable)</p>
+                <p>(c) Copy of order / NoC of the concerned regulatory authority Max 2 MB Choose File Remove Download</p>
+                <p>Choose File</p>
+                <p>(d) Copy of relevant order for delisting, if any, from the Max 2 MB Remove Download concerned Stock Exchange</p>
+                <p>Max 2 MB Choose File Remove Download</p>
+                <p>(e) *Affidavit in Form No. STK-4</p>
+                <p>(f) Optional attachment - if any Max 2 MB Choose File Remove Download</p>
+                <p>*To be digitally signed by DSC BOX</p>
+                <p>*Director identification number of the director;</p>
+                <p>Certificate by practicing professional</p>
+                <p>I declare that I have been duly engaged for the purpose of certification of this form. It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder relevant to this form and I have verified the above particulars (including attachment(s)) from the original records maintained by the Company/applicant which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed.</p>
+                <p>*To be digitally signed by DSC BOX</p>
+                <p>Chartered accountant (in whole-time practice)</p>
+                <p>Cost accountant (in whole-time practice)</p>
+                <p>Company secretary (in whole-time practice)</p>
+                <p>*Whether associate or fellow Associate Fellow</p>
+                <p>*Membership number</p>
+                <p>Certificate of practice number</p>
+                <p>*Note: Attention is also drawn to provision of <ref href="/akn/in/act/2013/18/~sec_449">section 449</ref> which provides for punishment for false evidence.</p>
+                <p>Save Submit</p>
+                <p>For office use only: e-Form Service request number (SRN)</p>
+                <p>e-Form filing date (DD/MM/YYYY)</p>
+                <p>Digital signature of the authorizing officer</p>
+                <p>This e-form is hereby approved DSC BOX</p>
+                <p>This e-form is hereby rejected DSC BOX</p>
+                <p>Date of signing (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: Form No. STK - 3" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. STK - 3</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3__intro">
+              <content>
+                <p>Indemnity Bond</p>
+                <p>(To be drawn on Stamp Paper of appropriate value)</p>
+                <p>(to be given individually or collectively by every director)</p>
+                <p>[Pursuant to <ref href="#rule_4__subrule_3__cl_i">clause (i) of sub-rule (3) of rule 4</ref> of the Companies (Removal of Names of Companies from</p>
+                <p>the Register of Companies) Rules, 2016]</p>
+                <p>To,</p>
+                <p>The Registrar of Companies,</p>
+                <p>1. I/We, the Director(s) of ……………………… (mention name of the Company), incorporated on……………………under the Companies Act, 2013 or Companies Act, 1956 having its registered office at…………………… do hereby declare that:</p>
+                <p>(i) I/We ……………………….S/o/D/o/W/o Shri……………..am/are Director(s) of this Company.</p>
+                <p>(ii) That I/We have made an affidavit confirming that the company does not have any assets and liabilities as on date.</p>
+                <p>(iii) Further, the Company has been inoperative from the date of its incorporation/The Company commenced business/operations/commercial activity after incorporation but has been inoperative for the past ………………..year(s) (strike out whichever is not applicable). Thus the Company is defunct and I request the Registrar of Companies,……………… to strike off the name of the Company from the register of companies under <ref href="/akn/in/act/2013/18/~sec_248">Section 248 of the Companies Act, 2013</ref>.</p>
+                <p>2. I/We do hereby undertake to indemnify : - (i) the claimants for all lawful claims against the company arising in future after the striking off the name of the Company.</p>
+                <p>(ii) any person for any losses that may arise pursuant to striking off the name of the Company.</p>
+                <p>(iii) the claimants for all lawful claims and liabilities, which have not come to our notice up to this stage, and if any claim arises or observed even after the name of the Company has been struck off in terms of <ref href="/akn/in/act/2013/18/~sec_248">Section 248 of the Companies Act, 2013</ref>.</p>
+                <p>Place:</p>
+                <p>Date:</p>
+                <p>(Name, Father’s name, Address and Signature)</p>
+                <p>(To be given by every Director)</p>
+                <p>WITNESSES:</p>
+                <p>1. Signature:</p>
+                <p>Name:</p>
+                <p>Father’s name:</p>
+                <p>Address:</p>
+                <p>Occupation:</p>
+                <p>2. Signature:</p>
+                <p>Name:</p>
+                <p>Father’s name:</p>
+                <p>Address:</p>
+                <p>Occupation:</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3A" period="#tg_4">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_3A" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: Form No. STK – 3A" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_3A" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_3A.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. STK – 3A</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_3A__intro">
+              <content>
+                <p>Indemnity Bond</p>
+                <p>(To be drawn on Stamp Paper of appropriate value)</p>
+                <p>(To be given by the Authorised Representative of the administrative Ministry/Department)</p>
+                <p>[Pursuant to the proviso to <ref href="#rule_4__subrule_3__cl_i">clause (i) of sub-rule (3) of rule 4</ref> of the Companies (Removal of Names of Companies</p>
+                <p>from the Register of Companies) Rules, 2016]</p>
+                <p>To,</p>
+                <p>The Registrar of Companies,</p>
+                <p>I, the authorised representative* of the ……………………………… (name of the administrative</p>
+                <p>Ministry/Department) for the ……………………….. (mention name of the Government company), incorporated</p>
+                <p>on……………………under the Companies Act, 2013 or Companies Act, 1956 having its registered office</p>
+                <p>at……………………, do hereby declare that the Government of India/State (name of the State to be mentioned in</p>
+                <p>case the administrative Ministry/Department belongs to a State) hereby undertakes to indemnify : -</p>
+                <p>(i) the claimants for all lawful claims against the company arising in future after the striking off the name of the company;</p>
+                <p>(ii) any person for any losses that may arise pursuant to striking off the name of the company;</p>
+                <p>(iii) the claimants for all lawful claims and liabilities, which have not come to notice up to this stage, and if any claim arises or observed even after the name of the company has been struck off in terms of <ref href="/akn/in/act/2013/18/~sec_248">section 248 of the Companies Act, 2013</ref>.</p>
+                <p>Place:</p>
+                <p>Date:</p>
+                <p>Signature:</p>
+                <p>Official Seal:</p>
+                <p>Name, Father’s name, Address and Designation:</p>
+                <p>* Authorisation received from the administrative Ministry/Department to furnish this Indemnity Bond shall be</p>
+                <p>attached with this Form</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: FORM No. STK -4" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_4.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM No. STK -4</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_4__intro">
+              <content>
+                <p>AFFIDAVIT<authorialNote marker="L1" placement="bottom" eId="rule_10__authorialNote_3">
+                    <p>Not made here: an amendment to Form STK-4 by G.S.R. 350(E), in force from 10 May 2019 (paragraph 3(a)): in Form No. STK-4, in Serial Number 2, after item (vii), the following item shall be inserted, namely: “(viii) The company has fulfilled all pending compliances, if any [Applicable in case an application under sub-section (2) of section 248 has been filed after the initiation of action under sub-section (1) of section 248]. The Form as shown here does not contain this amendment.</p>
+                  </authorialNote>
+                </p>
+                <p>(to be given individually by every Director)</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">sub section (2) of section 248</ref> read with <ref href="#rule_4__subrule_3__cl_iii">clause (iii) of sub-rule (3) of Rule 4</ref>]</p>
+                <p>----------------------------------------------------------------------</p>
+                <p>1. I/ We ……………. Director of………………. (hereinafter called “the Company”), incorporated on …………….. under the Companies Act, 2013 or the Companies Act, 1956 having its registered office at…………………. and having CIN …………… do solemnly affirm and state as under:</p>
+                <p>(i) I/ We …………….. S/o / D/o Shri/Smt……………. Holder of DIN/Income Tax PAN/Passport number ………………….. (copy of Income Tax PAN/Passport duly attested by a Gazetted Officer or a whole time practicing professional viz Chartered Accountant/Company Secretary/Cost Accountant) am Director of the Company stated above since………. (mention date of appointment).</p>
+                <p>(ii) My present residential address is……………………. (copy of documentary evidence duly attested by a Gazetted Officer or a whole time practicing professional viz Chartered Accountant/Company Secretary/Cost Accountant) is enclosed (Alternatively, an affidavit sworn before Magistrate may be enclosed).</p>
+                <p>(iii) My permanent address is…………………………… (copy of documentary evidence duly attested by a Gazetted Officer or a whole time practicing professional viz Chartered Accountant/Company Secretary/Cost Accountant) is enclosed (Alternatively, an affidavit sworn before Magistrate may be enclosed).</p>
+                <p>(iv) The Company does not maintain any bank account as on date.</p>
+                <p>(v) The Company ………………… (mention name of the Company) does not have any assets and liabilities as on date.</p>
+                <p>(vi) The Company has been inoperative from the date of its incorporation/The Company commenced business/operations/commercial activity after incorporation but has been inoperative for the past……………….. year(s) due to following reasons………… (give the reasons here).</p>
+                <p>(vii) As on date, the Company does not have any dues towards Income Tax/Sales Tax/Central Excise/Banks and Financial Institutions; and other Central or State Government Departments/Authorities or any Local Authorities.</p>
+                <p>2. I further affirm that –</p>
+                <p>(i) No inquiry, technical scrutiny, inspection or investigation is ordered or pending against the company;</p>
+                <p>(ii) No prosecution or any compounding application for any offence under the Act or under any of the other Acts is pending against the company or against the undersigned;</p>
+                <p>(iii) The company is neither listed nor delisted for non-compliance of listing agreement;</p>
+                <p>(iv) The company is not a company incorporated for charitable purposes under <ref href="/akn/in/act/2013/18/~sec_8">section 8 of the Companies Act, 2013</ref> or section 25 of the Companies Act, 1956;</p>
+                <p>(v) The company does not have any management disputes or there is no litigation pending with regard to management or shareholding of the company;</p>
+                <p>(vi) No order is in operation staying filing of the documents by a court or tribunal or any other competent authority;</p>
+                <p>(vii) The company is not prevented from making the applications for strike off as mentioned in <ref href="/akn/in/act/2013/18/~sec_249">section 249 of the Act</ref>.</p>
+                <p>I solemnly state that the contents of this affidavit are true to the best of my knowledge and</p>
+                <p>belief and that it conceals nothing and that no part of it is false.</p>
+                <p>Signature:_____________________</p>
+                <p>(Deponent)</p>
+                <p>Verification:-</p>
+                <p>I verify that the contents of this affidavit are true to the best of my knowledge and belief.</p>
+                <p>Place: Signature______________________</p>
+                <p>(Deponent)</p>
+                <p>Date:</p>
+                <p>Note : Attention is also drawn to provisions of <ref href="/akn/in/act/2013/18/~sec_449">section 449</ref> which provide for punishment for</p>
+                <p>false evidence.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_5__ver_20161227" wId="sched_5" period="#tg_13">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_5_20161227" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: FORM No. STK - 5" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_5_20161227" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_5_20161227.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM No. STK - 5</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_5__ver_20161227__intro">
+              <content>
+                <p>PUBLIC NOTICE</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1)</ref> and <ref href="/akn/in/act/2013/18/~sec_248__subsec_4">sub-section (4) of section 248 of the Companies Act, 2013</ref> and <ref href="#rule_7">rule 7 of the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016</ref>] ----------------------------------------------------------------------</p>
+                <p>GOVERNMENT OF INDIA</p>
+                <p>MINISTRY OF CORPORATE AFFAIRS</p>
+                <p>Office of the Registrar Of Companies</p>
+                <p>(Address of RoC)</p>
+                <p>Public Notice No.--------------- Date:------------</p>
+                <p>Reference:</p>
+                <p>In the matter of striking off of companies under <ref href="/akn/in/act/2013/18/~sec_248">section 248</ref> (1) of the Companies Act,</p>
+                <p>2013, of M/s._____________, M/s. ___________, M/s_______</p>
+                <p>1. Notice is hereby given that the Registrar of Companies has a reasonable cause to believe that -</p>
+                <p>(i) The following companies have not commenced business within one year of their incorporation. M/s__________________________ (indicate names of companies) M/s__________________________</p>
+                <p>(ii) The following companies have not been carrying on any business or operation for a period of two immediately preceding financial years and have not made any application within such period for obtaining the status of dormant company under <ref href="/akn/in/act/2013/18/~sec_455">section 455</ref>. M/s. _____________________________ M/s. _____________________________ (indicate name of companies) And, therefore, proposes to remove/strike off the names of the above mentioned companies from the register of companies and dissolve them unless a cause is shown to the contrary, within thirty days from the date of this notice.</p>
+                <p>2. Any person objecting to the proposed removal/striking off of name of the companies from the register of companies may send his/her objection to the office address mentioned hereabove within thirty days from the date of publication of this notice.</p>
+                <p>Registrar of Companies</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_5" wId="sched_5" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_5" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: FORM No. STK – 5" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_5" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_5.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM No. STK – 5</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_5__intro">
+              <content>
+                <p>PUBLIC NOTICE<authorialNote marker="L4" placement="bottom" eId="rule_10__authorialNote_4">
+                    <p>Not made here: an amendment to Form STK-5 by G.S.R. 658(E), in force from 26 August 2022 (paragraph 2(b)): in Form STK-5, in paragraph 1, after sub-paragraph (iii) and before the long line, the following shall be inserted, namely: “(iv) the following companies are not carrying on any business or operations, as revealed after the physical verification carried out under sub-section (9) of section 12. M/s. ______ (indicate names of companies) M/s. ______”. The Form as shown here does not contain this amendment.</p>
+                  </authorialNote>
+                </p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1)</ref> and <ref href="/akn/in/act/2013/18/~sec_248__subsec_4">sub-section (4) of section 248 of the Companies Act, 2013</ref> and <ref href="#rule_7">rule 7 of the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016</ref>]</p>
+                <p>----------------------------------------------------------------------</p>
+                <p>GOVERNMENT OF INDIA</p>
+                <p>MINISTRY OF CORPORATE AFFAIRS</p>
+                <p>Office of the Registrar Of Companies</p>
+                <p>(Address of RoC)</p>
+                <p>Public Notice No.------------- Date:</p>
+                <p>Reference:</p>
+                <p>In the matter of striking off of companies under <ref href="/akn/in/act/2013/18/~sec_248">section 248</ref> (1) of the Companies Act, 2013, of M/s.__________, M/s.___________, M/s._______</p>
+                <p>1. Notice is hereby given that the Registrar of Companies has a reasonable cause to believe that, –</p>
+                <p>(i) the following companies have not commenced business within one year of their incorporation, namely :-</p>
+                <p>M/s. __________________________ (indicate names of companies);</p>
+                <p>M/s.__________________________;</p>
+                <p>(ii) the following companies have not been carrying on any business or operation for a period of two immediately preceding financial years and have not made any application within such period for obtaining the status of dormant company under <ref href="/akn/in/act/2013/18/~sec_455">section 455</ref>, namely:-</p>
+                <p>M/s. __________________________ (indicate names of companies); M/s.__________________________;</p>
+                <p>(iii) in the following companies, the subscribers to the memorandum have not paid the subscription which they had undertaken to pay at the time of incorporation of a company and a declaration to this effect has not been filed within one hundred and eighty days of its incorporation under <ref href="/akn/in/act/2013/18/~sec_10A__subsec_1">sub-section (1) of section 10A</ref>, namely:-</p>
+                <p>M/s. __________________________ (indicate names of companies) M/s.__________________________,</p>
+                <p>and, therefore, proposes to remove/strike off the names of the above mentioned companies from the register of companies and dissolve them unless a cause is shown to the contrary, within thirty days from the date of this notice.</p>
+                <p>2. Any person objecting to the proposed removal/striking off of name of the companies from the register of companies may send his objection to the office address mentioned here-in-above within thirty days from the date of publication of this notice.</p>
+                <p>Registrar of Companies</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_5A__ver_20170413" wId="sched_5A" period="#tg_10">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_5A_20170413" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: FORM No. STK – 5A" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_5A_20170413" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_5A_20170413.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM No. STK – 5A</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_5A__ver_20170413__intro">
+              <content>
+                <p>PUBLIC NOTICE</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1)</ref> and <ref href="/akn/in/act/2013/18/~sec_248__subsec_4">sub-section (4) of section 248 of the Companies Act, 2013</ref> and second proviso to <ref href="#rule_7__subrule_1">rule 7(1) of the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016</ref>]</p>
+                <p>----------------------------------------------------------------------</p>
+                <p>GOVERNMENT OF INDIA</p>
+                <p>MINISTRY OF CORPORATE AFFAIRS</p>
+                <p>Office of the Registrar of Companies</p>
+                <p>(Address of RoC)</p>
+                <p>Public Notice No.--------------- Date:------------</p>
+                <p>Reference:</p>
+                <p>In the matter of striking off names of companies under <ref href="/akn/in/act/2013/18/~sec_248">section 248</ref> (1) of the Companies Act, 2013, of the companies as per details below:—</p>
+                <p>1. Notice is hereby given that the Registrar of Companies has a reasonable cause to believe that, the companies, whose names are listed on the _________ (provide web link of the page on Ministry’s website where the names are listed),-</p>
+                <p>(i) have not commenced business within one year of their incorporation; OR (ii) have not been carrying on any business or operation for a period of two immediately preceding financial years and have not made any application within such period for obtaining the status of dormant company under <ref href="/akn/in/act/2013/18/~sec_455">section 455 of the Companies Act, 2013</ref>.</p>
+                <p>[Strike off whichever is not applicable]</p>
+                <p>And, therefore, proposes to remove/strike off the names of the above mentioned companies from the register of</p>
+                <p>companies and dissolve them unless a cause is shown to the contrary, within thirty days from the date of such</p>
+                <p>notice.</p>
+                <p>2. Any person objecting to the proposed removal/striking off of name of the companies from the register of companies may send his objection to the office address mentioned hereabove within thirty days from the date of publication of this notice.</p>
+                <p>Registrar of Companies</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_5A" wId="sched_5A" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_5A" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: FORM No. STK – 5A" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_5A" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_5A.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM No. STK – 5A</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_5A__intro">
+              <content>
+                <p>PUBLIC NOTICE<authorialNote marker="L5" placement="bottom" eId="rule_10__authorialNote_5">
+                    <p>Not made here: an amendment to Form STK-5A by G.S.R. 658(E), in force from 26 August 2022 (paragraph 2(c)): in Form No. STK-5A, in paragraph 1, for the brackets and words “[Strike off whichever is not applicable]”, the following shall be substituted, namely: “(iv) are not carrying on any business or operations, as revealed after the physical verification carried out under sub-section (9) of section 12. [Strike off whichever is not applicable]”. The Form as shown here does not contain this amendment.</p>
+                  </authorialNote>
+                </p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1)</ref> and <ref href="/akn/in/act/2013/18/~sec_248__subsec_4">sub-section (4) of section 248 of the Companies Act, 2013</ref> and second proviso to <ref href="#rule_7__subrule_1">rule 7(1) of the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016</ref>]</p>
+                <p>----------------------------------------------------------------------</p>
+                <p>GOVERNMENT OF INDIA</p>
+                <p>MINISTRY OF CORPORATE AFFAIRS</p>
+                <p>Office of the Registrar of Companies</p>
+                <p>(Address of RoC)</p>
+                <p>Public Notice No.--------------- Date:------------</p>
+                <p>Reference: In the matter of striking off names of companies under <ref href="/akn/in/act/2013/18/~sec_248__subsec_1">sub-section (1) of section 248 of the Companies Act, 2013</ref>, as per details below:—</p>
+                <p>1. Notice is hereby given that the Registrar of Companies has a reasonable cause to believe that, the companies, whose names are listed on the _________ (provide web link of the page on Ministry’s website where the names are listed),-</p>
+                <p>(i) have not commenced business within one year of their incorporation;</p>
+                <p>(ii) have not been carrying on any business or operation for a period of two immediately preceding financial years and have not made any application within such period for obtaining the status of dormant company under <ref href="/akn/in/act/2013/18/~sec_455">section 455 of the Companies Act, 2013</ref>;</p>
+                <p>(iii) the subscribers to the memorandum have not paid the subscription which they had undertaken to pay at the time of incorporation of a company and a declaration to this effect has not been filed within one hundred and eighty days of its incorporation under <ref href="/akn/in/act/2013/18/~sec_10A__subsec_1">sub-section (1) of section 10A</ref>;</p>
+                <p>[Strike off whichever is not applicable]</p>
+                <p>and, therefore, proposes to remove/strike off the names of the above mentioned companies from the register of companies and dissolve them unless a cause is shown to the contrary, within thirty days from the date of such notice.</p>
+                <p>2. Any person objecting to the proposed removal/striking off of name of the companies from the register of companies may send his objection to the office address mentioned hereabove within thirty days from the date of publication of this notice.</p>
+                <p>Registrar of Companies .</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_6__ver_20161227" wId="sched_6" period="#tg_12">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_6_20161227" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: FORM No. STK – 6" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_6_20161227" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_6_20161227.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM No. STK – 6</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_6__ver_20161227__intro">
+              <content>
+                <p>PUBLIC NOTICE</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">sub-section (2)</ref> and <ref href="/akn/in/act/2013/18/~sec_248__subsec_4">sub-section (4) of section 248 of the Companies Act, 2013</ref> and <ref href="#rule_7">rule 7 of the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016</ref>] ----------------------------------------------------------------------</p>
+                <p>GOVERNMENT OF INDIA</p>
+                <p>MINISTRY OF CORPORATE AFFAIRS</p>
+                <p>Office of the Registrar Of Companies</p>
+                <p>(Address of RoC)</p>
+                <p>Public Notice No.--------------- Date:------------</p>
+                <p>Reference:</p>
+                <p>In the matter of striking off or removal of names of companies under <ref href="/akn/in/act/2013/18/~sec_248">section 248</ref> (2) of</p>
+                <p>the Companies Act, 2013 in respect of :</p>
+                <p>1. M/s._____________,</p>
+                <p>2. M/s. _____________,</p>
+                <p>3. M/s______________</p>
+                <p>Notice is hereby given that the Registrar of Companies had received applications from the above mentioned companies under <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">section 248(2) of the Companies Act, 2013</ref> for removal of its/their name (s) from the register of companies either on the ground that they have failed to commence business within one year of their incorporation or on the ground that the company (ies) is/are not carrying on any business or operation for a period of two immediately preceding financial years and has/have not made any application (s) within such period for obtaining the status of a dormant company under <ref href="/akn/in/act/2013/18/~sec_455">section 455 of the Companies Act, 2013</ref> or the company(ies) have obtained the status of dormant company, but it/they do not wish to continue its/their registration as companies and have, therefore, requested for removal/strike off of its/their names from the register of companies.</p>
+                <p>(2) Accordingly, the Registrar of Companies proposes to remove or strike off the names of the above mentioned companies from the Register of Companies.</p>
+                <p>(3) Any person objecting to the proposed removal or striking off of name of the companies from the register of companies may send his or her objection to the office address mentioned here above within thirty days from the date of publication of this notice.</p>
+                <p>Registrar of Companies</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_6" wId="sched_6" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_6" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: FORM No. STK –-6" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_6" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_6.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM No. STK –-6</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_6__intro">
+              <content>
+                <p>PUBLIC NOTICE</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">sub-section (2)</ref> and <ref href="/akn/in/act/2013/18/~sec_248__subsec_4">sub-section (4) of section 248 of the Companies Act, 2013</ref> and rule</p>
+                <p>7 of the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016]</p>
+                <p>----------------------------------------------------------------------</p>
+                <p>GOVERNMENT OF INDIA</p>
+                <p>MINISTRY OF CORPORATE AFFAIRS</p>
+                <p>Centre for Processing Accelerated Corporate Exit</p>
+                <p>(Address and email id of C-PACE)</p>
+                <p>Public Notice No.--------------- Date:------------</p>
+                <p>Reference:</p>
+                <p>In the matter of striking off or removal of names of companies under <ref href="/akn/in/act/2013/18/~sec_248">section 248</ref> (2) of</p>
+                <p>the Companies Act, 2013 in respect of :</p>
+                <p>1. M/s._____________ [RoC………../248(2)/………./Year]</p>
+                <p>2. M/s._____________</p>
+                <p>3. M/s._____________</p>
+                <p>Notice is hereby given that the Registrar of Companies had received applications from the above-mentioned companies under <ref href="/akn/in/act/2013/18/~sec_248__subsec_2">section 248(2) of the Companies Act, 2013</ref> for removal of its/their name (s) from the register of companies either on the ground that they have failed to commence business within one year of their incorporation or on the ground that the company(ies) is/are not carrying on any business or operation for a period of two immediately preceding financial years and has/have not made any application (s) within such period for obtaining the status of a dormant company under <ref href="/akn/in/act/2013/18/~sec_455">section 455 of the Companies Act, 2013</ref> or the company(ies) have obtained the status of dormant company/subscribers to the memorandum have not paid the subscription which they had undertaken to pay at the time of incorporation of a company and a declaration to this effect has not been filed within one hundred and eighty days of its incorporation under subsection (1) of <ref href="/akn/in/act/2013/18/~sec_10A">section 10A</ref>/ have not been carrying on any business or operations, as revealed after the physical verification carried out under <ref href="/akn/in/act/2013/18/~sec_12__subsec_9">sub-section (9) of section 12</ref>, but it/they do not wish to continue its/their registration as companies and have, therefore, requested for removal/strike off of its/their names from the register of companies.</p>
+                <p>(2) Accordingly, the Registrar of Companies proposes to remove or strike off the names of the above-mentioned companies from the Register of Companies.</p>
+                <p>(3) Any person objecting to the proposed removal or striking off of name of the companies from the register of companies may send his or her objection to the office address mentioned here above within thirty days from the date of publication of this notice.</p>
+                <p>Digital Signature Certificate &lt;Full name of the Authorising officer &gt;</p>
+                <p>Registrar of Companies/Additional Registrar of Companies/Joint Registrar of</p>
+                <p>Companies/Deputy Registrar of Companies/Assistant Registrar of Companies</p>
+                <p>For and on behalf of the Jurisdictional Registrar of Companies</p>
+                <p>Registrar of Companies</p>
+                <p>Centre for Processing Accelerated Corporate Exit</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_7__ver_20161227" wId="sched_7" period="#tg_12">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_7_20161227" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: FORM No. STK - 7" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_7_20161227" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_7_20161227.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM No. STK - 7</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_7__ver_20161227__intro">
+              <content>
+                <p>NOTICE OF STRIKING OFF AND DISSOLUTION</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_5">sub-section (5) of section 248 of the Companies Act, 2013</ref> and <ref href="#rule_9">rule 9 of the Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016</ref>] ----------------------------------------------------------------------</p>
+                <p>GOVERNMENT OF INDIA</p>
+                <p>MINISTRY OF CORPORATE AFFAIRS</p>
+                <p>Office of the Registrar Of Companies</p>
+                <p>(Address of RoC)</p>
+                <p>Dated:------------</p>
+                <p>Reference:</p>
+                <p>In the matter of Companies Act, 2013 and of M/s -------------------------------------------,</p>
+                <p>CIN ----------------This is with respect to this Office’s Notice No. _______ dated _______ application (Form STK 2) dated ------------- vide SRN ……………………... and notice in form STK 5 issued on dated ____________. Notice is hereby published that pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_5">sub-section (5) of Section 248 of the Companies Act, 2013</ref> the name of M/s----------------------- has this day of ………………….. been struck off the register of companies and the said Company is dissolved.</p>
+                <p>Registrar of Companies</p>
+                <p>Registrar of Companies/Additional Registrar of Companies/Joint Registrar of Companies/Deputy Registrar of Companies/Assistant Registrar of Companies</p>
+                <p>_______________________________________________________________________________ Mailing Address of the company as per record available in Registrar of Companies office: M/s ------------------------------------</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_7" wId="sched_7" period="#tg_3">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_7" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: FORM No. STK — 7" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_7" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_7.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM No. STK — 7</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_7__intro">
+              <content>
+                <p>NOTICE OF STRIKING OFF AND DISSOLUTION</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_5">sub-section (5) of section 248 of the Companies Act, 2013</ref> and <ref href="#rule_9">rule 9</ref> of the Companies (Removal of Names of Companies from the</p>
+                <p>Register of Companies) Rules, 2016]</p>
+                <p>Government of India</p>
+                <p>Ministry of Corporate Affairs</p>
+                <p>&lt;Centre for Processing Accelerated Corporate Exit/ Office of the Registrar of Companies&gt;</p>
+                <p>(Address of &lt;C-PACE C-PACE/RoC&gt;)</p>
+                <p>Notice No- ---------- Date:</p>
+                <p>Reference:</p>
+                <p>In the matter of Companies Act, 2013 and of Companies as per list attached as Annexure "A".</p>
+                <p>This is with respect to this Office Notice Nos and application (Form STK 2) vide SRNs as mentioned in the Annexure-‘A and notice in form STK-5 issued on dated’-----------. Notice is hereby published that pursuant to <ref href="/akn/in/act/2013/18/~sec_248__subsec_5">sub-section (5) of Section 248 of the Companies Act, 2013</ref> the name of Companies as per list attached as per Annexure "A" or the name of company-----------have or has this day &lt;date&gt; been struck off from the Register of the Companies and the said Companies are dissolved.</p>
+                <p>Annexure A</p>
+                <p>S. No SRN of STK-2 Filing CIN Company Name STK-6 Notice no. STK-6 Notice date of generation date STK-2</p>
+                <p>Digital Signature Certificate &lt;Full name of the Authorising officer &gt;</p>
+                <p>Registrar of Companies/Additional Registrar of Companies/Joint Registrar of Companies/Deputy Registrar of Companies/Assistant Registrar of Companies For and on behalf of the Jurisdictional Registrar of Companies</p>
+                <p>Registrar of Companies</p>
+                <p>Centre for Processing Accelerated Corporate Exit</p>
+                <p>[Or] Registrar of Companies Registrar of Companies/Additional Registrar of Companies/Joint Registrar of Companies/Deputy Registrar of Companies/Assistant Registrar of Companies</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_8" period="#tg_5">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/!schedule_8" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E" />
+                <FRBRalias value="The Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016: Form No. STK-8" name="title" />
+                <FRBRdate date="2016-12-27" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1174E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_8" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31" />
+                <FRBRdate date="2025-12-31" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31/!schedule_8.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2016/1174E/eng@2025-12-31.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. STK-8</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_8__intro">
+              <content>
+                <p>[See <ref href="#rule_4__subrule_3__cl_ii">rule 4(3)(ii)</ref>]</p>
+                <p>Statement of Account</p>
+                <p>Name of the Company: CIN No. Statement of Account as on date: Amount (Rs.) Particulars : (Brief break up in respect of each item needs to be given). I. Sources of Funds</p>
+                <p>(1) Capital</p>
+                <p>(2) Reserves and Surplus (including balance in Profit and Loss Account)</p>
+                <p>(3) Loan Funds Secured loans from Financial Institutions Secured loans from Banks Secured loans from Govt. Others Secured loans Debentures Unsecured Loans Deposits and interest thereon Total Loan Funds</p>
+                <p>Total of (1) to (3)</p>
+                <p>II. Application of Funds</p>
+                <p>(1) Fixed Assets</p>
+                <p>(2) Investments</p>
+                <p>(3) (i) Current Assets, loans and Advances Less : (ii) Current Liabilities and provisions Creditors Unpaid Dividend Payables Others</p>
+                <p>Total Current Liabilities and provisions Net Current assets ( i –ii) (4) Miscellaneous expenditure to the extent not written off or adjusted (5) Profit and Loss Account (Debit balance)</p>
+                <p>Total of 1 to 5 Date : Place: Name and Signature of (Managing Director)* Name and Signature (Secretary)* Name and Signature of (Directors) * Applicable only if there is MD/Secretary Duly certified by Chartered Accountant in whole time practice. Membership No/Certificate of Practice Number with seal.</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

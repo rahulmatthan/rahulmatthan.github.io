@@ -1,0 +1,2464 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2009/338E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2009/338E" />
+          <FRBRalias value="Competition Commission of India (Number of Additional, Joint, Deputy or Assistant Director-General other officers and employees, their manner of appointment, qualification, salary, allowances and other terms and conditions of service) Rules, 2009" name="title" />
+          <FRBRdate date="2009-05-15" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="338E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2009/338E/eng@2023-10-11/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2009/338E/eng@2023-10-11" />
+          <FRBRdate date="2023-10-11" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2009/338E/eng@2023-10-11/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2009/338E/eng@2023-10-11.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2009-05-15" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="290" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2009-05-15" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20090515_1" date="2009-05-15" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20090623_4" date="2009-06-23" source="#gsr_2009_439E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20090623_6" date="2009-06-23" source="#gsr_2009_439E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_omission_20090623_10" date="2009-06-23" source="#gsr_2009_439E" type="repeal" refersTo="#omission" />
+        <eventRef eId="e_commencement_20091231_2" date="2009-12-31" source="#gsr_2009_934E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20091231_7" date="2009-12-31" source="#gsr_2009_934E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20230804_3" date="2023-08-04" source="#gsr_2023_587E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20230804_8" date="2023-08-04" source="#gsr_2023_587E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20231011_5" date="2023-10-11" source="#gsr_2023_732E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20231011_9" date="2023-10-11" source="#gsr_2023_732E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="repeal" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2009_439E" />
+            <destination href="#rule_2__subrule_1__cl_c" />
+            <force period="#tg_10" />
+            <old href="#rule_2__subrule_1__cl_c__ver_20090515">
+              <h:p>(c) ‘Director-General’ means the Director-General appointed under sub-section (1) of section 16 of the Act;</h:p>
+            </old>
+            <new href="#rule_2__subrule_1__cl_c" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2009_934E" />
+            <destination href="#rule_7" />
+            <force period="#tg_11" />
+            <old href="#rule_7__ver_20090515">
+              <h:p>7. [Procedure for recruitment] The Central Government shall decide the procedure for recruitment of Director-General and the Commission shall decide the procedure for recruitment of Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General with the approval of the Central Government and in the absence of any such procedure the recruitment shall be made as per the procedure specified by the Central Government.</h:p>
+            </old>
+            <new href="#rule_7">
+              <h:p>7. [Procedure for Recruitment] The recruitment of Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General shall be made by the Central Government in the manner as specified in schedule-III</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="insertion" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#rule_7A" />
+            <force period="#tg_12" />
+            <new>
+              <h:p>7A. Selection Committee shall devise its own procedure for selection and recommend a panel of at least three names for appointment and the Commission shall appoint any person recommended by the selection committee after obtaining prior approval of the Central Government</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_4" bnl:basis="stated">
+            <source href="#gsr_2009_439E" />
+            <destination href="#sched_1" />
+            <force period="#tg_13" />
+            <old href="#sched_1__ver_20090515" />
+            <new href="#sched_1" />
+          </textualMod>
+          <textualMod type="insertion" eId="mod_5" bnl:basis="stated">
+            <source href="#gsr_2009_934E" />
+            <destination href="#sched_2A" />
+            <force period="#tg_11" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_6" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__hcontainer_1" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__hcontainer_1__ver_20091231">
+              <h:p>(1) Name of Post (2) Number of Post (3) Classification (4) Pay band with Grade pay or pay scale (5) Whether selection Post or non-selection Post (6) Whether benefit of added years of services admissible under the rule 30 of Central Civil Services (Pension) Rules 1972. (7) Age Limit for direct recruits (8) Educational and other qualifications required for direct recruits (9) Whether age and educational qualifications prescribed for direct recruits will apply in case of promotees (10) Period of probation, if any (11) Method of recruitment whether by direct recruitment or by promotion or by deputation and percentage of vacancies to be filled by various methods (12) In case of recruitment by promotion or deputation or transfer or grades from which promotion or deputation or transfer to be made. (13) If a Departmental Promotion Committee exists, what is its composition. (14) Circumstances in which Union Public Service Commission is to be consulted in making recruitment.</h:p>
+            </old>
+            <new href="#sched_2A__hcontainer_1">
+              <h:p>(1) Name of Post (2) Number of Post (3) Classification (4) Level in pay matrix (5) Whether selection Post or non-selection Post (6) Whether benefit of added years of services admissible under the rule 30 of Central Civil Services (Pension) Rules 1972. (7) Age Limit for direct recruits (8) Educational and other qualifications required for direct recruits (9) Whether age and educational qualifications prescribed for direct recruits will apply in case of promotees (10) Period of probation, if any (11) Method of recruitment whether by direct recruitment or by promotion or by deputation and percentage of vacancies to be filled by various methods (12) In case of recruitment by promotion or deputation or transfer or grades from which promotion or deputation or transfer to be made. (13) If a Departmental Promotion Committee exists, what is its composition. (14) Circumstances in which Union Public Service Commission is to be consulted in making recruitment.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_7" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_1__subpara_4" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_1__subpara_4__ver_20091231">
+              <h:p>Rs. 37400-67000 + Grade Pay Rs.8900</h:p>
+            </old>
+            <new href="#sched_2A__para_1__subpara_4">
+              <h:p>Level 13A (Rs. 131100 – 216600).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_8" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_1__subpara_12" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_1__subpara_12__ver_20091231">
+              <h:p>By Deputation: Essential: Officers of the All India Services or Central Civil Services Group 'A' or Autonomous Organisations or Regulatory Authorities or Universities or Academic or Research Institutions etc. having a Master’s Degree in Commerce or Master’s Degree in Business Administration (Finance) or Chartered Accountant or Company Secretary or Cost Accountant and working in analogous post or grade or two years experience in the grade pay of Rs.8700 or six years in the grade pay of Rs.7600 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Financial Analysis related to Competition issues.</h:p>
+            </old>
+            <new href="#sched_2A__para_1__subpara_12">
+              <h:p>By Deputation: Essential: Officers of the All India Services or Central Civil Services Group 'A' or Autonomous Organisations or Regulatory Authorities or Universities or Academic or Research Institutions etc. having a Master’s Degree in Commerce or Master’s Degree in Business Administration (Finance) or Chartered Accountant or Company Secretary or Cost Accountant and working in analogous post or grade or two years experience in pay level – 13 or six years experience in pay level – 12 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Financial Analysis related to Competition issues.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_9" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_1__subpara_13" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_1__subpara_13__ver_20091231">
+              <h:p>Selection Committee consisting of : - (i) Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</h:p>
+            </old>
+            <new href="#sched_2A__para_1__subpara_13">
+              <h:p>Selection Committee for selection consisting of: - 1. Chairperson, Competition Commission of India – Chairperson; 2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs – Member; 3. Expert nominated by the Central Government – Member.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_10" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_2__subpara_4" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_2__subpara_4__ver_20091231">
+              <h:p>Rs. 37400-67000 + Grade Pay Rs.8900</h:p>
+            </old>
+            <new href="#sched_2A__para_2__subpara_4">
+              <h:p>Level 13A (Rs. 131100 – 216600).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_11" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_2__subpara_12" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_2__subpara_12__ver_20091231">
+              <h:p>By Deputation: Essential: Officers of the All India Services or Central Civil Services Group 'A' or Indian Economic Service or Autonomous Organisations or Regulatory Authorities or Universities or Academic or Research Institutions etc. having a Master’s Degree in Economics and working in analogous post or grade or two years experience in the grade pay of Rs.8700 or six years in the grade pay of Rs.7600 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</h:p>
+            </old>
+            <new href="#sched_2A__para_2__subpara_12">
+              <h:p>By Deputation: Essential: Officers of the All India Services or Central Civil Services Group 'A' or Indian Economic Service or Autonomous Organisations or Regulatory Authorities or Universities or Academic or Research Institutions etc. having a Master’s Degree in Economics and working in analogous post or grade or two years experience in pay level – 13 or six years experience in pay level – 12 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_12" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_2__subpara_13" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_2__subpara_13__ver_20091231">
+              <h:p>Selection Committee consisting of : - (i) Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</h:p>
+            </old>
+            <new href="#sched_2A__para_2__subpara_13">
+              <h:p>Selection Committee for selection consisting of: - 1. Chairperson, Competition Commission of India – Chairperson; 2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs – Member; 3. Expert nominated by the Central Government – Member.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_13" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_3__subpara_4" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_3__subpara_4__ver_20091231">
+              <h:p>Rs. 37400-67000 + Grade Pay Rs.8900</h:p>
+            </old>
+            <new href="#sched_2A__para_3__subpara_4">
+              <h:p>Level 13A (Rs. 131100 – 216600).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_14" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_3__subpara_12" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_3__subpara_12__ver_20091231">
+              <h:p>By Deputation: Essential: Officers of the All India Services/ Central Civil Services Group 'A' or Indian Law Service or Indian Corporate Law Service or Autonomous Organisations or Regulatory Authorities or Universities or Academic or Research or Judicial Institutions having Bachelor’s Degree in Law from a recognised university and working in analogous post or grade or two years experience in the grade pay of Rs.8700 or six years in the grade pay of Rs.7600 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</h:p>
+            </old>
+            <new href="#sched_2A__para_3__subpara_12">
+              <h:p>By Deputation: Essential: Officers of the All India Services/ Central Civil Services Group 'A' or Indian Law Service or Indian Corporate Law Service or Autonomous Organisations or Regulatory Authorities or Universities or Academic or Research or Judicial Institutions having Bachelor’s Degree in Law from a recognised university and working in analogous post or grade or two years experience in pay level – 13 or six years experience in pay level – 12 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_15" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_3__subpara_13" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_3__subpara_13__ver_20091231">
+              <h:p>Selection Committee consisting of : - (i) Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government- Member</h:p>
+            </old>
+            <new href="#sched_2A__para_3__subpara_13">
+              <h:p>Selection Committee for selection consisting of: - 1. Chairperson, Competition Commission of India – Chairperson; 2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs – Member; 3. Expert nominated by the Central Government – Member.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_16" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_4__subpara_4" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_4__subpara_4__ver_20091231">
+              <h:p>Rs. 37400-67000 + Grade Pay Rs.8700</h:p>
+            </old>
+            <new href="#sched_2A__para_4__subpara_4">
+              <h:p>Level 13 (Rs. 123100 – 215900).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_17" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_4__subpara_12" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_4__subpara_12__ver_20091231">
+              <h:p>By Deputation; Essential: Officers of the All India Services or Central Civil Services Group 'A'/ Autonomous Organisations/ Regulatory Authorities/Universities/ Academic / Research Institutions with a Master’s Degree in Commerce/ Master’s Degree in Business Administration (Finance)/Chartered Accountant/Company Secretary/Cost and Works Accountant and working in analogous posts / grade or five years in the grade pay of Rs.7600 or ten years in the grade pay of Rs.6600 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in financial analysis related to competition issues</h:p>
+            </old>
+            <new href="#sched_2A__para_4__subpara_12">
+              <h:p>By Deputation; Essential: Officers of the All India Services or Central Civil Services Group 'A'/ Autonomous Organisations/ Regulatory Authorities/Universities/ Academic / Research Institutions with a Master’s Degree in Commerce/ Master’s Degree in Business Administration (Finance)/Chartered Accountant/Company Secretary/Cost and Works Accountant and working in analogous posts / grade or five years experience in pay level – 12 or ten years experience in pay level – 11 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in financial analysis related to competition issues</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_18" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_4__subpara_13" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_4__subpara_13__ver_20091231">
+              <h:p>Selection Committee consisting of : - (i) Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</h:p>
+            </old>
+            <new href="#sched_2A__para_4__subpara_13">
+              <h:p>Selection Committee for selection consisting of: - 1. Chairperson, Competition Commission of India – Chairperson; 2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs – Member; 3. Expert nominated by the Central Government – Member.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_19" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_5__subpara_4" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_5__subpara_4__ver_20091231">
+              <h:p>Rs. 37400-67000 + Grade Pay Rs. 8700</h:p>
+            </old>
+            <new href="#sched_2A__para_5__subpara_4">
+              <h:p>Level 13 (Rs. 123100 – 215900).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_20" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_5__subpara_12" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_5__subpara_12__ver_20091231">
+              <h:p>By Deputation: Eligibility: Essential: Officers of the All India Services or Central Civil Services Group 'A' or Indian Economic Service/Indian Statistical Service/ Autonomous Organisations or Regulatory Authorities/ Universities./Academic/Research Institutions etc. with Master's Degree in Economics/ Statistics and working in analogous posts / grade or five years in the grade pay of Rs.7600 or ten years in the grade pay of Rs.6600 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Economics</h:p>
+            </old>
+            <new href="#sched_2A__para_5__subpara_12">
+              <h:p>By Deputation: Eligibility: Essential: Officers of the All India Services or Central Civil Services Group 'A' or Indian Economic Service/Indian Statistical Service/ Autonomous Organisations or Regulatory Authorities/ Universities./Academic/Research Institutions etc. with Master's Degree in Economics/ Statistics and working in analogous posts / grade or five years experience in pay level – 12 or ten years experience in pay level – 11 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Economics</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_21" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_5__subpara_13" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_5__subpara_13__ver_20091231">
+              <h:p>Selection Committee consisting of : - (i) Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</h:p>
+            </old>
+            <new href="#sched_2A__para_5__subpara_13">
+              <h:p>Selection Committee for selection consisting of: - 1. Chairperson, Competition Commission of India – Chairperson; 2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs – Member; 3. Expert nominated by the Central Government – Member.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_22" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_6__subpara_4" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_6__subpara_4__ver_20091231">
+              <h:p>Rs 37400-67000 + Grade Pay Rs. 8700</h:p>
+            </old>
+            <new href="#sched_2A__para_6__subpara_4">
+              <h:p>Level 13 (Rs. 123100 – 215900).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_23" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_6__subpara_12" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_6__subpara_12__ver_20091231">
+              <h:p>By Deputation: Eligibility: Essential: Officers of the All India Services/ Central Civil Services Group 'A'/ Indian Law Service/ Indian Corporate Law Service / Autonomous (Central /State Government) Organisations/ Regulatory Authorities/ Universities. Academic/Research / Judicial institutions etc. having Degree in Law from a recognised university and working in analogous post or grade or five years in the grade pay of Rs.7600 or ten years in the grade pay of Rs.6600 or equivalent and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</h:p>
+            </old>
+            <new href="#sched_2A__para_6__subpara_12">
+              <h:p>By Deputation: Eligibility: Essential: Officers of the All India Services/ Central Civil Services Group 'A'/ Indian Law Service/ Indian Corporate Law Service / Autonomous (Central /State Government) Organisations/ Regulatory Authorities/ Universities. Academic/Research / Judicial institutions etc. having Degree in Law from a recognised university and working in analogous post or grade or five years experience in pay level – 12 or ten years experience in pay level – 11 or equivalent and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_24" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_6__subpara_13" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_6__subpara_13__ver_20091231">
+              <h:p>Selection Committee consisting of : - (i) Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</h:p>
+            </old>
+            <new href="#sched_2A__para_6__subpara_13">
+              <h:p>Selection Committee for selection consisting of: - 1. Chairperson, Competition Commission of India – Chairperson; 2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs – Member; 3. Expert nominated by the Central Government – Member.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_25" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_7__subpara_4" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_7__subpara_4__ver_20091231">
+              <h:p>Rs.15600-39100 + Grade Pay Rs.7600</h:p>
+            </old>
+            <new href="#sched_2A__para_7__subpara_4">
+              <h:p>Level 12 (Rs. 78800 – 209200).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_26" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_7__subpara_12" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_7__subpara_12__ver_20091231">
+              <h:p>By Deputation: Essential: Officers from the All India Services / Central Civil Services 'Group 'A'/ Autonomous Organisations/ Regulatory Authorities/ Universities/ Academic/ Research Institutions etc. with a Master’s Degree in Commerce/ Master's Degree in Business Administration with Finance and accounts / Chartered Accountant/ Company Secretary/ Cost and Works Accountant and working in analogous post / grade or five years service in the grade pay of Rs.6600 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law</h:p>
+            </old>
+            <new href="#sched_2A__para_7__subpara_12">
+              <h:p>By Deputation: Essential: Officers from the All India Services / Central Civil Services 'Group 'A'/ Autonomous Organisations/ Regulatory Authorities/ Universities/ Academic/ Research Institutions etc. with a Master’s Degree in Commerce/ Master's Degree in Business Administration with Finance and accounts / Chartered Accountant/ Company Secretary/ Cost and Works Accountant and working in analogous post / grade or five years service in pay level – 11 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_27" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_7__subpara_13" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_7__subpara_13__ver_20091231">
+              <h:p>Selection Committee consisting of : - (i) Additional Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</h:p>
+            </old>
+            <new href="#sched_2A__para_7__subpara_13">
+              <h:p>Selection Committee for selection consisting of: - 1. Chairperson or Member of the Competition Commission of India to be nominated by the Chairperson - Chairperson; 2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs - Member; 3. Expert nominated by the Central Government – Member.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_28" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_8__subpara_4" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_8__subpara_4__ver_20091231">
+              <h:p>Rs.15600-39100 + Grade Pay Rs.7600</h:p>
+            </old>
+            <new href="#sched_2A__para_8__subpara_4">
+              <h:p>Level 12 (Rs. 78800 – 209200).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_29" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_8__subpara_12" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_8__subpara_12__ver_20091231">
+              <h:p>By Deputation: Essential: Officers from the All India Services / Central Civil Services Group 'A'/ Indian Economics Service/ Indian Statistical Service/ Autonomous Organisations/ Regulatory Authorities/ Universities/ Academic/ Research Institutions etc. with a Master’s Degree in Economics/Statistics and working in analogous post / grade or five years service in the grade pay of Rs.6600 or equivalent and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</h:p>
+            </old>
+            <new href="#sched_2A__para_8__subpara_12">
+              <h:p>By Deputation: Essential: Officers from the All India Services / Central Civil Services Group 'A'/ Indian Economics Service/ Indian Statistical Service/ Autonomous Organisations/ Regulatory Authorities/ Universities/ Academic/ Research Institutions etc. with a Master’s Degree in Economics/Statistics and working in analogous post / grade or five years service in pay level – 11 or equivalent and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_30" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_8__subpara_13" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_8__subpara_13__ver_20091231">
+              <h:p>Selection Committee consisting of : - (i) Additional Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</h:p>
+            </old>
+            <new href="#sched_2A__para_8__subpara_13">
+              <h:p>Selection Committee for selection consisting of: - 1. Chairperson or Member of the Competition Commission of India to be nominated by the Chairperson - Chairperson; 2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs - Member; 3. Expert nominated by the Central Government – Member.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_31" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_9__subpara_4" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_9__subpara_4__ver_20091231">
+              <h:p>Rs.15600-39100 + Grade Pay Rs.7600</h:p>
+            </old>
+            <new href="#sched_2A__para_9__subpara_4">
+              <h:p>Level 12 (Rs. 78800 – 209200).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_32" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_9__subpara_12" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_9__subpara_12__ver_20091231">
+              <h:p>By Deputation: Essential: Officers from the All India Services / Central Civil Services Group 'A'/ Indian Law Service/ Indian Corporate Law Service / Autonomous Organisations / Regulatory Authorities/ Universities/ Academic/ Research/ Judicial Institutions etc. having Bachelor’s Degree in Law from a recognised university and working in analogous post / grade or five years service in the Grade pay of Rs 6600 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law</h:p>
+            </old>
+            <new href="#sched_2A__para_9__subpara_12">
+              <h:p>By Deputation: Essential: Officers from the All India Services / Central Civil Services Group 'A'/ Indian Law Service/ Indian Corporate Law Service / Autonomous Organisations / Regulatory Authorities/ Universities/ Academic/ Research/ Judicial Institutions etc. having Bachelor’s Degree in Law from a recognised university and working in analogous post / grade or five years service in pay level – 11 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_33" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_9__subpara_13" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_9__subpara_13__ver_20091231">
+              <h:p>Selection Committee consisting of : - (i) Additional Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</h:p>
+            </old>
+            <new href="#sched_2A__para_9__subpara_13">
+              <h:p>Selection Committee for selection consisting of: - 1. Chairperson or Member of the Competition Commission of India to be nominated by the Chairperson - Chairperson; 2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs - Member; 3. Expert nominated by the Central Government – Member.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_34" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_10__subpara_4" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_10__subpara_4__ver_20091231">
+              <h:p>Rs 15600-39100 + Grade Pay Rs.7600</h:p>
+            </old>
+            <new href="#sched_2A__para_10__subpara_4">
+              <h:p>Level 12 (Rs. 78800 – 209200).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_35" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_10__subpara_12" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_10__subpara_12__ver_20091231">
+              <h:p>By Deputation Bachelor’s Degree or equivalent in any discipline from a recognised university. Eligibility: Officers working in analogous post / grade or five years experience in the grade pay of Rs.6600 or equivalent in the relevant field (Establishment / Personnel Management / Secretarial Practices / Administration). Desirable: Higher qualification and experience will be given preference.</h:p>
+            </old>
+            <new href="#sched_2A__para_10__subpara_12">
+              <h:p>By Deputation Bachelor’s Degree or equivalent in any discipline from a recognised university. Eligibility: Officers working in analogous post / grade or five years experience in pay level – 11 or equivalent in the relevant field (Establishment / Personnel Management / Secretarial Practices / Administration). Desirable: Higher qualification and experience will be given preference.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_36" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_10__subpara_13" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_10__subpara_13__ver_20091231">
+              <h:p>Selection Committee consisting of : - (i) Additional Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</h:p>
+            </old>
+            <new href="#sched_2A__para_10__subpara_13">
+              <h:p>Selection Committee for selection consisting of: - 1. Chairperson or Member of the Competition Commission of India to be nominated by the Chairperson - Chairperson; 2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs - Member; 3. Expert nominated by the Central Government – Member.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_37" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_11__subpara_4" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_11__subpara_4__ver_20091231">
+              <h:p>Rs.15600-39100 + Grade Pay Rs 6600</h:p>
+            </old>
+            <new href="#sched_2A__para_11__subpara_4">
+              <h:p>Level 11 (Rs. 67700 – 208700).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_38" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_11__subpara_12" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_11__subpara_12__ver_20091231">
+              <h:p>By Deputation; Essential: Bachelor’s Degree or equivalent in any discipline from a recognised university. Eligibility: Officers working in analogous post / grade or five years experience in the grade pay of Rs 5400 or six years in the grade pay of Rs.4800 or seven years in the grade pay of Rs.4600 or ten years in the grade pay of Rs.4200 or equivalent. in the relevant field (Establishment /Personal Management / Secretarial Practices / Administration). Desirable: Higher qualification and experience will be given preference.</h:p>
+            </old>
+            <new href="#sched_2A__para_11__subpara_12">
+              <h:p>By Deputation; Essential: Bachelor’s Degree or equivalent in any discipline from a recognised university. Eligibility: Officers working in analogous post / grade or five years experience in pay level – 10 or six years experience in pay level – 8 or seven years experience in pay level – 7 or ten years experience in pay level-6 or equivalent. in the relevant field (Establishment /Personal Management / Secretarial Practices / Administration). Desirable: Higher qualification and experience will be given preference.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_39" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_11__subpara_13" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_11__subpara_13__ver_20091231">
+              <h:p>Selection Committee consisting of : (i) Joint Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Director - Member (iii) Outside expert if considered necessary may be co-opted by the committee - Member</h:p>
+            </old>
+            <new href="#sched_2A__para_11__subpara_13">
+              <h:p>Selection Committee for selection consisting of: - 1. An officer not below the rank of Advisor or Director General of the Competition Commission of India to be nominated by the Chairperson - Chairperson; 2. Representative from Ministry of Corporate Affairs not below the rank of Director or Deputy Secretary – Member; 3. Outside Expert to be nominated by the Chairperson - Member.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_40" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_12__subpara_4__ver_20230804" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_12__subpara_4__ver_20091231">
+              <h:p>Rs 9300-34800 + Grade pay Rs 5400</h:p>
+            </old>
+            <new href="#sched_2A__para_12__subpara_4__ver_20230804">
+              <h:p>Level 10 (Rs. 56100 – 177500).</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_41" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_12__subpara_12" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_12__subpara_12__ver_20091231">
+              <h:p>Officers working in analogous post / grade or two years experience in the grade pay of Rs.4800 or three years in the grade pay of Rs.4600 or eight years in the grade pay of Rs.4200 or equivalent in the relevant field (Establishment/ Personal Management / Secretarial Practices / Administration). Desirable: Higher qualification and experience will be given preference</h:p>
+            </old>
+            <new href="#sched_2A__para_12__subpara_12">
+              <h:p>Officers working in analogous post / grade or two years experience in pay level – 8 or three years experience in pay level – 7 or eight years experience in pay level – 6 or equivalent in the relevant field (Establishment/ Personal Management / Secretarial Practices / Administration). Desirable: Higher qualification and experience will be given preference</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_42" bnl:basis="stated">
+            <source href="#gsr_2023_587E" />
+            <destination href="#sched_2A__para_12__subpara_13" />
+            <force period="#tg_12" />
+            <old href="#sched_2A__para_12__subpara_13__ver_20091231">
+              <h:p>Selection Committee consisting of : - (i) Joint Secretary, Ministry of Corporate Affairs - Chairman (ii) Deputy Secretary, Ministry of Corporate Affairs - Member (iii) Representative of, Competition Commission of India not below the level of Deputy Secretary - Member</h:p>
+            </old>
+            <new href="#sched_2A__para_12__subpara_13">
+              <h:p>Selection Committee for selection consisting of: - 1. An officer not below the rank of Advisor or Director General of the Competition Commission of India to be nominated by the Chairperson - Chairperson; 2. Representative from Ministry of Corporate Affairs not below the rank of Director or Deputy Secretary – Member; 3. Outside Expert to be nominated by the Chairperson - Member.</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_43" bnl:basis="stated">
+            <source href="#gsr_2023_732E" />
+            <destination href="#sched_2A__para_12__subpara_4" />
+            <force period="#tg_14" />
+            <old href="#sched_2A__para_12__subpara_4__ver_20230804">
+              <h:p>Level 10 (Rs. 56100 – 177500).</h:p>
+            </old>
+            <new href="#sched_2A__para_12__subpara_4">
+              <h:p>Level 9 (Rs. 53100 – 167800).</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_da" />
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_e" />
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_f" />
+            <source href="/akn/in/act/2003/12/~sec_16__subsec_1A" />
+            <source href="/akn/in/act/2003/12/~sec_16__subsec_3" />
+            <source href="/akn/in/act/2003/12/~sec_16__subsec_4" />
+            <destination href="/akn/in/act/gsr/2009/338E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20090515_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20091231_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20230804_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20090623_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20231011_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_commencement_20090515_1" end="#e_amendment_20090623_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_commencement_20090515_1" end="#e_amendment_20091231_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_8">
+          <timeInterval start="#e_commencement_20091231_2" end="#e_amendment_20230804_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_9">
+          <timeInterval start="#e_commencement_20230804_3" end="#e_amendment_20231011_9" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_10">
+          <timeInterval start="#e_omission_20090623_10" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_11">
+          <timeInterval start="#e_amendment_20091231_7" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_12">
+          <timeInterval start="#e_amendment_20230804_8" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_13">
+          <timeInterval start="#e_amendment_20090623_6" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_14">
+          <timeInterval start="#e_amendment_20231011_9" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2009/338E/eng@2009-05-15" showAs="Competition Commission of India (Number of Additional, Joint, Deputy or Assistant Director-General other officers and employees, their manner of appointment, qualification, salary, allowances and other terms and conditions of service) Rules, 2009" />
+        <passiveRef eId="gsr_2009_439E" href="/akn/in/act/gsr/2009/439E" showAs="G.S.R. 439(E): the Competition Commission of India (Number of Additional, Joint, Deputy or Assistant Director-General other officers and employees …) Amendment Rules, 2009 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (No. 365) is printed Tuesday, 23 June 2009)" />
+        <passiveRef eId="gsr_2009_934E" href="/akn/in/act/gsr/2009/934E" showAs="G.S.R. 934(E): the Competition Commission of India (Number of Additional, Joint, Deputy or Assistant Director-General other officers and employees …) second Amendment Rules, 2009 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (No. 737) is printed Thursday, 31 December 2009)" />
+        <passiveRef eId="gsr_2023_587E" href="/akn/in/act/gsr/2023/587E" showAs="G.S.R. 587(E): the Competition Commission of India (Number of Additional, Joint, Deputy or Assistant Director-General other officers and employees …) Amendment Rules, 2023 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (No. 460) is printed Friday, 4 August 2023)" />
+        <passiveRef eId="gsr_2023_732E" href="/akn/in/act/gsr/2023/732E" showAs="G.S.R. 732(E): the Competition Commission of India (Number of Additional, Joint, Deputy or Assistant Director-General other officers and employees …) Second Amendment Rules, 2023 (rule 1(2): “They shall come into force on the date of their publication in the official Gazette”; the Gazette issue (No. 579) is printed Wednesday, 11 October 2023 (the notification is dated 10 October 2023))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+        <TLCEvent eId="omission" href="/ontology/event/in/omission" showAs="provision omitted" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2009-05-15">New Delhi, the 15th May, 2009</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 338(E).— In exercise of the powers conferred by clauses (da), (e) and (f) of sub-section (2) of section 63 read with sub-sections (1A), (3) and (4) of section 16 of the Competition Act, 2002 (12 of 2003) the Central Government hereby makes the following rules, namely: -</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Competition Commission of India (Number of Additional, Joint, Deputy or Assistant Director-General other officers and employees, their manner of appointment, qualification, salary, allowances and other terms and conditions of service) Rules, 2009.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires, –</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>‘Act’ means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>‘Commission’ means the Competition Commission of India established under sub-section (1) of section 7 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c__ver_20090515" wId="rule_2__subrule_1__cl_c" period="#tg_6">
+            <num>(c)</num>
+            <content>
+              <p>‘Director-General’ means the Director-General appointed under sub-section (1) of section 16 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c" wId="rule_2__subrule_1__cl_c" period="#tg_4" status="removed">
+            <num>(c)</num>
+            <content>
+              <p />
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used but not defined in these rules and defined in the Competition Act, 2002 (12 of 2003) shall have the same meaning assigned to them in that Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Salary and allowances of the Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General and their number</heading>
+        <content>
+          <p>The salary and allowances of the Director General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General and the number of Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General shall be as specified in Scheduled – I.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Conditions of service</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The conditions of service of the Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General and any other category of employees in the matter of leave, joining time, joining time pay, age of superannuation, traveling allowance and leave travel concession shall be regulated in accordance with such rules and regulations as are, from time to time, applicable to officers and employees of the Central Government drawing similar pay scales.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Director General, Additional, Joint, Deputy or Assistant Director General and officers and other employees of the office of Director General shall be eligible for general pool accommodation till a separate office and residential complex for the Commission is constructed.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Director General, Additional, Joint, Deputy or Assistant Director General and officers and other employees of the office of Director General on deputation, who are Government employees and have been allotted residential accommodation under General Pool shall be eligible to retain the facility of Government residential accommodation.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The Director General, Additional, Joint, Deputy or Assistant Director General and officers and other employees of the office of Director General not allotted accommodation shall be eligible for House Rent Allowance as admissible to officers and employees of the Central Government drawing similar pay scales.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General including those on deputation while in service with the Commission shall be entitled to medical facilities as specified in Scheduled II.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_6">
+          <num>(6)</num>
+          <subclause eId="rule_4__subrule_6__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>The Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director General appointed on deputation, shall continue to be governed by Provident Fund Schemes as are applicable to them in their parent Ministry or Department or organisation.</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__subrule_6__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>The Commission shall recover contribution towards provident fund from such Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director General and remit the amount immediately to the lending Ministry or Department or organisation.</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__subrule_6__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>Any loss of interest on account of late remittance shall be borne by the Commission.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_4__subrule_7">
+          <num>(7)</num>
+          <intro>
+            <p>The Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General other than those on deputation shall be entitled Group Insurance as per the scheme to be formulated by the Commission in consultation with the Central Government:</p>
+          </intro>
+          <proviso eId="rule_4__subrule_7__proviso_1">
+            <content>
+              <p>Provided that in the case of the Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General appointed on deputation, shall continue to be governed by the Group Insurance Schemes as are applicable to them in their parent Ministry or Department or organisation.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_4__subrule_8">
+          <num>(8)</num>
+          <subclause eId="rule_4__subrule_8__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>The Commission shall recover contribution towards the insurance schemes from such Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General and remit the amount immediately to the lending Ministry or Department or organisation.</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_4__subrule_8__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>Any loss of interest on account of late remittance shall be borne by the Commission.</p>
+            </content>
+          </subclause>
+        </subrule>
+        <subrule eId="rule_4__subrule_9">
+          <num>(9)</num>
+          <content>
+            <p>The Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General who are not on deputation shall be governed by the new pension scheme.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_10">
+          <num>(10)</num>
+          <content>
+            <p>The Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General who are on deputation shall be eligible for pension and retirement benefits, if any, as are available to them in their parent organisation.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Official visits abroad</heading>
+        <intro>
+          <p>Official visits abroad by Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General shall be undertaken with the prior approval of the Chairperson or any other Member or officer of the Commission authorised by the Chairperson.</p>
+        </intro>
+        <subrule eId="rule_5__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Foreign visits of Additional Secretary and above level officers will be regulated as per guidelines or instructions issued by Central Government from time to time.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Per Diem and other allowances will be admissible as per Ministry of External Affair’s existing instructions.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Deputation allowance</heading>
+        <content>
+          <p>The persons selected on deputation basis shall be given an option to either opt for the pay scale and other service benefits of the borrowing organisation or to retain their own pay scales and get deputation allowance, as per the existing instructions of the Government of India on the subject.</p>
+        </content>
+      </rule>
+      <rule eId="rule_7__ver_20090515" wId="rule_7" period="#tg_7">
+        <num>7.</num>
+        <heading>Procedure for recruitment</heading>
+        <content>
+          <p>The Central Government shall decide the procedure for recruitment of Director-General and the Commission shall decide the procedure for recruitment of Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General with the approval of the Central Government and in the absence of any such procedure the recruitment shall be made as per the procedure specified by the Central Government.</p>
+        </content>
+      </rule>
+      <rule eId="rule_7" wId="rule_7" period="#tg_2">
+        <num>7.</num>
+        <heading>Procedure for Recruitment</heading>
+        <content>
+          <p>The recruitment of Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General shall be made by the Central Government in the manner as specified in <ref href="#sched_2A">schedule-III</ref>
+          </p>
+        </content>
+      </rule>
+      <rule eId="rule_7A" period="#tg_3">
+        <num>7A.</num>
+        <content>
+          <p>Selection Committee shall devise its own procedure for selection and recommend a panel of at least three names for appointment and the Commission shall appoint any person recommended by the selection committee after obtaining prior approval of the Central Government</p>
+        </content>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Qualification</heading>
+        <content>
+          <p>The person to be appointed as Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees should be a person of integrity and outstanding ability and who have experience in investigation, and knowledge of accountancy, management, business, public administration, international trade, law or economics.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Residuary provision</heading>
+        <content>
+          <p>Matters relating to the terms and conditions of service of the Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General with respect to which no express provision has been made in these rules, shall be referred by the Commission to the Central Government for its decision.</p>
+        </content>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Powers to relax</heading>
+        <content>
+          <p>The Central Government shall have power to relax the provisions of any of these rules in respect of any class or category of persons.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1__ver_20090515" wId="sched_1" period="#tg_6">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2009/338E/!schedule_1_20090515" />
+                <FRBRuri value="/akn/in/act/gsr/2009/338E" />
+                <FRBRalias value="Competition Commission of India (Number of Additional, Joint, Deputy or Assistant Director-General other officers and employees, their manner of appointment, qualification, salary, allowances and other terms and conditions of service) Rules, 2009: Schedule I" name="title" />
+                <FRBRdate date="2009-05-15" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="338E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2009/338E/eng@2023-10-11/!schedule_1_20090515" />
+                <FRBRuri value="/akn/in/act/gsr/2009/338E/eng@2023-10-11" />
+                <FRBRdate date="2023-10-11" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2009/338E/eng@2023-10-11/!schedule_1_20090515.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2009/338E/eng@2023-10-11.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Schedule I</p>
+            <p class="reference">[see rule 3]</p>
+          </preface>
+          <mainBody>
+            <paragraph eId="sched_1__ver_20090515__para_1">
+              <content>
+                <p>The number of officers and other employees in the Director-General’s office of the Competition Commission of India and their scales of pay shall be as under:</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20090515__para_2">
+              <content>
+                <p>Post of Professionals in the office of DG-CCI</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20090515__para_3">
+              <content>
+                <p>Sl. No. Name of post No. of posts Pay band Grade pay</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20090515__para_4">
+              <content>
+                <p>1. Director General 1 Rs.37,400-67,000/- Rs.10,000/- or Rs.12,000/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20090515__para_5">
+              <content>
+                <p>2. Director 4 Rs.37,400-67,000/- Rs.8,900/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20090515__para_6">
+              <content>
+                <p>3. Joint Director 8 Rs.37,400-67,000/- Rs.8,700/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20090515__para_7">
+              <content>
+                <p>4. Deputy Director 20 Rs.15,600-39,100/- Rs.7,600/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20090515__para_8">
+              <content>
+                <p>Support Staff in the office of DG-CCI</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20090515__para_9">
+              <content>
+                <p>Sl. No. Name of post No. of posts Pay band Grade pay</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20090515__para_10">
+              <content>
+                <p>1. Deputy Director 1 Rs.15,600-39,100/- Rs.7,600/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20090515__para_11">
+              <content>
+                <p>2. Assistant Director 3 Rs.15,600-39,100/- Rs.6,600/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20090515__para_12">
+              <content>
+                <p>3. Office Manager 4 Rs.9,300-34,800/- Rs.5,400/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__ver_20090515__para_13">
+              <content>
+                <p>Note. – The pay scale of the post of Director General may be kept flexible at Rs. 37,400-67,000/- with Grade Pay of Rs. 10,000/- or Rs. 37,400-67,000/- with Grade Pay of Rs. 12,000/- as may be decided by the Competent Authority, so that suitable incumbents may be appointed against this post.</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_1" wId="sched_1" period="#tg_4">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2009/338E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2009/338E" />
+                <FRBRalias value="Competition Commission of India (Number of Additional, Joint, Deputy or Assistant Director-General other officers and employees, their manner of appointment, qualification, salary, allowances and other terms and conditions of service) Rules, 2009: Schedule I" name="title" />
+                <FRBRdate date="2009-05-15" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="338E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2009/338E/eng@2023-10-11/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2009/338E/eng@2023-10-11" />
+                <FRBRdate date="2023-10-11" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2009/338E/eng@2023-10-11/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2009/338E/eng@2023-10-11.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Schedule I</p>
+            <p class="reference">[See rule 3]</p>
+          </preface>
+          <mainBody>
+            <paragraph eId="sched_1__para_1">
+              <content>
+                <p>Post of Professionals in the office of DG-CCI</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_2">
+              <content>
+                <p>Sl. No. Name of post No. of posts Pay band Grade pay</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_3">
+              <content>
+                <p>1. Director General 1 Rs.37,400-67,000/- Rs.10,000/- or Rs.12,000/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_4">
+              <content>
+                <p>2. Additional Director General 4 Rs.37,400-67,000/- Rs.8,900/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_5">
+              <content>
+                <p>3. Joint Director General 8 Rs.37,400-67,000/- Rs.8,700/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_6">
+              <content>
+                <p>4. Deputy Director General 20 Rs.15,600-39,100/- Rs.7,600/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_7">
+              <content>
+                <p>Support Staff in the office of DG-CCI</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_8">
+              <content>
+                <p>Sl. No. Name of post No. of posts Pay band Grade pay</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_9">
+              <content>
+                <p>1. Deputy Director General 1 Rs.15,600-39,100/- Rs.7,600/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_10">
+              <content>
+                <p>2. Assistant Director General 3 Rs.15,600-39,100/- Rs.6,600/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_11">
+              <content>
+                <p>3. Office Manager 4 Rs.9,300-34,800/- Rs.5,400/-</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_12">
+              <content>
+                <p>Note :—The pay scale of the post of Director General may be kept flexible at Rs. 37,400-67,000/- with Grade Pay of Rs. 10,000/- or Rs. 37,400-67,000/- with Grade Pay of Rs. 12,000/- as may be decided by the Competent Authority, for the purpose of suitable incumbent against the post.</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2009/338E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2009/338E" />
+                <FRBRalias value="Competition Commission of India (Number of Additional, Joint, Deputy or Assistant Director-General other officers and employees, their manner of appointment, qualification, salary, allowances and other terms and conditions of service) Rules, 2009: Schedule- II" name="title" />
+                <FRBRdate date="2009-05-15" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="338E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2009/338E/eng@2023-10-11/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2009/338E/eng@2023-10-11" />
+                <FRBRdate date="2023-10-11" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2009/338E/eng@2023-10-11/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2009/338E/eng@2023-10-11.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Schedule- II</p>
+            <p class="reference">[see rule 4(3)]</p>
+            <p class="heading">MEDICAL FACILITIES</p>
+          </preface>
+          <mainBody>
+            <paragraph eId="sched_2__para_1">
+              <num>1</num>
+              <intro>
+                <p>Outdoor Medical expenses. -</p>
+              </intro>
+              <subparagraph eId="sched_2__para_1__subpara_i">
+                <num>(i)</num>
+                <intro>
+                  <p>Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director General shall be eligible to get medical reimbursement for self and declared members of family.</p>
+                </intro>
+                <hcontainer eId="sched_2__para_1__subpara_i__hcontainer_1" name="explanation">
+                  <num>Explanation.-</num>
+                  <content>
+                    <p>For the purpose of this clause, the expression “family” has the same meaning as assigned to it in the Central Services (Medical Attendance) Rules, 1944.</p>
+                  </content>
+                </hcontainer>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_1__subpara_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>The reimbursement of outdoor medical expenses during the year shall be limited to the actual expenses or one month's pay on 1st January of the year (Basic pay + Dearness Allowance) whichever is less.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_1__subpara_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>The claim should be supported by Doctor’s prescription and the original cash memos or bills for treatment by the Doctor and purchase of medicines and the release of increment or promotion during the year shall not affect the limit as on 1st January.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_1__subpara_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>For Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director General joining during the year, the annual entitlement shall be restricted on pro-rata basis.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_1__subpara_v">
+                <num>(v)</num>
+                <content>
+                  <p>The outdoor treatment shall be taken from the Authorised Medical Attendants from the panel to be maintained by the Commission.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2__para_2">
+              <num>2</num>
+              <intro>
+                <p>Indoor treatment. -</p>
+              </intro>
+              <subparagraph eId="sched_2__para_2__subpara_i">
+                <num>(i)</num>
+                <content>
+                  <p>For the purpose of indoor treatment the Director-General, Additional, Joint, Deputy or Assistant Director-General and officers and other employees of the office of Director-General shall be entitled for medical treatment at hospitals authorised by the Commission in this behalf, and for this purpose cost of treatment including hospital accommodation, nursing home facility, etc shall be as per the provisions of the Central Services (Medical Attendants) Rules, 1944 as applicable to the Central Government employees drawing equivalent pay.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_2__subpara_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>The authorised hospitals for the purpose of <ref href="#sched_2__para_2__subpara_i">clause (i)</ref> shall be the same as are available to the Central Government employees regulated by Central Services (Medical Attendance) Rules, 1944.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2__para_2__subpara_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>Treatment at authorised hospitals may be taken on the advice of the Authorised Medical Attendants except in emergency.</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2A" period="#tg_2">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2009/338E/!schedule_2A" />
+                <FRBRuri value="/akn/in/act/gsr/2009/338E" />
+                <FRBRalias value="Competition Commission of India (Number of Additional, Joint, Deputy or Assistant Director-General other officers and employees, their manner of appointment, qualification, salary, allowances and other terms and conditions of service) Rules, 2009: Schedule III" name="title" />
+                <FRBRdate date="2009-05-15" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="338E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2009/338E/eng@2023-10-11/!schedule_2A" />
+                <FRBRuri value="/akn/in/act/gsr/2009/338E/eng@2023-10-11" />
+                <FRBRdate date="2023-10-11" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2009/338E/eng@2023-10-11/!schedule_2A.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2009/338E/eng@2023-10-11.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Schedule III</p>
+            <p class="reference">[See rule 7]</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_2A__hcontainer_1__ver_20091231" wId="sched_2A__hcontainer_1" name="columnHeadings" period="#tg_8">
+              <content>
+                <p>(1) Name of Post (2) Number of Post (3) Classification (4) Pay band with Grade pay or pay scale (5) Whether selection Post or non-selection Post (6) Whether benefit of added years of services admissible under the rule 30 of Central Civil Services (Pension) Rules 1972. (7) Age Limit for direct recruits (8) Educational and other qualifications required for direct recruits (9) Whether age and educational qualifications prescribed for direct recruits will apply in case of promotees (10) Period of probation, if any (11) Method of recruitment whether by direct recruitment or by promotion or by deputation and percentage of vacancies to be filled by various methods (12) In case of recruitment by promotion or deputation or transfer or grades from which promotion or deputation or transfer to be made. (13) If a Departmental Promotion Committee exists, what is its composition. (14) Circumstances in which Union Public Service Commission is to be consulted in making recruitment.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2A__hcontainer_1" wId="sched_2A__hcontainer_1" name="columnHeadings" period="#tg_3">
+              <content>
+                <p>(1) Name of Post (2) Number of Post (3) Classification (4) Level in pay matrix (5) Whether selection Post or non-selection Post (6) Whether benefit of added years of services admissible under the rule 30 of Central Civil Services (Pension) Rules 1972. (7) Age Limit for direct recruits (8) Educational and other qualifications required for direct recruits (9) Whether age and educational qualifications prescribed for direct recruits will apply in case of promotees (10) Period of probation, if any (11) Method of recruitment whether by direct recruitment or by promotion or by deputation and percentage of vacancies to be filled by various methods (12) In case of recruitment by promotion or deputation or transfer or grades from which promotion or deputation or transfer to be made. (13) If a Departmental Promotion Committee exists, what is its composition. (14) Circumstances in which Union Public Service Commission is to be consulted in making recruitment.</p>
+              </content>
+            </hcontainer>
+            <paragraph eId="sched_2A__para_1">
+              <num>1.</num>
+              <subparagraph eId="sched_2A__para_1__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Additional Director-General (Financial Analysis)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>1(One)*(2009) *Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_4__ver_20091231" wId="sched_2A__para_1__subpara_4" period="#tg_8">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 37400-67000 + Grade Pay Rs.8900</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_4" wId="sched_2A__para_1__subpara_4" period="#tg_3">
+                <num>(4)</num>
+                <content>
+                  <p>Level 13A (Rs. 131100 – 216600).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Selection</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p />
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation or short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_12__ver_20091231" wId="sched_2A__para_1__subpara_12" period="#tg_8">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Essential: Officers of the All India Services or Central Civil Services Group 'A' or Autonomous Organisations or Regulatory Authorities or Universities or Academic or Research Institutions etc. having a Master’s Degree in Commerce or Master’s Degree in Business Administration (Finance) or Chartered Accountant or Company Secretary or Cost Accountant and working in analogous post or grade or two years experience in the grade pay of Rs.8700 or six years in the grade pay of Rs.7600 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Financial Analysis related to Competition issues.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_12" wId="sched_2A__para_1__subpara_12" period="#tg_3">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Essential: Officers of the All India Services or Central Civil Services Group 'A' or Autonomous Organisations or Regulatory Authorities or Universities or Academic or Research Institutions etc. having a Master’s Degree in Commerce or Master’s Degree in Business Administration (Finance) or Chartered Accountant or Company Secretary or Cost Accountant and working in analogous post or grade or two years experience in pay level – 13 or six years experience in pay level – 12 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Financial Analysis related to Competition issues.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_13__ver_20091231" wId="sched_2A__para_1__subpara_13" period="#tg_8">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of : - (i) Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_13" wId="sched_2A__para_1__subpara_13" period="#tg_3">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee for selection consisting of: -</p>
+                  <p>1. Chairperson, Competition Commission of India – Chairperson;</p>
+                  <p>2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs – Member;</p>
+                  <p>3. Expert nominated by the Central Government – Member.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_1__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2A__para_2">
+              <num>2.</num>
+              <subparagraph eId="sched_2A__para_2__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Additional Director-General (Economics)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>*1(one) (2009) *Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_4__ver_20091231" wId="sched_2A__para_2__subpara_4" period="#tg_8">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 37400-67000 + Grade Pay Rs.8900</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_4" wId="sched_2A__para_2__subpara_4" period="#tg_3">
+                <num>(4)</num>
+                <content>
+                  <p>Level 13A (Rs. 131100 – 216600).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Selection</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p />
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation or short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_12__ver_20091231" wId="sched_2A__para_2__subpara_12" period="#tg_8">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Essential: Officers of the All India Services or Central Civil Services Group 'A' or Indian Economic Service or Autonomous Organisations or Regulatory Authorities or Universities or Academic or Research Institutions etc. having a Master’s Degree in Economics and working in analogous post or grade or two years experience in the grade pay of Rs.8700 or six years in the grade pay of Rs.7600 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_12" wId="sched_2A__para_2__subpara_12" period="#tg_3">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Essential: Officers of the All India Services or Central Civil Services Group 'A' or Indian Economic Service or Autonomous Organisations or Regulatory Authorities or Universities or Academic or Research Institutions etc. having a Master’s Degree in Economics and working in analogous post or grade or two years experience in pay level – 13 or six years experience in pay level – 12 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_13__ver_20091231" wId="sched_2A__para_2__subpara_13" period="#tg_8">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of : - (i) Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_13" wId="sched_2A__para_2__subpara_13" period="#tg_3">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee for selection consisting of: -</p>
+                  <p>1. Chairperson, Competition Commission of India – Chairperson;</p>
+                  <p>2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs – Member;</p>
+                  <p>3. Expert nominated by the Central Government – Member.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_2__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2A__para_3">
+              <num>3.</num>
+              <subparagraph eId="sched_2A__para_3__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Additional Director-General (Law)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>2* (Two) (2009) *Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_4__ver_20091231" wId="sched_2A__para_3__subpara_4" period="#tg_8">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 37400-67000 + Grade Pay Rs.8900</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_4" wId="sched_2A__para_3__subpara_4" period="#tg_3">
+                <num>(4)</num>
+                <content>
+                  <p>Level 13A (Rs. 131100 – 216600).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Selection</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p />
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation or short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_12__ver_20091231" wId="sched_2A__para_3__subpara_12" period="#tg_8">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Essential: Officers of the All India Services/ Central Civil Services Group 'A' or Indian Law Service or Indian Corporate Law Service or Autonomous Organisations or Regulatory Authorities or Universities or Academic or Research or Judicial Institutions having Bachelor’s Degree in Law from a recognised university and working in analogous post or grade or two years experience in the grade pay of Rs.8700 or six years in the grade pay of Rs.7600 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_12" wId="sched_2A__para_3__subpara_12" period="#tg_3">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Essential: Officers of the All India Services/ Central Civil Services Group 'A' or Indian Law Service or Indian Corporate Law Service or Autonomous Organisations or Regulatory Authorities or Universities or Academic or Research or Judicial Institutions having Bachelor’s Degree in Law from a recognised university and working in analogous post or grade or two years experience in pay level – 13 or six years experience in pay level – 12 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_13__ver_20091231" wId="sched_2A__para_3__subpara_13" period="#tg_8">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of : - (i) Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government- Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_13" wId="sched_2A__para_3__subpara_13" period="#tg_3">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee for selection consisting of: -</p>
+                  <p>1. Chairperson, Competition Commission of India – Chairperson;</p>
+                  <p>2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs – Member;</p>
+                  <p>3. Expert nominated by the Central Government – Member.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_3__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2A__para_4">
+              <num>4.</num>
+              <subparagraph eId="sched_2A__para_4__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Joint Director-General (Financial Analysis)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>2(Two)*(2009) *Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_4__ver_20091231" wId="sched_2A__para_4__subpara_4" period="#tg_8">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 37400-67000 + Grade Pay Rs.8700</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_4" wId="sched_2A__para_4__subpara_4" period="#tg_3">
+                <num>(4)</num>
+                <content>
+                  <p>Level 13 (Rs. 123100 – 215900).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Selection</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p />
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation or short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_12__ver_20091231" wId="sched_2A__para_4__subpara_12" period="#tg_8">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation; Essential: Officers of the All India Services or Central Civil Services Group 'A'/ Autonomous Organisations/ Regulatory Authorities/Universities/ Academic / Research Institutions with a Master’s Degree in Commerce/ Master’s Degree in Business Administration (Finance)/Chartered Accountant/Company Secretary/Cost and Works Accountant and working in analogous posts / grade or five years in the grade pay of Rs.7600 or ten years in the grade pay of Rs.6600 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in financial analysis related to competition issues</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_12" wId="sched_2A__para_4__subpara_12" period="#tg_3">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation; Essential: Officers of the All India Services or Central Civil Services Group 'A'/ Autonomous Organisations/ Regulatory Authorities/Universities/ Academic / Research Institutions with a Master’s Degree in Commerce/ Master’s Degree in Business Administration (Finance)/Chartered Accountant/Company Secretary/Cost and Works Accountant and working in analogous posts / grade or five years experience in pay level – 12 or ten years experience in pay level – 11 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in financial analysis related to competition issues</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_13__ver_20091231" wId="sched_2A__para_4__subpara_13" period="#tg_8">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of : - (i) Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_13" wId="sched_2A__para_4__subpara_13" period="#tg_3">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee for selection consisting of: -</p>
+                  <p>1. Chairperson, Competition Commission of India – Chairperson;</p>
+                  <p>2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs – Member;</p>
+                  <p>3. Expert nominated by the Central Government – Member.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_4__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2A__para_5">
+              <num>5.</num>
+              <subparagraph eId="sched_2A__para_5__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Joint Director-General (Economics)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>3(Three) *(2009) *Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_4__ver_20091231" wId="sched_2A__para_5__subpara_4" period="#tg_8">
+                <num>(4)</num>
+                <content>
+                  <p>Rs. 37400-67000 + Grade Pay Rs. 8700</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_4" wId="sched_2A__para_5__subpara_4" period="#tg_3">
+                <num>(4)</num>
+                <content>
+                  <p>Level 13 (Rs. 123100 – 215900).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Selection</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p />
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation or short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_12__ver_20091231" wId="sched_2A__para_5__subpara_12" period="#tg_8">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Eligibility: Essential: Officers of the All India Services or Central Civil Services Group 'A' or Indian Economic Service/Indian Statistical Service/ Autonomous Organisations or Regulatory Authorities/ Universities./Academic/Research Institutions etc. with Master's Degree in Economics/ Statistics and working in analogous posts / grade or five years in the grade pay of Rs.7600 or ten years in the grade pay of Rs.6600 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Economics</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_12" wId="sched_2A__para_5__subpara_12" period="#tg_3">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Eligibility: Essential: Officers of the All India Services or Central Civil Services Group 'A' or Indian Economic Service/Indian Statistical Service/ Autonomous Organisations or Regulatory Authorities/ Universities./Academic/Research Institutions etc. with Master's Degree in Economics/ Statistics and working in analogous posts / grade or five years experience in pay level – 12 or ten years experience in pay level – 11 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Economics</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_13__ver_20091231" wId="sched_2A__para_5__subpara_13" period="#tg_8">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of : - (i) Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_13" wId="sched_2A__para_5__subpara_13" period="#tg_3">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee for selection consisting of: -</p>
+                  <p>1. Chairperson, Competition Commission of India – Chairperson;</p>
+                  <p>2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs – Member;</p>
+                  <p>3. Expert nominated by the Central Government – Member.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_5__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2A__para_6">
+              <num>6.</num>
+              <subparagraph eId="sched_2A__para_6__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Joint Director-General (Law)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>3(Three)* (2009) *Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_4__ver_20091231" wId="sched_2A__para_6__subpara_4" period="#tg_8">
+                <num>(4)</num>
+                <content>
+                  <p>Rs 37400-67000 + Grade Pay Rs. 8700</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_4" wId="sched_2A__para_6__subpara_4" period="#tg_3">
+                <num>(4)</num>
+                <content>
+                  <p>Level 13 (Rs. 123100 – 215900).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Selection</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p />
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation or short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_12__ver_20091231" wId="sched_2A__para_6__subpara_12" period="#tg_8">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Eligibility: Essential: Officers of the All India Services/ Central Civil Services Group 'A'/ Indian Law Service/ Indian Corporate Law Service / Autonomous (Central /State Government) Organisations/ Regulatory Authorities/ Universities. Academic/Research / Judicial institutions etc. having Degree in Law from a recognised university and working in analogous post or grade or five years in the grade pay of Rs.7600 or ten years in the grade pay of Rs.6600 or equivalent and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_12" wId="sched_2A__para_6__subpara_12" period="#tg_3">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Eligibility: Essential: Officers of the All India Services/ Central Civil Services Group 'A'/ Indian Law Service/ Indian Corporate Law Service / Autonomous (Central /State Government) Organisations/ Regulatory Authorities/ Universities. Academic/Research / Judicial institutions etc. having Degree in Law from a recognised university and working in analogous post or grade or five years experience in pay level – 12 or ten years experience in pay level – 11 or equivalent and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_13__ver_20091231" wId="sched_2A__para_6__subpara_13" period="#tg_8">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of : - (i) Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_13" wId="sched_2A__para_6__subpara_13" period="#tg_3">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee for selection consisting of: -</p>
+                  <p>1. Chairperson, Competition Commission of India – Chairperson;</p>
+                  <p>2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs – Member;</p>
+                  <p>3. Expert nominated by the Central Government – Member.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_6__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2A__para_7">
+              <num>7.</num>
+              <subparagraph eId="sched_2A__para_7__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Deputy Director-General (Financial Analysis)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>4(Four) *(2009) *Subject to variation. dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_4__ver_20091231" wId="sched_2A__para_7__subpara_4" period="#tg_8">
+                <num>(4)</num>
+                <content>
+                  <p>Rs.15600-39100 + Grade Pay Rs.7600</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_4" wId="sched_2A__para_7__subpara_4" period="#tg_3">
+                <num>(4)</num>
+                <content>
+                  <p>Level 12 (Rs. 78800 – 209200).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p />
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation or short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_12__ver_20091231" wId="sched_2A__para_7__subpara_12" period="#tg_8">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Essential: Officers from the All India Services / Central Civil Services 'Group 'A'/ Autonomous Organisations/ Regulatory Authorities/ Universities/ Academic/ Research Institutions etc. with a Master’s Degree in Commerce/ Master's Degree in Business Administration with Finance and accounts / Chartered Accountant/ Company Secretary/ Cost and Works Accountant and working in analogous post / grade or five years service in the grade pay of Rs.6600 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_12" wId="sched_2A__para_7__subpara_12" period="#tg_3">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Essential: Officers from the All India Services / Central Civil Services 'Group 'A'/ Autonomous Organisations/ Regulatory Authorities/ Universities/ Academic/ Research Institutions etc. with a Master’s Degree in Commerce/ Master's Degree in Business Administration with Finance and accounts / Chartered Accountant/ Company Secretary/ Cost and Works Accountant and working in analogous post / grade or five years service in pay level – 11 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_13__ver_20091231" wId="sched_2A__para_7__subpara_13" period="#tg_8">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of : - (i) Additional Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_13" wId="sched_2A__para_7__subpara_13" period="#tg_3">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee for selection consisting of: -</p>
+                  <p>1. Chairperson or Member of the Competition Commission of India to be nominated by the Chairperson - Chairperson;</p>
+                  <p>2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs - Member;</p>
+                  <p>3. Expert nominated by the Central Government – Member.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_7__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2A__para_8">
+              <num>8.</num>
+              <subparagraph eId="sched_2A__para_8__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Deputy Director-General (Economics)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>8(Eight) *(2009) *Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_4__ver_20091231" wId="sched_2A__para_8__subpara_4" period="#tg_8">
+                <num>(4)</num>
+                <content>
+                  <p>Rs.15600-39100 + Grade Pay Rs.7600</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_4" wId="sched_2A__para_8__subpara_4" period="#tg_3">
+                <num>(4)</num>
+                <content>
+                  <p>Level 12 (Rs. 78800 – 209200).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Selection</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p />
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation or short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_12__ver_20091231" wId="sched_2A__para_8__subpara_12" period="#tg_8">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Essential: Officers from the All India Services / Central Civil Services Group 'A'/ Indian Economics Service/ Indian Statistical Service/ Autonomous Organisations/ Regulatory Authorities/ Universities/ Academic/ Research Institutions etc. with a Master’s Degree in Economics/Statistics and working in analogous post / grade or five years service in the grade pay of Rs.6600 or equivalent and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_12" wId="sched_2A__para_8__subpara_12" period="#tg_3">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Essential: Officers from the All India Services / Central Civil Services Group 'A'/ Indian Economics Service/ Indian Statistical Service/ Autonomous Organisations/ Regulatory Authorities/ Universities/ Academic/ Research Institutions etc. with a Master’s Degree in Economics/Statistics and working in analogous post / grade or five years service in pay level – 11 or equivalent and having experience in investigation under any economic law. Desirable: Experience in Competition Law.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_13__ver_20091231" wId="sched_2A__para_8__subpara_13" period="#tg_8">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of : - (i) Additional Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_13" wId="sched_2A__para_8__subpara_13" period="#tg_3">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee for selection consisting of: -</p>
+                  <p>1. Chairperson or Member of the Competition Commission of India to be nominated by the Chairperson - Chairperson;</p>
+                  <p>2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs - Member;</p>
+                  <p>3. Expert nominated by the Central Government – Member.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_8__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2A__para_9">
+              <num>9.</num>
+              <subparagraph eId="sched_2A__para_9__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Deputy Director-General (Law)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>8(Eight) *(2009) *Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_4__ver_20091231" wId="sched_2A__para_9__subpara_4" period="#tg_8">
+                <num>(4)</num>
+                <content>
+                  <p>Rs.15600-39100 + Grade Pay Rs.7600</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_4" wId="sched_2A__para_9__subpara_4" period="#tg_3">
+                <num>(4)</num>
+                <content>
+                  <p>Level 12 (Rs. 78800 – 209200).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Selection</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not Applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p />
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation or short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_12__ver_20091231" wId="sched_2A__para_9__subpara_12" period="#tg_8">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Essential: Officers from the All India Services / Central Civil Services Group 'A'/ Indian Law Service/ Indian Corporate Law Service / Autonomous Organisations / Regulatory Authorities/ Universities/ Academic/ Research/ Judicial Institutions etc. having Bachelor’s Degree in Law from a recognised university and working in analogous post / grade or five years service in the Grade pay of Rs 6600 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_12" wId="sched_2A__para_9__subpara_12" period="#tg_3">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation: Essential: Officers from the All India Services / Central Civil Services Group 'A'/ Indian Law Service/ Indian Corporate Law Service / Autonomous Organisations / Regulatory Authorities/ Universities/ Academic/ Research/ Judicial Institutions etc. having Bachelor’s Degree in Law from a recognised university and working in analogous post / grade or five years service in pay level – 11 or equivalent. and having experience in investigation under any economic law. Desirable: Experience in Competition Law</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_13__ver_20091231" wId="sched_2A__para_9__subpara_13" period="#tg_8">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of : - (i) Additional Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_13" wId="sched_2A__para_9__subpara_13" period="#tg_3">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee for selection consisting of: -</p>
+                  <p>1. Chairperson or Member of the Competition Commission of India to be nominated by the Chairperson - Chairperson;</p>
+                  <p>2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs - Member;</p>
+                  <p>3. Expert nominated by the Central Government – Member.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_9__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2A__para_10">
+              <num>10.</num>
+              <subparagraph eId="sched_2A__para_10__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Deputy Director-General (Corporate Services)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>1(One) *(2009) *Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_4__ver_20091231" wId="sched_2A__para_10__subpara_4" period="#tg_8">
+                <num>(4)</num>
+                <content>
+                  <p>Rs 15600-39100 + Grade Pay Rs.7600</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_4" wId="sched_2A__para_10__subpara_4" period="#tg_3">
+                <num>(4)</num>
+                <content>
+                  <p>Level 12 (Rs. 78800 – 209200).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Selection</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p />
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation or short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_12__ver_20091231" wId="sched_2A__para_10__subpara_12" period="#tg_8">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation Bachelor’s Degree or equivalent in any discipline from a recognised university. Eligibility: Officers working in analogous post / grade or five years experience in the grade pay of Rs.6600 or equivalent in the relevant field (Establishment / Personnel Management / Secretarial Practices / Administration). Desirable: Higher qualification and experience will be given preference.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_12" wId="sched_2A__para_10__subpara_12" period="#tg_3">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation Bachelor’s Degree or equivalent in any discipline from a recognised university. Eligibility: Officers working in analogous post / grade or five years experience in pay level – 11 or equivalent in the relevant field (Establishment / Personnel Management / Secretarial Practices / Administration). Desirable: Higher qualification and experience will be given preference.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_13__ver_20091231" wId="sched_2A__para_10__subpara_13" period="#tg_8">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of : - (i) Additional Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Joint Secretary - Member (iii) Expert nominated by the Central Government - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_13" wId="sched_2A__para_10__subpara_13" period="#tg_3">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee for selection consisting of: -</p>
+                  <p>1. Chairperson or Member of the Competition Commission of India to be nominated by the Chairperson - Chairperson;</p>
+                  <p>2. Officer not below the rank of Joint Secretary, Ministry of Corporate Affairs - Member;</p>
+                  <p>3. Expert nominated by the Central Government – Member.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_10__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2A__para_11">
+              <num>11.</num>
+              <subparagraph eId="sched_2A__para_11__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Assistant Director-General (Corporate Service)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>3(Three) *(2009) *Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_4__ver_20091231" wId="sched_2A__para_11__subpara_4" period="#tg_8">
+                <num>(4)</num>
+                <content>
+                  <p>Rs.15600-39100 + Grade Pay Rs 6600</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_4" wId="sched_2A__para_11__subpara_4" period="#tg_3">
+                <num>(4)</num>
+                <content>
+                  <p>Level 11 (Rs. 67700 – 208700).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Selection</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p />
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation or short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_12__ver_20091231" wId="sched_2A__para_11__subpara_12" period="#tg_8">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation; Essential: Bachelor’s Degree or equivalent in any discipline from a recognised university. Eligibility: Officers working in analogous post / grade or five years experience in the grade pay of Rs 5400 or six years in the grade pay of Rs.4800 or seven years in the grade pay of Rs.4600 or ten years in the grade pay of Rs.4200 or equivalent. in the relevant field (Establishment /Personal Management / Secretarial Practices / Administration). Desirable: Higher qualification and experience will be given preference.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_12" wId="sched_2A__para_11__subpara_12" period="#tg_3">
+                <num>(12)</num>
+                <content>
+                  <p>By Deputation; Essential: Bachelor’s Degree or equivalent in any discipline from a recognised university. Eligibility: Officers working in analogous post / grade or five years experience in pay level – 10 or six years experience in pay level – 8 or seven years experience in pay level – 7 or ten years experience in pay level-6 or equivalent. in the relevant field (Establishment /Personal Management / Secretarial Practices / Administration). Desirable: Higher qualification and experience will be given preference.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_13__ver_20091231" wId="sched_2A__para_11__subpara_13" period="#tg_8">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of : (i) Joint Secretary, Ministry of Corporate Affairs - Chairman (ii) Representative of, Competition Commission of India not below the level of Director - Member (iii) Outside expert if considered necessary may be co-opted by the committee - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_13" wId="sched_2A__para_11__subpara_13" period="#tg_3">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee for selection consisting of: -</p>
+                  <p>1. An officer not below the rank of Advisor or Director General of the Competition Commission of India to be nominated by the Chairperson - Chairperson;</p>
+                  <p>2. Representative from Ministry of Corporate Affairs not below the rank of Director or Deputy Secretary – Member;</p>
+                  <p>3. Outside Expert to be nominated by the Chairperson - Member.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_11__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+            <paragraph eId="sched_2A__para_12">
+              <num>12.</num>
+              <subparagraph eId="sched_2A__para_12__subpara_1">
+                <num>(1)</num>
+                <content>
+                  <p>Office Manager (Corporate Service)</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_2">
+                <num>(2)</num>
+                <content>
+                  <p>4(Four)*(2009) *Subject to variation dependent on work load</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_3">
+                <num>(3)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_4__ver_20091231" wId="sched_2A__para_12__subpara_4" period="#tg_8">
+                <num>(4)</num>
+                <content>
+                  <p>Rs 9300-34800 + Grade pay Rs 5400</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_4__ver_20230804" wId="sched_2A__para_12__subpara_4" period="#tg_9">
+                <num>(4)</num>
+                <content>
+                  <p>Level 10 (Rs. 56100 – 177500).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_4" wId="sched_2A__para_12__subpara_4" period="#tg_5">
+                <num>(4)</num>
+                <content>
+                  <p>Level 9 (Rs. 53100 – 167800).</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_5">
+                <num>(5)</num>
+                <content>
+                  <p>Selection</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_6">
+                <num>(6)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_7">
+                <num>(7)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_8">
+                <num>(8)</num>
+                <content>
+                  <p />
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_9">
+                <num>(9)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_10">
+                <num>(10)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_11">
+                <num>(11)</num>
+                <content>
+                  <p>By deputation or short term contract</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_12__ver_20091231" wId="sched_2A__para_12__subpara_12" period="#tg_8">
+                <num>(12)</num>
+                <content>
+                  <p>Officers working in analogous post / grade or two years experience in the grade pay of Rs.4800 or three years in the grade pay of Rs.4600 or eight years in the grade pay of Rs.4200 or equivalent in the relevant field (Establishment/ Personal Management / Secretarial Practices / Administration). Desirable: Higher qualification and experience will be given preference</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_12" wId="sched_2A__para_12__subpara_12" period="#tg_3">
+                <num>(12)</num>
+                <content>
+                  <p>Officers working in analogous post / grade or two years experience in pay level – 8 or three years experience in pay level – 7 or eight years experience in pay level – 6 or equivalent in the relevant field (Establishment/ Personal Management / Secretarial Practices / Administration). Desirable: Higher qualification and experience will be given preference</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_13__ver_20091231" wId="sched_2A__para_12__subpara_13" period="#tg_8">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee consisting of : - (i) Joint Secretary, Ministry of Corporate Affairs - Chairman (ii) Deputy Secretary, Ministry of Corporate Affairs - Member (iii) Representative of, Competition Commission of India not below the level of Deputy Secretary - Member</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_13" wId="sched_2A__para_12__subpara_13" period="#tg_3">
+                <num>(13)</num>
+                <content>
+                  <p>Selection Committee for selection consisting of: -</p>
+                  <p>1. An officer not below the rank of Advisor or Director General of the Competition Commission of India to be nominated by the Chairperson - Chairperson;</p>
+                  <p>2. Representative from Ministry of Corporate Affairs not below the rank of Director or Deputy Secretary – Member;</p>
+                  <p>3. Outside Expert to be nominated by the Chairperson - Member.</p>
+                </content>
+              </subparagraph>
+              <subparagraph eId="sched_2A__para_12__subpara_14">
+                <num>(14)</num>
+                <content>
+                  <p>Not applicable</p>
+                </content>
+              </subparagraph>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

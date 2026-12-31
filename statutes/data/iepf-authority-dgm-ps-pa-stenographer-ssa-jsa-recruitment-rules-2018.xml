@@ -1,0 +1,855 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2018/793E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2018/793E" />
+          <FRBRalias value="The Investor Education and Protection Fund Authority (Recruitment, Salary and other Terms and Conditions of Service of Deputy General Manager, Private Secretary, Personal Assistant, Stenographer, Senior Secretariat Assistant (SSA) and Junior Secretariat Assistant (JSA) Recruitment Rules, 2018" name="title" />
+          <FRBRdate date="2018-08-21" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="793E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2018/793E/eng@2019-09-30/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2018/793E/eng@2019-09-30" />
+          <FRBRdate date="2019-09-30" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2018/793E/eng@2019-09-30/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2018/793E/eng@2019-09-30.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2018-08-21" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="586" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2018-08-21" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20180821_1" date="2018-08-21" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20190930_2" date="2019-09-30" source="#gsr_2019_703E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20190930_3" date="2019-09-30" source="#gsr_2019_703E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2019_703E" />
+            <destination href="#sched_1__para_11" />
+            <force period="#tg_4" />
+            <old href="#sched_1__para_11__ver_20180821" />
+            <new href="#sched_1__para_11" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2019_703E" />
+            <destination href="#sched_1__para_12" />
+            <force period="#tg_4" />
+            <old href="#sched_1__para_12__ver_20180821" />
+            <new href="#sched_1__para_12" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_125__subsec_7" />
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <destination href="/akn/in/act/gsr/2018/793E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20180821_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20190930_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20180821_1" end="#e_amendment_20190930_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_amendment_20190930_3" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2018/793E/eng@2018-08-21" showAs="The Investor Education and Protection Fund Authority (Recruitment, Salary and other Terms and Conditions of Service of Deputy General Manager, Private Secretary, Personal Assistant, Stenographer, Senior Secretariat Assistant (SSA) and Junior Secretariat Assistant (JSA) Recruitment Rules, 2018" />
+        <passiveRef eId="gsr_2019_703E" href="/akn/in/act/gsr/2019/703E" showAs="Investor Education and Protection Fund Authority (Recruitment, Salary and other Terms and Conditions of Service of Deputy General Manager, Private Secretary, Personal Assistant, Stenographer, Senior Secretariat Assistant (SSA) and Junior Secretariat Assistant (JSA)) Amendment Rules, 2019 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” Gazette of 30 September 2019 (Extraordinary No. 578).)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">Notification</p>
+      <p>
+        <docDate date="2018-08-21">New Delhi , the 21st August, 2018</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 793(E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_125__subsec_7">sub-section (7) of section 125</ref> and <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act</ref> 2013 (18 of 2013), the Central Government hereby makes the following rules, namely:-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Investor Education and Protection Fund Authority (Recruitment, Salary and other Terms and Conditions of Service of Deputy General Manager, Private Secretary, Personal Assistant, Stenographer, Senior Secretariat Assistant (SSA) and Junior Secretariat Assistant (JSA) Recruitment Rules, 2018.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>These rules shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Investor Education and Protection Fund Authority” means authority as constituted under <ref href="/akn/in/act/2013/18/~sec_125">section 125 of the Act</ref>;</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The words and expressions used herein but not defined in these rules, and defined in the Act shall have the meanings as assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Application</heading>
+        <content>
+          <p>These rules shall apply to the posts specify in column- I of <ref href="#sched_1">the Schedule</ref> annexed to these rules.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Number of posts, classification and level in the pay matrix</heading>
+        <content>
+          <p>The number of posts, their classification and level in the pay matrix attached thereto shall be as specified in columns (2) to (4) of <ref href="#sched_1" bnl:basis="inferred">the said Schedule</ref>.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Method of recruitment, eligibility etc</heading>
+        <content>
+          <p>The method of recruitment, eligibility and other matters relating thereto shall be as specified in columns (5) to (13) of <ref href="#sched_1" bnl:basis="inferred">the aforesaid Schedule</ref>.</p>
+        </content>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Procedure for appointment on deputation</heading>
+        <intro>
+          <p>The following procedure shall be followed for making appointment on deputation to posts wherever prescribed in <ref href="#sched_1">the Schedule</ref>:</p>
+        </intro>
+        <subrule eId="rule_6__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Investor Education and Protection Fund Authority shall invite applications for the posts of the Deputy General Manager, Private Secretary, Personal Assistant, Stenographer, Senior Secretariat Assistant (SSA) and Junior Secretariat Assistant (JSA).</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The selection committee for evaluating the applications received under <ref href="#rule_6__subrule_1">sub- rule (1)</ref> shall be constituted as per column 12 of <ref href="#sched_1" bnl:basis="inferred">the schedule</ref>.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Period of deputation</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The period of deputation, including the period of deputation in another ex-cadre post held immediately preceding this appointment in the same or some other organisation or department of the Central Government, shall be three years from the date of beginning of the deputation for the posts below level 11 in the pay Matrix of Rs. 67700-208700. The period of deputation may be extended as per extant instruction of the Department of Personnel &amp; Training issued in this regard.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The applicant for deputation should not have attained the age of fifty six years on the last date of receipt of applications. The instructions issued by Department of Personnel and Training shall be applicable to officers and staff serving on deputation basis to the Investor Education and Protection Fund Authority.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Conditions of service</heading>
+        <content>
+          <p>The conditions of service relating to pay, allowances and leaves shall be regulated in accordance with such rules and regulations as are applicable to the officers and employees of the corresponding Level in the pay Matrix of the Central Government at that point of time.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Accommodation</heading>
+        <intro>
+          <p>The officers and employees shall have the option of claiming House Rent Allowance in accordance with the rate prescribed by the Central Government as applicable to officers and employees of the corresponding scales of pay of the Central Government:</p>
+        </intro>
+        <proviso eId="rule_9__proviso_1">
+          <content>
+            <p>Provided that they shall not be eligible for House Rent Allowance in case they are declared eligible for general pool residential accommodation and occupy such a Government accommodation allotted to them.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Disciplinary Proceedings</heading>
+        <content>
+          <p>The modalities of disciplinary proceedings against the officers and employees shall be notified by the Chief Executive Officer of the Investor Education and Protection Fund Authority as per rules and regulations applicable to officers and employees of the corresponding Level in the pay Matrix of the Central Government.</p>
+        </content>
+      </rule>
+      <rule eId="rule_11" period="#tg_1">
+        <num>11.</num>
+        <heading>Disqualification</heading>
+        <intro>
+          <p>No person-</p>
+        </intro>
+        <clause eId="rule_11__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>who has entered or contracted a marriage with a person having a spouse living; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_11__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>who, having a spouse living , has entered into or contracted a marriage with any person,</p>
+          </content>
+        </clause>
+        <hcontainer name="continuation" eId="rule_11__wrap_1">
+          <content>
+            <p>Shall be eligible for appointment to the said posts:</p>
+          </content>
+        </hcontainer>
+        <proviso eId="rule_11__proviso_1">
+          <content>
+            <p>Provided that the Central Government may, if satisfied that such marriage is permissible under the personal law applicable to such person and the other party to the marriage and that there are other grounds for so doing, exempt any person from the operation of this rule.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_12" period="#tg_1">
+        <num>12.</num>
+        <heading>Power to relax</heading>
+        <content>
+          <p>Where the Central Government is of the opinion that it is necessary or expedient so to do, it may, by order and for reasons to be recorded in writing, relax any of the provisions of these rules with respect to any class or category of persons.</p>
+        </content>
+      </rule>
+    </body>
+    <conclusions>
+      <p>[F. No. 05/05/2014-IEPF]</p>
+      <p>GYANESHWAR KUMAR SINGH, Jt. Secy.</p>
+    </conclusions>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2018/793E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2018/793E" />
+                <FRBRalias value="The Investor Education and Protection Fund Authority (Recruitment, Salary and other Terms and Conditions of Service of Deputy General Manager, Private Secretary, Personal Assistant, Stenographer, Senior Secretariat Assistant (SSA) and Junior Secretariat Assistant (JSA) Recruitment Rules, 2018: SCHEDULE-I" name="title" />
+                <FRBRdate date="2018-08-21" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="793E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2018/793E/eng@2019-09-30/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2018/793E/eng@2019-09-30" />
+                <FRBRdate date="2019-09-30" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2018/793E/eng@2019-09-30/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2018/793E/eng@2019-09-30.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE-I</p>
+            <p class="reference">[see Rules 3, 5, 6, 7, 8, 9]</p>
+          </preface>
+          <mainBody>
+            <paragraph eId="sched_1__para_1">
+              <content>
+                <p>1 Name of post</p>
+                <p>2 Number of post</p>
+                <p>3 Classification</p>
+                <p>4 Pay Level and the pay Matrix</p>
+                <p>5 Whether selection post or non-selection post</p>
+                <p>6 Age limit for direct recruits</p>
+                <p>7 Educational and other qualifications required for direct recruits</p>
+                <p>8 Whether age and educational qualifications prescribed for direct recruits will apply in the case of promotees</p>
+                <p>9 Period of probation, if any</p>
+                <p>10 Method of recruitment whether by direct recruitment or by promotion or by deputation/ absorption and percentage of posts to be filled by various methods</p>
+                <p>11 In case of recruitment by promotion or by deputation/absorption, the grade from which promotion or deputation or absorption is to be made</p>
+                <p>12 If a Departmental Promotion Committee exists, what is its composition</p>
+                <p>13 Circumstances in which Union Public Service Commission to be consulted in making recruitment</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_2">
+              <heading>Serial number (1), column (1): Name of post</heading>
+              <content>
+                <p>(1) Deputy General Manager</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_3">
+              <heading>Serial number (1), column (2): Number of post</heading>
+              <content>
+                <p>01* (2018)</p>
+                <p>*Subject to variation dependent on workload.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_4">
+              <heading>Serial number (1), column (3): Classification</heading>
+              <content>
+                <p>Group ‘A’.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_5">
+              <heading>Serial number (1), column (4): Pay Level and the pay Matrix</heading>
+              <content>
+                <p>Level-11.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_6">
+              <heading>Serial number (1), column (5): Whether selection post or non-selection post</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_7">
+              <heading>Serial number (1), column (6): Age limit for direct recruits</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_8">
+              <heading>Serial number (1), column (7): Educational and other qualifications required for direct recruits</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_9">
+              <heading>Serial number (1), column (8): Whether age and educational qualifications prescribed for direct recruits will apply in the case of promotees</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_10">
+              <heading>Serial number (1), column (9): Period of probation, if any</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_11__ver_20180821" wId="sched_1__para_11" period="#tg_3">
+              <heading>Serial number (1), column (10): Method of recruitment whether by direct recruitment or by promotion or by deputation/ absorption and percentage of posts to be filled by various methods</heading>
+              <content>
+                <p>Deputation</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_11" wId="sched_1__para_11" period="#tg_2">
+              <heading>Serial number (1), column (10): Method of recruitment whether by direct recruitment or by promotion or by deputation/ absorption and percentage of posts to be filled by various methods</heading>
+              <content>
+                <p>Deputation including short-term contract</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_12__ver_20180821" wId="sched_1__para_12" period="#tg_3">
+              <heading>Serial number (1), column (11): In case of recruitment by promotion or by deputation/absorption, the grade from which promotion or deputation or absorption is to be made</heading>
+              <content>
+                <p>Deputation :</p>
+                <p>Officers of the Central and State Government;</p>
+                <p>(i) holding analogous post on regular basis; or</p>
+                <p>(ii) a post in Level-10 with five years regular service.</p>
+                <p>Desirable : Having knowledge of Companies Act and experience in administrative/ Establishment matters</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_12" wId="sched_1__para_12" period="#tg_2">
+              <heading>Serial number (1), column (11): In case of recruitment by promotion or by deputation/absorption, the grade from which promotion or deputation or absorption is to be made</heading>
+              <content>
+                <p>Deputation including short-term contract.</p>
+                <p>Officers of the Central Government, State Governments, Union territories and recognized research institutes and Public Sector Undertakings and Statutory or Autonomous Organisations.</p>
+                <p>(i) holding analogous post on regular basis or equivalent; or</p>
+                <p>(ii) a post in Level-10 with five years regular service or equivalent.</p>
+                <p>Desirable: Having Knowledge of the Companies Act and experience in administrative or Establishment matters</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_13">
+              <heading>Serial number (1), column (12): If a Departmental Promotion Committee exists, what is its composition</heading>
+              <content>
+                <p>Selection Committee:</p>
+                <p>1. CEO, IEPF Authority —Chairman</p>
+                <p>2. General Manager, IEPF Authority —Member</p>
+                <p>3. Director/ Deputy Secretary, MCA —member</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_14">
+              <heading>Serial number (1), column (13): Circumstances in which Union Public Service Commission to be consulted in making recruitment</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_15">
+              <heading>Serial number (2), column (1): Name of post</heading>
+              <content>
+                <p>(2) Private Secretary</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_16">
+              <heading>Serial number (2), column (2): Number of post</heading>
+              <content>
+                <p>01* (2018)</p>
+                <p>*Subject to variation dependent on workload.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_17">
+              <heading>Serial number (2), column (3): Classification</heading>
+              <content>
+                <p>Group ‘B’</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_18">
+              <heading>Serial number (2), column (4): Pay Level and the pay Matrix</heading>
+              <content>
+                <p>Level-8</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_19">
+              <heading>Serial number (2), column (5): Whether selection post or non-selection post</heading>
+              <content>
+                <p>Non- selection</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_20">
+              <heading>Serial number (2), column (6): Age limit for direct recruits</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_21">
+              <heading>Serial number (2), column (7): Educational and other qualifications required for direct recruits</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_22">
+              <heading>Serial number (2), column (8): Whether age and educational qualifications prescribed for direct recruits will apply in the case of promotees</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_23">
+              <heading>Serial number (2), column (9): Period of probation, if any</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_24">
+              <heading>Serial number (2), column (10): Method of recruitment whether by direct recruitment or by promotion or by deputation/ absorption and percentage of posts to be filled by various methods</heading>
+              <content>
+                <p>Promotion failing which by deputation.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_25">
+              <heading>Serial number (2), column (11): In case of recruitment by promotion or by deputation/absorption, the grade from which promotion or deputation or absorption is to be made</heading>
+              <content>
+                <p>Promotion:-</p>
+                <p>Personal Assistant with six years regular service in Level-6.</p>
+                <p>Note 1: Where juniors who have completed their qualifying or eligibility service are being considered for promotion, their seniors would also be considered provided they are not short of the requisite qualifying or eligibility service by more than half of such qualifying or eligibility service or two years, whichever is less, and have successfully completed their probation period for promotion to the next higher grade along with their juniors who have already completed such qualifying or eligibility service.</p>
+                <p>Deputation:-</p>
+                <p>Officials working in Central or State Governments holding:-</p>
+                <p>(i) analogous post on regular basis; or</p>
+                <p>(ii) a post in Level-7 with two years regular service; or</p>
+                <p>(iii) a post in Level-6 with six years regular service and pass skill Test i.e. dictation@110w.p.m (English).Transcription on computer 55 minutes.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_26">
+              <heading>Serial number (2), column (12): If a Departmental Promotion Committee exists, what is its composition</heading>
+              <content>
+                <p>Departmental Promotion Committee/ Selection Committee:</p>
+                <p>1. General Manager, IEPF Authority —Chairman</p>
+                <p>2. Deputy General Manager, IEPF Authority —Member</p>
+                <p>3. Under Secretary, MCA —Member</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_27">
+              <heading>Serial number (2), column (13): Circumstances in which Union Public Service Commission to be consulted in making recruitment</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_28">
+              <heading>Serial number (3), column (1): Name of post</heading>
+              <content>
+                <p>(3) Personal Assistant</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_29">
+              <heading>Serial number (3), column (2): Number of post</heading>
+              <content>
+                <p>*01 (2018)</p>
+                <p>*Subject to variation dependent on workload.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_30">
+              <heading>Serial number (3), column (3): Classification</heading>
+              <content>
+                <p>Group ‘B’</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_31">
+              <heading>Serial number (3), column (4): Pay Level and the pay Matrix</heading>
+              <content>
+                <p>Level-6</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_32">
+              <heading>Serial number (3), column (5): Whether selection post or non-selection post</heading>
+              <content>
+                <p>Non selection</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_33">
+              <heading>Serial number (3), column (6): Age limit for direct recruits</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_34">
+              <heading>Serial number (3), column (7): Educational and other qualifications required for direct recruits</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_35">
+              <heading>Serial number (3), column (8): Whether age and educational qualifications prescribed for direct recruits will apply in the case of promotees</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_36">
+              <heading>Serial number (3), column (9): Period of probation, if any</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_37">
+              <heading>Serial number (3), column (10): Method of recruitment whether by direct recruitment or by promotion or by deputation/ absorption and percentage of posts to be filled by various methods</heading>
+              <content>
+                <p>Promotion failing which by deputation.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_38">
+              <heading>Serial number (3), column (11): In case of recruitment by promotion or by deputation/absorption, the grade from which promotion or deputation or absorption is to be made</heading>
+              <content>
+                <p>Promotion:</p>
+                <p>Stenographers with ten years regular service in Level-4.</p>
+                <p>Note : Where juniors who have completed their qualifying or eligibility service are being considered for promotion, their senior would also be considered provided they are not short of the requisite qualifying or eligibility service by more than half of such qualifying or eligibility service or two years, whichever is less, and have successfully completed probation period for promotion to the next higher grade along with their juniors who have already completed such qualifying or eligibility service.</p>
+                <p>Deputation/Absorption :</p>
+                <p>Officers of the Central Government or State Governments holding:-</p>
+                <p>(i) analogous post on regular basis, or</p>
+                <p>(ii) a post in Level -4 with ten years regular service ; and possessing skill norms i.e. dictation @100w.p.m (English) &amp; transcription 50 minutes on computer.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_39">
+              <heading>Serial number (3), column (12): If a Departmental Promotion Committee exists, what is its composition</heading>
+              <content>
+                <p>Departmental Promotion Committee/ Selection Committee:</p>
+                <p>(1) General Manager, IEPF Authority —Chairman</p>
+                <p>(2) Deputy General Manager, IEPF Authority —Member</p>
+                <p>(3) Under Secretary, MCA —Member</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_40">
+              <heading>Serial number (3), column (13): Circumstances in which Union Public Service Commission to be consulted in making recruitment</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_41">
+              <heading>Serial number (4), column (1): Name of post</heading>
+              <content>
+                <p>(4) Stenographer</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_42">
+              <heading>Serial number (4), column (2): Number of post</heading>
+              <content>
+                <p>02* (2018)</p>
+                <p>*Subject to variation dependent on workload.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_43">
+              <heading>Serial number (4), column (3): Classification</heading>
+              <content>
+                <p>Group ‘C’</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_44">
+              <heading>Serial number (4), column (4): Pay Level and the pay Matrix</heading>
+              <content>
+                <p>Level-4</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_45">
+              <heading>Serial number (4), column (5): Whether selection post or non-selection post</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_46">
+              <heading>Serial number (4), column (6): Age limit for direct recruits</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_47">
+              <heading>Serial number (4), column (7): Educational and other qualifications required for direct recruits</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_48">
+              <heading>Serial number (4), column (8): Whether age and educational qualifications prescribed for direct recruits will apply in the case of promotees</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_49">
+              <heading>Serial number (4), column (9): Period of probation, if any</heading>
+              <content>
+                <p>Two years</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_50">
+              <heading>Serial number (4), column (10): Method of recruitment whether by direct recruitment or by promotion or by deputation/ absorption and percentage of posts to be filled by various methods</heading>
+              <content>
+                <p>Deputation/ absorption.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_51">
+              <heading>Serial number (4), column (11): In case of recruitment by promotion or by deputation/absorption, the grade from which promotion or deputation or absorption is to be made</heading>
+              <content>
+                <p>Deputation/Absorptions :</p>
+                <p>Officers working under Central Government or State Governments holding:- (i) analogous post on regular basis or</p>
+                <p>(ii) Lower Division Clerk with eight years regular service in Level-2 and pass skill Test i.e. dictation @ 80w.p.m (English) &amp; transcription 40 minutes on computer.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_52">
+              <heading>Serial number (4), column (12): If a Departmental Promotion Committee exists, what is its composition</heading>
+              <content>
+                <p>Selection Committee:</p>
+                <p>(1) General Manager, IEPF Authority —Chairman</p>
+                <p>(2) Deputy General Manager, IEPF Authority —Member</p>
+                <p>(3) Under Secretary, MCA —Member</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_53">
+              <heading>Serial number (4), column (13): Circumstances in which Union Public Service Commission to be consulted in making recruitment</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_54">
+              <heading>Serial number (5), column (1): Name of post</heading>
+              <content>
+                <p>(5) Senior Secretariat Assistant (SSA)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_55">
+              <heading>Serial number (5), column (2): Number of post</heading>
+              <content>
+                <p>01* (2018)</p>
+                <p>*Subject to variation dependent on workload.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_56">
+              <heading>Serial number (5), column (3): Classification</heading>
+              <content>
+                <p>Group ‘C’</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_57">
+              <heading>Serial number (5), column (4): Pay Level and the pay Matrix</heading>
+              <content>
+                <p>Level-4</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_58">
+              <heading>Serial number (5), column (5): Whether selection post or non-selection post</heading>
+              <content>
+                <p>Non selection.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_59">
+              <heading>Serial number (5), column (6): Age limit for direct recruits</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_60">
+              <heading>Serial number (5), column (7): Educational and other qualifications required for direct recruits</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_61">
+              <heading>Serial number (5), column (8): Whether age and educational qualifications prescribed for direct recruits will apply in the case of promotees</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_62">
+              <heading>Serial number (5), column (9): Period of probation, if any</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_63">
+              <heading>Serial number (5), column (10): Method of recruitment whether by direct recruitment or by promotion or by deputation/ absorption and percentage of posts to be filled by various methods</heading>
+              <content>
+                <p>Promotion failing which by deputation.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_64">
+              <heading>Serial number (5), column (11): In case of recruitment by promotion or by deputation/absorption, the grade from which promotion or deputation or absorption is to be made</heading>
+              <content>
+                <p>Promotion:</p>
+                <p>Lower Division Clerk with eight years regular service and in Level-2.</p>
+                <p>Note : Where juniors who have completed their qualifying or eligibility service are being considered for promotion, their seniors would also be considered provided they are not short of the requisite qualifying or eligibility service by more than half of such qualifying or eligibility service or two years, whichever is less, and have successfully completed probation period for promotion to the next higher grade along with their juniors who have already completed such qualifying or eligibility service.</p>
+                <p>Deputation:</p>
+                <p>Officials working under Central or State Governments holding:</p>
+                <p>(i) analogous post on regular basis; or</p>
+                <p>(ii) a post in Level-2 with eight year regular service.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_65">
+              <heading>Serial number (5), column (12): If a Departmental Promotion Committee exists, what is its composition</heading>
+              <content>
+                <p>Departmental Promotion Committee/ Selection Committee:</p>
+                <p>(1) General Manager, IEPF Authority —Chairman</p>
+                <p>(2) Deputy General Manager, IEPF Authority —Member</p>
+                <p>(3) Under Secretary, MCA —Member</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_66">
+              <heading>Serial number (5), column (13): Circumstances in which Union Public Service Commission to be consulted in making recruitment</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_67">
+              <heading>Serial number (6), column (1): Name of post</heading>
+              <content>
+                <p>(6) Junior Secretariat Assistant (JSA)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_68">
+              <heading>Serial number (6), column (2): Number of post</heading>
+              <content>
+                <p>01* (2018)</p>
+                <p>*Subject to variation dependent on workload.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_69">
+              <heading>Serial number (6), column (3): Classification</heading>
+              <content>
+                <p>Group ‘C’</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_70">
+              <heading>Serial number (6), column (4): Pay Level and the pay Matrix</heading>
+              <content>
+                <p>Level-2</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_71">
+              <heading>Serial number (6), column (5): Whether selection post or non-selection post</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_72">
+              <heading>Serial number (6), column (6): Age limit for direct recruits</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_73">
+              <heading>Serial number (6), column (7): Educational and other qualifications required for direct recruits</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_74">
+              <heading>Serial number (6), column (8): Whether age and educational qualifications prescribed for direct recruits will apply in the case of promotees</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_75">
+              <heading>Serial number (6), column (9): Period of probation, if any</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_76">
+              <heading>Serial number (6), column (10): Method of recruitment whether by direct recruitment or by promotion or by deputation/ absorption and percentage of posts to be filled by various methods</heading>
+              <content>
+                <p>Deputation/ absorption.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_77">
+              <heading>Serial number (6), column (11): In case of recruitment by promotion or by deputation/absorption, the grade from which promotion or deputation or absorption is to be made</heading>
+              <content>
+                <p>Deputation/absorptions:</p>
+                <p>Officials of the Central or State Governments holding:</p>
+                <p>(i) analogues post; or</p>
+                <p>(ii) a post in Level-1 with three year regular service.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_78">
+              <heading>Serial number (6), column (12): If a Departmental Promotion Committee exists, what is its composition</heading>
+              <content>
+                <p>Selection Committee:</p>
+                <p>(1) General Manager, IEPF Authority —Chairman</p>
+                <p>(2) Deputy General Manager, IEPF Authority —Member</p>
+                <p>(3) Under Secretary, MCA —Member</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_79">
+              <heading>Serial number (6), column (13): Circumstances in which Union Public Service Commission to be consulted in making recruitment</heading>
+              <content>
+                <p>Not applicable.</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

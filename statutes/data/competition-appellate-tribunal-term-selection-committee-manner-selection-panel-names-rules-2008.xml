@@ -1,0 +1,215 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0" xmlns:h="http://www.w3.org/1999/xhtml">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2008/387E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2008/387E" />
+          <FRBRalias value="The Competition Appellate Tribunal (Term of the Selection Committee and the Manner of Selection of Panel of Names) Rules, 2008" name="title" />
+          <FRBRdate date="2008-05-19" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="387E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2008/387E/eng@2014-10-15/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2008/387E/eng@2014-10-15" />
+          <FRBRdate date="2014-10-15" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2008/387E/eng@2014-10-15/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2008/387E/eng@2014-10-15.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2008-05-19" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="278" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2008-05-19" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20080519_1" date="2008-05-19" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20090420_3" date="2009-04-20" source="#gsr_2009_260E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20090420_4" date="2009-04-20" source="#gsr_2009_260E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20141015_2" date="2014-10-15" source="#gsr_2014_728E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20141015_5" date="2014-10-15" source="#gsr_2014_728E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2009_260E" />
+            <destination href="#rule_4__subrule_4" />
+            <force period="#tg_6" />
+            <old href="#rule_4__subrule_4__ver_20080519">
+              <h:p>The Joint Secretary</h:p>
+            </old>
+            <new href="#rule_4__subrule_4">
+              <h:p>An officer not below the level of Joint Secretary</h:p>
+            </new>
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2014_728E" />
+            <destination href="#rule_5" />
+            <force period="#tg_7" />
+            <old href="#rule_5__ver_20080519">
+              <h:p>5. [Functions of Committee] The Committee shall recommend a panel which may contain upto three names, selected under sub-rule (2) of rule 4, in respect of each vacancy that has been referred to the Committee.</h:p>
+            </old>
+            <new href="#rule_5">
+              <h:p>5. The Committee shall, under sub-rule (2) of rule 4, recommend a panel of upto three names, in respect of each vacancy that has been referred to the Committee, provided that the panel of names shall be given in order of merit whenever it is not a single name panel.</h:p>
+            </new>
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_mb" />
+            <source href="/akn/in/act/2003/12/~sec_53E__subsec_2" />
+            <destination href="/akn/in/act/gsr/2008/387E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20080519_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20141015_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20090420_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20080519_1" end="#e_amendment_20090420_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20080519_1" end="#e_amendment_20141015_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_amendment_20090420_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_amendment_20141015_5" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2008/387E/eng@2008-05-19" showAs="The Competition Appellate Tribunal (Term of the Selection Committee and the Manner of Selection of Panel of Names) Rules, 2008" />
+        <passiveRef eId="gsr_2009_260E" href="/akn/in/act/gsr/2009/260E" showAs="The Competition Appellate Tribunal (Term of the Selection Committee and the Manner of Selection of Panel of Names) Amendment Rules, 2009 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 227) is dated Monday 20 April 2009, the same as the notification; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <passiveRef eId="gsr_2014_728E" href="/akn/in/act/gsr/2014/728E" showAs="The Competition Appellate Tribunal (Term of the Selection Committee and the Manner of Selection of Panel of Names) Amendment Rules, 2014 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette”; the Gazette issue (Extraordinary No. 535) is dated Wednesday 15 October 2014, the same as the notification; publication = date of the Gazette issue (corpus rule of 20 Dec 2026))" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2008-05-16">New Delhi, the 16th May, 2008</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 387(E).—In exercise of the powers conferred by clause (mb) of sub-section (2) of Section 63 read with sub-section (2) of Section 53E, of the Competition Act, 2002 (12 of 2003) the Central Government hereby makes the following rules, namely :—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Competition Appellate Tribunal (Term of the Selection Committee and the manner of selection of panel of names) Rules, 2008.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,——</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>‘Act’ means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>‘Committee’ means the Selection Committee constituted under sub-section (1) of Section 53E of the Act.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used but not defined in these rules and defined in the Competition Act, 2002 (12 of 2003) shall have the same meaning assigned to them in that Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Term of the Committee</heading>
+        <content>
+          <p>The term of the Committee constituted under sub-section (1) of Section 53E shall be for a period of one year from the date of its constitution.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Manner of Selection of a Panel of Names</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Whenever any vacancy of Chairperson or other Members of the Appellate Tribunal exists or as and when such vacancy arises or is likely to arise, the Central Government may make a reference to the Committee in respect of such vacancy or vacancies for recommendation of a panel of names.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Committee shall devise its own procedure for selecting the persons for inclusion in the panel of names to be recommended for appointment as the Chairperson or a Member of the Appellate Tribunal.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Committee shall make its recommendations to the Central Government, within a period not exceeding one hundred and twenty days from the date of reference made under <ref href="#rule_4__subrule_1">sub-rule (1)</ref>.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4__ver_20080519" wId="rule_4__subrule_4" period="#tg_4">
+          <num>(4)</num>
+          <content>
+            <p>The Joint Secretary nominated by the Ministry of Corporate Affairs shall be the Convener of the Committee.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_4" wId="rule_4__subrule_4" period="#tg_3">
+          <num>(4)</num>
+          <content>
+            <p>An officer not below the level of Joint Secretary nominated by the Ministry of Corporate Affairs shall be the Convener of the Committee.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_5__ver_20080519" wId="rule_5" period="#tg_5">
+        <num>5.</num>
+        <heading>Functions of Committee</heading>
+        <content>
+          <p>The Committee shall recommend a panel which may contain upto three names, selected under <ref href="#rule_4__subrule_2">sub-rule (2) of rule 4</ref>, in respect of each vacancy that has been referred to the Committee.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" wId="rule_5" period="#tg_2">
+        <num>5.</num>
+        <content>
+          <p>The Committee shall, under <ref href="#rule_4__subrule_2">sub-rule (2) of rule 4</ref>, recommend a panel of upto three names, in respect of each vacancy that has been referred to the Committee, provided that the panel of names shall be given in order of merit whenever it is not a single name panel.</p>
+        </content>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

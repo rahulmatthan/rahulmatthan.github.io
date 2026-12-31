@@ -1,0 +1,256 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2019/377E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2019/377E" />
+          <FRBRalias value="The National Financial Reporting Authority (Meeting for Transaction of Business) Rules, 2019" name="title" />
+          <FRBRdate date="2019-05-23" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="377E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2019/377E/eng@2019-05-23/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2019/377E/eng@2019-05-23" />
+          <FRBRdate date="2019-05-23" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2019/377E/eng@2019-05-23/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2019/377E/eng@2019-05-23.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2019-05-23" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="316" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2019-05-23" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20190523_1" date="2019-05-23" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_132__subsec_10" />
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <destination href="/akn/in/act/gsr/2019/377E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20190523_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2019/377E/eng@2019-05-23" showAs="The National Financial Reporting Authority (Meeting for Transaction of Business) Rules, 2019" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2019-05-22">New Delhi, the 22nd May, 2019</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 377(E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_132__subsec_10">sub-section (10) of section 132</ref> read with <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following rules, namely:-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the National Financial Reporting Authority (Meeting for Transaction of Business) Rules, 2019.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires, –</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Authority” means National Financial Reporting Authority constituted under <ref href="/akn/in/act/2013/18/~sec_132__subsec_1">sub-section (1) of section 132 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“chairperson” means the chairperson of the National Financial Reporting Authority appointed under <ref href="/akn/in/act/2013/18/~sec_132__subsec_3">sub-section (3) of section 132 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>“full-time member” means a member who has been appointed as such under <ref href="/akn/in/act/2013/18/~sec_132__subsec_3">sub-section (3) of section 132 of the Act</ref> and includes the chairperson;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>“member” means any member, including the chairperson, so appointed under <ref href="/akn/in/act/2013/18/~sec_132__subsec_3">sub-section (3) of section 132 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>“part-time member” means a member other than a full-time member, appointed as such under <ref href="/akn/in/act/2013/18/~sec_132__subsec_3">sub-section (3) of section 132 of the Act</ref>;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>“Secretary” means the Secretary of the Authority appointed under <ref href="/akn/in/act/2013/18/~sec_132__subsec_11">sub-section (11) of section 132 of the Act</ref> and includes an officer of the Authority authorised by the chairperson to function as Secretary.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Words and expressions used and not defined in these rules but defined in the Act shall have the same meanings as respectively assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Meetings for transaction of business and procedure thereof</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>The meetings of the Authority shall ordinarily be held at its head office situated in New Delhi for the purpose of discharging its functions:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_1__proviso_1">
+            <content>
+              <p>Provided that the Authority may also hold meetings at its other offices or at any other place in India, whenever, in the opinion of the Authority, it is expedient to do so.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The chairperson shall decide in advance, the date, time, place and the agenda for each meeting of the Authority.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The Secretary, and such other officers and persons as permitted by the chairperson, shall attend a meeting of the Authority.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>If the chairperson, for any reason, is unable to attend a meeting of the Authority, the senior-most full-time member present at the meeting, shall preside at the meeting.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_5">
+          <num>(5)</num>
+          <content>
+            <p>The Authority may grant leave of absence to a member not present in the meeting and such leave of absence shall be recorded in the minutes of the meeting.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_6">
+          <num>(6)</num>
+          <content>
+            <p>Any member unable to be present in a meeting for any reason, may choose to participate in the said meeting through video conferencing.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_7">
+          <num>(7)</num>
+          <intro>
+            <p>Wherever considered necessary, a business may be transacted by a resolution passed by circulation of an agenda to the members:</p>
+          </intro>
+          <proviso eId="rule_3__subrule_7__proviso_1">
+            <content>
+              <p>Provided that a resolution passed through circulation of the agenda to the members shall be placed before the next meeting of the Authority for ratification.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_3__subrule_8">
+          <num>(8)</num>
+          <content>
+            <p>Matters placed for consideration of the Authority shall be decided by a majority of the members present and voting, and in the event of an equality of votes, the chairperson or in his absence, the member presiding, shall have a second or casting vote.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_9">
+          <num>(9)</num>
+          <content>
+            <p>The quorum for a meeting of the Authority shall be four Members, of which at least one member shall be a full-time member.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_10">
+          <num>(10)</num>
+          <content>
+            <p>The Authority shall cause the minutes of all the proceedings to be maintained in the books kept for the purpose which may be in the form of binders containing loose leaves, duly numbered.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_11">
+          <num>(11)</num>
+          <content>
+            <p>A copy of draft minutes of the proceedings of each meeting of the Authority shall be circulated as soon as possible for confirmation by the members.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_12">
+          <num>(12)</num>
+          <content>
+            <p>The confirmed minutes shall be signed by the chairperson or the member presiding at the succeeding meeting, and taken on record thereafter.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_13">
+          <num>(13)</num>
+          <content>
+            <p>A member, who has any pecuniary interest, direct or indirect in any matter that is brought up for consideration at a meeting of the Authority, shall, as soon as possible after relevant circumstances have come to his knowledge, disclose the nature of his interest at such meeting and such disclosure shall be recorded in the proceedings of the Authority, and such member shall not take any part in any deliberation or decision of the Authority with respect to that matter.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_14">
+          <num>(14)</num>
+          <content>
+            <p>If any doubt arises in the procedure to be adopted in a meeting, the same shall be placed before the chairperson or in his absence, the member presiding, whose decision in this regard shall be final.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Power to regulate procedure in certain circumstances</heading>
+        <content>
+          <p>In a situation not provided for in these rules, the chairperson may, for reasons to be recorded in writing, determine the procedure in a particular case.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Effect of any irregularities of procedure</heading>
+        <content>
+          <p>No act or proceeding of the Authority shall be invalid merely by reason of any irregularities in the procedure of the Authority not affecting the merits of the case.</p>
+        </content>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

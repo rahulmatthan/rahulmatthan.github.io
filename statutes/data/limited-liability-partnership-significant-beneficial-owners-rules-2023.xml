@@ -1,0 +1,2491 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2023/832E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2023/832E" />
+          <FRBRalias value="The Limited Liability Partnership (Significant Beneficial Owners) Rules, 2023" name="title" />
+          <FRBRdate date="2023-11-09" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="832E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09" />
+          <FRBRdate date="2023-11-09" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2023-11-09" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="650" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2023-11-09" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20231109_1" date="2023-11-09" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2009/6/~sec_79" />
+            <destination href="/akn/in/act/gsr/2023/832E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20231109_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2023/832E/eng@2023-11-09" showAs="The Limited Liability Partnership (Significant Beneficial Owners) Rules, 2023" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2023-11-09">New Delhi, the 9th November, 2023</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 832(E). In exercise of the powers conferred by section 79 of the Limited Liability Partnership Act, 2008 (6 of 2009), the Central Government hereby makes the following rules, namely :-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Limited Liability Partnership (Significant Beneficial Owners) Rules, 2023.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Applicability</heading>
+        <content>
+          <p>The provisions of these rules shall apply to any Limited Liability Partnership.</p>
+        </content>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_3__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>‘‘Act’’ means the Limited Liability Partnership Act, 2008 (6 of 2009);</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>‘‘Annexure’’ means the Annexure to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“control” shall include the right to appoint majority of the designated partners or to control the management or policy decisions exercisable by a person or persons acting individually or in concert, directly or indirectly, including by virtue of their contribution or management rights or limited liability partnership agreements or other agreements or in any other manner;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>‘‘fees’’ means the fees as specified in the Limited Liability Partnership Rules, 2009;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>‘‘Form’’ or “e-form” means a form set forth in the Annexure to these rules;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_f">
+            <num>(f)</num>
+            <intro>
+              <p>“majority stake" means;-</p>
+            </intro>
+            <subclause eId="rule_3__subrule_1__cl_f__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>holding more than one-half of the equity share capital in the body corporate; or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__cl_f__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>holding more than one-half of the contribution in a partnership entity; or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__cl_f__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>holding more than one-half of the voting rights in the body corporate; or</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__cl_f__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>having the right to receive or participate in more than one-half of the distributable dividend or distributable profits or any other distribution by the body corporate including a partnership entity as the case may be;</p>
+              </content>
+            </subclause>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_g">
+            <num>(g)</num>
+            <content>
+              <p>“notification” means the notification number G.S.R. 110 (E), dated the 11th February, 2022;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_h">
+            <num>(h)</num>
+            <content>
+              <p>“partnership entity" means a partnership firm registered under the Indian Partnership Act,1932 (9 of 1932) or a limited liability partnership registered under the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_i">
+            <num>(i)</num>
+            <content>
+              <p>“reporting limited liability partnership" means a limited liability partnership required to comply with the requirements of <ref href="/akn/in/act/2013/18/~sec_90">section 90 of the Companies Act, 2013</ref> as modified by the notification;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_j">
+            <num>(j)</num>
+            <content>
+              <p>"section" means a section of Act and includes a section of the Companies Act, 2013, as modified by the notification;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_k">
+            <num>(k)</num>
+            <intro>
+              <p>"significant beneficial owner" in relation to a reporting limited liability partnership, means an individual who acting alone or together or through one or more persons or trust, possesses one or more of the following rights or entitlements in such reporting limited liability partnership, namely:-</p>
+            </intro>
+            <subclause eId="rule_3__subrule_1__cl_k__subcl_i">
+              <num>(i)</num>
+              <content>
+                <p>holds indirectly or together with any direct holdings, not less than ten per cent of the contribution;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__cl_k__subcl_ii">
+              <num>(ii)</num>
+              <content>
+                <p>holds indirectly or together with any direct holdings, not less than ten percent of voting rights in respect of the management or policy decisions in such limited liability partnership;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__cl_k__subcl_iii">
+              <num>(iii)</num>
+              <content>
+                <p>has right to receive or participate in not less than ten per cent of the total distributable profits, or any other distribution, in a financial year through indirect holdings alone or together with any direct holdings;</p>
+              </content>
+            </subclause>
+            <subclause eId="rule_3__subrule_1__cl_k__subcl_iv">
+              <num>(iv)</num>
+              <content>
+                <p>has right to exercise or actually exercises, significant influence or control, in any manner other than through direct-holdings alone:</p>
+              </content>
+            </subclause>
+            <hcontainer eId="rule_3__subrule_1__cl_k__hcontainer_1" name="explanation">
+              <num>Explanation I.-</num>
+              <content>
+                <p>For the purpose of this clause, if an individual does not hold any right or entitlement indirectly under sub-clauses <ref href="#rule_3__subrule_1__cl_k__subcl_i">(i)</ref>, <ref href="#rule_3__subrule_1__cl_k__subcl_ii">(ii)</ref>, <ref href="#rule_3__subrule_1__cl_k__subcl_iii">(iii)</ref> or <ref href="#rule_3__subrule_1__cl_k__subcl_iv">(iv)</ref>, he shall not be considered to be a significant beneficial owner.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="rule_3__subrule_1__cl_k__hcontainer_2" name="explanation">
+              <num>Explanation II.-</num>
+              <intro>
+                <p>For the purpose of this clause, an individual shall be considered to hold a right or entitlement directly in the reporting limited liability partnership, if he satisfies any of the following criteria, namely:-</p>
+              </intro>
+              <subclause eId="rule_3__subrule_1__cl_k__hcontainer_2__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>the contribution in the reporting limited liability partnership representing such right or entitlement are held in the name of the individual;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__subrule_1__cl_k__hcontainer_2__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>the individual holds or acquires a beneficial interest in the contribution of the reporting limited liability partnership under sub-rule (2) of rule 22B of the Limited Liability Partnership Rules, 2009 and has made a declaration in this regard to the reporting limited liability partnership.</p>
+                </content>
+              </subclause>
+            </hcontainer>
+            <hcontainer eId="rule_3__subrule_1__cl_k__hcontainer_3" name="explanation">
+              <num>Explanation III.-</num>
+              <intro>
+                <p>For the purpose of this clause, an individual shall be considered to hold a right or entitlement indirectly in the reporting limited liability partnership, if he satisfies any of the following criteria, in respect of a partner of the reporting limited liability partnership, namely: -</p>
+              </intro>
+              <subclause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_i">
+                <num>(i)</num>
+                <intro>
+                  <p>where the partner of the reporting limited liability partnership is a body corporate (whether incorporated or registered in India or abroad) other than a limited liability partnership, and the individual,-</p>
+                </intro>
+                <clause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_i__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>holds majority stake in that partner; or</p>
+                  </content>
+                </clause>
+                <clause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_i__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>holds majority stake in the ultimate holding company (whether incorporated or registered in India or abroad) of that partner;</p>
+                  </content>
+                </clause>
+              </subclause>
+              <subclause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>where the partner of the reporting limited liability partnership is a Hindu undivided family (through karta), and the individual is the karta of the Hindu undivided family;</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_iii">
+                <num>(iii)</num>
+                <intro>
+                  <p>where the partner of the reporting limited liability partnership is a partnership entity (through itself or a partner), and the individual,-</p>
+                </intro>
+                <clause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_iii__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>is a partner; or</p>
+                  </content>
+                </clause>
+                <clause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_iii__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>holds majority stake in the body corporate which is a partner of the partnership entity; or</p>
+                  </content>
+                </clause>
+                <clause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_iii__cl_c">
+                  <num>(c)</num>
+                  <content>
+                    <p>holds majority stake in the ultimate holding company of the body corporate which is a partner of the partnership entity.</p>
+                  </content>
+                </clause>
+              </subclause>
+              <subclause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_iv">
+                <num>(iv)</num>
+                <intro>
+                  <p>where the partner of the reporting limited liability partnership is a trust (through trustee), and the individual,-</p>
+                </intro>
+                <clause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_iv__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>is a trustee in case of a discretionary trust or a charitable trust;</p>
+                  </content>
+                </clause>
+                <clause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_iv__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>is a beneficiary in case of a specific trust;</p>
+                  </content>
+                </clause>
+                <clause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_iv__cl_c">
+                  <num>(c)</num>
+                  <content>
+                    <p>is the author or settlor in case of a revocable trust.</p>
+                  </content>
+                </clause>
+              </subclause>
+              <subclause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_v">
+                <num>(v)</num>
+                <intro>
+                  <p>where the partner of the reporting limited liability partnership is,-</p>
+                </intro>
+                <clause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_v__cl_a">
+                  <num>(a)</num>
+                  <content>
+                    <p>a pooled investment vehicle; or</p>
+                  </content>
+                </clause>
+                <clause eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_v__cl_b">
+                  <num>(b)</num>
+                  <content>
+                    <p>an entity controlled by the pooled investment vehicle,</p>
+                  </content>
+                </clause>
+                <hcontainer name="continuation" eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_v__wrap_1">
+                  <content>
+                    <p>based in member State of the Financial Action Task Force on Money Laundering and the regulator of the securities market in such member State is a member of the International Organisation of Securities Commissions, and the individual in relation to the pooled investment vehicle,-</p>
+                  </content>
+                </hcontainer>
+                <point eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_v__point_A">
+                  <num>(A)</num>
+                  <content>
+                    <p>is a general partner; or</p>
+                  </content>
+                </point>
+                <point eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_v__point_B">
+                  <num>(B)</num>
+                  <content>
+                    <p>is an investment manager; or</p>
+                  </content>
+                </point>
+                <point eId="rule_3__subrule_1__cl_k__hcontainer_3__subcl_v__point_C">
+                  <num>(C)</num>
+                  <content>
+                    <p>is a chief executive officer where the investment manager of such pooled vehicle is a body corporate or a partnership entity.</p>
+                  </content>
+                </point>
+              </subclause>
+            </hcontainer>
+            <hcontainer eId="rule_3__subrule_1__cl_k__hcontainer_4" name="explanation">
+              <num>Explanation IV -</num>
+              <intro>
+                <p>Where the partner of a reporting limited liability partnership is,</p>
+              </intro>
+              <subclause eId="rule_3__subrule_1__cl_k__hcontainer_4__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>a pooled investment vehicle; or</p>
+                </content>
+              </subclause>
+              <subclause eId="rule_3__subrule_1__cl_k__hcontainer_4__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>an entity controlled by the pooled investment vehicle,</p>
+                </content>
+              </subclause>
+              <wrapUp>
+                <p>based in a jurisdiction which does not fulfil the requirements referred to in <ref href="#rule_3__subrule_1__cl_k__hcontainer_3__subcl_v" bnl:basis="inferred">clause (v)</ref> of Explanation III, the provisions of <ref href="#rule_3__subrule_1__cl_k__hcontainer_3__subcl_i" bnl:basis="inferred">clause (i)</ref> or <ref href="#rule_3__subrule_1__cl_k__hcontainer_3__subcl_ii" bnl:basis="inferred">clause (ii)</ref> or <ref href="#rule_3__subrule_1__cl_k__hcontainer_3__subcl_iii" bnl:basis="inferred">clause (iii)</ref> or <ref href="#rule_3__subrule_1__cl_k__hcontainer_3__subcl_iv" bnl:basis="inferred">clause (iv)</ref> of Explanation III, as the case may be, shall apply.</p>
+              </wrapUp>
+            </hcontainer>
+            <hcontainer eId="rule_3__subrule_1__cl_k__hcontainer_5" name="explanation">
+              <num>Explanation V.-</num>
+              <content>
+                <p>For the purpose of this clause, if any individual, or individuals acting through any person or trust, act with a common intent or purpose of exercising any rights or entitlements, or exercising control or significant influence, over a reporting limited liability partnership, pursuant to an agreement or understanding, formal or informal, such individual, or individuals, acting through any person or trust, as the case may be, shall be deemed to be “acting together”.</p>
+              </content>
+            </hcontainer>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_l">
+            <num>(l)</num>
+            <content>
+              <p>"significant influence" means the power to participate, directly or indirectly, in the financial and operating policy decisions of the reporting limited liability partnership but is not control or joint control of those policies.</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_1__cl_m">
+            <num>(m)</num>
+            <content>
+              <p>“ultimate holding company” is a holding company as defined under <ref href="/akn/in/act/2013/18/~sec_2__cl_46">clause (46) of section 2 of the Companies Act, 2013</ref>, which is not a subsidiary of any other body corporate.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>. The words and expressions used in these rules but not defined shall have the meaning respectively assigned to them in the Limited Liability Partnership Act, 2008 (6 of 2009).</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Duty of the reporting limited liability partnership</heading>
+        <subrule eId="rule_4__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>Every reporting limited liability partnership shall take necessary steps to find out if there is any individual who is a significant beneficial owner, in relation to that reporting limited liability partnership, and if so, identify him and cause such individual to make a declaration in Form No. LLP BEN-1.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_4__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>Without prejudice to <ref href="#rule_4__subrule_1">sub-rule (1)</ref>, every reporting limited liability partnership shall in all cases where its partner (other than an individual), holds not less than ten per cent. of its-</p>
+          </intro>
+          <clause eId="rule_4__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>contribution; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>voting rights; or</p>
+            </content>
+          </clause>
+          <clause eId="rule_4__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>right to receive or participate in the distributable profits or any other distribution payable in a financial year,-</p>
+            </content>
+          </clause>
+          <wrapUp>
+            <p>give notice to such partner in Form No. LLP BEN-4, seeking information in accordance with <ref href="/akn/in/act/2013/18/~sec_90__subsec_5">sub-section (5) of section 90 of the Companies Act, 2013</ref> as applied to the limited liability partnership as per the notification.</p>
+          </wrapUp>
+        </subrule>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Declaration of significant beneficial ownership</heading>
+        <subrule eId="rule_5__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>On the commencement of these rules, every individual who is a significant beneficial owner in a reporting limited liability partnership, shall file a declaration in Form No. LLP BEN-1 to the reporting limited liability partnership within ninety days from such commencement.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>Every individual, who subsequently becomes a significant beneficial owner, or where his significant beneficial ownership undergoes any change shall file a declaration in Form No. LLP BEN-1 to the reporting limited liability partnership, within thirty days of acquiring such significant beneficial ownership or any change therein.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_5__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>Where an individual becomes a significant beneficial owner, or where his significant beneficial ownership undergoes any change, within ninety days of the commencement of these rules, it shall be deemed that such individual became the significant beneficial owner or any change therein happened on the date of expiry of ninety days from such commencement, and the period of thirty days for filing will be reckoned accordingly.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Return of significant beneficial owners in contribution</heading>
+        <content>
+          <p>Upon receipt of declaration under <ref href="#rule_5">rule 5</ref>, the reporting limited liability partnership shall file a return in Form No. LLP BEN-2 with the Registrar in respect of such declaration, within a period of thirty days from the date of receipt of such declaration by it, along with the fees as prescribed in the Limited Liability Partnership Rules, 2009.</p>
+        </content>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Register of significant beneficial owners</heading>
+        <subrule eId="rule_7__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The limited liability partnership shall maintain a register of significant beneficial owners in Form No. LLP BEN-3.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The register shall be open for inspection during business hours, at such reasonable time of not less than two hours, on every working day as may be decided by limited liability partnership agreement, or by partners of the limited liability partnership on payment of such fee as may be specified by the limited liability partnership but not exceeding fifty rupees for each inspection.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Notice seeking information about significant beneficial owners</heading>
+        <content>
+          <p>A limited liability partnership shall give notice in Form No. LLP BEN-4 seeking information in accordance with <ref href="/akn/in/act/2013/18/~sec_90__subsec_5" bnl:basis="inferred">sub-section (5) of section 90</ref> as applied to the limited liability partnership by the notification.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Application to the Tribunal</heading>
+        <intro>
+          <p>The reporting limited liability partnership shall apply to the Tribunal,</p>
+        </intro>
+        <subclause eId="rule_9__subcl_i">
+          <num>(i)</num>
+          <content>
+            <p>where any person fails to give the information required by the notice in Form No. LLP BEN-4, within the time specified therein; or</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_9__subcl_ii">
+          <num>(ii)</num>
+          <content>
+            <p>where the information given is not satisfactory, under <ref href="/akn/in/act/2013/18/~sec_90__subsec_7">sub-section (7) of section 90 of Companies Act, 2013</ref>
+            </p>
+          </content>
+        </subclause>
+        <hcontainer name="continuation" eId="rule_9__wrap_1">
+          <content>
+            <p>for order directing that the contribution in question be subject to such restrictions as Tribunal deems fit, including-</p>
+          </content>
+        </hcontainer>
+        <clause eId="rule_9__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>restrictions on the transfer of interest attached to the contribution in question;</p>
+          </content>
+        </clause>
+        <clause eId="rule_9__cl_b">
+          <num>(b)</num>
+          <content>
+            <p>suspension of the right to receive profits or any other distribution in relation to the contribution in question;</p>
+          </content>
+        </clause>
+        <clause eId="rule_9__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>suspension of voting rights in relation to the contribution in question;</p>
+          </content>
+        </clause>
+        <clause eId="rule_9__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>any other restriction on all or any of the rights attached with the contribution in question.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Non-applicability</heading>
+        <intro>
+          <p>These rules shall not apply to the extent the contribution of the reporting limited liability partnership is held by.-</p>
+        </intro>
+        <clause eId="rule_10__cl_a">
+          <num>(a)</num>
+          <content>
+            <p>the Central Government, State Government or any local authority;</p>
+          </content>
+        </clause>
+        <clause eId="rule_10__cl_b">
+          <num>(b)</num>
+          <subclause eId="rule_10__cl_b__subcl_i">
+            <num>(i)</num>
+            <content>
+              <p>a reporting limited liability partnership, or</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_10__cl_b__subcl_ii">
+            <num>(ii)</num>
+            <content>
+              <p>a body corporate, or</p>
+            </content>
+          </subclause>
+          <subclause eId="rule_10__cl_b__subcl_iii">
+            <num>(iii)</num>
+            <content>
+              <p>an entity,</p>
+            </content>
+          </subclause>
+          <wrapUp>
+            <p>controlled by the Central Government or by one or more State Government, or partly by the Central Government and partly by one or more State Government;</p>
+          </wrapUp>
+        </clause>
+        <clause eId="rule_10__cl_c">
+          <num>(c)</num>
+          <content>
+            <p>an investment vehicles registered with, and regulated by the Securities and Exchange Board of India, such as mutual funds, alternative investment funds (AIF), Real Estate Investment Trusts (REITs), Infrastructure Investment Trust (lnVITs).</p>
+          </content>
+        </clause>
+        <clause eId="rule_10__cl_d">
+          <num>(d)</num>
+          <content>
+            <p>an investment vehicles regulated by the Reserve Bank of India, or the Insurance Regulatory and Development Authority of India, or the Pension Fund Regulatory and Development Authority.</p>
+          </content>
+        </clause>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2023/832E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2023/832E" />
+                <FRBRalias value="The Limited Liability Partnership (Significant Beneficial Owners) Rules, 2023: Form No. LLP BEN-1" name="title" />
+                <FRBRdate date="2023-11-09" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="832E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09" />
+                <FRBRdate date="2023-11-09" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. LLP BEN-1</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_1__wrap_1" name="wrap">
+              <content>
+                <p>[See <ref href="#rule_3__subrule_1__cl_b" bnl:basis="inferred">rule 3(b)</ref>]</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_2" name="wrap">
+              <content>
+                <p>Declaration by the beneficial owner who holds or acquires significant beneficial ownership in Contribution</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_3" name="wrap">
+              <content>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_90__subsec_1">section 90(1) of the Companies Act, 2013</ref> and <ref href="#rule_5">Rule 5 of the Limited Liability Partnership (Significant Beneficial Owners) Rules, 2023</ref>]</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_4" name="wrap">
+              <content>
+                <p>To</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_5" name="wrap">
+              <content>
+                <p>Name of the Limited Liability Partnership:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_6" name="wrap">
+              <content>
+                <p>Registered office address:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_7" name="wrap">
+              <content>
+                <p>1. Purpose of filing the form (choose any one)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_8" name="wrap">
+              <content>
+                <p>O For declaration of Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Companies Act, 2013</ref>.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_9" name="wrap">
+              <content>
+                <p>O For Change in Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Companies Act, 2013</ref>.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_10" name="wrap">
+              <content>
+                <p>ID of the Significant Beneficial Owner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_11" name="wrap">
+              <content>
+                <p>2. Particulars of the holder of the significant beneficial interest:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_12" name="wrap">
+              <content>
+                <p>Name of the Significant Beneficial Owner (Given name and last Name)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_13" name="wrap">
+              <content>
+                <p>Address and Email id</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_14" name="wrap">
+              <content>
+                <p>Date of Birth/Age</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_15" name="wrap">
+              <content>
+                <p>Father’s/ Mother’s/Spouse’s name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_16" name="wrap">
+              <content>
+                <p>Occupation</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_17" name="wrap">
+              <content>
+                <p>Nationality</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_18" name="wrap">
+              <content>
+                <p>Passport No. (in case of foreign national)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_19" name="wrap">
+              <content>
+                <p>PAN</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_20" name="wrap">
+              <content>
+                <p>DIN/DPIN (in case of holding directorship/designated partner in body corporate)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_21" name="wrap">
+              <content>
+                <p>3. Nature of indirect holding or exercise of right in the reporting Limited Liability Partnership through partner of the reporting LLP (where more than one repeat this para of the Form)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_22" name="wrap">
+              <content>
+                <p>a. Type of Partner (Company/ LLP/Any other Body Corporate/ HUF/Partnership firm/Discretionary Trust/Charitable trust/Specific Trust/Revocable Trust /Pooled Investment vehicle (PIV) / Entity controlled by PIV):</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_23" name="wrap">
+              <content>
+                <p>b. Corporate Identity number (CIN) or Limited Liability Partnership Identification number (LLPIN) or any other registration number allotted by the regulator established under the Act:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_24" name="wrap">
+              <content>
+                <p>c. Name of Partner:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_25" name="wrap">
+              <content>
+                <p>d. Address:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_26" name="wrap">
+              <content>
+                <p>Line I …………………………………………………………………………..</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_27" name="wrap">
+              <content>
+                <p>Line II …………………………………………………………………………..</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_28" name="wrap">
+              <content>
+                <p>City ………………… State …………………….</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_29" name="wrap">
+              <content>
+                <p>Country ………………… Pin code …………………….</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_30" name="wrap">
+              <content>
+                <p>e. Nature of indirect holding or exercise of right in the reporting LLP:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_31" name="wrap">
+              <content>
+                <p>By virtue of Contribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_32" name="wrap">
+              <content>
+                <p>By virtue of voting rights in contribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_33" name="wrap">
+              <content>
+                <p>By virtue of rights in distributable profits or any other distribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_34" name="wrap">
+              <content>
+                <p>By virtue of exercise of control (attach copy of agreement)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_35" name="wrap">
+              <content>
+                <p>By virtue of exercise of significant influence (attach copy of agreement)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_36" name="wrap">
+              <content>
+                <p>f. Status of significant beneficial owner in the partner of the reporting LLP (mention applicable/Not Applicable)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_37" name="wrap">
+              <content>
+                <p>Individual in case of company or any other body corporate</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_38" name="wrap">
+              <content>
+                <p>Designated Partner or Partner in case of LLP or partnership firm</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_39" name="wrap">
+              <content>
+                <p>Karta in case of HUF</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_40" name="wrap">
+              <content>
+                <p>Trustee in case of a discretionary trust or charitable trust</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_41" name="wrap">
+              <content>
+                <p>Beneficiary in case of a specific trust</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_42" name="wrap">
+              <content>
+                <p>Author or settlor in case of a revocable trust</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_43" name="wrap">
+              <content>
+                <p>General Partner, Investment Manager or CEO in case of pooled investment vehicle or entity controlled by pooled investment vehicle</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_44" name="wrap">
+              <content>
+                <p>g. In case the partner is a partnership firm or LLP, specify whether significant beneficial owner: (Yes/No)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_45" name="wrap">
+              <content>
+                <p>is a designated partner/partner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_46" name="wrap">
+              <content>
+                <p>holds majority stake in the body corporate partner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_47" name="wrap">
+              <content>
+                <p>holds majority stake in the ultimate holding company of the body corporate partner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_48" name="wrap">
+              <content>
+                <p>h. In case the partner is a company or any other body corporate, specify whether significant beneficial owner holds: (Yes/No)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_49" name="wrap">
+              <content>
+                <p>majority stake in such company or body corporate</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_50" name="wrap">
+              <content>
+                <p>majority stake in the ultimate holding company of such company or body corporate</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_51" name="wrap">
+              <content>
+                <p>i. Whether Significant Beneficial Owner has any direct holding or right in the reporting LLP: O Yes O No</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_52" name="wrap">
+              <content>
+                <p>If Yes enter details (In percentage):</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_53" name="wrap">
+              <content>
+                <p>By virtue of contribution</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_54" name="wrap">
+              <content>
+                <p>By virtue of voting rights in contribution</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_55" name="wrap">
+              <content>
+                <p>By virtue of rights on distributable profits or any other distribution</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_56" name="wrap">
+              <content>
+                <p>By virtue of exercise of control (attach copy of agreement)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_57" name="wrap">
+              <content>
+                <p>By virtue of exercise of significant influence (attach copy of agreement)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_58" name="wrap">
+              <content>
+                <p>Date:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_59" name="wrap">
+              <content>
+                <p>Place:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_60" name="wrap">
+              <content>
+                <p>Signature of the holder of the significant beneficial interest</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__wrap_61" name="wrap">
+              <content>
+                <p>Attachments:</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_2" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2023/832E/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2023/832E" />
+                <FRBRalias value="The Limited Liability Partnership (Significant Beneficial Owners) Rules, 2023: Form No. LLP BEN-2" name="title" />
+                <FRBRdate date="2023-11-09" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="832E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!schedule_2" />
+                <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09" />
+                <FRBRdate date="2023-11-09" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!schedule_2.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. LLP BEN-2</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_2__wrap_1" name="wrap">
+              <content>
+                <p>Return to the Registrar in respect of declaration under <ref href="/akn/in/act/2013/18/~sec_90" bnl:basis="inferred">section 90</ref>
+                </p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_2" name="wrap">
+              <content>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_90__subsec_4">section 90(4) of The Companies Act, 2013</ref> and <ref href="#rule_6">rule 6</ref> The Limited Liability Partnership(Significant Beneficial Owners) Rules, 2023]</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_3" name="wrap">
+              <content>
+                <p>Form language</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_4" name="wrap">
+              <content>
+                <p>English Hindi</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_5" name="wrap">
+              <content>
+                <p>Refer instruction kit for filing the form</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_6" name="wrap">
+              <content>
+                <p>All fields marked in * are mandatory</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_7" name="wrap">
+              <content>
+                <p>Limited Liability Partnership Information</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_8" name="wrap">
+              <content>
+                <p>1 *Limited Liability Partnership Identification Number (LLPIN) of LLP</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_9" name="wrap">
+              <content>
+                <p>2(a) *Name of the Limited Liability Partnership</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_10" name="wrap">
+              <content>
+                <p>(b) *Registered office address</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_11" name="wrap">
+              <content>
+                <p>(c) *email id</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_12" name="wrap">
+              <content>
+                <p>3 *Purpose of filing the form</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_13" name="wrap">
+              <content>
+                <p>For declaration of holding reporting LLP</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_14" name="wrap">
+              <content>
+                <p>For declaration of Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Companies Act, 2013</ref>
+                </p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_15" name="wrap">
+              <content>
+                <p>For change in particulars of existing Significant Beneficial Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Companies Act, 2013</ref>
+                </p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_16" name="wrap">
+              <content>
+                <p>For removal of existing Significant Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Companies Act, 2013</ref>
+                </p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_17" name="wrap">
+              <content>
+                <p>Removal of the existing holding reporting Limited Liability Partnership</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_18" name="wrap">
+              <content>
+                <p>4 For declaration of holding reporting Limited Liability Partnership</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_19" name="wrap">
+              <content>
+                <p>(applicable in case ‘For declaration of holding reporting Limited Liability Partnership’ is selected in data field 3)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_20" name="wrap">
+              <content>
+                <p>(a) LLPIN of the holding reporting Limited Liability Partnership</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_21" name="wrap">
+              <content>
+                <p>5 (a) For declaration of Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Companies Act, 2013</ref>
+                </p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_22" name="wrap">
+              <content>
+                <p>(applicable in case ‘For declaration of Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Companies Act, 2013</ref>’ is selected in data field 3)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_23" name="wrap">
+              <content>
+                <p>(a) Number of Significant Beneficial Owners for whom the form is being filed</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_24" name="wrap">
+              <content>
+                <p>Significant Beneficial Owner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_25" name="wrap">
+              <content>
+                <p>Number of Partners through whom indirect holding or right in reporting Limited Liability partnership is being exercised</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_26" name="wrap">
+              <content>
+                <p>SBO1</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_27" name="wrap">
+              <content>
+                <p>SBO2…</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_28" name="wrap">
+              <content>
+                <p>6 Details and particulars of Partners</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_29" name="wrap">
+              <content>
+                <p>6A Manner in which significant beneficial interest is being held or exercised either indirectly or together with any direct holding or right (select one or more as may be applicable)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_30" name="wrap">
+              <content>
+                <p>By virtue of contribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_31" name="wrap">
+              <content>
+                <p>By virtue of voting rights in contribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_32" name="wrap">
+              <content>
+                <p>By virtue of rights on distributable profits or any other distribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_33" name="wrap">
+              <content>
+                <p>By virtue of exercise of control (attach copy of agreement)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_34" name="wrap">
+              <content>
+                <p>Copy of Agreement Max 2 MB Choose File Remove Download</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_35" name="wrap">
+              <content>
+                <p>By virtue of exercise of significant influence (attach copy of agreement)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_36" name="wrap">
+              <content>
+                <p>Copy of Agreement Max 2 MB Choose File Remove Download</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_37" name="wrap">
+              <content>
+                <p>6B Particulars of the Partners</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_38" name="wrap">
+              <content>
+                <p>(a) Type of Partner (company/ foreign company/limited liability partnership(LLP)/ any Other body corporate/Hindu Undivided Family (HUF)/ Partnership firm / Discretionary trust / charitable trust / specific trust / revocable trust / Pooled Investment vehicle (PIV) / entity controlled by PIV/ foreign LLP / LLP incorporated Outside India and has no place of business in India/ Individuals acting together/ foreign Government)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_39" name="wrap">
+              <content>
+                <p>(i) Whether trustee is a body corporate? O yes O No</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_40" name="wrap">
+              <content>
+                <p>(ii) Number of Individuals acting together</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_41" name="wrap">
+              <content>
+                <p>(b) CIN/ FCRN/ LLPIN or any other registration number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_42" name="wrap">
+              <content>
+                <p>(c) Name of the Partner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_43" name="wrap">
+              <content>
+                <p>(d) Address of the Partners</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_44" name="wrap">
+              <content>
+                <p>(i) Address Line 1</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_45" name="wrap">
+              <content>
+                <p>(ii) Address Line 2</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_46" name="wrap">
+              <content>
+                <p>(iii) Country</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_47" name="wrap">
+              <content>
+                <p>(iv) Pin Code/Zip code</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_48" name="wrap">
+              <content>
+                <p>(v) Area/Locality</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_49" name="wrap">
+              <content>
+                <p>(vi) City</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_50" name="wrap">
+              <content>
+                <p>(vii) District</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_51" name="wrap">
+              <content>
+                <p>(viii) State/UT</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_52" name="wrap">
+              <content>
+                <p>(e) Email ID of the Partner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_53" name="wrap">
+              <content>
+                <p>(f) Date of entry of name in register under Rule 22A of the Limited Liability Partnership Rules, 2009 (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_54" name="wrap">
+              <content>
+                <p>6C Other details of the Partners</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_55" name="wrap">
+              <content>
+                <p>(a) Status of the SBO</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_56" name="wrap">
+              <content>
+                <p>(Individual/partner/karta/trustee/protector/director of trustee/director of Protector/beneficiary/settlor/ general partner/investment partner/ CEO of PIV/ individual acting together/head of states)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_57" name="wrap">
+              <content>
+                <p>(b) Whether individual (SBO) has majority stake in the (partner of the Reporting LLP/Ultimate Holding Company of the partner of the reporting LLP)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_58" name="wrap">
+              <content>
+                <p>(c) Corporate Identity number (CIN) or LLPIN or Foreign Company Registration Number (FCRN) or Foreign Limited Liability Partnership Identification (FLLPIN) or any other registration number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_59" name="wrap">
+              <content>
+                <p>(d) Name of the ultimate holding company</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_60" name="wrap">
+              <content>
+                <p>(e) Whether the individual (SBO):</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_61" name="wrap">
+              <content>
+                <p>(is a partner of the Body corporate/ holds majority stake in the body corporate partner/ holds majority stake in the ultimate holding company of the body corporate partner)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_62" name="wrap">
+              <content>
+                <p>(f) Corporate Identity number (CIN) or Foreign Company Registration Number (FCRN) or Foreign Limited Liability Partnership Identification (FLLPIN) or any other registration number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_63" name="wrap">
+              <content>
+                <p>(g) Name of the body corporate partner / ultimate holding company</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_64" name="wrap">
+              <content>
+                <p>6D Particulars of the SBO to be added SBO1</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_65" name="wrap">
+              <content>
+                <p>(a) ID of the Significant Beneficial Owner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_66" name="wrap">
+              <content>
+                <p>(a)(i) Income Tax PAN</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_67" name="wrap">
+              <content>
+                <p>Verify Income tax</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_68" name="wrap">
+              <content>
+                <p>(ii) Passport Number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_69" name="wrap">
+              <content>
+                <p>(b) Name of the Significant Beneficial Owner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_70" name="wrap">
+              <content>
+                <p>(b)(i) First Name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_71" name="wrap">
+              <content>
+                <p>(ii) Middle Name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_72" name="wrap">
+              <content>
+                <p>(iii) Last Name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_73" name="wrap">
+              <content>
+                <p>(c) Father’s Name (Even married women must give father’s name)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_74" name="wrap">
+              <content>
+                <p>(c)(i) First Name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_75" name="wrap">
+              <content>
+                <p>(ii) Middle Name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_76" name="wrap">
+              <content>
+                <p>(iii) Last Name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_77" name="wrap">
+              <content>
+                <p>(d) Date of Birth (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_78" name="wrap">
+              <content>
+                <p>(e) Nationality</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_79" name="wrap">
+              <content>
+                <p>(f) Whether a citizen of India Yes No</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_80" name="wrap">
+              <content>
+                <p>(g) Address of Significant Beneficial Owner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_81" name="wrap">
+              <content>
+                <p>(g)(i) Address Line 1</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_82" name="wrap">
+              <content>
+                <p>(ii) Address Line 2</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_83" name="wrap">
+              <content>
+                <p>(iii) Country</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_84" name="wrap">
+              <content>
+                <p>(iv) Pin Code/Zip code</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_85" name="wrap">
+              <content>
+                <p>(v) Area/Locality</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_86" name="wrap">
+              <content>
+                <p>(vi) City</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_87" name="wrap">
+              <content>
+                <p>(vii) District</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_88" name="wrap">
+              <content>
+                <p>(viii) State/UT</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_89" name="wrap">
+              <content>
+                <p>(ix) Email ID of the Significant Beneficial Owner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_90" name="wrap">
+              <content>
+                <p>(h)(i) Date of acquiring Significant Beneficial Interest (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_91" name="wrap">
+              <content>
+                <p>(ii) Date of declarations under <ref href="/akn/in/act/2013/18/~sec_90__subsec_1">sub-section (1) of section 90 of the Companies Act, 2013</ref> (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_92" name="wrap">
+              <content>
+                <p>(iii) Date of receipt of the declaration by the LLP (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_93" name="wrap">
+              <content>
+                <p>(i) Whether Significant Beneficial Owner has any direct holding or right in the Yes No reporting LLP</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_94" name="wrap">
+              <content>
+                <p>(j) If yes, enter details below:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_95" name="wrap">
+              <content>
+                <p>(i) By virtue of contribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_96" name="wrap">
+              <content>
+                <p>(ii) By virtue of voting rights in contribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_97" name="wrap">
+              <content>
+                <p>(iii) By virtue of rights on distributable profits or any other distribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_98" name="wrap">
+              <content>
+                <p>(iv) By virtue of exercise of control (attach copy of agreement)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_99" name="wrap">
+              <content>
+                <p>Copy of Agreement Max 2 MB Choose File Remove Download</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_100" name="wrap">
+              <content>
+                <p>(v) By virtue of exercise of significant influence (attach copy of agreement)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_101" name="wrap">
+              <content>
+                <p>Copy of Agreement Max 2 Choose File Remove Download</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_102" name="wrap">
+              <content>
+                <p>(k) Name of the Body Corporate</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_103" name="wrap">
+              <content>
+                <p>(l) Corporate Identity number (CIN) or Foreign Company Registration Number (FCRN) or Limited Liability Partnership Identification Number (LLPIN) or Foreign Limited Liability Partnership Identification (FLLPIN) or any other registration number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_104" name="wrap">
+              <content>
+                <p>5 (b) For change in particulars of Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Companies Act, 2013</ref>
+                </p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_105" name="wrap">
+              <content>
+                <p>(applicable in case ‘For change in particulars of Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Companies Act, 2013</ref>’ is selected in data field 3)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_106" name="wrap">
+              <content>
+                <p>(b)(i) Number of Significant Beneficial Owners for whom particulars are to be changed</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_107" name="wrap">
+              <content>
+                <p>Significant Beneficial Owner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_108" name="wrap">
+              <content>
+                <p>Number of Partners through whom indirect holding or right in reporting LLP is being exercised</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_109" name="wrap">
+              <content>
+                <p>SBO1</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_110" name="wrap">
+              <content>
+                <p>SBO2…</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_111" name="wrap">
+              <content>
+                <p>6 Details and particulars of Partners</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_112" name="wrap">
+              <content>
+                <p>6A Manner in which significant beneficial interest is being held or exercised either indirectly or together with any direct holding or right (select one or more as may be applicable)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_113" name="wrap">
+              <content>
+                <p>By virtue of contribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_114" name="wrap">
+              <content>
+                <p>By virtue of voting rights in contribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_115" name="wrap">
+              <content>
+                <p>By virtue of rights on distributable profits or any other distribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_116" name="wrap">
+              <content>
+                <p>By virtue of exercise of control (attach copy of agreement)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_117" name="wrap">
+              <content>
+                <p>Copy of Agreement Max 2 Choose File Remove Downloa</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_118" name="wrap">
+              <content>
+                <p>By virtue of exercise of significant influence (attach copy of agreement)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_119" name="wrap">
+              <content>
+                <p>Copy of Agreement Max 2 MB Choose File Remove Download</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_120" name="wrap">
+              <content>
+                <p>6B Particulars of the Partners</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_121" name="wrap">
+              <content>
+                <p>(a) Type of Partner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_122" name="wrap">
+              <content>
+                <p>(Company/ Foreign Company/ Limited Liability Partnership (LLP)/ Any other Body Corporate/ Hindu Undivided Family (HUF)/ Partnership Firm/ Discretionary Trust/ Charitable Trust/ Specific Trust/ Revocable Trust/ Pooled Investment vehicle (PIV)/ Entity controlled by PIV/ Foreign LLP/ LLP incorporated outside India and has no place of business in India/ Individuals acting together/ Foreign Government)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_123" name="wrap">
+              <content>
+                <p>(i) Whether trustee is a body corporate? Yes No</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_124" name="wrap">
+              <content>
+                <p>(ii) Number of individuals acting together</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_125" name="wrap">
+              <content>
+                <p>(b) CIN/ FCRN/ LLPIN or any other registration number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_126" name="wrap">
+              <content>
+                <p>(c) Name of the Partner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_127" name="wrap">
+              <content>
+                <p>(d) Address of Partner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_128" name="wrap">
+              <content>
+                <p>(i) Address Line 1</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_129" name="wrap">
+              <content>
+                <p>(ii) Address Line 2</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_130" name="wrap">
+              <content>
+                <p>(iii) Country</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_131" name="wrap">
+              <content>
+                <p>(iv) Pin Code/Zip code</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_132" name="wrap">
+              <content>
+                <p>(v) Area/Locality</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_133" name="wrap">
+              <content>
+                <p>(vi) City</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_134" name="wrap">
+              <content>
+                <p>(vii) District</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_135" name="wrap">
+              <content>
+                <p>(viii) State/UT</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_136" name="wrap">
+              <content>
+                <p>(e) Email ID of the Partner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_137" name="wrap">
+              <content>
+                <p>(f) Date of entry of name in register under rule 22A of Limited Liability Partnership Rules, 2009 (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_138" name="wrap">
+              <content>
+                <p>6C Other details of the partners</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_139" name="wrap">
+              <content>
+                <p>(a) Status of the SBO</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_140" name="wrap">
+              <content>
+                <p>(Individual/ Partner/ Karta/ Trustee/ Protector/ Director of trustee/ Director of Protector/ Beneficiary/ Settlor/ General Partner/Investment manager/ CEO of PIV/ General Partner/ Investment manager/CEO of PIV/ Individuals acting together/ Head of State)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_141" name="wrap">
+              <content>
+                <p>(b) Whether individual (SBO) has majority stake in the Partner of the reporting LLP/ Ultimate Holding Company of the partner of the reporting LLP)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_142" name="wrap">
+              <content>
+                <p>(c) Corporate Identity number (CIN) or Foreign Company Registration Number (FCRN) Or LLPIN or Foreign Limited Liability Partnership Identification (FLLPIN) or any other registration number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_143" name="wrap">
+              <content>
+                <p>(d) Name of the ultimate holding company</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_144" name="wrap">
+              <content>
+                <p>(e) Whether the individual (SBO)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_145" name="wrap">
+              <content>
+                <p>(is a partner of the body corporate/ holds majority stake in the body corporate partner/ holds majority stake in the ultimate holding company of the body corporate partner)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_146" name="wrap">
+              <content>
+                <p>(f) Corporate Identity number (CIN) or Foreign Company Registration Number (FCRN) or LLPIN or Foreign Limited Liability Partnership Identification (FLLPIN) or any other registration number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_147" name="wrap">
+              <content>
+                <p>(g) Name of the body corporate partner or ultimate holding company</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_148" name="wrap">
+              <content>
+                <p>6D Particulars of the SBO to be changed SBO1</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_149" name="wrap">
+              <content>
+                <p>(a) ID of the Significant Beneficial Owner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_150" name="wrap">
+              <content>
+                <p>(i) Income Tax PAN</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_151" name="wrap">
+              <content>
+                <p>Verify Income tax</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_152" name="wrap">
+              <content>
+                <p>(ii) Passport Number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_153" name="wrap">
+              <content>
+                <p>(b) Name of the Significant Beneficial Owner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_154" name="wrap">
+              <content>
+                <p>(i) First Name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_155" name="wrap">
+              <content>
+                <p>(ii) Middle Name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_156" name="wrap">
+              <content>
+                <p>(iii) Last Name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_157" name="wrap">
+              <content>
+                <p>(c) Father’s Name (Even married women must give father’s name)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_158" name="wrap">
+              <content>
+                <p>(i) First Name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_159" name="wrap">
+              <content>
+                <p>(ii) Middle Name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_160" name="wrap">
+              <content>
+                <p>(iii) Last Name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_161" name="wrap">
+              <content>
+                <p>(d) Date of Birth (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_162" name="wrap">
+              <content>
+                <p>(e) Nationality</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_163" name="wrap">
+              <content>
+                <p>(f) Whether a citizen of India Yes No</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_164" name="wrap">
+              <content>
+                <p>(g) Address of Significant Beneficial Owner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_165" name="wrap">
+              <content>
+                <p>(i) Address Line 1</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_166" name="wrap">
+              <content>
+                <p>(ii) Address Line 2</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_167" name="wrap">
+              <content>
+                <p>(iii) Country</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_168" name="wrap">
+              <content>
+                <p>(iv) Pin Code/Zip code</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_169" name="wrap">
+              <content>
+                <p>(v) Area/Locality</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_170" name="wrap">
+              <content>
+                <p>(vi) City</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_171" name="wrap">
+              <content>
+                <p>(vii) District</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_172" name="wrap">
+              <content>
+                <p>(viii) State/UT</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_173" name="wrap">
+              <content>
+                <p>(ix) Email ID of the Significant Beneficial Owner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_174" name="wrap">
+              <content>
+                <p>(h)(i) Date of acquiring Significant Beneficial Interest (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_175" name="wrap">
+              <content>
+                <p>(ii) Date of declarations under <ref href="/akn/in/act/2013/18/~sec_90__subsec_1">sub-section (1) of section 90 of the Companies Act, 2013</ref> (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_176" name="wrap">
+              <content>
+                <p>(iii) Date of receipt of the declaration by the LLP (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_177" name="wrap">
+              <content>
+                <p>(i) Whether Significant Beneficial Owner has any direct holding or right in the Yes No reporting LLP</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_178" name="wrap">
+              <content>
+                <p>(j) If yes, enter details below:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_179" name="wrap">
+              <content>
+                <p>(i) By virtue of contributions %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_180" name="wrap">
+              <content>
+                <p>(ii) By virtue of voting rights in contributions %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_181" name="wrap">
+              <content>
+                <p>(iii) By virtue of rights on distributable profits or any other distribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_182" name="wrap">
+              <content>
+                <p>(iv) By virtue of exercise of control (attach copy of agreement)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_183" name="wrap">
+              <content>
+                <p>Copy of Agreement Max 2 MB Choose File Remo Download</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_184" name="wrap">
+              <content>
+                <p>(v) By virtue of exercise of significant influence (attach copy of agreement)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_185" name="wrap">
+              <content>
+                <p>Copy of Agreement Max 2 MB Choose File Remove Download</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_186" name="wrap">
+              <content>
+                <p>(k) Name of the Body Corporate</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_187" name="wrap">
+              <content>
+                <p>(m) Corporate Identity number (CIN) or Foreign Company Registration Number (FCRN) or Limited Liability Partnership Identification Number (LLPIN) or Foreign Limited Liability Partnership Identification (FLLPIN) or any other registration number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_188" name="wrap">
+              <content>
+                <p>5 (c) For removal of existing Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Companies Act, 2013</ref>
+                </p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_189" name="wrap">
+              <content>
+                <p>(applicable in case ‘For removal of existing Significant Beneficial Ownership under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Companies Act, 2013</ref>’ is selected in data field 3)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_190" name="wrap">
+              <content>
+                <p>(c) (i) Number of Significant Beneficial Owner to be removed</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_191" name="wrap">
+              <content>
+                <p>(d) (i) ID of the Significant Beneficial Owner to be removed</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_192" name="wrap">
+              <content>
+                <p>(ii) Name of Significant Beneficial Owner to be removed</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_193" name="wrap">
+              <content>
+                <p>(iii) Date of removal of Significant Beneficial Interest (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_194" name="wrap">
+              <content>
+                <p>(iv) Date of declarations under <ref href="/akn/in/act/2013/18/~sec_90__subsec_1">sub-section (1) of section 90 of the Companies Act, 2013</ref> (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_195" name="wrap">
+              <content>
+                <p>(v) Date of receipt of the declaration by the LLP (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_196" name="wrap">
+              <content>
+                <p>(e) Whether control or significant influence has ceased Yes No</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_197" name="wrap">
+              <content>
+                <p>If yes, provide copy of relevant document Max 2 MB Choose File Remove Download</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_198" name="wrap">
+              <content>
+                <p>(f) Details of direct or indirect control by the SBO after such cessation/change (select all that apply):</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_199" name="wrap">
+              <content>
+                <p>(i) By virtue of contribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_200" name="wrap">
+              <content>
+                <p>(ii) By virtue of voting rights in contribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_201" name="wrap">
+              <content>
+                <p>(iii) By virtue of rights on distributable profits or any other distribution %</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_202" name="wrap">
+              <content>
+                <p>(iv) By virtue of exercise of control (attach copy of agreement)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_203" name="wrap">
+              <content>
+                <p>Copy of Agreement Max 2 MB Choose File Remove Download</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_204" name="wrap">
+              <content>
+                <p>(v) By virtue of exercise of significant influence (attach copy of agreement)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_205" name="wrap">
+              <content>
+                <p>Copy of Agreement Max 2 MB Choose File Remove Download</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_206" name="wrap">
+              <content>
+                <p>7 Removal of the holding reporting LLP</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_207" name="wrap">
+              <content>
+                <p>(applicable in case option ‘Removal of the holding reporting LLP’ is selected in data field 3)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_208" name="wrap">
+              <content>
+                <p>(a) LLPIN of the holding reporting LLP</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_209" name="wrap">
+              <content>
+                <p>(b) Effective date of removal of holding reporting LLP (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_210" name="wrap">
+              <content>
+                <p>Attachments</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_211" name="wrap">
+              <content>
+                <p>(a) *Declaration under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Companies Act, 2013</ref>
+                </p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_212" name="wrap">
+              <content>
+                <p>Max 2 MB Choose File Remove</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_213" name="wrap">
+              <content>
+                <p>(b) Registration Certificate</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_214" name="wrap">
+              <content>
+                <p>(c) Instrument under which significant beneficial interest is created</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_215" name="wrap">
+              <content>
+                <p>Max 2 MB Choose File Remove</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_216" name="wrap">
+              <content>
+                <p>(d) Optional attachment, if any.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_217" name="wrap">
+              <content>
+                <p>Max 2 MB Choose File Remove</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_218" name="wrap">
+              <content>
+                <p>Declaration</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_219" name="wrap">
+              <content>
+                <p>To the best of my knowledge and belief, the information given in this form and attachments is correct and complete.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_220" name="wrap">
+              <content>
+                <p>I, being a designated partner of the LLP, am authorised to sign and submit this form.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_221" name="wrap">
+              <content>
+                <p>I further hereby declare that I have verified the details of individual(s) on whose behalf reporting is done in LLP BEN-1 to act as SBO in the LLP, by providing a reasonable opportunity to such individual(s).</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_222" name="wrap">
+              <content>
+                <p>*To be digitally signed by designated partner DSC BOX</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_223" name="wrap">
+              <content>
+                <p>* DPIN of the designated partner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_224" name="wrap">
+              <content>
+                <p>Certificate by practicing professional</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_225" name="wrap">
+              <content>
+                <p>* It is hereby certified that I have verified the above particulars (including attachment(s)) from the records of and found them to be true and correct. I further certify that all the required attachment(s) have been completely attached to this form.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_226" name="wrap">
+              <content>
+                <p>* Category</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_227" name="wrap">
+              <content>
+                <p>Chartered accountant (in whole time practice)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_228" name="wrap">
+              <content>
+                <p>Cost accountant (in whole time practice)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_229" name="wrap">
+              <content>
+                <p>Company secretary (in whole-time practice)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_230" name="wrap">
+              <content>
+                <p>* Whether associate or fellow:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_231" name="wrap">
+              <content>
+                <p>Associate Fellow</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_232" name="wrap">
+              <content>
+                <p>*Membership number or certificate of practice number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_233" name="wrap">
+              <content>
+                <p>DSC BOX</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_234" name="wrap">
+              <content>
+                <p>*Signature Field 2</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_235" name="wrap">
+              <content>
+                <p>Save Submit</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_236" name="wrap">
+              <content>
+                <p>Note: Attention is drawn to provisions of Section 37 of LLP Act, 2008 which provide for punishment for false statement and punishment for the same.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_237" name="wrap">
+              <content>
+                <p>This eForm has been taken on file maintained by the register of LLPs through electronic mode and on the basis of statement of correctness given by the Designated partner and professional.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_238" name="wrap">
+              <content>
+                <p>For office use only:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_239" name="wrap">
+              <content>
+                <p>eForm Service request number (SRN)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_2__wrap_240" name="wrap">
+              <content>
+                <p>eForm filing date (DD/MM/YYYY)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_3" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2023/832E/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2023/832E" />
+                <FRBRalias value="The Limited Liability Partnership (Significant Beneficial Owners) Rules, 2023: Form No. LLP BEN-3" name="title" />
+                <FRBRdate date="2023-11-09" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="832E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!schedule_3" />
+                <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09" />
+                <FRBRdate date="2023-11-09" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!schedule_3.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. LLP BEN-3</p>
+            <p class="heading">Register of beneficial owners holding significant beneficial interest</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_3__wrap_1" name="wrap">
+              <content>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_90__subsec_2">Section 90(2) of the Companies Act, 2013</ref> and <ref href="#rule_7">Rule 7</ref> (1) of the Limited Liability Partnership (Significant Beneficial Owners) Rules, 2023]</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_2" name="wrap">
+              <content>
+                <p>Name of the Limited Liability Partnership:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_3" name="wrap">
+              <content>
+                <p>Registered office address:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_4" name="wrap">
+              <content>
+                <p>Sl. No.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_5" name="wrap">
+              <content>
+                <p>Name of the Beneficial Owner</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_6" name="wrap">
+              <content>
+                <p>Address and Email id</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_7" name="wrap">
+              <content>
+                <p>Date of Birth/ Age</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_8" name="wrap">
+              <content>
+                <p>Father’s/ Mother’s/ Spouse’s name</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_9" name="wrap">
+              <content>
+                <p>(1) (2) (3) (4) (5)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_10" name="wrap">
+              <content>
+                <p>Occupation</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_11" name="wrap">
+              <content>
+                <p>Nationality</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_12" name="wrap">
+              <content>
+                <p>PAN/Unique Identification Number</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_13" name="wrap">
+              <content>
+                <p>Passport No. (in case of foreign national)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_14" name="wrap">
+              <content>
+                <p>Status</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_15" name="wrap">
+              <content>
+                <p>(6) (7) (8) (9) (10)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_16" name="wrap">
+              <content>
+                <p>Date of declaration under <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Companies Act, 2013</ref> and Rule <ref href="#rule_4">4</ref> and <ref href="#rule_5">5</ref> of the Limited Liability Partnership (Significant Beneficial Owners) Rules, 2023</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_17" name="wrap">
+              <content>
+                <p>Date of cessation</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_18" name="wrap">
+              <content>
+                <p>Date of entry in Register</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_19" name="wrap">
+              <content>
+                <p>Date of filing of LLP BEN-2(SRN wise)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_20" name="wrap">
+              <content>
+                <p>Any other interest, if any</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_21" name="wrap">
+              <content>
+                <p>(11)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_3__wrap_22" name="wrap">
+              <content>
+                <p>Instructions, if any, given by the partner</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+      <attachment eId="sched_4" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2023/832E/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2023/832E" />
+                <FRBRalias value="The Limited Liability Partnership (Significant Beneficial Owners) Rules, 2023: Form No. LLP BEN-4" name="title" />
+                <FRBRdate date="2023-11-09" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="832E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!schedule_4" />
+                <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09" />
+                <FRBRdate date="2023-11-09" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!schedule_4.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">Form No. LLP BEN-4</p>
+          </preface>
+          <mainBody>
+            <hcontainer eId="sched_4__wrap_1" name="wrap">
+              <content>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_90__subsec_5">section 90(5) of the Companies Act, 2013</ref> and Rule <ref href="#rule_4">4</ref>, <ref href="#rule_8">8</ref> and <ref href="#rule_9">9</ref> of the Limited Liability Partnership (Significant Beneficial Owners) Rules, 2023]</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_2" name="wrap">
+              <content>
+                <p>[&lt;&lt;Insert LLP Name&gt;&gt;] (the “LLP”)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_3" name="wrap">
+              <content>
+                <p>&lt;&lt;Insert Date&gt;&gt;</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_4" name="wrap">
+              <content>
+                <p>[By post/email]</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_5" name="wrap">
+              <content>
+                <p>To:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_6" name="wrap">
+              <content>
+                <p>Name and address of SBO/any other person</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_7" name="wrap">
+              <content>
+                <p>Date:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_8" name="wrap">
+              <content>
+                <p>Subject: Notice under <ref href="/akn/in/act/2013/18/~sec_90__subsec_5">sub-section (5) of Section 90 of the Companies Act, 2013</ref> and rules made under the Limited Liability Partnership (Significant Beneficial Owners) Rules, 2023</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_9" name="wrap">
+              <content>
+                <p>The Limited Liability Partnership has reasonable cause to believe that:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_10" name="wrap">
+              <content>
+                <p>You are a significant beneficial owner of the Limited Liability Partnership;</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_11" name="wrap">
+              <content>
+                <p>You have knowledge of the identity of significant beneficial owner/another person of ………………..likely to have such knowledge;</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_12" name="wrap">
+              <content>
+                <p>being a partner hold not less than 10% of the contribution / voting rights/ rights on distributable profits or any other distribution in the company</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_13" name="wrap">
+              <content>
+                <p>You have been a significant beneficial owner of the Limited Liability Partnership during the three years immediately preceding the date of this notice, and</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_14" name="wrap">
+              <content>
+                <p>in respect of the above significant beneficial ownership, the declaration for intimation as prescribed under <ref href="/akn/in/act/2013/18/~sec_90" bnl:basis="inferred">Section 90</ref> of the Act Companies Act, 2013 has not been complied with the Companies Act, 2013 and rules made under the Limited Liability Partnership (Significant Beneficial Owners) Rules, 2023.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_15" name="wrap">
+              <content>
+                <p>You are accordingly advised to give the following information within 30 days of the date of this notice in accordance with the <ref href="/akn/in/act/2013/18/~sec_90">Section 90 of the Companies Act, 2013</ref>:</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_16" name="wrap">
+              <content>
+                <p>1. Name and Address of the Beneficial Owner (B.O)</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_17" name="wrap">
+              <content>
+                <p>2. PAN of the BO</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_18" name="wrap">
+              <content>
+                <p>3. Name of the person/entity/trust/body corporate etc. in whose name the contribution is registered</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_19" name="wrap">
+              <content>
+                <p>4. Date of acquiring beneficial interest</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_20" name="wrap">
+              <content>
+                <p>5. Documents, terms and conditions or any other particulars regarding the Beneficial ownership</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_21" name="wrap">
+              <content>
+                <p>6. Reason for not filing declaration in Form No. LLP BEN-1.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_22" name="wrap">
+              <content>
+                <p>7. Any other information incidental to or relevant or in your possession or knowledge to enable the Limited Liability Partnership to evaluate this matter.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_23" name="wrap">
+              <content>
+                <p>* A copy of LLP Form No. BEN-1 is attached for compliance.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_24" name="wrap">
+              <content>
+                <p>The above mentioned particulars should be submitted in writing to the registered address of the Limited Liability Partnership not later than 30 days of the date of this notice failing which the Limited Liability Partnership shall proceed in the matter without further notice as per the provisions of the Act.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_25" name="wrap">
+              <content>
+                <p>Name &amp; signature</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_4__wrap_26" name="wrap">
+              <content>
+                <p>(Person authorized to issue notice)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

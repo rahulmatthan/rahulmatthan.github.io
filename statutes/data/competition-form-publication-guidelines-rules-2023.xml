@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2023/795E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2023/795E" />
+          <FRBRalias value="The Competition (Form of Publication of Guidelines) Rules, 2023" name="title" />
+          <FRBRdate date="2023-10-26" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="795E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2023/795E/eng@2023-10-26/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2023/795E/eng@2023-10-26" />
+          <FRBRdate date="2023-10-26" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2023/795E/eng@2023-10-26/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2023/795E/eng@2023-10-26.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2023-10-26" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="617" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2023-10-26" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20231026_1" date="2023-10-26" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2003/12/~sec_63__subsec_2__cl_mg" />
+            <destination href="/akn/in/act/gsr/2023/795E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20231026_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2023/795E/eng@2023-10-26" showAs="The Competition (Form of Publication of Guidelines) Rules, 2023" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2023-10-26">New Delhi, the 26th October, 2023</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 795(E).––In exercise of the powers conferred by clause (mg) of sub-section (2) of section 63 of the Competition Act, 2002 (12 of 2003), the Central Government hereby makes the following rules, namely: -</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Competition (Form of Publication of Guidelines) Rules, 2023.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Competition Act, 2002 (12 of 2003);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>"Commission" means the Competition Commission of India established under sub-section (1) of section 7 of the Act;</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>“Secretary” means the Secretary appointed under sub-section (1) of section 17 of the Act and includes an officer of the Commission authorised by the Chairperson to function as Secretary.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>All other words and expressions used herein and not defined but defined in the Act shall have the same meanings assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Publication of Guidelines</heading>
+        <subrule eId="rule_3__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Commission shall issue guidelines under section 64B of the Act through publication on its official website.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_2">
+          <num>(2)</num>
+          <intro>
+            <p>The guidelines issued by the Commission shall specify the following:-</p>
+          </intro>
+          <clause eId="rule_3__subrule_2__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>title of the guidelines;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>date from which such guidelines shall be effective;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>one paragraph shall contain only one sentence and one aspect of guidelines and should not have multiple sentences and aspects;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>one paragraph shall contain one subject matter of policy;</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_e">
+            <num>(e)</num>
+            <content>
+              <p>the provisions shall be drafted in precise, clear and in a simple language; and</p>
+            </content>
+          </clause>
+          <clause eId="rule_3__subrule_2__cl_f">
+            <num>(f)</num>
+            <content>
+              <p>any other details relevant to any particular guidelines.</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_3__subrule_3">
+          <num>(3)</num>
+          <content>
+            <p>The language of the guidelines shall be English.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_3__subrule_4">
+          <num>(4)</num>
+          <content>
+            <p>The Secretary shall publish the guidelines issued by the Commission in the Official Gazette for information to the public in general.</p>
+          </content>
+        </subrule>
+      </rule>
+    </body>
+  </act>
+</akomaNtoso>

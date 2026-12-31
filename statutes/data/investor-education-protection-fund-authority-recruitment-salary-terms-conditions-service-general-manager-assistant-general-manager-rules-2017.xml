@@ -1,0 +1,534 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="multipleVersions">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2017/46E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2017/46E" />
+          <FRBRalias value="The Investor Education and Protection Fund Authority (Recruitment, Salary and other Terms and Conditions of Service of General Manager and Assistant General Manager) Rules, 2017" name="title" />
+          <FRBRdate date="2017-01-18" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="46E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2017/46E/eng@2019-09-30/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2017/46E/eng@2019-09-30" />
+          <FRBRdate date="2019-09-30" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2017/46E/eng@2019-09-30/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2017/46E/eng@2019-09-30.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2017-01-18" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="41" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2017-01-18" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20170118_1" date="2017-01-18" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_commencement_20181205_2" date="2018-12-05" source="#gsr_2018_1175E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20181205_5" date="2018-12-05" source="#gsr_2018_1175E" type="amendment" refersTo="#amendment" />
+        <eventRef eId="e_commencement_20190930_3" date="2019-09-30" source="#gsr_2019_702E" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_amendment_20190930_4" date="2019-09-30" source="#gsr_2019_702E" type="amendment" refersTo="#amendment" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <textualMod type="substitution" eId="mod_1" bnl:basis="stated">
+            <source href="#gsr_2018_1175E" />
+            <destination href="#sched_1__para_26" />
+            <force period="#tg_6" />
+            <old href="#sched_1__para_26__ver_20170118" />
+            <new href="#sched_1__para_26" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_2" bnl:basis="stated">
+            <source href="#gsr_2019_702E" />
+            <destination href="#sched_1__para_24" />
+            <force period="#tg_7" />
+            <old href="#sched_1__para_24__ver_20170118" />
+            <new href="#sched_1__para_24" />
+          </textualMod>
+          <textualMod type="substitution" eId="mod_3" bnl:basis="stated">
+            <source href="#gsr_2019_702E" />
+            <destination href="#sched_1__para_25" />
+            <force period="#tg_7" />
+            <old href="#sched_1__para_25__ver_20170118" />
+            <new href="#sched_1__para_25" />
+          </textualMod>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_125__subsec_7" />
+            <source href="/akn/in/act/2013/18/~sec_469" />
+            <destination href="/akn/in/act/gsr/2017/46E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20170118_1" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_2">
+          <timeInterval start="#e_commencement_20181205_2" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_3">
+          <timeInterval start="#e_commencement_20190930_3" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_4">
+          <timeInterval start="#e_commencement_20170118_1" end="#e_amendment_20190930_4" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_5">
+          <timeInterval start="#e_commencement_20170118_1" end="#e_amendment_20181205_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_6">
+          <timeInterval start="#e_amendment_20181205_5" refersTo="#inForce" />
+        </temporalGroup>
+        <temporalGroup eId="tg_7">
+          <timeInterval start="#e_amendment_20190930_4" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2017/46E/eng@2017-01-18" showAs="The Investor Education and Protection Fund Authority (Recruitment, Salary and other Terms and Conditions of Service of General Manager and Assistant General Manager) Rules, 2017" />
+        <passiveRef eId="gsr_2018_1175E" href="/akn/in/act/gsr/2018/1175E" showAs="The Investor Education and Protection Fund Authority (Recruitment, Salary and other Terms and Conditions of Service of General Manager and Assistant General Manager) Amendment Rules, 2018 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” Gazette of 5 December 2018 (Extraordinary No. 867).)" />
+        <passiveRef eId="gsr_2019_702E" href="/akn/in/act/gsr/2019/702E" showAs="The Investor Education and Protection Fund Authority (Recruitment, Salary and other Terms and Conditions of Service of General Manager and Assistant General Manager) Amendment Rules, 2019 (rule 1(2): “They shall come into force on the date of their publication in the Official Gazette.” Gazette of 30 September 2019 (Extraordinary No. 577).)" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="amendment" href="/ontology/event/in/amendment" showAs="amendment" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2017-01-18">New Delhi, the 18th January, 2017</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 46(E).—In exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_125__subsec_7">sub-section (7) of section 125</ref> and <ref href="/akn/in/act/2013/18/~sec_469">section 469 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following rules, namely:-</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Investor Education and Protection Fund Authority (Recruitment, Salary and other Terms and Conditions of Service of General Manager and Assistant General Manager) Rules, 2017</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>These rules shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <heading>Definitions</heading>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>In these rules, unless the context otherwise requires,-</p>
+          </intro>
+          <clause eId="rule_2__subrule_1__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>“Act” means the Companies Act, 2013 (18 of 2013);</p>
+            </content>
+          </clause>
+          <clause eId="rule_2__subrule_1__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>“Investor Education and Protection Fund Authority” means the Authority as defined under <ref href="/akn/in/act/2013/18/~sec_125">section 125 of the Act</ref>;</p>
+            </content>
+          </clause>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>All the words and expressions used and not defined in these rules, but defined in the Act shall have the meanings as assigned to them in the Act.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <heading>Application</heading>
+        <content>
+          <p>These rules shall apply to the General Manager and Assistant General Manager of the Investor Education and Protection Fund Authority.</p>
+        </content>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <heading>Number of posts, classification and level in the pay matrix</heading>
+        <content>
+          <p>The number of posts, their classification and level in the pay matrix attached thereto shall be as specified in columns (2) to (4) of <ref href="#sched_1">the Schedule</ref>.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <heading>Method of recruitment, eligibility etc</heading>
+        <content>
+          <p>The method or recruitment, eligibility and other matters relating thereto shall be as specified in columns (5) to (13) of <ref href="#sched_1">the Schedule</ref>.</p>
+        </content>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <heading>Procedure for appointment on deputation</heading>
+        <intro>
+          <p>The following procedure shall be followed for making appointment on deputation to posts wherever prescribed in <ref href="#sched_1">the Schedule</ref>:</p>
+        </intro>
+        <subrule eId="rule_6__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>The Investor Education and Protection Fund Authority shall invite applications for the posts of General Manager and Assistant General Manager.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_6__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The selection committee for evaluating the applications received under <ref href="#rule_6__subrule_1">sub-rule 1</ref> above shall be constituted as per column 12 of the schedule.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <heading>Period of deputation</heading>
+        <intro>
+          <p>The period of deputation, including the period of deputation in another ex-cadre post held immediately preceding this appointment in the same or some other organisation or department of the Central Government, shall be three years from the date of beginning of the deputation for the posts below LEVEL 11 in the PAY MATRIX of Rs67700 – 208700 and shall be five years for the posts of LEVEL 13 in the PAY MATRIXof Rs 118500 –214100 or above. The period of deputation may be extended as per extant instruction of the Department of Personnel and Training issued in this regard.</p>
+        </intro>
+        <subrule eId="rule_7__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The applicant for deputation should not have attained the age of fifty six years on the last date of receipt of applications. The instructions issued by Department of Personnel and Training shall be applicable to officers and staff serving on deputation basis to the Investor Education and Protection Fund Authority</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <heading>Conditions of service</heading>
+        <content>
+          <p>The conditions of service of the General Manager and Assistant General Manager of the Investor Education and Protection Fund Authority including in matters of pay, allowances and leave shall be regulated in accordance with such rules and regulations as are as the extant time applicable to the officers and employees of the corresponding Level in the Pay Matrix of the Central Government.</p>
+        </content>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <heading>Accommodation</heading>
+        <intro>
+          <p>The General Manager and Assistant General Manager of the Investor Education and Protection Fund Authority shall have the option of claiming House Rent Allowance in accordance with the rate prescribed by the Central Government as applicable to officers and employees of the corresponding Levels in the Pay Matrix of the Central Government:</p>
+        </intro>
+        <proviso eId="rule_9__proviso_1">
+          <content>
+            <p>Provided that they shall not be eligible for House Rent Allowance in case they are declared eligible for general pool residential accommodation and occupy such a Government accommodation allotted to them.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_10" period="#tg_1">
+        <num>10.</num>
+        <heading>Disciplinary Proceedings</heading>
+        <content>
+          <p>The modalities of disciplinary proceedings against the General Manager and Assistant General Manager of the Investor Education and Protection Fund Authority shall be notified by the Chief Executive Officer of the Investor Education and Protection Fund Authority as per rules and regulations applicable to officers and employees of the corresponding Level in the Pay Matrix of the Central Government.</p>
+        </content>
+      </rule>
+      <rule eId="rule_11" period="#tg_1">
+        <num>11.</num>
+        <heading>Disqualification</heading>
+        <intro>
+          <p>No person-</p>
+        </intro>
+        <subclause eId="rule_11__subcl_i">
+          <num>(i)</num>
+          <content>
+            <p>who has entered or contracted a marriage with a person having a spouse living, or</p>
+          </content>
+        </subclause>
+        <subclause eId="rule_11__subcl_ii">
+          <num>(ii)</num>
+          <intro>
+            <p>who, having a spouse living , has entered into or contracted a marriage with any person,</p>
+            <p>Shall be eligible for appointment to the said posts:</p>
+          </intro>
+          <proviso eId="rule_11__subcl_ii__proviso_1">
+            <content>
+              <p>Provided that the Central Government may, if satisfied that such marriage is permissible under the personal law applicable to such person and the other party to the marriage and that there are other grounds for so doing, exempt any person from the operation of this rule.</p>
+            </content>
+          </proviso>
+        </subclause>
+      </rule>
+      <rule eId="rule_12" period="#tg_1">
+        <num>12.</num>
+        <heading>Power to relax</heading>
+        <content>
+          <p>Where the Central Government is of the opinion that it is necessary or expedient to do so, it may, by order and for reasons to be recorded in writing, relax any of the provisions of these rules with respect to any class or category of persons.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2017/46E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2017/46E" />
+                <FRBRalias value="The Investor Education and Protection Fund Authority (Recruitment, Salary and other Terms and Conditions of Service of General Manager and Assistant General Manager) Rules, 2017: SCHEDULE" name="title" />
+                <FRBRdate date="2017-01-18" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="46E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2017/46E/eng@2019-09-30/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2017/46E/eng@2019-09-30" />
+                <FRBRdate date="2019-09-30" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2017/46E/eng@2019-09-30/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2017/46E/eng@2019-09-30.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">SCHEDULE</p>
+            <p class="reference">(see rule 4)</p>
+          </preface>
+          <mainBody>
+            <paragraph eId="sched_1__para_1">
+              <content>
+                <p>(1) Name of the Post</p>
+                <p>(2) Number of Post</p>
+                <p>(3) Classification</p>
+                <p>(4) LEVEL in the Pay Matrix</p>
+                <p>(5) Whether selection post or non-selection post</p>
+                <p>(6) Age limit for direct recruits</p>
+                <p>(7) Educational and other qualifications required for direct recruits</p>
+                <p>(8) Whether age and other educational qualifications prescribed for direct recruits will apply in the case of promotees</p>
+                <p>(9) Period of probation, if any</p>
+                <p>(10) Method of recruitment, whether by direct recruitment or by promotion or by deputation or absorptions and percentage of posts to be filled by various methods</p>
+                <p>(11) In case of recruitment by promotion or deputation or absorption, grades from which promotion/ deputation/ absorption is to be made</p>
+                <p>(12) If Departmental Promotion Committee exists, what is its composition</p>
+                <p>(13) Circumstances in which UPSC is to be consulted in making recruitment</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_2">
+              <heading>Serial number (1), column (1): Name of the Post</heading>
+              <content>
+                <p>(1) General Manager, IEPF Authority</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_3">
+              <heading>Serial number (1), column (2): Number of Post</heading>
+              <content>
+                <p>*1 (2017)</p>
+                <p>*Subject to variation depending on work load</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_4">
+              <heading>Serial number (1), column (3): Classification</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_5">
+              <heading>Serial number (1), column (4): LEVEL in the Pay Matrix</heading>
+              <content>
+                <p>Level – 13 in pay matrix of Rs. 118500 – 214100.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_6">
+              <heading>Serial number (1), column (5): Whether selection post or non-selection post</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_7">
+              <heading>Serial number (1), column (6): Age limit for direct recruits</heading>
+              <content>
+                <p>Not Applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_8">
+              <heading>Serial number (1), column (7): Educational and other qualifications required for direct recruits</heading>
+              <content>
+                <p>Not Applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_9">
+              <heading>Serial number (1), column (8): Whether age and other educational qualifications prescribed for direct recruits will apply in the case of promotees</heading>
+              <content>
+                <p>Not Applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_10">
+              <heading>Serial number (1), column (9): Period of probation, if any</heading>
+              <content>
+                <p>Not Applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_11">
+              <heading>Serial number (1), column (10): Method of recruitment, whether by direct recruitment or by promotion or by deputation or absorptions and percentage of posts to be filled by various methods</heading>
+              <content>
+                <p>Deputation</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_12">
+              <heading>Serial number (1), column (11): In case of recruitment by promotion or deputation or absorption, grades from which promotion/ deputation/ absorption is to be made</heading>
+              <content>
+                <p>By Deputation</p>
+                <p>Officers of the Central or State Government</p>
+                <p>(i) holding analogous post on regular basis.</p>
+                <p>– or--</p>
+                <p>(ii) with six years regular service in LEVEL 12 in the Pay Matrix of Rs. 78800 – 209200.</p>
+                <p>--or--</p>
+                <p>(iii) with ten years regular service in LEVEL 11 in the Pay Matrix of Rs 67700 - 208700</p>
+                <p>Desirable: Having experience in Administration/ Establishment</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_13">
+              <heading>Serial number (1), column (12): If Departmental Promotion Committee exists, what is its composition</heading>
+              <content>
+                <p>The Selection Committee for deputation consists of:</p>
+                <p>(i) Additional Secretary, Ministry of Corporate Affairs -- Chairman</p>
+                <p>(ii) Joint Secretary, Ministry of Corporate Affairs -- Member</p>
+                <p>(iii) Joint Secretary, Ministry of Corporate Affairs -- Member</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_14">
+              <heading>Serial number (1), column (13): Circumstances in which UPSC is to be consulted in making recruitment</heading>
+              <content>
+                <p>Not Applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_15">
+              <heading>Serial number (2), column (1): Name of the Post</heading>
+              <content>
+                <p>(2) Assistant General Manager, IEPF Authority</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_16">
+              <heading>Serial number (2), column (2): Number of Post</heading>
+              <content>
+                <p>*1 (2017)</p>
+                <p>*Subject to variation depending on work load</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_17">
+              <heading>Serial number (2), column (3): Classification</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_18">
+              <heading>Serial number (2), column (4): LEVEL in the Pay Matrix</heading>
+              <content>
+                <p>Level - 10 is the pay matrix of Rs. 56100 - 177500</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_19">
+              <heading>Serial number (2), column (5): Whether selection post or non-selection post</heading>
+              <content>
+                <p>Not Applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_20">
+              <heading>Serial number (2), column (6): Age limit for direct recruits</heading>
+              <content>
+                <p>Not Applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_21">
+              <heading>Serial number (2), column (7): Educational and other qualifications required for direct recruits</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_22">
+              <heading>Serial number (2), column (8): Whether age and other educational qualifications prescribed for direct recruits will apply in the case of promotees</heading>
+              <content>
+                <p>not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_23">
+              <heading>Serial number (2), column (9): Period of probation, if any</heading>
+              <content>
+                <p>Not applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_24__ver_20170118" wId="sched_1__para_24" period="#tg_4">
+              <heading>Serial number (2), column (10): Method of recruitment, whether by direct recruitment or by promotion or by deputation or absorptions and percentage of posts to be filled by various methods</heading>
+              <content>
+                <p>Deputation</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_24" wId="sched_1__para_24" period="#tg_3">
+              <heading>Serial number (2), column (10): Method of recruitment, whether by direct recruitment or by promotion or by deputation or absorptions and percentage of posts to be filled by various methods</heading>
+              <content>
+                <p>Deputation including short-term contract.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_25__ver_20170118" wId="sched_1__para_25" period="#tg_4">
+              <heading>Serial number (2), column (11): In case of recruitment by promotion or deputation or absorption, grades from which promotion/ deputation/ absorption is to be made</heading>
+              <content>
+                <p>By Deputation</p>
+                <p>Officers of the Central or State Government</p>
+                <p>(i) holding analogous post on regular basis.</p>
+                <p>-or-</p>
+                <p>(ii) with two years regular service in LEVEL 8 in the Pay Matrix of Rs. 47600 - 151100</p>
+                <p>Desirable: Having experience in Administration/Establishment</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_25" wId="sched_1__para_25" period="#tg_3">
+              <heading>Serial number (2), column (11): In case of recruitment by promotion or deputation or absorption, grades from which promotion/ deputation/ absorption is to be made</heading>
+              <content>
+                <p>Deputation including short-term contract.</p>
+                <p>Officers under the Central Government, State Governments, Union Territories and recognized research institutes and Public Sector Undertakings and Semi Government or Statutory or Autonomous Organisations.</p>
+                <p>(i) holding analogous post on regular basis; or</p>
+                <p>(ii) with two years regular service in Level 8 in the pay matrix of Rs. 47600 – 151100 or equivalent.</p>
+                <p>Desirable: Having regular experience in the Administration or Establishment.</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_26__ver_20170118" wId="sched_1__para_26" period="#tg_5">
+              <heading>Serial number (2), column (12): If Departmental Promotion Committee exists, what is its composition</heading>
+              <content>
+                <p>The Selection Committee for deputation consists of:</p>
+                <p>(i) Additional Secretary, Ministry of Corporate Affairs -- Chairman</p>
+                <p>(ii) Joint Secretary, Ministry of Corporate Affairs -- Member</p>
+                <p>(iii) Joint Secretary, Ministry of Corporate Affairs -- Member</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_26" wId="sched_1__para_26" period="#tg_2">
+              <heading>Serial number (2), column (12): If Departmental Promotion Committee exists, what is its composition</heading>
+              <content>
+                <p>The Selection Committee for deputation consists of:-</p>
+                <p>(i) Chief Executive Officer, Investor Education and Protection Fund Authority, Chairman</p>
+                <p>(ii) General Manager, Investor Education and Protection Fund Authority Member</p>
+                <p>(iii) Director/ Deputy Secretary, Ministry of Corporate Affairs member</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_27">
+              <heading>Serial number (2), column (13): Circumstances in which UPSC is to be consulted in making recruitment</heading>
+              <content>
+                <p>Not Applicable</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_28">
+              <content>
+                <p>[F. No. 05/19/14-IEPF]</p>
+                <p>AMARDEEP SINGH BHATIA, Jt. Secy.</p>
+              </content>
+            </paragraph>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

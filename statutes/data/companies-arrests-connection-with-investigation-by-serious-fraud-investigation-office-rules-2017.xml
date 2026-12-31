@@ -1,0 +1,249 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="gsr" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/gsr/2017/1062E/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2017/1062E" />
+          <FRBRalias value="The Companies (Arrests in connection with Investigation by Serious Fraud Investigation Office) Rules, 2017" name="title" />
+          <FRBRdate date="2017-08-24" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="gsr" />
+          <FRBRnumber value="1062E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/gsr/2017/1062E/eng@2017-08-24/!main" />
+          <FRBRuri value="/akn/in/act/gsr/2017/1062E/eng@2017-08-24" />
+          <FRBRdate date="2017-08-24" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/gsr/2017/1062E/eng@2017-08-24/!main.xml" />
+          <FRBRuri value="/akn/in/act/gsr/2017/1062E/eng@2017-08-24.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2017-08-24" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)" showAs="Gazette of India" number="724" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_original" date="2017-08-24" source="#original" type="generation" />
+        <eventRef eId="e_commencement_20170824_1" date="2017-08-24" source="#original" type="generation" refersTo="#commencement" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_469__subsec_1" />
+            <source href="/akn/in/act/2013/18/~sec_212" />
+            <destination href="/akn/in/act/gsr/2017/1062E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20170824_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/gsr/2017/1062E/eng@2017-08-24" showAs="The Companies (Arrests in connection with Investigation by Serious Fraud Investigation Office) Rules, 2017" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docType">NOTIFICATION</p>
+      <p>
+        <docDate date="2017-08-24">New Delhi, the 24th August, 2017</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>G.S.R. 1062(E).—In exercise of the powers conferred under <ref href="/akn/in/act/2013/18/~sec_469__subsec_1">sub-section (1) of section 469</ref> read with <ref href="/akn/in/act/2013/18/~sec_212">section 212 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following rules namely:—</p>
+    </preamble>
+    <body>
+      <rule eId="rule_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subrule eId="rule_1__subrule_1">
+          <num>(1)</num>
+          <content>
+            <p>These rules may be called the Companies (Arrests in connection with Investigation by Serious Fraud Investigation Office) Rules, 2017.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_1__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_2" period="#tg_1">
+        <num>2.</num>
+        <subrule eId="rule_2__subrule_1">
+          <num>(1)</num>
+          <intro>
+            <p>Where the Director, Additional Director or Assistant Director of the Serious Fraud Investigation Office (herein after referred to as SFIO) investigating into the affairs of a company other than a Government company or foreign company has, on the basis of material in his possession, reason to believe (the reason for such belief to be recorded in writing) that any person has been guilty of any offence punishable under <ref href="/akn/in/act/2013/18/~sec_212">section 212 of the Act</ref>, he may arrest such person;</p>
+          </intro>
+          <proviso eId="rule_2__subrule_1__proviso_1">
+            <content>
+              <p>Provided that in case of an arrest being made by Additional Director or Assistant Director, the prior written approval of the Director SFIO shall be obtained.</p>
+            </content>
+          </proviso>
+        </subrule>
+        <subrule eId="rule_2__subrule_2">
+          <num>(2)</num>
+          <content>
+            <p>The Director SFIO shall be the competent authority for all decisions pertaining to arrest.</p>
+          </content>
+        </subrule>
+      </rule>
+      <rule eId="rule_3" period="#tg_1">
+        <num>3.</num>
+        <intro>
+          <p>Where an arrest of a person is to be made in connection with a Government company or a foreign company under investigation, such arrest shall be made with prior written approval of the Central Government.</p>
+        </intro>
+        <proviso eId="rule_3__proviso_1">
+          <content>
+            <p>Provided that the intimation of such arrest shall also be given to the Managing Director or the person in-charge of the affairs of the Government Company and where the person arrested is the Managing Director or person in-charge of the Government Company, to the Secretary of the administrative ministry concerned, by the arresting officer.</p>
+          </content>
+        </proviso>
+      </rule>
+      <rule eId="rule_4" period="#tg_1">
+        <num>4.</num>
+        <content>
+          <p>The Director, Additional Director or Assistant Director, while exercising powers under <ref href="/akn/in/act/2013/18/~sec_212__subsec_8">sub-section (8) of section 212 of the Act</ref>, shall sign the arrest order together with personal search memo in the Form appended to these rules and shall serve it on the arrestee and obtain written acknowledgement of service.</p>
+        </content>
+      </rule>
+      <rule eId="rule_5" period="#tg_1">
+        <num>5.</num>
+        <content>
+          <p>The Director, Additional Director or Assistant Director shall forward a copy of the arrest order along with the material in his possession and all the other documents including personal search memo to the office of Director, SFIO in a sealed envelope with a forwarding letter after signing on each page of these documents, so as to reach the office of the Director, SFIO within twenty four hours through the quickest possible means.</p>
+        </content>
+      </rule>
+      <rule eId="rule_6" period="#tg_1">
+        <num>6.</num>
+        <content>
+          <p>An arrest register shall be maintained in the office of Director, SFIO and the Director or any officer nominated by Director shall ensure that entries with regard to particulars of the arrestee, date and time of arrest and other relevant information pertaining to the arrest are made in the arrest register in respect of all arrests made by the arresting officers.</p>
+        </content>
+      </rule>
+      <rule eId="rule_7" period="#tg_1">
+        <num>7.</num>
+        <content>
+          <p>The entry regarding arrest of the person and information given to such person shall be made in the arrest register immediately on receipt of the documents as specified under <ref href="#rule_5">rule 5</ref> in the arrest register maintained by the SFIO office.</p>
+        </content>
+      </rule>
+      <rule eId="rule_8" period="#tg_1">
+        <num>8.</num>
+        <intro>
+          <p>The office of Director, SFIO shall preserve the copy of arrest order together with supporting materials for a period of five years</p>
+        </intro>
+        <clause eId="rule_8__cl_a">
+          <num>a)</num>
+          <content>
+            <p>from the date of judgment or final order of the Trial Court, in cases where the said judgment has not been impugned in the appellate court; or</p>
+          </content>
+        </clause>
+        <clause eId="rule_8__cl_b">
+          <num>b)</num>
+          <content>
+            <p>from the date of disposal of the matter before the final appellate court, in cases where the said judgment or final order has been impugned, whichever is later.</p>
+          </content>
+        </clause>
+      </rule>
+      <rule eId="rule_9" period="#tg_1">
+        <num>9.</num>
+        <content>
+          <p>The provisions of the <ref href="/akn/in/act/1974/2" bnl:deemed="/akn/in/act/2023/46" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Code of Criminal Procedure, 1973</ref> (2 of 1974), relating to arrest shall be applied mutatis mutandis to every arrest made under <ref href="/akn/in/act/2013/18" bnl:basis="inferred">this Act</ref>.</p>
+        </content>
+      </rule>
+    </body>
+    <attachments>
+      <attachment eId="sched_1" period="#tg_1">
+        <doc name="schedule">
+          <meta>
+            <identification source="#lex-kernel">
+              <FRBRWork>
+                <FRBRthis value="/akn/in/act/gsr/2017/1062E/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2017/1062E" />
+                <FRBRalias value="The Companies (Arrests in connection with Investigation by Serious Fraud Investigation Office) Rules, 2017: FORM" name="title" />
+                <FRBRdate date="2017-08-24" name="publication" />
+                <FRBRauthor href="#central-government" />
+                <FRBRcountry value="in" />
+                <FRBRsubtype value="gsr" />
+                <FRBRnumber value="1062E" />
+              </FRBRWork>
+              <FRBRExpression>
+                <FRBRthis value="/akn/in/act/gsr/2017/1062E/eng@2017-08-24/!schedule_1" />
+                <FRBRuri value="/akn/in/act/gsr/2017/1062E/eng@2017-08-24" />
+                <FRBRdate date="2017-08-24" name="version" />
+                <FRBRauthor href="#central-government" />
+                <FRBRlanguage language="eng" />
+              </FRBRExpression>
+              <FRBRManifestation>
+                <FRBRthis value="/akn/in/act/gsr/2017/1062E/eng@2017-08-24/!schedule_1.xml" />
+                <FRBRuri value="/akn/in/act/gsr/2017/1062E/eng@2017-08-24.akn" />
+                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRauthor href="#lex-kernel" />
+              </FRBRManifestation>
+            </identification>
+          </meta>
+          <preface>
+            <p class="title">FORM</p>
+            <p class="heading">ARREST ORDER</p>
+          </preface>
+          <mainBody>
+            <hcontainer name="intro" eId="sched_1__intro">
+              <content>
+                <p>(see rule <ref href="#rule_4">4</ref> and <ref href="#rule_5">5</ref> of the Companies (Arrests in connection with Investigation by Serious Fraud Investigation Office) Rules, 2017)</p>
+                <p>Whereas, I……………………………………………..Director/Additional Director/Assistant Director authorised in this behalf by the Central Government, have reason to believe that ……………………………..[name of the person arrested] resident of………………………………… has been guilty of an offence punishable under the provisions of the Companies Act, 2013 (18 of 2013).</p>
+                <p>Now, THEREFORE, in exercise of the powers conferred on me under <ref href="/akn/in/act/2013/18/~sec_212">section 212 of the Companies Act, 2013</ref> (18 of 2013), I hereby arrest the said………………………………….[name of the person arrested] at…………….hours on ……………………and he has been informed of the grounds for such arrest.</p>
+                <p>PARTICULARS OF ARREST MADE</p>
+                <p>1 SFIO Office at</p>
+                <p>2 MCA order for investigation No. and Date</p>
+                <p>3 Title of the case</p>
+                <p>4 Name with alias of the arrestee, if any</p>
+                <p>5 Date of Birth/known age</p>
+                <p>6 Sex</p>
+                <p>7 Parentage of the Arrestee</p>
+                <p>8 Distinguishing marks of identification, if any</p>
+                <p>9 Permanent address of the Arrestee</p>
+                <p>10 Present address of the Arrestee</p>
+                <p>11 Place of arrest</p>
+                <p>12 Date and time of arrest</p>
+                <p>13 Name, Address and Telephone No. of person whom intimation of arrest is to be conveyed</p>
+                <p>14 Name and Designation of the Officer making the arrest</p>
+                <p>15 Grounds of arrest along with sections under which arrested.</p>
+                <p>(Signature of arrestee)/(thumb impression)</p>
+                <p>Witnessed by:</p>
+                <p>1. Arrested by</p>
+                <p>2. (Signature of arresting officer with name and designation)</p>
+                <p>To,</p>
+                <p>………………………………..</p>
+                <p>………………………………..</p>
+                <p>[Name and complete address of the Person arrested]</p>
+                <p>PERSONAL SEARCH MEMO</p>
+                <p>1 SFIO Office at</p>
+                <p>2 RoC Office at</p>
+                <p>3 Ministry of Corporate Affairs order for investigation No. and Date</p>
+                <p>4 Title of the case</p>
+                <p>In the presence of the following witnesses, the personal search of Sh. (Name with Alias of the Arrestee) S/o (Parentage of the Arrestee) R/o (Address of the Arrestee) was conducted as per law (as per the provision of <ref href="/akn/in/act/1974/2/~sec_51" bnl:basis="inferred" bnl:deemed="/akn/in/act/2023/46/~sec_49" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1">section 51</ref> of Cr.P.C) and following articles have been taken into possession, through this memo.</p>
+                <p>1…………………………..</p>
+                <p>2…………………………..</p>
+                <p>3…………………………..</p>
+                <p>(Signature of Arrestee)</p>
+                <p>Witnessed by:</p>
+                <p>1. Seized by</p>
+                <p>2. (-----------)</p>
+                <p>(Signature of arresting Officer with name, designation and date)</p>
+              </content>
+            </hcontainer>
+          </mainBody>
+        </doc>
+      </attachment>
+    </attachments>
+  </act>
+</akomaNtoso>

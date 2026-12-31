@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:bnl="urn:bnl:1.0">
+  <act name="so" contains="singleVersion">
+    <meta>
+      <identification source="#lex-kernel">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/so/2016/1227E/!main" />
+          <FRBRuri value="/akn/in/act/so/2016/1227E" />
+          <FRBRalias value="The Companies (Removal of Difficulties) Second Order, 2016" name="title" />
+          <FRBRdate date="2016-03-29" name="publication" />
+          <FRBRauthor href="#central-government" />
+          <FRBRcountry value="in" />
+          <FRBRsubtype value="so" />
+          <FRBRnumber value="1227E" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/so/2016/1227E/eng@2016-03-29/!main" />
+          <FRBRuri value="/akn/in/act/so/2016/1227E/eng@2016-03-29" />
+          <FRBRdate date="2016-03-29" name="version" />
+          <FRBRauthor href="#central-government" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/so/2016/1227E/eng@2016-03-29/!main.xml" />
+          <FRBRuri value="/akn/in/act/so/2016/1227E/eng@2016-03-29.akn" />
+          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRauthor href="#lex-kernel" />
+        </FRBRManifestation>
+      </identification>
+      <publication date="2016-03-29" name="Gazette of India, Extraordinary, Part II, Section 3, Sub-section (ii)" showAs="Gazette of India" number="756" />
+      <lifecycle source="#lex-kernel">
+        <eventRef eId="e_commencement_20150401_1" date="2015-04-01" source="#original" type="generation" refersTo="#commencement" />
+        <eventRef eId="e_original" date="2016-03-29" source="#original" type="generation" />
+      </lifecycle>
+      <analysis source="#lex-kernel">
+        <passiveModifications>
+          <legalSystemMod type="legislativeDelegation" eId="dlg_instrument" bnl:basis="stated">
+            <source href="/akn/in/act/2013/18/~sec_470__subsec_1" />
+            <destination href="/akn/in/act/so/2016/1227E" />
+          </legalSystemMod>
+        </passiveModifications>
+      </analysis>
+      <temporalData source="#lex-kernel">
+        <temporalGroup eId="tg_1">
+          <timeInterval start="#e_commencement_20150401_1" refersTo="#inForce" />
+        </temporalGroup>
+      </temporalData>
+      <references source="#lex-kernel">
+        <original eId="original" href="/akn/in/act/so/2016/1227E/eng@2016-03-29" showAs="The Companies (Removal of Difficulties) Second Order, 2016" />
+        <TLCOrganization eId="parliament" href="/ontology/organization/in/parliament" showAs="Parliament of India" />
+        <TLCOrganization eId="central-government" href="/ontology/organization/in/central-government" showAs="Central Government" />
+        <TLCOrganization eId="lex-kernel" href="/ontology/organization/in/lex-kernel" showAs="lex-kernel" />
+        <TLCConcept eId="inForce" href="/ontology/concept/in/inForce" showAs="in force" />
+        <TLCEvent eId="commencement" href="/ontology/event/in/commencement" showAs="commencement" />
+      </references>
+    </meta>
+    <preface>
+      <p class="docAuthority">MINISTRY OF CORPORATE AFFAIRS</p>
+      <p class="docType">ORDER</p>
+      <p>
+        <docDate date="2016-03-29">New Delhi, the 29th March, 2016</docDate>
+      </p>
+    </preface>
+    <preamble>
+      <p>S.O. 1227(E). – Whereas, the Companies Act, 2013 (18 of 2013) (hereinafter referred to as the said Act) received the assent of the President on 29th August, 2013 and <ref href="/akn/in/act/2013/18/~sec_1">section 1</ref> thereof came into force on the same date;</p>
+      <p>And, whereas, <ref href="/akn/in/act/2013/18/~sec_133">section 133</ref> provides that the Central Government may prescribe the standards of accounting or any addendum thereto, as recommended by the Institute of Chartered Accountants of India, constituted under section 3 of the Chartered Accountants Act, 1949 (38 of 1949), in consultation with and after examination of the recommendations made by the National Financial Reporting Authority;</p>
+      <p>And, whereas, <ref href="/akn/in/act/2013/18/~sec_133">section 133 of the said Act</ref>, has come into force with effect from 12th September, 2013;</p>
+      <p>And, whereas, <ref href="/akn/in/act/2013/18/~sec_132">section 132 of the said Act</ref>, which provides for constitution, functions etc. of the National Financial Reporting Authority and National Financial Reporting Appellate Authority, has not been brought into force and it may take some time to bring said section into force;</p>
+      <p>And, whereas, the National Advisory Committee on Accounting Standards, constituted under section 210A of the Companies Act, 1956 provides for advising the Central Government on the formulation and laying down of accounting policies and accounting standards for adoption by companies or class of companies;</p>
+      <p>And, whereas, sub-section (3C) of section 211 of the Companies Act, 1956 (1 of 1956) which corresponds to <ref href="/akn/in/act/2013/18/~sec_133">section 133 of the Companies Act, 2013</ref> (18 of 2013) provides that the expression “accounting standards” means the standards of accounting recommended by the Institute of Chartered Accountants of India constituted under the Chartered Accountants Act, 1949 (38 of 1949), as may be prescribed by the Central Government in consultation with the National Advisory Committee on Accounting Standards established under sub-section (1) of section 210A;</p>
+      <p>And, whereas, difficulties have arisen regarding compliance with the provisions of <ref href="/akn/in/act/2013/18/~sec_133">section 133</ref> in so far as they relate to consultation with National Financial Reporting Authority till the period it is duly constituted under <ref href="/akn/in/act/2013/18/~sec_132">section 132 of the said Act</ref>;</p>
+      <p>And, whereas, on the basis of the recommendations of the National Advisory Committee on Accounting Standards, the Central Government issued the Companies (Indian Accounting Standards) Rules, 2015 with effect from 1st April, 2015 vide notification number G.S.R. 111(E) dated the 16th February, 2015 published in the Gazette in India, Extraordinary, Part-II, Section 3, Sub-section (i) dated the 19th February, 2015;</p>
+      <p>Now, therefore, in exercise of the powers conferred by <ref href="/akn/in/act/2013/18/~sec_470__subsec_1">sub-section (1) of section 470 of the Companies Act, 2013</ref> (18 of 2013), the Central Government hereby makes the following Order to remove the above said difficulties, namely:-</p>
+    </preamble>
+    <body>
+      <paragraph eId="para_1" period="#tg_1">
+        <num>1.</num>
+        <heading>Short title and commencement</heading>
+        <subparagraph eId="para_1__subpara_1">
+          <num>(1)</num>
+          <content>
+            <p>This Order may be called the Companies (Removal of Difficulties) Second Order, 2016.</p>
+          </content>
+        </subparagraph>
+        <subparagraph eId="para_1__subpara_2">
+          <num>(2)</num>
+          <content>
+            <p>It shall be deemed to have come into force from the 1st April, 2015.</p>
+          </content>
+        </subparagraph>
+      </paragraph>
+      <paragraph eId="para_2" period="#tg_1">
+        <num>2.</num>
+        <content>
+          <p>In <ref href="/akn/in/act/2013/18/~sec_133">section 133 of the Companies Act, 2013</ref> (herein after referred to as the said Act), the following proviso shall be inserted, namely:-</p>
+          <blockContainer class="quoted" eId="para_2__quote_1__blockContainer_1">
+            <p>“Provided that until the National Financial Reporting Authority is constituted under section 132 of the Companies Act, 2013 (18 of 2013), the Central Government may prescribe the standards of accounting or any addendum thereto, as recommended by the Institute of Chartered Accountants of India, constituted under section 3 of the Chartered Accountants Act, 1949 (38 of 1949), in consultation with and after examination of the recommendations made by National Advisory Committee on Accounting Standards constituted under section 210 A of the Companies Act, 1956”.</p>
+          </blockContainer>
+        </content>
+      </paragraph>
+    </body>
+    <conclusions>
+      <p>[F. No. 17/45/2015-CL-V]</p>
+      <p>AMARDEEP SINGH BHATIA, Jt. Secy.</p>
+    </conclusions>
+  </act>
+</akomaNtoso>
