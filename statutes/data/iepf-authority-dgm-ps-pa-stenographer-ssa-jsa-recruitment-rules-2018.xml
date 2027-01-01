@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2018/793E/eng@2019-09-30/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2018/793E/eng@2019-09-30.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -172,7 +172,7 @@
         <subrule eId="rule_6__subrule_2">
           <num>(2)</num>
           <content>
-            <p>The selection committee for evaluating the applications received under <ref href="#rule_6__subrule_1">sub- rule (1)</ref> shall be constituted as per column 12 of <ref href="#sched_1" bnl:basis="inferred">the schedule</ref>.</p>
+            <p>The selection committee for evaluating the applications received under <ref href="#rule_6__subrule_1">sub-rule (1)</ref> shall be constituted as per column 12 of <ref href="#sched_1" bnl:basis="inferred">the schedule</ref>.</p>
           </content>
         </subrule>
       </rule>
@@ -284,7 +284,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2018/793E/eng@2019-09-30/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2018/793E/eng@2019-09-30.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

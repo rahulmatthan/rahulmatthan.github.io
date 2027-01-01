@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2014/266E/eng@2024-09-09/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2014/266E/eng@2024-09-09.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -214,21 +214,18 @@
           <clause eId="rule_2__subrule_1__cl_c">
             <num>(c)</num>
             <intro>
-              <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_2__cl_42">clause (42) of section 2 of the Act</ref>, "electronic mode" means carrying out</p>
-              <p>electronically based, whether main server is installed in India or not, including, but not limited to -</p>
+              <p>For the purposes of <ref href="/akn/in/act/2013/18/~sec_2__cl_42">clause (42) of section 2 of the Act</ref>, "electronic mode" means carrying out electronically based, whether main server is installed in India or not, including, but not limited to -</p>
             </intro>
             <subclause eId="rule_2__subrule_1__cl_c__subcl_i">
               <num>(i)</num>
               <content>
-                <p>business to business and business to consumer transactions, data interchange and other digital</p>
-                <p>supply transactions;</p>
+                <p>business to business and business to consumer transactions, data interchange and other digital supply transactions;</p>
               </content>
             </subclause>
             <subclause eId="rule_2__subrule_1__cl_c__subcl_ii">
               <num>(ii)</num>
               <content>
-                <p>offering to accept deposits or inviting deposits or accepting deposits or subscriptions in</p>
-                <p>securities, in India or from citizens of India;</p>
+                <p>offering to accept deposits or inviting deposits or accepting deposits or subscriptions in securities, in India or from citizens of India;</p>
               </content>
             </subclause>
             <subclause eId="rule_2__subrule_1__cl_c__subcl_iii">
@@ -435,15 +432,12 @@
             </intro>
             <proviso eId="rule_4__subrule_1__subcl_ii__proviso_1">
               <content>
-                <p>Provided that where such documents are not in English language, there shall be annexed to</p>
-                <p>it a certified translation thereof in the English language:</p>
+                <p>Provided that where such documents are not in English language, there shall be annexed to it a certified translation thereof in the English language:</p>
               </content>
             </proviso>
             <proviso eId="rule_4__subrule_1__subcl_ii__proviso_2">
               <content>
-                <p>Provided further that where the Central Government has exempted or specified different</p>
-                <p>documents for any foreign company or a class of foreign companies, then documents as specified</p>
-                <p>shall be submitted;</p>
+                <p>Provided further that where the Central Government has exempted or specified different documents for any foreign company or a class of foreign companies, then documents as specified shall be submitted;</p>
               </content>
             </proviso>
           </subclause>
@@ -614,8 +608,7 @@
           </intro>
           <proviso eId="rule_4__subrule_3__proviso_1">
             <content>
-              <p>Provided that the Registrar may, for any special reason, and on application made in writing by the</p>
-              <p>foreign company concerned, extend the said period by a period not exceeding three months.</p>
+              <p>Provided that the Registrar may, for any special reason, and on application made in writing by the foreign company concerned, extend the said period by a period not exceeding three months.</p>
             </content>
           </proviso>
         </subrule>
@@ -1440,9 +1433,7 @@
               </proviso>
               <proviso eId="rule_13__subrule_8__cl_f__subcl_i__proviso_2">
                 <content>
-                  <p>Provided further that in case of an Issuing company which is a foreign bank incorporated outside India and which is regulated by a member of the Bank for International Settlements or a member of the International Organization of Securities Commissions which is a signatory to a Multilateral Memorandum of Understanding, the requirement under this paragraph, in respect of period beginning with last date of period for which the latest audited financial statements are made and the</p>
-                  <p>date of opening of the issue shall be satisfied, if the relevant financial statements are based on</p>
-                  <p>limited review report of such statutory auditor;</p>
+                  <p>Provided further that in case of an Issuing company which is a foreign bank incorporated outside India and which is regulated by a member of the Bank for International Settlements or a member of the International Organization of Securities Commissions which is a signatory to a Multilateral Memorandum of Understanding, the requirement under this paragraph, in respect of period beginning with last date of period for which the latest audited financial statements are made and the date of opening of the issue shall be satisfied, if the relevant financial statements are based on limited review report of such statutory auditor;</p>
                 </content>
               </proviso>
             </subclause>
@@ -1536,7 +1527,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/266E/eng@2024-09-09/!schedule_1_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/266E/eng@2024-09-09.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -1569,7 +1560,7 @@
                   <p>(c) Address of the principal place of business in India *Line 1 Line Il *City</p>
                   <p>|*Pin code</p>
                   <p>*State</p>
-                  <p>*Telephone number Fax number *email id (d) *Main division cf business activity to be carried out in India (based on relevant sub class and description given in NIC-2004)</p>
+                  <p>*Telephone number Fax number *email id (d) *Main division of business activity to be carried out in India (based on relevant sub class and description given in NIC-2004)</p>
                 </content>
               </clause>
               <wrapUp>
@@ -1617,8 +1608,7 @@
             <paragraph eId="sched_1__ver_20140401__para_7">
               <num>7.</num>
               <content>
-                <p>Details of the one or more person(s) resident in India and authorized to accept on behalf of the foreign company</p>
-                <p>service of process and any notices or other documents required to be served on the foreign company-</p>
+                <p>Details of the one or more person(s) resident in India and authorized to accept on behalf of the foreign company service of process and any notices or other documents required to be served on the foreign company-</p>
               </content>
             </paragraph>
             <hcontainer eId="sched_1__ver_20140401__wrap_5" name="wrap">
@@ -1906,9 +1896,7 @@
             <paragraph eId="sched_1__ver_20140401__para_10">
               <num>10.</num>
               <content>
-                <p>Details of subsidiary, holding or associate companies in India of the foreign company or of any subsidiary or holding</p>
-                <p>company of such foreign company or of any firm in India in which such foreign company or its holding or subsidiary</p>
-                <p>company is a partner:</p>
+                <p>Details of subsidiary, holding or associate companies in India of the foreign company or of any subsidiary or holding company of such foreign company or of any firm in India in which such foreign company or its holding or subsidiary company is a partner:</p>
                 <p>*Number of such entities</p>
                 <p>Particulars of such entities</p>
                 <p>1. i. *CIN/FCRN/LLPIN/Other Registration Number</p>
@@ -1948,8 +1936,7 @@
               <clause eId="sched_1__ver_20140401__para_13__cl_a">
                 <num>(a)</num>
                 <intro>
-                  <p>State or Union Territory in respect of which stamp duty is</p>
-                  <p>paid or to be paid on foreign executed power of attorney yes Nn0 Not applicable (b) *Whether stamp duly is to be paid electronically through MCA21 system</p>
+                  <p>State or Union Territory in respect of which stamp duty is paid or to be paid on foreign executed power of attorney yes Nn0 Not applicable (b) *Whether stamp duly is to be paid electronically through MCA21 system</p>
                 </intro>
                 <subclause eId="sched_1__ver_20140401__para_13__cl_a__subcl_i">
                   <num>(i)</num>
@@ -2038,7 +2025,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/266E/eng@2024-09-09/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/266E/eng@2024-09-09.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -2637,7 +2624,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/266E/eng@2024-09-09/!schedule_2_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/266E/eng@2024-09-09.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -2665,7 +2652,7 @@
                 <p>(c ) *Whether there is any material change in the status or affairs of the parent company o Yes o No</p>
                 <p>If yes, furnish the brief details (attachment required)</p>
                 <p>(d ) *Whether there is any material change in the ownership of the parent company o Yes o No</p>
-                <p>If yes, furnish the brief details (attachment required) Part A: Alteration in charter, statute or memorandum of association or articles of association 5. (a) "Date of alteration (b) *Brief description of the alteration (c) *Reason(s) for such alteration (d) *Type of resolution o Drdinary O Special (e) "Whether there is any change in the name of the company O ves O No</p>
+                <p>If yes, furnish the brief details (attachment required) Part A: Alteration in charter, statute or memorandum of association or articles of association 5. (a) "Date of alteration (b) *Brief description of the alteration (c) *Reason(s) for such alteration (d) *Type of resolution o Drdinary O Special (e) "Whether there is any change in the name of the company O Yes O No</p>
                 <p>If yes, specify the changed name of the company</p>
                 <p>PART B : Alteration in registered or principal office of the company in the country of incorporation 6. (a) Address of new registered or principal office of the company in the country of incorporation *Line I Line il * City *State *Pin Code *ISO Country Code</p>
                 <p>Country *Telephone number with ISD Code Fax number with ISD Code *email Id of the foreign company (b) *Date of alteration (c) *Reason of alteration PART C : Alteration in the place of business in India of the company 7. Number of alterations 1. (a)Whether the alteration is in respect of O Principal place of business O Other place(s) of business (b)Type of alteration O Change of address of principal/ other place of business O Cessation to have a such place (c) Details in respect of each alteration-(i) *Effective date of alteration (ii) *Reason(s) for such alteration</p>
@@ -2752,9 +2739,7 @@
             <paragraph eId="sched_2__ver_20140401__para_1_dup">
               <num>1.</num>
               <content>
-                <p>Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information material</p>
-                <p>to the subject matter of this form has been suppressed or concealed and is as per the original records maintained by the</p>
-                <p>promoters subscribing to the Memorandum of Association and Articles of Association.</p>
+                <p>Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information material to the subject matter of this form has been suppressed or concealed and is as per the original records maintained by the promoters subscribing to the Memorandum of Association and Articles of Association.</p>
               </content>
             </paragraph>
             <paragraph eId="sched_2__ver_20140401__para_2">
@@ -2858,7 +2843,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/266E/eng@2024-09-09/!schedule_2.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/266E/eng@2024-09-09.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -3339,8 +3324,7 @@
             <clause eId="sched_2__cl_f_dup_dup">
               <num>(f)</num>
               <content>
-                <p>Audited financials till date of closure and detail of authorised Max 2 MB Choose File Remove Download representatives appointed and ceased since establishment till</p>
-                <p>the date of closure in tabular form with challan numbers</p>
+                <p>Audited financials till date of closure and detail of authorised Max 2 MB Choose File Remove Download representatives appointed and ceased since establishment till the date of closure in tabular form with challan numbers</p>
               </content>
             </clause>
             <clause eId="sched_2__cl_g_dup">
@@ -3419,7 +3403,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/266E/eng@2024-09-09/!schedule_3_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/266E/eng@2024-09-09.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -3717,7 +3701,7 @@
                 <p>resolution number * requirements of Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. It is further declared and verified that:</p>
                 <p>1. Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information material to the subject matter of this form has been suppressed or concealed and is as per the original records maintained by the promoters subscribing to the Memorandum of Association and Articles of Association.</p>
                 <p>2. All the required attachments have been completely, correctly and legibly attached to this form.</p>
-                <p>- DS000</p>
+                <p>- DSC box</p>
                 <p>*To be digitally signed by</p>
                 <p>*Name of the authorised representative</p>
                 <p>*Income Tax PAN of the Authorised representative</p>
@@ -3760,7 +3744,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/266E/eng@2024-09-09/!schedule_3.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/266E/eng@2024-09-09.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -3962,7 +3946,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/266E/eng@2024-09-09/!schedule_4_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/266E/eng@2024-09-09.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -3974,7 +3958,7 @@
           <mainBody>
             <hcontainer name="intro" eId="sched_4__ver_20140401__intro">
               <content>
-                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_384__subsec_2">Section 384(2) of the Companies Act2013 and rule 7 of Companies (Registration of Foreign Companies) Rules, 2014</ref>]</p>
+                <p>[Pursuant to <ref href="/akn/in/act/2013/18/~sec_384__subsec_2">Section 384(2) of the Companies Act</ref> 2013 and <ref href="#rule_7">rule 7 of Companies (Registration of Foreign Companies) Rules, 2014</ref>]</p>
                 <p>Form language o English o Hindi</p>
                 <p>Refer the instruction kit for filing the form.</p>
                 <p>(ii). *Name of such company or firm</p>
@@ -4081,18 +4065,13 @@
                   <num>(a)</num>
                   <content>
                     <p>. Number of shares of each class taken</p>
-                    <p>Number of shares Class of shares (b). Number of shares of each class issued</p>
-                    <p>subject to payment wholly in cash</p>
-                    <p>Number of shares Class of shares (c). Number of shares of each class issued</p>
-                    <p>as fully paid-up for a consideration other</p>
-                    <p>than cash (d). Number of shares of each class issued as partly paid-up for a consideration other than</p>
-                    <p>cash and extent to which each such share is so paid-up</p>
+                    <p>Number of shares Class of shares (b). Number of shares of each class issued subject to payment wholly in cash</p>
+                    <p>Number of shares Class of shares (c). Number of shares of each class issued as fully paid-up for a consideration other than cash (d). Number of shares of each class issued as partly paid-up for a consideration other than cash and extent to which each such share is so paid-up</p>
                     <p>Number of shares Paid-up value per share</p>
                     <p>Class of shares</p>
                     <p>Class of shares</p>
                     <p>Number of shares</p>
-                    <p>(e). Number of shares (if any) of each class issued</p>
-                    <p>at discount</p>
+                    <p>(e). Number of shares (if any) of each class issued at discount</p>
                     <p>(f). Amount of discount on the issue which has not been written off (in Rs.)</p>
                     <p>(g) Particulars of authorized Indian Depository Receipts</p>
                     <p>Nominal value per IDR</p>
@@ -4119,17 +4098,15 @@
                 <clause eId="sched_4__ver_20140401__para_7__subcl_iii__cl_b">
                   <num>(b)</num>
                   <content>
-                    <p>. Total amount of calls received, including payment on application and allotment and any sums</p>
-                    <p>received on shares forfeited (in Rs.)</p>
+                    <p>. Total amount of calls received, including payment on application and allotment and any sums received on shares forfeited (in Rs.)</p>
                   </content>
                 </clause>
                 <clause eId="sched_4__ver_20140401__para_7__subcl_iii__cl_c">
                   <num>(c)</num>
                   <content>
-                    <p>. Total amount (if any) agreed to be considered as paid on number of shares of each class issued as on</p>
-                    <p>fully pald-up for a consideration other than cash (in Rs)</p>
+                    <p>. Total amount (if any) agreed to be considered as paid on number of shares of each class issued as on fully pald-up for a consideration other than cash (in Rs)</p>
                     <p>Class of shares</p>
-                    <p>Number of shares (d). Total amount (if any) agreed to be considered as paid on number of shares of each class issued ason partly paid-up for a consideration other than cash (in Rs.)</p>
+                    <p>Number of shares (d). Total amount (if any) agreed to be considered as paid on number of shares of each class issued as partly paid-up for a consideration other than cash (in Rs.)</p>
                     <p>Class of shares</p>
                     <p>Number of shares</p>
                     <p>(in Rs.)</p>
@@ -4388,7 +4365,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/266E/eng@2024-09-09/!schedule_4.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/266E/eng@2024-09-09.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -4952,7 +4929,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/266E/eng@2024-09-09/!schedule_5.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/266E/eng@2024-09-09.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -3184,7 +3184,7 @@
           </intro>
           <proviso eId="rule_6__subrule_3__proviso_1" period="#tg_6">
             <content>
-              <p>Provided that the cost auditor appointed under these rules may be removed from his office before the expiry of his term, through a board resolution after giving a reasonable opportunity of being heard to the Cost Auditor andrecording the reasons for such removal in writing;</p>
+              <p>Provided that the cost auditor appointed under these rules may be removed from his office before the expiry of his term, through a board resolution after giving a reasonable opportunity of being heard to the Cost Auditor and recording the reasons for such removal in writing;</p>
             </content>
           </proviso>
           <proviso eId="rule_6__subrule_3__proviso_2" period="#tg_6">
@@ -3308,7 +3308,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_1_20140701.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -3416,8 +3416,7 @@
                 <clause eId="sched_1__ver_20140701__para_2__subpara_1__cl_b">
                   <num>(b)</num>
                   <content>
-                    <p>incentive wages, either individually or collectively as production bonus or under any other</p>
-                    <p>scheme based on output;</p>
+                    <p>incentive wages, either individually or collectively as production bonus or under any other scheme based on output;</p>
                   </content>
                 </clause>
                 <clause eId="sched_1__ver_20140701__para_2__subpara_1__cl_c">
@@ -3576,8 +3575,7 @@
               <num>4.</num>
               <content>
                 <p>SERVICE DEPARTMENT EXPENSES:</p>
-                <p>Proper records shall be maintained to indicate expenses incurred in respect of each service cost centre like</p>
-                <p>engineering, work shop, designing, laboratory, safety, transport, computer cell, welfare etc. These expenses shall be apportioned to other services and production departments on equitable and reasonable basis and applied consistently. Where these services are utilized for other goods/services of the company also, the basis of apportionment of such expenses to goods/services under reference and to the other goods/services shall be on equitable and reasonable basis and applied consistently. The said basis shall be disclosed in the cost records also. Proper records shall be maintained to indicate cost of purchase, production, distribution, marketing and price of services with reference to sales to outside parties. Proper records shall also be maintained regarding cost of services received from/rendered to related parties and cost of service cost centre incurred in foreign exchange besides proper maintenance of records in respect of any subsidy, grants, incentives, credits/recoveries, any abnormal cost, penalty and damages.</p>
+                <p>Proper records shall be maintained to indicate expenses incurred in respect of each service cost centre like engineering, work shop, designing, laboratory, safety, transport, computer cell, welfare etc. These expenses shall be apportioned to other services and production departments on equitable and reasonable basis and applied consistently. Where these services are utilized for other goods/services of the company also, the basis of apportionment of such expenses to goods/services under reference and to the other goods/services shall be on equitable and reasonable basis and applied consistently. The said basis shall be disclosed in the cost records also. Proper records shall be maintained to indicate cost of purchase, production, distribution, marketing and price of services with reference to sales to outside parties. Proper records shall also be maintained regarding cost of services received from/rendered to related parties and cost of service cost centre incurred in foreign exchange besides proper maintenance of records in respect of any subsidy, grants, incentives, credits/recoveries, any abnormal cost, penalty and damages.</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__ver_20140701__para_5">
@@ -3662,8 +3660,7 @@
               <num>8.</num>
               <content>
                 <p>ROYALTY AND TECHNICAL KNOW-HOW FEE:</p>
-                <p>Adequate records shall be maintained showing royalty and/or technical know-how fee including other recurring</p>
-                <p>or non-recurring payments of similar nature, if any, made for the goods/services under reference to collaborators or technology suppliers in terms of agreements entered into with them. Such records shall be kept separately in respect of each such agreement or arrangement. The basis of charging such amount, including lump sum payment and its treatment shall be indicated in the cost records.</p>
+                <p>Adequate records shall be maintained showing royalty and/or technical know-how fee including other recurring or non-recurring payments of similar nature, if any, made for the goods/services under reference to collaborators or technology suppliers in terms of agreements entered into with them. Such records shall be kept separately in respect of each such agreement or arrangement. The basis of charging such amount, including lump sum payment and its treatment shall be indicated in the cost records.</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__ver_20140701__para_9">
@@ -3707,32 +3704,28 @@
               <num>11.</num>
               <content>
                 <p>WORK-IN-PROGRESS AND FINISHED STOCK:</p>
-                <p>The method followed for determining the cost of work-in-progress and finished stock of the goods and for</p>
-                <p>services under delivery or in-process shall be appropriate and shall be indicated in the cost records so as to reveal the cost element that have been taken into account in such computation. All conversion costs incurred in bringing the inventories to their present location and condition shall be taken into account while computing the cost of work-in-progress and finished stock. The method adopted for determining the cost of work-in-progress and finished goods shall be followed consistently.</p>
+                <p>The method followed for determining the cost of work-in-progress and finished stock of the goods and for services under delivery or in-process shall be appropriate and shall be indicated in the cost records so as to reveal the cost element that have been taken into account in such computation. All conversion costs incurred in bringing the inventories to their present location and condition shall be taken into account while computing the cost of work-in-progress and finished stock. The method adopted for determining the cost of work-in-progress and finished goods shall be followed consistently.</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__ver_20140701__para_12">
               <num>12.</num>
               <content>
                 <p>CAPTIVE CONSUMPTION:</p>
-                <p>If the goods/services under reference are used for captive consumption, proper records shall be maintained</p>
-                <p>showing the quantity and cost of each such goods/services transferred to other departments or cost centres or units of the company for self-consumption and sold to outside parties separately.</p>
+                <p>If the goods/services under reference are used for captive consumption, proper records shall be maintained showing the quantity and cost of each such goods/services transferred to other departments or cost centres or units of the company for self-consumption and sold to outside parties separately.</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__ver_20140701__para_13">
               <num>13.</num>
               <content>
                 <p>BY-PRODUCTS:</p>
-                <p>Proper Records shall be maintained for each item of by-product, if any, produced showing the receipt, issues and</p>
-                <p>balances, both in quantity and value. The basis adopted for valuation of by-product for giving credit to the respective process shall be equitable and consistent and should be indicated in cost records. Records showing the expenses incurred on further processing, if any, as well as actual sales realization of by-product shall be maintained. The proper records shall be maintained in respect of credits/recoveries from the disposal of by-products.</p>
+                <p>Proper Records shall be maintained for each item of by-product, if any, produced showing the receipt, issues and balances, both in quantity and value. The basis adopted for valuation of by-product for giving credit to the respective process shall be equitable and consistent and should be indicated in cost records. Records showing the expenses incurred on further processing, if any, as well as actual sales realization of by-product shall be maintained. The proper records shall be maintained in respect of credits/recoveries from the disposal of by-products.</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__ver_20140701__para_14">
               <num>14.</num>
               <content>
                 <p>JOINT PRODUCTS/SERVICES:</p>
-                <p>Where more than one product/service which is of equal economic importance arises from a process, the cost up</p>
-                <p>to the point of separation of products/services shall be apportioned to joint products/services on reasonable and equitable basis and shall be applied consistently. The basis on which such joint costs are apportioned to different products/services arising from the process shall be indicated in the cost records. Proper records shall be maintained in respect credits/recoveries from the disposal of joint products/services.</p>
+                <p>Where more than one product/service which is of equal economic importance arises from a process, the cost up to the point of separation of products/services shall be apportioned to joint products/services on reasonable and equitable basis and shall be applied consistently. The basis on which such joint costs are apportioned to different products/services arising from the process shall be indicated in the cost records. Proper records shall be maintained in respect credits/recoveries from the disposal of joint products/services.</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__ver_20140701__para_15">
@@ -3806,8 +3799,7 @@
               <num>19.</num>
               <content>
                 <p>PRODUCTION RECORDS :</p>
-                <p>Quantitative records of all finished goods (packed or unpacked)/services rendered showing production, issues for</p>
-                <p>sales and balances of different type of the goods/services under reference, shall be maintained. The quantitative details of production of goods/services rendered shall be maintained separately for self-produced, third party on job work, loan license basis etc.</p>
+                <p>Quantitative records of all finished goods (packed or unpacked)/services rendered showing production, issues for sales and balances of different type of the goods/services under reference, shall be maintained. The quantitative details of production of goods/services rendered shall be maintained separately for self-produced, third party on job work, loan license basis etc.</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__ver_20140701__para_20">
@@ -3822,8 +3814,7 @@
               <num>21.</num>
               <content>
                 <p>ANY OTHER ITEM OF COST:</p>
-                <p>Proper records shall be maintained for any other item of cost being indispensable and considered necessary for</p>
-                <p>inclusion in cost records for calculating cost of production of goods/rendering of services, cost of sales, margin in total and per unit of the goods/services under reference.</p>
+                <p>Proper records shall be maintained for any other item of cost being indispensable and considered necessary for inclusion in cost records for calculating cost of production of goods/rendering of services, cost of sales, margin in total and per unit of the goods/services under reference.</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__ver_20140701__para_22">
@@ -3998,7 +3989,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_1_20150101.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -4655,8 +4646,7 @@
                     <p>there is an active market for the asset and:</p>
                     <p>a. residual value can be determined by reference to that market; and</p>
                     <p>b. it is probable that such a market will exist at the end of the asset’s useful life.</p>
-                    <p>c. The residual value of a fixed asset shall be considered as zero if the entity is unable to estimate the same with</p>
-                    <p>reasonable accuracy.</p>
+                    <p>c. The residual value of a fixed asset shall be considered as zero if the entity is unable to estimate the same with reasonable accuracy.</p>
                   </content>
                 </subclause>
               </clause>
@@ -5024,8 +5014,7 @@
                 <num>(a)</num>
                 <content>
                   <p>Proper records shall be maintained for recording the actual cost of transportation showing each element of cost such as freight, cartage, transit insurance and others after adjustment for recovery of transportation</p>
-                  <p>cost. Abnormal costs relating to transportation, if any, are to be identified and recorded for exclusion of computation of</p>
-                  <p>average transportation cost.</p>
+                  <p>cost. Abnormal costs relating to transportation, if any, are to be identified and recorded for exclusion of computation of average transportation cost.</p>
                 </content>
               </clause>
               <clause eId="sched_1__ver_20150101__para_9__cl_b">
@@ -5353,14 +5342,7 @@
               <clause eId="sched_1__ver_20150101__para_11__cl_i">
                 <num>(i)</num>
                 <content>
-                  <p>Research and development costs incurred for the development and improvement of an existing process or product shall be included in the cost of production. In case the Research and development activity related to the improvement of an</p>
-                  <p>existing process or product continues for more than one accounting period, the cost of the same shall be accumulated</p>
-                  <p>and amortised over the estimated period of use of the improved process or estimated period over which the improved</p>
-                  <p>product shall be produced by the entity after the commencement of commercial production, as the case may be, if the</p>
-                  <p>improved process or product is distinctly different from the existing process or product and the product is marketed as a</p>
-                  <p>new product. The amount allocated to a particular period shall be included in the cost of production of that period. If the</p>
-                  <p>expenditure is only to improve the quality of the existing product or minor modifications in attributes, the principle shall</p>
-                  <p>not be applied.</p>
+                  <p>Research and development costs incurred for the development and improvement of an existing process or product shall be included in the cost of production. In case the Research and development activity related to the improvement of an existing process or product continues for more than one accounting period, the cost of the same shall be accumulated and amortised over the estimated period of use of the improved process or estimated period over which the improved product shall be produced by the entity after the commencement of commercial production, as the case may be, if the improved process or product is distinctly different from the existing process or product and the product is marketed as a new product. The amount allocated to a particular period shall be included in the cost of production of that period. If the expenditure is only to improve the quality of the existing product or minor modifications in attributes, the principle shall not be applied.</p>
                 </content>
               </clause>
               <clause eId="sched_1__ver_20150101__para_11__cl_j">
@@ -6275,7 +6257,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_1_20160401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -8459,7 +8441,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -10650,7 +10632,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_2_20140701.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -10830,7 +10812,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_2_20150612.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -10993,7 +10975,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_2_20170701.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -11156,7 +11138,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_2.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -11388,7 +11370,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_3_20140701.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -11439,8 +11421,7 @@
               <intro>
                 <p>In my/our opinion, information, statements in the annexure to this cost audit report gives/does not give a true and fair view of the cost of production of good(s)/rendering of service(s), cost of sales, margin and other information relating to good(s)/service(s) under reference.</p>
                 <p>2 Observations and suggestions, if any, of the Cost Auditor, relevant to the cost audit.</p>
-                <p>Dated: this ____ day of _________ 20__ at _________ (mention name of place of</p>
-                <p>signing this report) SIGNATURE AND SEAL OF THE COST AUDITOR (S) MEMBERSHIP NUMBER (S) NOTES:</p>
+                <p>Dated: this ____ day of _________ 20__ at _________ (mention name of place of signing this report) SIGNATURE AND SEAL OF THE COST AUDITOR (S) MEMBERSHIP NUMBER (S) NOTES:</p>
               </intro>
               <subparagraph eId="sched_3__ver_20140701__subcl_vi__subpara_1">
                 <num>(1)</num>
@@ -11583,8 +11564,7 @@
               <subparagraph eId="sched_3__ver_20140701__para_11__subpara_2">
                 <num>(2)</num>
                 <content>
-                  <p>Briefly specify the changes, if any, made in the cost accounting policy for the good(s)/service(s) under</p>
-                  <p>audit during the current financial year as compared to the previous financial year.</p>
+                  <p>Briefly specify the changes, if any, made in the cost accounting policy for the good(s)/service(s) under audit during the current financial year as compared to the previous financial year.</p>
                 </content>
               </subparagraph>
               <subparagraph eId="sched_3__ver_20140701__para_11__subpara_3">
@@ -12300,7 +12280,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_3_20150101.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -12872,7 +12852,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_3_20160401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -13013,8 +12993,7 @@
               <subparagraph eId="sched_3__ver_20160401__para_3__subpara_1">
                 <num>(1)</num>
                 <content>
-                  <p>Briefly describe the cost accounting policy adopted by the Company and its adequacy or otherwise to</p>
-                  <p>determine correctly the cost of production/operation, cost of sales, sales realisation and margin of the</p>
+                  <p>Briefly describe the cost accounting policy adopted by the Company and its adequacy or otherwise to determine correctly the cost of production/operation, cost of sales, sales realisation and margin of the</p>
                   <p>product(s)/service(s) under reference separately for each product(s)/service(s). The policy should cover, inter</p>
                   <p>alia, the following areas:</p>
                   <p>a) Identification of cost centres/cost objects and cost drivers.</p>
@@ -13310,8 +13289,7 @@
                 <p>8</p>
                 <p>9 NOTES:</p>
                 <p>1) Details should be furnished for each Related Party and Product /Service separately.</p>
-                <p>2) Details of Related Party transactions without indicating the Normal Price and the basis thereof shall</p>
-                <p>be considered as incomplete information.</p>
+                <p>2) Details of Related Party transactions without indicating the Normal Price and the basis thereof shall be considered as incomplete information.</p>
                 <p>6. Reconciliation of Indirect Taxes (for the Company as a whole)</p>
                 <p>Cess</p>
                 <p>Assessable Excise Service</p>
@@ -13399,7 +13377,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_3_20170701.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -13540,8 +13518,7 @@
               <subparagraph eId="sched_3__ver_20170701__para_3__subpara_1">
                 <num>(1)</num>
                 <content>
-                  <p>Briefly describe the cost accounting policy adopted by the Company and its adequacy or otherwise to</p>
-                  <p>determine correctly the cost of production/operation, cost of sales, sales realisation and margin of the</p>
+                  <p>Briefly describe the cost accounting policy adopted by the Company and its adequacy or otherwise to determine correctly the cost of production/operation, cost of sales, sales realisation and margin of the</p>
                   <p>product(s)/service(s) under reference separately for each product(s)/service(s). The policy should cover, inter</p>
                   <p>alia, the following areas:</p>
                   <p>a) Identification of cost centres/cost objects and cost drivers.</p>
@@ -13837,8 +13814,7 @@
                 <p>8</p>
                 <p>9 NOTES:</p>
                 <p>1) Details should be furnished for each Related Party and Product /Service separately.</p>
-                <p>2) Details of Related Party transactions without indicating the Normal Price and the basis thereof shall</p>
-                <p>be considered as incomplete information.</p>
+                <p>2) Details of Related Party transactions without indicating the Normal Price and the basis thereof shall be considered as incomplete information.</p>
                 <p>6. Reconciliation of Indirect Taxes (for the Company as a whole)</p>
                 <p>Cess</p>
                 <p>Assessable Excise Service</p>
@@ -13926,7 +13902,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_3.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -14067,8 +14043,7 @@
               <subparagraph eId="sched_3__para_3__subpara_1">
                 <num>(1)</num>
                 <content>
-                  <p>Briefly describe the cost accounting policy adopted by the Company and its adequacy or otherwise to</p>
-                  <p>determine correctly the cost of production/operation, cost of sales, sales realisation and margin of the</p>
+                  <p>Briefly describe the cost accounting policy adopted by the Company and its adequacy or otherwise to determine correctly the cost of production/operation, cost of sales, sales realisation and margin of the</p>
                   <p>product(s)/service(s) under reference separately for each product(s)/service(s). The policy should cover, inter</p>
                   <p>alia, the following areas:</p>
                   <p>a) Identification of cost centres/cost objects and cost drivers.</p>
@@ -14364,8 +14339,7 @@
                 <p>8</p>
                 <p>9 NOTES:</p>
                 <p>1) Details should be furnished for each Related Party and Product /Service separately.</p>
-                <p>2) Details of Related Party transactions without indicating the Normal Price and the basis thereof shall</p>
-                <p>be considered as incomplete information.</p>
+                <p>2) Details of Related Party transactions without indicating the Normal Price and the basis thereof shall be considered as incomplete information.</p>
                 <p>6. Reconciliation of Indirect Taxes (for the Company as a whole)</p>
                 <p>Cess</p>
                 <p>Assessable Excise Service</p>
@@ -14456,7 +14430,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_4_20140701.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -14572,7 +14546,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_4_20150612.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -14771,7 +14745,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_4_20170701.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -14970,7 +14944,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/425E/eng@2025-07-14/!schedule_4.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/425E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

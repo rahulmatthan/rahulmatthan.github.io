@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2011/313E/eng@2011-04-11/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2011/313E/eng@2011-04-11.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -100,7 +100,7 @@
           <clause eId="rule_2__subrule_1__cl_b">
             <num>(b)</num>
             <content>
-              <p>"Biometrics" means the technologies that measure and analyse human body characteristics, such as 'fingerprints', 'eye retinas and irises', 'voice patterns', "facial patterns', 'hand measurements' and 'DNA' for authentication purposes;</p>
+              <p>"Biometrics" means the technologies that measure and analyse human body characteristics, such as 'fingerprints', 'eye retinas and irises', 'voice patterns', 'facial patterns', 'hand measurements' and 'DNA' for authentication purposes;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_c">
@@ -130,7 +130,7 @@
           <clause eId="rule_2__subrule_1__cl_g">
             <num>(g)</num>
             <content>
-              <p>"Intermediary" means an intermediary as defined in <ref href="/akn/in/act/2000/21/~sec_2__subsec_1__cl_w">clause (w) of sub-section (1) of section 2 of the Act</ref>; THE GAZETTE OF INDIA : EXTRAORDINARY [ PART II-SEC. 3(i)]</p>
+              <p>"Intermediary" means an intermediary as defined in <ref href="/akn/in/act/2000/21/~sec_2__subsec_1__cl_w">clause (w) of sub-section (1) of section 2 of the Act</ref>;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_h">
@@ -226,7 +226,7 @@
           <subclause eId="rule_4__subrule_1__subcl_ii">
             <num>(ii)</num>
             <content>
-              <p>type of personal or sensitive personal data or information collected under <ref href="#rule_3">rule 3</ref>; [ II- 3(i)] :</p>
+              <p>type of personal or sensitive personal data or information collected under <ref href="#rule_3">rule 3</ref>;</p>
             </content>
           </subclause>
           <subclause eId="rule_4__subrule_1__subcl_iii">
@@ -279,7 +279,7 @@
         <subrule eId="rule_5__subrule_3">
           <num>(3)</num>
           <intro>
-            <p>While collecting information directly from the person concerned, the body corporate or any person on its behalf snail take such steps as are, in the circumstances, reasonable to ensure that the person concerned is having the knowledge of —</p>
+            <p>While collecting information directly from the person concerned, the body corporate or any person on its behalf shall take such steps as are, in the circumstances, reasonable to ensure that the person concerned is having the knowledge of —</p>
           </intro>
           <clause eId="rule_5__subrule_3__cl_a">
             <num>(a)</num>
@@ -333,13 +333,12 @@
         <subrule eId="rule_5__subrule_6">
           <num>(6)</num>
           <content>
-            <p>Body corporate or any person on its behalf permit the providers of information, as and when requested by them, to review the information they had provided and ensure that any personal information or sensitive personal data or information found to be inaccurate or deficient shall be corrected or amended as feasible:</p>
+            <p>Body corporate or any person on its behalf shall permit the providers of information, as and when requested by them, to review the information they had provided and ensure that any personal information or sensitive personal data or information found to be inaccurate or deficient shall be corrected or amended as feasible:</p>
           </content>
         </subrule>
         <proviso eId="rule_5__proviso_1">
           <content>
-            <p>Provided that a body corporate shall not be responsible for the authenticity of the personal information or sensitive personal data or information supplied by THE GAZETTE OF INDIA : EXTRAORDINARY [ PART II-SEC. 3(i)]</p>
-            <p>the provider of information to such boy corporate or any other person acting on behalf of such body corporate.</p>
+            <p>Provided that a body corporate shall not be responsible for the authenticity of the personal information or sensitive personal data or information supplied by the provider of information to such body corporate or any other person acting on behalf of such body corporate.</p>
           </content>
         </proviso>
         <subrule eId="rule_5__subrule_7">
@@ -357,7 +356,7 @@
         <subrule eId="rule_5__subrule_9">
           <num>(9)</num>
           <content>
-            <p>Body corporate shall address any discrepancies and grievances of their provider of the information with respect to processing of information in a time bound manner. For this purpose, the body corporate shall designate a Grievance Officer and publish his name and contact details on its website. The Grievance Officer shall redress the grievances or provider of information expeditiously but within one month ' from the date of receipt of grievance.</p>
+            <p>Body corporate shall address any discrepancies and grievances of their provider of the information with respect to processing of information in a time bound manner. For this purpose, the body corporate shall designate a Grievance Officer and publish his name and contact details on its website. The Grievance Officer shall redress the grievances of provider of information expeditiously but within one month from the date of receipt of grievance.</p>
           </content>
         </subrule>
       </rule>
@@ -378,7 +377,7 @@
         <subrule eId="rule_6__subrule_2">
           <num>(2)</num>
           <content>
-            <p>Notwithstanding anything contain in <ref href="#rule_6__subrule_1">sub-rule (1)</ref>, any sensitive personal data on Information shall be disclosed to any third party by an order under the law for the time being in force. [ II- 3(i)] :</p>
+            <p>Notwithstanding anything contained in <ref href="#rule_6__subrule_1">sub-rule (1)</ref>, any sensitive personal data or Information shall be disclosed to any third party by an order under the law for the time being in force.</p>
           </content>
         </subrule>
         <subrule eId="rule_6__subrule_3">
@@ -425,10 +424,14 @@
         <subrule eId="rule_8__subrule_4">
           <num>(4)</num>
           <content>
-            <p>The body corporate or a person on its behalf who have implemented either IS/ISO/IEC 27001 standard or the codes of best practices for data protection as approved and notified under <ref href="#rule_8__subrule_3">sub-rule (3)</ref> shall be deemed to have complied with reasonable security practices and procedures provided that such standard or the codes of best practices have been certified or audited on a regular basis by entities through independent auditor, duly approved by the Central Government. The audit of reasonable security practices and procedures shall be carried cut by an auditor at least once a year or as and when the body corporate or a person on its behalf undertake significant upgradation of its process and computer resource.</p>
+            <p>The body corporate or a person on its behalf who have implemented either IS/ISO/IEC 27001 standard or the codes of best practices for data protection as approved and notified under <ref href="#rule_8__subrule_3">sub-rule (3)</ref> shall be deemed to have complied with reasonable security practices and procedures provided that such standard or the codes of best practices have been certified or audited on a regular basis by entities through independent auditor, duly approved by the Central Government. The audit of reasonable security practices and procedures shall be carried out by an auditor at least once a year or as and when the body corporate or a person on its behalf undertake significant upgradation of its process and computer resource.</p>
           </content>
         </subrule>
       </rule>
     </body>
+    <conclusions>
+      <p>[F. No. 11(3)/2011-CLFE]</p>
+      <p>N. RAVI SHANKER, Jt. Secy.</p>
+    </conclusions>
   </act>
 </akomaNtoso>

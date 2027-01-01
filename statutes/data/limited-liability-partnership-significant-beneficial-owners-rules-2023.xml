@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -576,7 +576,7 @@
         <clause eId="rule_10__cl_c">
           <num>(c)</num>
           <content>
-            <p>an investment vehicles registered with, and regulated by the Securities and Exchange Board of India, such as mutual funds, alternative investment funds (AIF), Real Estate Investment Trusts (REITs), Infrastructure Investment Trust (lnVITs).</p>
+            <p>an investment vehicles registered with, and regulated by the Securities and Exchange Board of India, such as mutual funds, alternative investment funds (AIF), Real Estate Investment Trusts (REITs), Infrastructure Investment Trust (InVITs).</p>
           </content>
         </clause>
         <clause eId="rule_10__cl_d">
@@ -612,7 +612,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -953,7 +953,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!schedule_2.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -2197,7 +2197,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!schedule_3.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -2344,7 +2344,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2023/832E/eng@2023-11-09/!schedule_4.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2023/832E/eng@2023-11-09.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2015/111E/eng@2026-08-12/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2015/111E/eng@2026-08-12.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -841,7 +841,7 @@
         <subrule eId="rule_4__subrule_1">
           <num>(1)</num>
           <intro>
-            <p>The Companies and their auditors shall comply with the Indian Accounting Standards (Ind AS) specified in Annexure to these rulesinpreparation of their financial statements and audit respectively, in the following manner, namely:-</p>
+            <p>The Companies and their auditors shall comply with the Indian Accounting Standards (Ind AS) specified in Annexure to these rules in preparation of their financial statements and audit respectively, in the following manner, namely:-</p>
           </intro>
           <clause eId="rule_4__subrule_1__cl_i__ver_20150401" wId="rule_4__subrule_1__cl_i" period="#tg_7">
             <num>(i)</num>
@@ -869,13 +869,13 @@
             <subclause eId="rule_4__subrule_1__cl_ii__subcl_b">
               <num>(b)</num>
               <content>
-                <p>companies other than those covered by <ref href="#rule_4__subrule_1__cl_ii__subcl_a">sub-clause (a) of clause (ii) of sub- rule (1)</ref> and having net worth of rupees five hundred crore or more;</p>
+                <p>companies other than those covered by <ref href="#rule_4__subrule_1__cl_ii__subcl_a">sub-clause (a) of clause (ii) of sub-rule (1)</ref> and having net worth of rupees five hundred crore or more;</p>
               </content>
             </subclause>
             <subclause eId="rule_4__subrule_1__cl_ii__subcl_c">
               <num>(c)</num>
               <content>
-                <p>holding, subsidiary, joint venture or associate companies of companies covered by <ref href="#rule_4__subrule_1__cl_ii__subcl_a">sub-clause (a) of clause (ii) of sub- rule (1)</ref> and <ref href="#rule_4__subrule_1__cl_ii__subcl_b">sub-clause (b) of clause (ii) of sub- rule (1)</ref> as the case may be; and</p>
+                <p>holding, subsidiary, joint venture or associate companies of companies covered by <ref href="#rule_4__subrule_1__cl_ii__subcl_a">sub-clause (a) of clause (ii) of sub-rule (1)</ref> and <ref href="#rule_4__subrule_1__cl_ii__subcl_b">sub-clause (b) of clause (ii) of sub-rule (1)</ref> as the case may be; and</p>
               </content>
             </subclause>
           </clause>
@@ -893,13 +893,13 @@
             <subclause eId="rule_4__subrule_1__cl_iii__subcl_b">
               <num>(b)</num>
               <content>
-                <p>companies other than those covered in <ref href="#rule_4__subrule_1__cl_ii">clause (ii) of sub- rule (1)</ref> and <ref href="#rule_4__subrule_1__cl_iii__subcl_a">sub-clause (a) of clause (iii) of sub-rule (1)</ref>, that is, unlisted companies having net worth of rupees two hundred and fifty crore or more but less than rupees five hundred crore.</p>
+                <p>companies other than those covered in <ref href="#rule_4__subrule_1__cl_ii">clause (ii) of sub-rule (1)</ref> and <ref href="#rule_4__subrule_1__cl_iii__subcl_a">sub-clause (a) of clause (iii) of sub-rule (1)</ref>, that is, unlisted companies having net worth of rupees two hundred and fifty crore or more but less than rupees five hundred crore.</p>
               </content>
             </subclause>
             <subclause eId="rule_4__subrule_1__cl_iii__subcl_c">
               <num>(c)</num>
               <content>
-                <p>holding, subsidiary, joint venture or associate companies of companies covered under <ref href="#rule_4__subrule_1__cl_iii__subcl_a">sub-clause (a) of clause (iii) of sub- rule (1)</ref> and <ref href="#rule_4__subrule_1__cl_iii__subcl_b">sub-clause (b) of clause (iii) of sub- rule (1)</ref>, as the case may be:</p>
+                <p>holding, subsidiary, joint venture or associate companies of companies covered under <ref href="#rule_4__subrule_1__cl_iii__subcl_a">sub-clause (a) of clause (iii) of sub-rule (1)</ref> and <ref href="#rule_4__subrule_1__cl_iii__subcl_b">sub-clause (b) of clause (iii) of sub-rule (1)</ref>, as the case may be:</p>
               </content>
             </subclause>
           </clause>
@@ -1270,7 +1270,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2015/111E/eng@2026-08-12/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2015/111E/eng@2026-08-12.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -1764,7 +1764,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2015/111E/eng@2026-08-12/!schedule_1A.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2015/111E/eng@2026-08-12.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

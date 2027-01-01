@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2009/780E/eng@2024-02-26/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2009/780E/eng@2024-02-26.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -70,17 +70,13 @@
       </references>
     </meta>
     <preface>
-      <p>
-        <docDate date="2009-10-27">[PART II - SEC. 3(i)]</docDate>
-      </p>
       <p class="docType">NOTIFICATION</p>
       <p>
-        <docDate date="2009-10-27">New Delhi, the 27® October, 2009</docDate>
+        <docDate date="2009-10-27">New Delhi, the 27th October, 2009</docDate>
       </p>
     </preface>
     <preamble>
-      <p>G.S.R. 780 (E).— In exercise of the powers conferred by clause (y) of sub-section (2) of section</p>
-      <p>87, read with <ref href="/akn/in/act/2000/21/~sec_69__subsec_2">sub-section (2) of section 69 of the Information Technology Act, 2000</ref> (21 of 2000), the Central Government hereby makes the following rules, namely:</p>
+      <p>G.S.R. 780 (E).— In exercise of the powers conferred by <ref href="/akn/in/act/2000/21/~sec_87__subsec_2__cl_y">clause (y) of sub-section (2) of section 87</ref>, read with <ref href="/akn/in/act/2000/21/~sec_69__subsec_2">sub-section (2) of section 69 of the Information Technology Act, 2000</ref> (21 of 2000), the Central Government hereby makes the following rules, namely:</p>
     </preamble>
     <body>
       <rule eId="rule_1" period="#tg_1">
@@ -115,15 +111,13 @@
         <clause eId="rule_2__cl_b">
           <num>(b)</num>
           <content>
-            <p>"communication" means dissemination, transmission, carriage of information or signal in some</p>
-            <p>manner and include both a direct communication and an indirect communication";</p>
+            <p>"communication" means dissemination, transmission, carriage of information or signal in some manner and include both a direct communication and an indirect communication";</p>
           </content>
         </clause>
         <clause eId="rule_2__cl_c">
           <num>(c)</num>
           <content>
-            <p>“communication link" means the use of satellite, microwave, radio, terrestrial line, wire, wireless</p>
-            <p>or any other communication media to inter-connect computer resource;</p>
+            <p>“communication link" means the use of satellite, microwave, radio, terrestrial line, wire, wireless or any other communication media to inter-connect computer resource;</p>
           </content>
         </clause>
         <clause eId="rule_2__cl_d">
@@ -153,8 +147,7 @@
         <clause eId="rule_2__cl_f">
           <num>(f)</num>
           <content>
-            <p>"decryption" means the process of conversion of information in non-intelligible form to an</p>
-            <p>intelligible form via a mathematical formula, code, password or algorithm or a combination thereof;</p>
+            <p>"decryption" means the process of conversion of information in non-intelligible form to an intelligible form via a mathematical formula, code, password or algorithm or a combination thereof;</p>
           </content>
         </clause>
         <clause eId="rule_2__cl_g">
@@ -183,7 +176,7 @@
           <subclause eId="rule_2__cl_h__subcl_i">
             <num>(i)</num>
             <content>
-              <p>disclose a decryption key, or</p>
+              <p>disclose a decryption key; or</p>
             </content>
           </subclause>
           <subclause eId="rule_2__cl_h__subcl_ii">
@@ -214,8 +207,7 @@
         <clause eId="rule_2__cl_j">
           <num>(j)</num>
           <content>
-            <p>“decryption key holder" means any person who deploys the decryption mechanism and who is</p>
-            <p>in possession of a decryption key for purposes of subsequent decryption of encrypted information relating to direct or indirect communications;</p>
+            <p>“decryption key holder" means any person who deploys the decryption mechanism and who is in possession of a decryption key for purposes of subsequent decryption of encrypted information relating to direct or indirect communications;</p>
           </content>
         </clause>
         <clause eId="rule_2__cl_k">
@@ -227,10 +219,7 @@
         <clause eId="rule_2__cl_l">
           <num>(l)</num>
           <intro>
-            <p>“intercept" with its grammatical variations and cognate expressions, means the aural or other</p>
-            <p>acquisition of the contents of any information through the use of any means, including an</p>
-            <p>interception device, so as to make some or all of the contents of a information available to a</p>
-            <p>person other than the sender or recipient or intended recipient of that communication, and includes—</p>
+            <p>“intercept" with its grammatical variations and cognate expressions, means the aural or other acquisition of the contents of any information through the use of any means, including an interception device, so as to make some or all of the contents of a information available to a person other than the sender or recipient or intended recipient of that communication, and includes—</p>
           </intro>
           <clause eId="rule_2__cl_l__cl_a">
             <num>(a)</num>
@@ -254,10 +243,7 @@
         <clause eId="rule_2__cl_m">
           <num>(m)</num>
           <content>
-            <p>“interception device" means any electronic, mechanical, electro-mechanical, electro-magnetic.</p>
-            <p>optical or other instrument, device, equipment or apparatus which is used or can be used,</p>
-            <p>whether by itself or in combination with any other instrument, device, equipment or apparatus,</p>
-            <p>to intercept any information; and any reference to an “interception device” includes, where applicable, a reference to a “monitoring device";</p>
+            <p>“interception device" means any electronic, mechanical, electro-mechanical, electro-magnetic, optical or other instrument, device, equipment or apparatus which is used or can be used, whether by itself or in combination with any other instrument, device, equipment or apparatus, to intercept any information; and any reference to an “interception device” includes, where applicable, a reference to a “monitoring device";</p>
           </content>
         </clause>
         <clause eId="rule_2__cl_n">
@@ -269,8 +255,7 @@
         <clause eId="rule_2__cl_o">
           <num>(o)</num>
           <content>
-            <p>"monitor" with its grammatical variations and cognate expressions, includes to view or to</p>
-            <p>inspect or listen to or record information by means of a monitoring device;</p>
+            <p>"monitor" with its grammatical variations and cognate expressions, includes to view or to inspect or listen to or record information by means of a monitoring device;</p>
           </content>
         </clause>
         <clause eId="rule_2__cl_p">
@@ -294,7 +279,7 @@
         </intro>
         <proviso eId="rule_3__proviso_1">
           <content>
-            <p>Provided that in an unavoidable circumstances, such order may be issued by an officer, not below the rank of the Joint Secretary to the Government of india, who has been duly authorised by the competent authority:</p>
+            <p>Provided that in an unavoidable circumstances, such order may be issued by an officer, not below the rank of the Joint Secretary to the Government of India, who has been duly authorised by the competent authority:</p>
           </content>
         </proviso>
         <proviso eId="rule_3__proviso_2">
@@ -304,7 +289,7 @@
           <subclause eId="rule_3__proviso_2__subcl_i">
             <num>(i)</num>
             <content>
-              <p>) in remote areas, where obtaining of prior directions for interception or monitoring or decryption of information is not feasible, or</p>
+              <p>) in remote areas, where obtaining of prior directions for interception or monitoring or decryption of information is not feasible; or</p>
             </content>
           </subclause>
           <subclause eId="rule_3__proviso_2__subcl_ii">
@@ -314,7 +299,7 @@
             </content>
           </subclause>
           <wrapUp>
-            <p>the interception or monitoring or decryption of any information generated, transmitted, received or stored in any computer resource may be carried out with the prior approval of the Head or the second senior most officer of the security and law enforcement agency (hereinafter referred to as the said security agency) at the Central level and the officer authorised in this behalf, not below the rank of the inspector General of Police or an officer of equivalent rank, at the State or Union territory level:</p>
+            <p>the interception or monitoring or decryption of any information generated, transmitted, received or stored in any computer resource may be carried out with the prior approval of the Head or the second senior most officer of the security and law enforcement agency (hereinafter referred to as the said security agency) at the Central level and the officer authorised in this behalf, not below the rank of the Inspector General of Police or an officer of equivalent rank, at the State or Union territory level:</p>
           </wrapUp>
         </proviso>
         <proviso eId="rule_3__proviso_3">
@@ -327,7 +312,7 @@
         <num>4.</num>
         <heading>Authorisation of agency of Government</heading>
         <content>
-          <p>The competent authority may authorise an agency of the Government to intercept, monitor or decrypt information generaled, transmitted, received or stored in any computer resource for the purpose specified in <ref href="/akn/in/act/2000/21/~sec_69__subsec_1">sub-section (1) of section 69 of the Act</ref>.</p>
+          <p>The competent authority may authorise an agency of the Government to intercept, monitor or decrypt information generated, transmitted, received or stored in any computer resource for the purpose specified in <ref href="/akn/in/act/2000/21/~sec_69__subsec_1">sub-section (1) of section 69 of the Act</ref>.</p>
         </content>
       </rule>
       <rule eId="rule_5" period="#tg_1">
@@ -443,7 +428,7 @@
         <clause eId="rule_17__cl_a">
           <num>(a)</num>
           <content>
-            <p>disclose the decryption key, or</p>
+            <p>disclose the decryption key; or</p>
           </content>
         </clause>
         <clause eId="rule_17__cl_b">
@@ -481,7 +466,7 @@
         <subclause eId="rule_19__subcl_i">
           <num>(i)</num>
           <content>
-            <p>the installation of equipment of the agency authorised under <ref href="#rule_4">rule 4</ref> for the purposes of interception or monitoring or decryption or accessing stored information in accordance with directions by the nodal officer, or</p>
+            <p>the installation of equipment of the agency authorised under <ref href="#rule_4">rule 4</ref> for the purposes of interception or monitoring or decryption or accessing stored information in accordance with directions by the nodal officer; or</p>
           </content>
         </subclause>
         <subclause eId="rule_19__subcl_ii">
@@ -514,7 +499,7 @@
         <num>21.</num>
         <heading>Responsibility of intermediary</heading>
         <content>
-          <p>The intermediary or person in-charge of computer resources shall be responsible for any action of their employees also and in case of violation pertaining to maintenance of secrecy and confidentiality of information or any unauthorised interception or monitoring or decryption of information, the intermediary or person in-charge of computer resources shall be liable for any action under the relevant provisions of the laws for the time being in force.,</p>
+          <p>The intermediary or person in-charge of computer resources shall be responsible for any action of their employees also and in case of violation pertaining to maintenance of secrecy and confidentiality of information or any unauthorised interception or monitoring or decryption of information, the intermediary or person in-charge of computer resources shall be liable for any action under the relevant provisions of the laws for the time being in force..</p>
         </content>
       </rule>
       <rule eId="rule_22" period="#tg_1">
@@ -612,7 +597,7 @@
         <subrule eId="rule_24__subrule_3">
           <num>(3)</num>
           <content>
-            <p>The intermediary or the person in-charge of computer resource and its employees shall maintain strict secrecy and confidentiality of information while performing the actions specified under sub. <ref href="#rule_2">rule (2)</ref>.</p>
+            <p>The intermediary or the person in-charge of computer resource and its employees shall maintain strict secrecy and confidentiality of information while performing the actions specified under <ref href="#rule_24__subrule_2">sub-rule (2)</ref>.</p>
           </content>
         </subrule>
       </rule>
@@ -640,11 +625,17 @@
         <subrule eId="rule_25__subrule_4">
           <num>(4)</num>
           <content>
-            <p>Save as otherwise provided in <ref href="#rule_25__subrule_2">sub-rule (2)</ref>, strict confidentiality shall be maintained in respect of direction for interception, monitoring or decryption issued by concerned competent authority or the nodal officers. contravenes provisions of these rules shall be proceeded against and punished accordingly under. the relevant provisions of the Act for the time being in force.</p>
+            <p>Save as otherwise provided in <ref href="#rule_25__subrule_2">sub-rule (2)</ref>, strict confidentiality shall be maintained in respect of direction for interception, monitoring or decryption issued by concerned competent authority or the nodal officers.</p>
           </content>
         </subrule>
         <subrule eId="rule_25__subrule_5">
           <num>(5)</num>
+          <content>
+            <p>Any intermediary or its employees or person in-charge of computer resource who contravenes provisions of these rules shall be proceeded against and punished accordingly under. the relevant provisions of the Act for the time being in force.</p>
+          </content>
+        </subrule>
+        <subrule eId="rule_25__subrule_6">
+          <num>(6)</num>
           <content>
             <p>Whenever asked for by the concerned security agency at the Centre, the security agencies at the State and the Union territory level shall promptly share any information which they may have obtained following directions for interception or monitoring or decryption of any information generated, transmitted, received or stored in any computer resource under <ref href="#rule_3">rule 3</ref>, with the security agency at the Centre.</p>
           </content>

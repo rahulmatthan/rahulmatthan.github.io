@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -203,7 +203,7 @@
             <destination href="#rule_13__ver_20160923" />
             <force period="#tg_45" />
             <old href="#rule_13__ver_20140724">
-              <h:p>13. [Return of changes in shareholding position of promoters and top ten shareholders] Every listed company shall file with the Registrar, a return in Form No.MGT.10 along with the fee with respect to changes relating to either increase or decrease of two percent or more in the shareholding position of promoters and top ten shareholders of the company in each case,, within fifteen days of such change. Explanation.-</h:p>
+              <h:p>13. [Return of changes in shareholding position of promoters and top ten shareholders] Every listed company shall file with the Registrar, a return in Form No.MGT.10 along with the fee with respect to changes relating to either increase or decrease of two percent or more in the shareholding position of promoters and top ten shareholders of the company in each case, within fifteen days of such change. Explanation.-</h:p>
             </old>
             <new href="#rule_13__ver_20160923">
               <h:p>13. Every listed company shall file with the Registrar, a return in Form No. MGT.10, with respect to changes in the shareholding position of promoters and top ten shareholders of the company, in each case, representing increase or decrease by two per cent or more of the paid-up share capital of the company, within fifteen days of such change.</h:p>
@@ -1208,8 +1208,7 @@
         <hcontainer eId="rule_13__ver_20140401__hcontainer_1" name="explanation">
           <num>Explanation.-</num>
           <content>
-            <p>For the purpose of this sub-rule, the the expression “change” means increase or</p>
-            <p>decrease by two percent or more in the shareholding of each of the promoters and each of the top ten shareholders of the company.</p>
+            <p>For the purpose of this sub-rule, the the expression “change” means increase or decrease by two percent or more in the shareholding of each of the promoters and each of the top ten shareholders of the company.</p>
           </content>
         </hcontainer>
       </rule>
@@ -1217,7 +1216,7 @@
         <num>13.</num>
         <heading>Return of changes in shareholding position of promoters and top ten shareholders</heading>
         <intro>
-          <p>Every listed company shall file with the Registrar, a return in Form No.MGT.10 along with the fee with respect to changes relating to either increase or decrease of two percent or more in the shareholding position of promoters and top ten shareholders of the company in each case,, within fifteen days of such change.</p>
+          <p>Every listed company shall file with the Registrar, a return in Form No.MGT.10 along with the fee with respect to changes relating to either increase or decrease of two percent or more in the shareholding position of promoters and top ten shareholders of the company in each case, within fifteen days of such change.</p>
         </intro>
         <hcontainer eId="rule_13__ver_20140724__hcontainer_1" name="explanation" period="#tg_38" status="removed">
           <num>Explanation.-</num>
@@ -3288,7 +3287,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -3370,7 +3369,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_2.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -3426,7 +3425,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_3_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -3491,7 +3490,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_3.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -3583,7 +3582,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_4.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -3669,7 +3668,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_5.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -3734,7 +3733,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_6_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -3796,7 +3795,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_6_20160923.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -3982,7 +3981,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_6_20180219.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -4163,7 +4162,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_6.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -4267,7 +4266,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_7_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -4765,7 +4764,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_7_20150831.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5160,7 +5159,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_7_20151116.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5441,7 +5440,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_7_20210308.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5732,7 +5731,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_7.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -6010,7 +6009,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_7A_20210308.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -6244,7 +6243,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_7A.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -6461,7 +6460,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_8.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -6527,7 +6526,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_9.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -6657,7 +6656,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_10_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -6724,7 +6723,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_10.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -6765,7 +6764,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_11.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -6820,7 +6819,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_12.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -6869,7 +6868,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_13.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -6934,7 +6933,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_14_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -7063,7 +7062,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_14.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -7213,7 +7212,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_15_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -7270,7 +7269,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_15_20180219.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -7341,7 +7340,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/260E/eng@2025-07-14/!schedule_15.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/260E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

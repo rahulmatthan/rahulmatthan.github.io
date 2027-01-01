@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2011/314E/eng@2021-02-25/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2011/314E/eng@2021-02-25.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -540,7 +540,7 @@
       </p>
     </preface>
     <preamble>
-      <p>G.S.R. 314(E).— In exercise of the powers conferred by clause (zg) of subsection (2) of <ref href="/akn/in/act/2000/21/~sec_87">section 87</ref> read with <ref href="/akn/in/act/2000/21/~sec_79__subsec_2">sub-section (2) of section 79 of the Information Technology Act, 2000</ref> (21 of 2000), the Central Government hereby makes the following rules, namely.-</p>
+      <p>G.S.R. 314(E).— In exercise of the powers conferred by <ref href="/akn/in/act/2000/21/~sec_87__subsec_2__cl_zg">clause (zg) of sub-section (2) of section 87</ref> read with <ref href="/akn/in/act/2000/21/~sec_79__subsec_2">sub-section (2) of section 79 of the Information Technology Act, 2000</ref> (21 of 2000), the Central Government hereby makes the following rules, namely: —</p>
     </preamble>
     <body>
       <rule eId="rule_1" period="#tg_1">
@@ -555,7 +555,7 @@
         <subrule eId="rule_1__subrule_2">
           <num>(2)</num>
           <content>
-            <p>They shall come into force on the date of their publication in the Official Gazette</p>
+            <p>They shall come into force on the date of their publication in the Official Gazette.</p>
           </content>
         </subrule>
       </rule>
@@ -576,19 +576,19 @@
           <clause eId="rule_2__subrule_1__cl_b">
             <num>(b)</num>
             <content>
-              <p>"Communication link” means a connection between a hyperlink or graphical element (button, drawing, image) and one or more such items in the same or different electronic document wherein upon clicking on a hyperlinked item, the user is automatically transferred to the other end of the hyperlink which could be another document website or graphical element.</p>
+              <p>"Communication link” means a connection between a hypertext or graphical element (button, drawing, image) and one or more such items in the same or different electronic document wherein upon clicking on a hyperlinked item, the user is automatically transferred to the other end of the hyperlink which could be another document or another website or graphical element.</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_c">
             <num>(c)</num>
             <content>
-              <p>"Computer resource” means computer resources as defined in <ref href="/akn/in/act/2000/21/~sec_2__subsec_1__cl_k">clause (k) of sub-section (1) of section 2 of the Act</ref>;</p>
+              <p>"Computer resource” means computer resource as defined in <ref href="/akn/in/act/2000/21/~sec_2__subsec_1__cl_k">clause (k) of sub-section (1) of section 2 of the Act</ref>;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_d">
             <num>(d)</num>
             <content>
-              <p>"Cyber security incidnt” means any real or suspected adverse event in relation to cyber security that violates an explicity or implicity applicable security policy resulting in unauthotrised access, denial of service or disruption, unauthorised use of a computer resource for processing or storage of information or changes to data, information without authorisation;</p>
+              <p>"Cyber security incident” means any real or suspected adverse event in relation to cyber security that violates an explicitly or implicitly applicable security policy resulting in unauthorised access, denial of service or disruption, unauthorised use of a computer resource for processing or storage of information or changes to data, information without authorisation;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_e">
@@ -606,7 +606,7 @@
           <clause eId="rule_2__subrule_1__cl_g">
             <num>(g)</num>
             <content>
-              <p>"Indian Computer Emergency Response Team” means the Indian Computer Emergency Response Team appointed under sub section (1) <ref href="/akn/in/act/2000/21/~sec_70">section 70</ref> (B) of the Act;</p>
+              <p>"Indian Computer Emergency Response Team” means the Indian Computer Emergency Response Team appointed under <ref href="/akn/in/act/2000/21/~sec_70B__subsec_1">sub section (1) of section 70(B) of the Act</ref>;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_h">
@@ -631,47 +631,37 @@
         <subrule eId="rule_2__subrule_2">
           <num>(2)</num>
           <content>
-            <p>Ail other words and expressions used and not defined in these rules but defined in the Act shall have the meanings respectively assigned to them in the Act.</p>
+            <p>All other words and expressions used and not defined in these rules but defined in the Act shall have the meanings respectively assigned to them in the Act.</p>
           </content>
         </subrule>
       </rule>
       <rule eId="rule_3" period="#tg_1">
         <num>3.</num>
-        <heading>Due diligence to he observed by intermediary</heading>
+        <heading>Due diligence to be observed by intermediary</heading>
         <intro>
-          <p>The intermediary shall observe following</p>
-          <p>due diligence while discharging his duties, namely : —</p>
+          <p>The intermediary shall observe following due diligence while discharging his duties, namely : —</p>
         </intro>
         <subrule eId="rule_3__subrule_1">
           <num>(1)</num>
           <content>
-            <p>The intermediary shall publish the rules and regulations, privacy policy and</p>
-            <p>user agreement for access-or usage of the intermediary's computer resource by</p>
-            <p>any person.</p>
+            <p>The intermediary shall publish the rules and regulations, privacy policy and user agreement for access or usage of the intermediary's computer resource by any person.</p>
           </content>
         </subrule>
         <subrule eId="rule_3__subrule_2">
           <num>(2)</num>
           <intro>
-            <p>Such rules and regulations, terms and conditions or user agreement shall</p>
-            <p>inform the users of computer resource not to host, display, upload, modify,</p>
-            <p>publish, transmit, update or share any information that —</p>
+            <p>Such rules and regulations, terms and conditions or user agreement shall inform the users of computer resource not to host, display, upload, modify, publish, transmit, update or share any information that —</p>
           </intro>
           <clause eId="rule_3__subrule_2__cl_a">
             <num>(a)</num>
             <content>
-              <p>belongs to another person and to which the user does not have any right</p>
-              <p>to;</p>
+              <p>belongs to another person and to which the user does not have any right to;</p>
             </content>
           </clause>
           <clause eId="rule_3__subrule_2__cl_b">
             <num>(b)</num>
             <content>
-              <p>is grossly harmful, harassing, blasphemous defamatory, obscene,</p>
-              <p>pornographic, paedophilic, libellous, invasive of another's privacy,</p>
-              <p>hateful, or racially, ethnically objectionable, disparaging, relating or</p>
-              <p>encouraging money laundering or gambling, or otherwise unlawful in any</p>
-              <p>manner whatever;</p>
+              <p>is grossly harmful, harassing, blasphemous, defamatory, obscene, pornographic, paedophilic, libellous, invasive of another's privacy, hateful, or racially, ethnically objectionable, disparaging, relating or encouraging money laundering or gambling, or otherwise unlawful in any manner whatever;</p>
             </content>
           </clause>
           <clause eId="rule_3__subrule_2__cl_c">
@@ -695,9 +685,7 @@
           <clause eId="rule_3__subrule_2__cl_f">
             <num>(f)</num>
             <content>
-              <p>deceives or misleads the addressee about the origin of such messages or</p>
-              <p>communicates any information which is grossly offensive or menacing in</p>
-              <p>nature;</p>
+              <p>deceives or misleads the addressee about the origin of such messages or communicates any information which is grossly offensive or menacing in nature;</p>
             </content>
           </clause>
           <clause eId="rule_3__subrule_2__cl_g">
@@ -715,14 +703,14 @@
           <clause eId="rule_3__subrule_2__cl_i">
             <num>(i)</num>
             <content>
-              <p>threatens the unity, integrity, defence, security or sovereignty of India, friendly relations with foreign states, or public order or causes incitement to the commission of any cognisable offence or prevents investigation of any offence or is insulting any other nation</p>
+              <p>threatens the unity, integrity, defence, security or sovereignty of India, friendly relations with foreign states, or or public order or causes incitement to the commission of any cognisable offence or prevents investigation of any offence or is insulting any other nation.</p>
             </content>
           </clause>
         </subrule>
         <subrule eId="rule_3__subrule_3">
           <num>(3)</num>
           <intro>
-            <p>The intermediary shall not knowingly host or publish any information or shall not initiate the transmission, select the receiver of transmission, and select or modify the information contained in the transmission as specified in <ref href="#rule_3__subrule_2">sub-rule (2)</ref>: provided that the following actions by an intermediary shall not amount to hosing, publishing, editing or storing of any such information as specified in sub-rule: (2) —</p>
+            <p>The intermediary shall not knowingly host or publish any information or shall not initiate the transmission, select the receiver of transmission, and select or modify the information contained in the transmission as specified in <ref href="#rule_3__subrule_2">sub-rule (2)</ref>: provided that the following actions by an intermediary shall not amount to hosting, publishing, editing or storing of any such information as specified in <ref href="#rule_3__subrule_2">sub-rule (2)</ref> —</p>
           </intro>
           <clause eId="rule_3__subrule_3__cl_a">
             <num>(a)</num>
@@ -740,13 +728,13 @@
         <subrule eId="rule_3__subrule_4">
           <num>(4)</num>
           <content>
-            <p>The intermediary, on whose computer system the information is stored or hosted or published, upon obtaining knowledge by itself or been brought to actual knowledge by an affected person in writing or through email signed with electronic signature about any such information as mentioned in <ref href="#rule_3__subrule_2">sub-rule (2)</ref> above, shall act within thirty six hours and where applicable, work with user or owner of such information to disable such information that is in contravention of <ref href="#rule_3__subrule_2">sub-rule (2)</ref>. Further the intermediary shall preserve such information and associated records for at least ninety days for investigation purposes,</p>
+            <p>The intermediary, on whose computer system the information is stored or hosted or published, upon obtaining knowledge by itself or been brought to actual knowledge by an affected person in writing or through email signed with electronic signature about any such information as mentioned in <ref href="#rule_3__subrule_2">sub-rule (2)</ref> above, shall act within thirty six hours and where applicable, work with user or owner of such information to disable such information that is in contravention of <ref href="#rule_3__subrule_2">sub-rule (2)</ref>. Further the intermediary shall preserve such information and associated records for at least ninety days for investigation purposes.</p>
           </content>
         </subrule>
         <subrule eId="rule_3__subrule_5">
           <num>(5)</num>
           <content>
-            <p>The Intermediary shall inform its users that in case of non-compliance with rules and regulations, user agreement and privacy policy for access or usage of intermediary computer resource, the Intermediary has the right to immediately terminate the access or usage lights of the users to the computer resource of Intermediary and remove non-compliant information..</p>
+            <p>The Intermediary shall inform its users that in case of non-compliance with rules and regulations, user agreement and privacy policy for access or usage of intermediary computer resource, the Intermediary has the right to immediately terminate the access or usage rights of the users to the computer resource of Intermediary and remove non-compliant information..</p>
           </content>
         </subrule>
         <subrule eId="rule_3__subrule_6">
@@ -758,13 +746,13 @@
         <subrule eId="rule_3__subrule_7">
           <num>(7)</num>
           <content>
-            <p>When required by lawful order, the intermediary shall provide information or any such assistance to Government Agencies who are lawfully authorised for investigative, protective, cyber security activity. The information or any such assistance shall be provided for the purpose of verification of identity, or for prevention, detection, investigation, prosecution, cyber security incidents and punishment of offences under any law for the time being in force, on a request in writing staling clearly the purpose of seeking such information or any such assistance.</p>
+            <p>When required by lawful order, the intermediary shall provide information or any such assistance to Government Agencies who are lawfully authorised for investigative, protective, cyber security activity. The information or any such assistance shall be provided for the purpose of verification of identity, or for prevention, detection, investigation, prosecution, cyber security incidents and punishment of offences under any law for the time being in force, on a request in writing stating clearly the purpose of seeking such information or any such assistance.</p>
           </content>
         </subrule>
         <subrule eId="rule_3__subrule_8">
           <num>(8)</num>
           <content>
-            <p>The intermediary shall take all reasonable measures to secure its computer resource and information contained therein following the reasonable security practices and procedures as prescribed in the Information Technology (Reasonable security practices and procedures and sensitive personal Information) Rules, 2011.</p>
+            <p>The intermediary shall take all reasonable measures to secure its computer resource and information contained therein following the reasonable security practices and procedures as prescribed in the Information Technology (Reasonable security practices and procedures and sensitive personal information) Rules, 2011.</p>
           </content>
         </subrule>
         <subrule eId="rule_3__subrule_9">
@@ -776,7 +764,7 @@
         <subrule eId="rule_3__subrule_10">
           <num>(10)</num>
           <content>
-            <p>The intermediary shall not knowingly deploy or install or modify the technical configuration of computer resource or become party to any such act which may change or has the potential to change the normal course of operation of the computer resource than what it is supposed to "perform thereby circumventing any law for the time being in force: provided that the intermediary may develop, produce, distribute or employ technological means for the sole purpose of performing the acts of securing the computer resource and information contained therein.</p>
+            <p>The intermediary shall not knowingly deploy or install or modify the technical configuration of computer resource or become party to any such act which may change or has the potential to change the normal course of operation of the computer resource than what it is supposed to perform thereby circumventing any law for the time being in force: provided that the intermediary may develop, produce, distribute or employ technological means for the sole purpose of performing the acts of securing the computer resource and information contained therein.</p>
           </content>
         </subrule>
         <subrule eId="rule_3__subrule_11">

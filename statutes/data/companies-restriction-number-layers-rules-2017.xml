@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -215,7 +215,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14/!schedule_1_20170921.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -256,10 +256,8 @@
               <num>3.</num>
               <intro>
                 <p>Layer wise details of subsidiary companies</p>
-                <p>SN Name of subsidiary CIN of subsidiary Name of holding CIN of holding Per centage of</p>
-                <p>company company company shares held by holding company Layer 1 1 SL1-1 2 SL1-2 3 SL1-3 Layer 2 …….. .. SL2-1 .. SL2-2 .. SL2-3 Layer 3.. ….. .. SL3-1 .. SL3-2 .. SL3-3 .Layer 4. ……. .. SL4-1 .. SL4-2 .. SL4-3 .. …… ..Upto last ….. ….. …. … …. layer</p>
-                <p>I (Name of director of the company signing the Form) am authorised by the Board of Directors of the company vide</p>
-                <p>resolution number _______ dated ________ (DD/MM/YYYY) to sign this form and declare that —</p>
+                <p>SN Name of subsidiary CIN of subsidiary Name of holding CIN of holding Per centage of company company company shares held by holding company Layer 1 1 SL1-1 2 SL1-2 3 SL1-3 Layer 2 …….. .. SL2-1 .. SL2-2 .. SL2-3 Layer 3.. ….. .. SL3-1 .. SL3-2 .. SL3-3 .Layer 4. ……. .. SL4-1 .. SL4-2 .. SL4-3 .. …… ..Upto last ….. ….. …. … …. layer</p>
+                <p>I (Name of director of the company signing the Form) am authorised by the Board of Directors of the company vide resolution number _______ dated ________ (DD/MM/YYYY) to sign this form and declare that —</p>
               </intro>
               <subparagraph eId="sched_1__ver_20170921__para_3__subpara_1">
                 <num>(1)</num>
@@ -308,7 +306,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2017/1176E/eng@2025-07-14.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

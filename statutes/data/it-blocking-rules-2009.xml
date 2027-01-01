@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2009/781E/eng@2009-10-27/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2009/781E/eng@2009-10-27.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -58,7 +58,7 @@
     <preface>
       <p class="docType">NOTIFICATION</p>
       <p>
-        <docDate date="2009-10-27">New Delhi, the 270 October, 2009</docDate>
+        <docDate date="2009-10-27">New Delhi, the 27th October, 2009</docDate>
       </p>
     </preface>
     <preamble>
@@ -164,7 +164,7 @@
         <num>3.</num>
         <heading>Designated Officer</heading>
         <content>
-          <p>The Central Government shall designate by notification in Official Gazette, an officer of the Central Government not below the rank of a Joint Secretary, as the ‘Designated Officer", for the purpose of issuing direction for blocking for access by the public any information generated, transmitted, received, stored or hosted in any computer resource under <ref href="/akn/in/act/2000/21/~sec_69A__subsec_2">sub-section (2) of section 69A of the Act</ref>.</p>
+          <p>The Central Government shall designate by notification in Official Gazette, an officer of the Central Government not below the rank of a Joint Secretary, as the “Designated Officer”, for the purpose of issuing direction for blocking for access by the public any information generated, transmitted, received, stored or hosted in any computer resource under <ref href="/akn/in/act/2000/21/~sec_69A__subsec_2">sub-section (2) of section 69A of the Act</ref>.</p>
         </content>
       </rule>
       <rule eId="rule_4" period="#tg_1">
@@ -273,23 +273,12 @@
         <subrule eId="rule_8__subrule_6">
           <num>(6)</num>
           <content>
-            <p>The Designated Officer, on approval of the request by the Secretary, Department of</p>
+            <p>The Designated Officer, on approval of the request by the Secretary, Department of Information Technology, shall direct any agency of the Government or the intermediary to block the offending information generated, transmitted, received, stored or hosted in their computer resource for public access within the time limit specified in the direction:</p>
           </content>
         </subrule>
-        <hcontainer name="continuation" eId="rule_8__wrap_1">
-          <content>
-            <p>Information Technology, shall direct any agency of the Government or the intermediary to block the</p>
-          </content>
-        </hcontainer>
-        <hcontainer name="continuation" eId="rule_8__wrap_2">
-          <content>
-            <p>offending information generated, transmitted, received, stored or hosted in their computer resource for public access within the time limit specified in the direction:</p>
-          </content>
-        </hcontainer>
         <proviso eId="rule_8__proviso_1">
           <content>
-            <p>Provided that in case the request of the Nodal Officer is not approved by the Secretary,</p>
-            <p>Department of Information Technology, the Designated Officer shall convey the same to such Nodal Officer.</p>
+            <p>Provided that in case the request of the Nodal Officer is not approved by the Secretary, Department of Information Technology, the Designated Officer shall convey the same to such Nodal Officer.</p>
           </content>
         </proviso>
       </rule>
@@ -299,87 +288,47 @@
         <subrule eId="rule_9__subrule_1">
           <num>(1)</num>
           <content>
-            <p>Notwithstanding anything contained in rules</p>
-            <p>7 and 8, the Designated Officer, in any case of emergency nature, for which no delay is acceptable, shall</p>
-            <p>examine the request and printed sample information and consider whether the request is within the scope</p>
-            <p>of sub-section(1) of <ref href="/akn/in/act/2000/21/~sec_69A">section 69A of the Act</ref> and it is necessary or expedient and justifiable to block such</p>
-            <p>information or part thereof and submit the request with specific recommendations in writing to Secretary, Department of Information Technology.</p>
+            <p>Notwithstanding anything contained in rules <ref href="#rule_7">7</ref> and <ref href="#rule_8">8</ref>, the Designated Officer, in any case of emergency nature, for which no delay is acceptable, shall examine the request and printed sample information and consider whether the request is within the scope of sub-section(1) of <ref href="/akn/in/act/2000/21/~sec_69A">section 69A of the Act</ref> and it is necessary or expedient and justifiable to block such information or part thereof and submit the request with specific recommendations in writing to Secretary, Department of Information Technology.</p>
           </content>
         </subrule>
         <subrule eId="rule_9__subrule_2">
           <num>(2)</num>
           <content>
-            <p>In a case of emergency nature, the Secretary, Department of information Technology may, if</p>
+            <p>In a case of emergency nature, the Secretary, Department of Information Technology may, if he is satisfied that it is necessary or expedient and justifiable for blocking for public access of any information or part thereof through any computer resource and after recording reasons in writing, as an interim measure issue such directions as he may consider necessary to such identified or identifiable persons or intermediary in control of such computer resource hosting such information or part thereof without giving him an opportunity of hearing.</p>
           </content>
         </subrule>
-        <hcontainer name="continuation" eId="rule_9__wrap_1">
-          <content>
-            <p>he is satisfied that it is necessary or expedient and justifiable for blocking for public access of any</p>
-          </content>
-        </hcontainer>
-        <hcontainer name="continuation" eId="rule_9__wrap_2">
-          <content>
-            <p>information or part thereof through any computer resource and after recording reasons in writing, as an</p>
-          </content>
-        </hcontainer>
-        <hcontainer name="continuation" eId="rule_9__wrap_3">
-          <content>
-            <p>interim measure issue such directions as he may consider necessary to such identified or identifiable</p>
-          </content>
-        </hcontainer>
-        <hcontainer name="continuation" eId="rule_9__wrap_4">
-          <content>
-            <p>persons or intermediary in control of such computer resource hosting such information or part thereof without giving him an opportunity of hearing.</p>
-          </content>
-        </hcontainer>
         <subrule eId="rule_9__subrule_3">
           <num>(3)</num>
           <content>
-            <p>The Designated Officer, at the earliest but not later than forty-eight hours of issue of direction</p>
+            <p>The Designated Officer, at the earliest but not later than forty-eight hours of issue of direction under <ref href="#rule_9__subrule_2">sub-rule (2)</ref>, shall bring the request before the committee referred to in <ref href="#rule_7">rule 7</ref> for its consideration and recommendation.</p>
           </content>
         </subrule>
-        <hcontainer name="continuation" eId="rule_9__wrap_5">
-          <content>
-            <p>under <ref href="#rule_9__subrule_2">sub-rule (2)</ref>, shall bring the request before the committee referred to in <ref href="#rule_7">rule 7</ref> for its consideration and recommendation.</p>
-          </content>
-        </hcontainer>
         <subrule eId="rule_9__subrule_4">
           <num>(4)</num>
           <content>
-            <p>On receipt of recommendations of committee, Secretary, Department of Information</p>
+            <p>On receipt of recommendations of committee, Secretary, Department of Information Technology, shall pass the final order as regard to approval of such request and in case the request for blocking is not approved by the Secretary, Department of Information Technology in his final order, the interim direction issued under <ref href="#rule_9__subrule_2">sub-rule (2)</ref> shall be revoked and the person or intermediary in control of such information shall be accordingly directed to unblock the information for public access.</p>
           </content>
         </subrule>
-        <wrapUp>
-          <p>Technology, shall pass the final order as regard to approval of such request and in case the request for</p>
-          <p>blocking is not approved by the Secretary, Department of Information Technology in his final order, the</p>
-          <p>interim direction issued under <ref href="#rule_9__subrule_2">sub-rule (2)</ref> shall be revoked and the person or intermediary in control of such information shall be accordingly directed to unblock the information for public access.</p>
-        </wrapUp>
       </rule>
       <rule eId="rule_10" period="#tg_1">
         <num>10.</num>
         <heading>Process of order of court for blocking of information</heading>
         <content>
-          <p>In case of an order from a competent</p>
-          <p>court in India for blocking of any information or part thereof generated, transmitted, received, stored or</p>
-          <p>hosted in a computer resource, the Designated Officer shall, immediately on receipt of certified copy of</p>
-          <p>the court order, submit it to the Secretary, Department of information Technology and initiate action as directed by the,court.</p>
+          <p>In case of an order from a competent court in India for blocking of any information or part thereof generated, transmitted, received, stored or hosted in a computer resource, the Designated Officer shall, immediately on receipt of certified copy of the court order, submit it to the Secretary, Department of Information Technology and initiate action as directed by the court.</p>
         </content>
       </rule>
       <rule eId="rule_11" period="#tg_1">
         <num>11.</num>
         <heading>Expeditious disposal of request</heading>
         <content>
-          <p>The request received from the Nodal Officer shall be decided</p>
-          <p>expeditiously which in no case shall be more than seven working days from the date of receipt of the request.</p>
+          <p>The request received from the Nodal Officer shall be decided expeditiously which in no case shall be more than seven working days from the date of receipt of the request.</p>
         </content>
       </rule>
       <rule eId="rule_12" period="#tg_1">
         <num>12.</num>
         <heading>Action for non-compliance of direction by intermediary</heading>
         <content>
-          <p>In case the intermediary fails to</p>
-          <p>comply with the direction issued to him under <ref href="#rule_9">rule 9</ref>, the Designated Officer shall, with the prior approval</p>
-          <p>of the Secretary, Department of Information Technology, initiate appropriate action as may be required to comply with the provisions of <ref href="/akn/in/act/2000/21/~sec_69A__subsec_3">sub-section (3) of section 69A of the Act</ref>.</p>
+          <p>In case the intermediary fails to comply with the direction issued to him under <ref href="#rule_9">rule 9</ref>, the Designated Officer shall, with the prior approval of the Secretary, Department of Information Technology, initiate appropriate action as may be required to comply with the provisions of <ref href="/akn/in/act/2000/21/~sec_69A__subsec_3">sub-section (3) of section 69A of the Act</ref>.</p>
         </content>
       </rule>
       <rule eId="rule_13" period="#tg_1">
@@ -388,9 +337,7 @@
         <subrule eId="rule_13__subrule_1">
           <num>(1)</num>
           <content>
-            <p>Every intermediary</p>
-            <p>shall designate at least one person to receive and handle the directions for blocking of access by the</p>
-            <p>public any information generated, transmitted, received, stored or hosted in any computer resource under these rules.</p>
+            <p>Every intermediary shall designate at least one person to receive and handle the directions for blocking of access by the public any information generated, transmitted, received, stored or hosted in any computer resource under these rules.</p>
           </content>
         </subrule>
         <subrule eId="rule_13__subrule_2">
@@ -404,7 +351,7 @@
         <num>14.</num>
         <heading>Meeting of Review Committee</heading>
         <content>
-          <p>The Review Committee shall meet at least once in two months and record its findings whether the directions issued under these rules are in accordance with the provisions of <ref href="/akn/in/act/2000/21/~sec_69A__subsec_1">sub-section (1) of section 69A of the Act</ref> and if is of the opinion that the directions are not in accordancs with the provisions referred to above, it may set aside the directions and issue order for unblocking of said information generated, transmitted, received, stored or hosted in a computer resource ‘for public access.</p>
+          <p>The Review Committee shall meet at least once in two months and record its findings whether the directions issued under these rules are in accordance with the provisions of <ref href="/akn/in/act/2000/21/~sec_69A__subsec_1">sub-section (1) of section 69A of the Act</ref> and if is of the opinion that the directions are not in accordance with the provisions referred to above, it may set aside the directions and issue order for unblocking of said information generated, transmitted, received, stored or hosted in a computer resource for public access.</p>
         </content>
       </rule>
       <rule eId="rule_15" period="#tg_1">
@@ -451,7 +398,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2009/781E/eng@2009-10-27/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2009/781E/eng@2009-10-27.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -461,7 +408,7 @@
             <p class="reference">[See rule 6(2)]</p>
           </preface>
           <mainBody>
-            <hcontainer name="intro" eId="sched_1__intro">
+            <hcontainer eId="sched_1__hcontainer_1" name="formPart">
               <content>
                 <p>A. Complaint</p>
               </content>
@@ -469,83 +416,104 @@
             <paragraph eId="sched_1__para_1">
               <num>1.</num>
               <content>
-                <p>Name of the complainant : _ (Person who has sent the complaint to the Ministry/Department/State Govt. /Nodal Officer)</p>
+                <p>Name of the complainant : ____</p>
+                <p>(Person who has sent the complaint to the Ministry/Department/State Govt. /Nodal Officer)</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__para_2">
               <num>2.</num>
               <content>
-                <p>Address _</p>
-                <p>City : __ - Pin Code: ___</p>
+                <p>Address ____</p>
+                <p>City : ____ Pin Code: ____</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__para_3">
               <num>3.</num>
               <content>
-                <p>Telephone: __ (prefix STD code)_4. Fax (if any) : _</p>
+                <p>Telephone: ____ (prefix STD code)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_4">
+              <num>4.</num>
+              <content>
+                <p>Fax (if any) : ____</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__para_5">
               <num>5.</num>
               <content>
-                <p>Mobile (if any): _</p>
+                <p>Mobile (if any): ____</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__para_6">
               <num>6.</num>
               <content>
-                <p>Email (if any): _</p>
-                <p>B : Details of website/ computer resource/intermediary/ offending Information hosted on the website (Please give details wherever known)</p>
+                <p>Email (if any): ____</p>
               </content>
             </paragraph>
+            <hcontainer eId="sched_1__hcontainer_2" name="formPart">
+              <content>
+                <p>B : Details of website/ computer resource/intermediary/ offending Information hosted on the website (Please give details wherever known)</p>
+              </content>
+            </hcontainer>
             <paragraph eId="sched_1__para_7">
               <num>7.</num>
               <content>
-                <p>URL / web address : _</p>
+                <p>URL / web address : ____</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__para_8">
               <num>8.</num>
               <content>
-                <p>IP Address : _</p>
+                <p>IP Address : ____</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__para_9">
               <num>9.</num>
               <content>
-                <p>Hyperlink : ___</p>
+                <p>Hyperlink : ____</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__para_10">
               <num>10.</num>
               <content>
-                <p>Server/Proxy Server address : _</p>
+                <p>Server/Proxy Server address : ____</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__para_11">
               <num>11.</num>
               <content>
-                <p>Name of the Intermediary : _</p>
+                <p>Name of the Intermediary : ____</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__para_12">
               <num>12.</num>
               <content>
-                <p>URL of the Intermediary : _</p>
+                <p>URL of the Intermediary : ____</p>
                 <p>(Please attach screenshot/printout of the offending information)</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__para_13">
               <num>13.</num>
               <content>
-                <p>Address or location of intermediary in case the intermediary is telecom service provider, network service provider, internet service provider, web-hosting service provider and cyber café or other form of intermediary for which information under points (7), (8), (9), (10). (11) and (12) are not available. C. Details of Request for blocking</p>
+                <p>Address or location of intermediary in case the intermediary is telecom service provider, network service provider, internet service provider, web-hosting service provider and cyber café or other form of intermediary for which information under points (7), (8), (9), (10), (11) and (12) are not available.</p>
               </content>
             </paragraph>
+            <hcontainer eId="sched_1__hcontainer_3" name="formPart">
+              <content>
+                <p>C. Details of Request for blocking</p>
+              </content>
+            </hcontainer>
             <paragraph eId="sched_1__para_14">
               <num>14.</num>
               <content>
-                <p>Recommendation/Comments of the Ministry/State Govt :</p>
-                <p>15: The level at which the comments/ recommendation have been approved (Please specify designation) :_</p>
+                <p>Recommendation/Comments of the Ministry/State Govt : ____</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_15">
+              <num>15.</num>
+              <content>
+                <p>The level at which the comments/ recommendation have been approved (Please specify designation) : ____</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__para_16">
@@ -562,29 +530,109 @@
               <subclause eId="sched_1__para_17__subcl_i">
                 <num>(i)</num>
                 <content>
-                  <p>Interest of sovereignty or integrity of India (i) Defence of India</p>
-                  <p>(iii) Security of the State</p>
-                  <p>(iv) Friendly relations with foreign States (v) Public order</p>
-                  <p>(vi) For preventing incitement to the commission of any cognisable offence relating to above</p>
+                  <p>Interest of sovereignty or integrity of India</p>
                 </content>
               </subclause>
-              <wrapUp>
-                <p>D. Details of the Nodal Officer, forwarding the complaint alongwith recommendation of the Ministry/State Govt. and related enclosures</p>
-              </wrapUp>
+              <subclause eId="sched_1__para_17__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>Defence of India</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_1__para_17__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>Security of the State</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_1__para_17__subcl_iv">
+                <num>(iv)</num>
+                <content>
+                  <p>Friendly relations with foreign States</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_1__para_17__subcl_v">
+                <num>(v)</num>
+                <content>
+                  <p>Public order</p>
+                </content>
+              </subclause>
+              <subclause eId="sched_1__para_17__subcl_vi">
+                <num>(vi)</num>
+                <content>
+                  <p>For preventing incitement to the commission of any cognisable offence relating to above</p>
+                </content>
+              </subclause>
             </paragraph>
+            <hcontainer eId="sched_1__hcontainer_4" name="formPart">
+              <content>
+                <p>D. Details of the Nodal Officer, forwarding the complaint alongwith recommendation of the Ministry/State Govt. and related enclosures</p>
+              </content>
+            </hcontainer>
             <paragraph eId="sched_1__para_18">
               <num>18.</num>
               <content>
-                <p>Name of the Nodal Officer: _ 19. Designation : ___ 20. organisation :_ 21. Address</p>
-                <p>City: _ Pin Code: _</p>
-                <p>22. Telephone: _ __(prefix STD code) 23. Fax (if any): _</p>
-                <p>24. Mobile (if any): _</p>
-                <p>25. Email (if any): _</p>
-                <p>E. Any other information :</p>
-                <p>F. Enclosures : 1. 2. 3.</p>
-                <p>Date : Place: Signature</p>
+                <p>Name of the Nodal Officer: ____</p>
               </content>
             </paragraph>
+            <paragraph eId="sched_1__para_19">
+              <num>19.</num>
+              <content>
+                <p>Designation : ____</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_20">
+              <num>20.</num>
+              <content>
+                <p>organisation : ____</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_21">
+              <num>21.</num>
+              <content>
+                <p>Address : ____</p>
+                <p>City : ____ Pin Code: ____</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_22">
+              <num>22.</num>
+              <content>
+                <p>Telephone: ____ (prefix STD code)</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_23">
+              <num>23.</num>
+              <content>
+                <p>Fax (if any): ____</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_24">
+              <num>24.</num>
+              <content>
+                <p>Mobile (if any): ____</p>
+              </content>
+            </paragraph>
+            <paragraph eId="sched_1__para_25">
+              <num>25.</num>
+              <content>
+                <p>Email (if any): ____</p>
+              </content>
+            </paragraph>
+            <hcontainer eId="sched_1__hcontainer_5" name="formPart">
+              <content>
+                <p>E. Any other information :</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__hcontainer_6" name="formPart">
+              <content>
+                <p>F. Enclosures : 1. 2. 3.</p>
+              </content>
+            </hcontainer>
+            <hcontainer eId="sched_1__hcontainer_7" name="formPart">
+              <content>
+                <p>Date : ____ Place: ____ Signature</p>
+              </content>
+            </hcontainer>
           </mainBody>
         </doc>
       </attachment>

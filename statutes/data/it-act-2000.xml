@@ -22,7 +22,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!main.xml" />
           <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -578,7 +578,7 @@
             <destination href="#chp_IX" />
             <force period="#tg_18" />
             <new>
-              <h:p>PENALITIES, COMPENSATION AND ADJUDICATION</h:p>
+              <h:p>PENALTIES, COMPENSATION AND ADJUDICATION</h:p>
             </new>
           </textualMod>
           <textualMod type="substitution" eId="mod_71" bnl:basis="stated">
@@ -648,7 +648,7 @@
             <destination href="#sec_46__subsec_5__cl_c" />
             <force period="#tg_18" />
             <new>
-              <h:p>(c) shall be deemed to be a civil court for purposes of Order XXI of the 5 of 1908. Civil Procedure Code, 1908.</h:p>
+              <h:p>(c) shall be deemed to be a civil court for purposes of Order XXI of the Civil Procedure Code, 1908.</h:p>
             </new>
           </textualMod>
           <textualMod type="repeal" eId="mod_80" bnl:basis="stated">
@@ -792,7 +792,7 @@
             <destination href="#sec_81__proviso_1" />
             <force period="#tg_18" />
             <new>
-              <h:p>Provided that nothing contained in this Act shall restrict any person from exercising any right conferred under the CopyrightAct, 1957 or the Patents Act, 1970.”. 14 of 1957. 39 of 1970.</h:p>
+              <h:p>Provided that nothing contained in this Act shall restrict any person from exercising any right conferred under the Copyright Act, 1957 or the Patents Act, 1970.</h:p>
             </new>
           </textualMod>
           <textualMod type="substitution" eId="mod_98" bnl:basis="stated">
@@ -855,8 +855,10 @@
           <textualMod type="insertion" eId="mod_106" bnl:basis="stated">
             <source href="#act_2009_10" />
             <destination href="#sec_87__subsec_2__cl_ma" />
-            <destination href="#sec_87__subsec_2__wrap_1" />
             <force period="#tg_18" />
+            <new>
+              <h:p>(ma) the form of application and fee for issue of Electronic Signature Certificate under section 35;</h:p>
+            </new>
           </textualMod>
           <textualMod type="insertion" eId="mod_107" bnl:basis="stated">
             <source href="#act_2009_10" />
@@ -1452,14 +1454,14 @@
         <docDate date="2000-06-09">[9th June, 2000]</docDate>
       </p>
       <longTitle>
-        <p>An Act to provide legal recognition for transactions carried out by means of electronic data interchange and other means of electronic communication, commonly referred to as "electronic commerce", which involve the use of alternatives to paper-based methods of communication and storage Of information, to facilitate electronic filing of documents with the Government agencies and further to amend the Indian Penal Code, the Indian Evidence Act, 1872, the Bankers' Books Evidence Act, 1891 and the Reserve Bank of India Act, 1934 and for matters connected therewith or incidental thereto.</p>
+        <p>An Act to provide legal recognition for transactions carried out by means of electronic data interchange and other means of electronic communication, commonly referred to as "electronic commerce", which involve the use of alternatives to paper-based methods of communication and storage of information, to facilitate electronic filing of documents with the Government agencies and further to amend the Indian Penal Code, the Indian Evidence Act, 1872, the Bankers' Books Evidence Act, 1891 and the Reserve Bank of India Act, 1934 and for matters connected therewith or incidental thereto.</p>
       </longTitle>
     </preface>
     <preamble>
       <p>WHEREAS the General Assembly of the United Nations by resolution A/RES/51/162, dated the 30th January, 1997 has adopted the Model Law on Electronic Commerce adopted by the United Nations Commission on International Trade Law;</p>
       <p>AND WHEREAS the said resolution recommends inter alia that all States give favourable consideration to the said Model Law when they enact or revise their laws, in view of the need for uniformity of the law applicable to alternatives to paper-based methods of communication and storage of information;</p>
       <p>AND WHEREAS it is considered necessary to give effect to the said resolution and to promote efficient delivery of Government services by means of reliable electronic records.</p>
-      <p>B E it enacted by Parliament in the Fifty-first Year of the Republic of India as follows:—</p>
+      <p>BE it enacted by Parliament in the Fifty-first Year of the Republic of India as follows:—</p>
     </preamble>
     <body>
       <chapter eId="chp_I">
@@ -1688,8 +1690,7 @@
             <clause eId="sec_2__subsec_1__cl_ta">
               <num>(ta)</num>
               <content>
-                <p>“electronic signature” means authentication of any electronic record by a subscriber by means of the electronic technique specified in the Second</p>
-                <p>Schedule and includes digital signature;</p>
+                <p>“electronic signature” means authentication of any electronic record by a subscriber by means of the electronic technique specified in <ref href="#sched_2">the Second Schedule</ref> and includes digital signature;</p>
               </content>
             </clause>
             <clause eId="sec_2__subsec_1__cl_tb">
@@ -1853,7 +1854,7 @@
             <hcontainer eId="sec_3__subsec_2__hcontainer_1" name="explanation">
               <num>Explanation.—</num>
               <intro>
-                <p>For the purposes of this sub-section, "hash function" means an algorithm mapping or translation of one sequence of bits into another, generally smaller, set known'as "hash result" such that an electronic record yields the same hash result every time the algorithm is executed with the same electronic record as its input making it computationally infeasible—</p>
+                <p>For the purposes of this sub-section, "hash function" means an algorithm mapping or translation of one sequence of bits into another, generally smaller, set known as "hash result" such that an electronic record yields the same hash result every time the algorithm is executed with the same electronic record as its input making it computationally infeasible—</p>
               </intro>
               <clause eId="sec_3__subsec_2__hcontainer_1__cl_a">
                 <num>(a)</num>
@@ -1942,7 +1943,7 @@
           <subsection eId="sec_3A__subsec_3">
             <num>(3)</num>
             <content>
-              <p>The Centra! Government may prescribe the procedure for the purpose of ascertaining whether electronic signature is that of the person by whom it is purported to have been affixed or authenticated.</p>
+              <p>The Central Government may prescribe the procedure for the purpose of ascertaining whether electronic signature is that of the person by whom it is purported to have been affixed or authenticated.</p>
             </content>
           </subsection>
           <subsection eId="sec_3A__subsec_4">
@@ -2351,15 +2352,25 @@
           <heading>Secure electronic signature</heading>
           <intro>
             <p>An electronic signature shall be deemed to be a secure electronic signature if</p>
-            <p>(f) the signature creation data, at the time of affixing signature, was under the exclusive control of signatory and no other person; and</p>
-            <p>(ii) the signature creation data was stored and affixed in such exclusive manner as may be prescribed.</p>
           </intro>
-          <hcontainer eId="sec_15__hcontainer_1" name="explanation">
-            <num>Explanation.—</num>
+          <subclause eId="sec_15__subcl_i">
+            <num>(i)</num>
             <content>
-              <p>In case of digital signature, the “signature creation data” means the private key of the subscriber.</p>
+              <p>the signature creation data, at the time of affixing signature, was under the exclusive control of signatory and no other person; and</p>
             </content>
-          </hcontainer>
+          </subclause>
+          <subclause eId="sec_15__subcl_ii">
+            <num>(ii)</num>
+            <intro>
+              <p>the signature creation data was stored and affixed in such exclusive manner as may be prescribed.</p>
+            </intro>
+            <hcontainer eId="sec_15__subcl_ii__hcontainer_1" name="explanation">
+              <num>Explanation.—</num>
+              <content>
+                <p>In case of digital signature, the “signature creation data” means the private key of the subscriber.</p>
+              </content>
+            </hcontainer>
+          </subclause>
         </section>
         <section eId="sec_16" period="#tg_2">
           <num>16.</num>
@@ -2751,14 +2762,9 @@
           <subsection eId="sec_28__subsec_1">
             <num>(1)</num>
             <content>
-              <p>The Controller or any officer authorised by him in this behalf shall take up for investigation any contravention of the provisions of this Act, rules or regulations made</p>
+              <p>The Controller or any officer authorised by him in this behalf shall take up for investigation any contravention of the provisions of this Act, rules or regulations made thereunder.</p>
             </content>
           </subsection>
-          <hcontainer name="continuation" eId="sec_28__wrap_1">
-            <content>
-              <p>thereunder.</p>
-            </content>
-          </hcontainer>
           <subsection eId="sec_28__subsec_2">
             <num>(2)</num>
             <content>
@@ -3036,7 +3042,7 @@
               <subclause eId="sec_37__subsec_1__cl_a__subcl_ii">
                 <num>(ii)</num>
                 <content>
-                  <p>any person duly authorised to act on behalf of that subscriber,</p>
+                  <p>any person duly authorised to act on behalf of that subscriber;</p>
                 </content>
               </subclause>
             </clause>
@@ -3154,7 +3160,7 @@
           <num>40.</num>
           <heading>Generating key pair</heading>
           <content>
-            <p>Where any Digital Signature Certificate, the public key of which corresponds to the private key of that subscriber which is to be listed in the Digital Signature Certificate has been accepted by a subscriber,, the subscriber shall generate that key pair by applying the security procedure.</p>
+            <p>Where any Digital Signature Certificate, the public key of which corresponds to the private key of that subscriber which is to be listed in the Digital Signature Certificate has been accepted by a subscriber, the subscriber shall generate that key pair by applying the security procedure.</p>
           </content>
         </section>
         <section eId="sec_40A" period="#tg_2">
@@ -3238,7 +3244,7 @@
       </chapter>
       <chapter eId="chp_IX">
         <num>CHAPTER IX</num>
-        <heading>PENALITIES, COMPENSATION AND ADJUDICATION</heading>
+        <heading>PENALTIES, COMPENSATION AND ADJUDICATION</heading>
         <section eId="sec_43" period="#tg_2">
           <num>43.</num>
           <heading>Penalty and Compensation for damage to computer, computer system, etc</heading>
@@ -3284,7 +3290,7 @@
           <clause eId="sec_43__cl_g">
             <num>(g)</num>
             <content>
-              <p>provides any assistance to any person to facilitate access to a computer, computer system or computer network in contravention of the provisions of this Act, rules or regulations made thereunder,</p>
+              <p>provides any assistance to any person to facilitate access to a computer, computer system or computer network in contravention of the provisions of this Act, rules or regulations made thereunder;</p>
             </content>
           </clause>
           <clause eId="sec_43__cl_h">
@@ -3422,7 +3428,7 @@
           <num>45.</num>
           <heading>Residuary penalty</heading>
           <content>
-            <p>Whoever contravenes any rules, regulations, directions or orders made under this Act, for the contravention of which no penalty has been separately provided, shall be liable to pay a penalty not exceeding one lakh rupees, in addition to compensation to the person affected by such contravention not exceeding— (a) ten lakh rupees, by an intermediary, company or body corporate; or (b) one lakh rupees, by any other person..</p>
+            <p>Whoever contravenes any rules, regulations, directions or orders made under this Act, for the contravention of which no penalty has been separately provided, shall be liable to pay a penalty not exceeding one lakh rupees, in addition to compensation to the person affected by such contravention not exceeding— (a) ten lakh rupees, by an intermediary, company or body corporate; or (b) one lakh rupees, by any other person.</p>
           </content>
         </section>
         <section eId="sec_46" period="#tg_1">
@@ -3489,7 +3495,7 @@
             <clause eId="sec_46__subsec_5__cl_c">
               <num>(c)</num>
               <content>
-                <p>shall be deemed to be a civil court for purposes of Order XXI of the 5 of 1908. Civil Procedure Code, 1908.</p>
+                <p>shall be deemed to be a civil court for purposes of Order XXI of the Civil Procedure Code, 1908.</p>
               </content>
             </clause>
           </subsection>
@@ -3548,7 +3554,7 @@
         </section>
         <section eId="sec_50" period="#tg_8" status="removed">
           <num>50.</num>
-          <heading>Qualifications for appoint-ment as Chairperson and Members of Appellate Tribunal</heading>
+          <heading>Qualifications for appointment as Chairperson and Members of Appellate Tribunal</heading>
           <content>
             <p />
           </content>
@@ -3569,7 +3575,7 @@
         </section>
         <section eId="sec_52A" period="#tg_8" status="removed">
           <num>52A.</num>
-          <heading>Powers of superintendencc. direction, etc</heading>
+          <heading>Powers of superintendence, direction, etc</heading>
           <content>
             <p />
           </content>
@@ -3652,7 +3658,7 @@
           <subsection eId="sec_57__subsec_4">
             <num>(4)</num>
             <content>
-              <p>On receipt of an appeal under <ref href="#sec_57__subsec_1">sub-section (1)</ref>, the Appellate Tribunal may, after giving the parties to the appeal, an opportunity of being heard, pass such orders therein as it thinks fit, confirming, modifying or setting aside the order appealed against.</p>
+              <p>On receipt of an appeal under <ref href="#sec_57__subsec_1">sub-section (1)</ref>, the Appellate Tribunal may, after giving the parties to the appeal, an opportunity of being heard, pass such orders thereon as it thinks fit, confirming, modifying or setting aside the order appealed against.</p>
             </content>
           </subsection>
           <subsection eId="sec_57__subsec_5">
@@ -3837,7 +3843,7 @@
           <num>66.</num>
           <heading>Computer related offences</heading>
           <intro>
-            <p>If any person, dishonestly or fraudulently, coes any act referred to in <ref href="#sec_43">section 43</ref>, he shall be punishable with imprisonment for a term which may extend to three years or with fine which may extend to five lakh rupees or with both.</p>
+            <p>If any person, dishonestly or fraudulently, does any act referred to in <ref href="#sec_43">section 43</ref>, he shall be punishable with imprisonment for a term which may extend to three years or with fine which may extend to five lakh rupees or with both.</p>
           </intro>
           <hcontainer eId="sec_66__hcontainer_1" name="explanation">
             <num>Explanation.—</num>
@@ -3847,13 +3853,13 @@
             <clause eId="sec_66__hcontainer_1__cl_a">
               <num>(a)</num>
               <content>
-                <p>the word “dishonestly” shall have the meaning assigned to it in <ref href="#sec_24">section 24</ref> 45 of 1860. of the <ref href="/akn/in/act/1860/45" bnl:deemed="/akn/in/act/2023/45" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Indian Penal Code</ref>;</p>
+                <p>the word “dishonestly” shall have the meaning assigned to it in <ref href="/akn/in/act/1860/45/~sec_24" bnl:deemed="/akn/in/act/2023/45/~sec_2__cl_7" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">section 24</ref> of the <ref href="/akn/in/act/1860/45" bnl:deemed="/akn/in/act/2023/45" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Indian Penal Code</ref>;</p>
               </content>
             </clause>
             <clause eId="sec_66__hcontainer_1__cl_b">
               <num>(b)</num>
               <content>
-                <p>the word “fraudulently” shall have the meaning assigned to it in <ref href="#sec_25">section 25</ref> 45 of 1860. of the <ref href="/akn/in/act/1860/45" bnl:deemed="/akn/in/act/2023/45" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Indian Penal Code</ref>.</p>
+                <p>the word “fraudulently” shall have the meaning assigned to it in <ref href="/akn/in/act/1860/45/~sec_25" bnl:deemed="/akn/in/act/2023/45/~sec_2__cl_9" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">section 25</ref> of the <ref href="/akn/in/act/1860/45" bnl:deemed="/akn/in/act/2023/45" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Indian Penal Code</ref>.</p>
               </content>
             </clause>
           </hcontainer>
@@ -3926,13 +3932,18 @@
               <intro>
                 <p>“under circumstances violating privacy” means circumstances in which a person can have a reasonable expectation that—</p>
               </intro>
-              <subsection eId="sec_66E__hcontainer_1__cl_e__subsec_1">
-                <num>(1)</num>
+              <subclause eId="sec_66E__hcontainer_1__cl_e__subcl_i">
+                <num>(i)</num>
                 <content>
                   <p>he or she could disrobe in privacy, without being concerned that an image of his private area was being captured; or</p>
-                  <p>(ii) any part of his or her private area would not be visible to the public, regardless of whether that person is in a public or private place.</p>
                 </content>
-              </subsection>
+              </subclause>
+              <subclause eId="sec_66E__hcontainer_1__cl_e__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>any part of his or her private area would not be visible to the public, regardless of whether that person is in a public or private place.</p>
+                </content>
+              </subclause>
             </clause>
           </hcontainer>
         </section>
@@ -3943,23 +3954,46 @@
             <num>(1)</num>
             <intro>
               <p>Whoever,—</p>
-              <p>(A4) with intent to threaten the unity, integrity, security or sovereignty of India or to strike terror in the people or any section of the people by--</p>
             </intro>
-            <subsection eId="sec_66F__subsec_1__subsec_1">
-              <num>(1)</num>
+            <point eId="sec_66F__subsec_1__point_A">
+              <num>(A)</num>
+              <intro>
+                <p>with intent to threaten the unity, integrity, security or sovereignty of India or to strike terror in the people or any section of the people by--</p>
+              </intro>
+              <subclause eId="sec_66F__subsec_1__point_A__subcl_i">
+                <num>(i)</num>
+                <content>
+                  <p>denying or cause the denial of access to any person authorised to access computer resource; or</p>
+                </content>
+              </subclause>
+              <subclause eId="sec_66F__subsec_1__point_A__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>attempting to penetrate or access a computer resource without authorisation or exceeding authorised access; or</p>
+                </content>
+              </subclause>
+              <subclause eId="sec_66F__subsec_1__point_A__subcl_iii">
+                <num>(iii)</num>
+                <content>
+                  <p>introducing or causing to introduce any computer contaminant, and by means of such conduct causes or is likely to cause death or injuries to persons or damage to or destruction of property or disrupts or knowing that it is likely to cause damage or disruption of supplies or services essential to the life of the community or adversely affect the critical information infrastructure specified under <ref href="#sec_70">section 70</ref>; or</p>
+                </content>
+              </subclause>
+            </point>
+            <point eId="sec_66F__subsec_1__point_B">
+              <num>(B)</num>
               <content>
-                <p>denying or cause the denial of access to any person authorised to access computer resource; or</p>
-                <p>(ii) attempting to penetrate or access a computer resource without authorisation or exceeding authorised access; or</p>
-                <p>(ii) introducing or causing to introduce any computer contaminant, and by means of such conduct causes or is likely to cause death or injuries to persons or damage to or destruction of property or disrupts or knowing that it is likely to cause damage or disruption of supplies or services essential to the life of the community or adversely affect the critical information infrastructure specified under <ref href="#sec_70">section 70</ref>; or</p>
-                <p>(B) knowingly or intentionally penetrates or accesses a computer resource without authorisation or exceeding authorised access, and by means of such conduct obtains access to information, data or computer database that is restricted for reasons of the security of the State or foreign relations; or any restricted information, data or computer database, with reasons to believe that such information, data or computer database so obtained may be used to cause or likely to cause injury to the interests of the sovereignty and integrity of India, the security of the State, friendly relations with foreign States, public order, decency or morality, or in relation to contempt of court, defamation or incitement to an offence, or to the advantage of any foreign nation, group of individuals or otherwise, commits the offence of cyber terrorism.</p>
+                <p>knowingly or intentionally penetrates or accesses a computer resource without authorisation or exceeding authorised access, and by means of such conduct obtains access to information, data or computer database that is restricted for reasons of the security of the State or foreign relations; or any restricted information, data or computer database, with reasons to believe that such information, data or computer database so obtained may be used to cause or likely to cause injury to the interests of the sovereignty and integrity of India, the security of the State, friendly relations with foreign States, public order, decency or morality, or in relation to contempt of court, defamation or incitement to an offence, or to the advantage of any foreign nation, group of individuals or otherwise,</p>
               </content>
-            </subsection>
-            <subsection eId="sec_66F__subsec_1__subsec_2">
-              <num>(2)</num>
-              <content>
-                <p>Whoever commits or conspires to commit cyber terrorism shall be punishable with imprisonment which may extend to imprisonment for life.</p>
-              </content>
-            </subsection>
+            </point>
+            <wrapUp>
+              <p>commits the offence of cyber terrorism.</p>
+            </wrapUp>
+          </subsection>
+          <subsection eId="sec_66F__subsec_2">
+            <num>(2)</num>
+            <content>
+              <p>Whoever commits or conspires to commit cyber terrorism shall be punishable with imprisonment which may extend to imprisonment for life.</p>
+            </content>
           </subsection>
         </section>
         <section eId="sec_67" period="#tg_2">
@@ -4020,13 +4054,18 @@
               <intro>
                 <p>Provided that provisions of <ref href="#sec_67">section 67</ref>, <ref href="#sec_67A">section 67A</ref> and this section does not extend to any book, pamphlet, paper, writing, drawing, painting representation or figure in electronic form—</p>
               </intro>
-              <subsection eId="sec_67B__cl_e__proviso_1__subsec_1">
-                <num>(1)</num>
+              <subclause eId="sec_67B__cl_e__proviso_1__subcl_i">
+                <num>(i)</num>
                 <content>
                   <p>the publication of which is proved to be justified as being for the public good on the ground that such book, pamphlet, paper, writing, drawing, painting representation or figure is in the interest of science, literature, art or learning or other objects of general concern; or</p>
-                  <p>(ii) which is kept or used for bona fide heritage or religious purposes.</p>
                 </content>
-              </subsection>
+              </subclause>
+              <subclause eId="sec_67B__cl_e__proviso_1__subcl_ii">
+                <num>(ii)</num>
+                <content>
+                  <p>which is kept or used for bona fide heritage or religious purposes.</p>
+                </content>
+              </subclause>
             </proviso>
           </clause>
           <hcontainer eId="sec_67B__hcontainer_1" name="explanation">
@@ -4167,10 +4206,15 @@
             <num>Explanation.—</num>
             <intro>
               <p>For the purposes of this section,</p>
-              <p>(f) “computer contaminant” shall have the meaning assigned to it in <ref href="#sec_43">section 43</ref>;</p>
             </intro>
             <subclause eId="sec_69B__hcontainer_1__subcl_i">
               <num>(i)</num>
+              <content>
+                <p>“computer contaminant” shall have the meaning assigned to it in <ref href="#sec_43">section 43</ref>;</p>
+              </content>
+            </subclause>
+            <subclause eId="sec_69B__hcontainer_1__subcl_ii">
+              <num>(ii)</num>
               <content>
                 <p>“traffic data” means any data identifying or purporting to identify any person, computer system or computer network or location to or from which the communication is or may be transmitted and includes communications origin, destination, route, time, date, size, duration or type of underlying service and any other information.</p>
               </content>
@@ -4245,7 +4289,7 @@
           <subsection eId="sec_70B__subsec_2">
             <num>(2)</num>
             <content>
-              <p>The Centra! Government shall provide the agency referred to in <ref href="#sec_70B__subsec_1">sub-section (1)</ref> with a Director-General and such other officers and employees as may be prescribed.</p>
+              <p>The Central Government shall provide the agency referred to in <ref href="#sec_70B__subsec_1">sub-section (1)</ref> with a Director-General and such other officers and employees as may be prescribed.</p>
             </content>
           </subsection>
           <subsection eId="sec_70B__subsec_3">
@@ -4440,7 +4484,7 @@
           <subsection eId="sec_77A__subsec_2">
             <num>(2)</num>
             <content>
-              <p>The person accused of an offence under this Act may file an application for compounding in the court in which offence is pending for trial and the provisions of 2 of 1974. sections <ref href="/akn/in/act/1974/2/~sec_265B" bnl:deemed="/akn/in/act/2023/46/~sec_290" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">265B</ref> and <ref href="/akn/in/act/1974/2/~sec_265C" bnl:deemed="/akn/in/act/2023/46/~sec_291" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">265C</ref> of the <ref href="/akn/in/act/1974/2" bnl:deemed="/akn/in/act/2023/46" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Code of Criminal Procedure, 1973</ref> shall apply.</p>
+              <p>The person accused of an offence under this Act may file an application for compounding in the court in which offence is pending for trial and the provisions of sections <ref href="/akn/in/act/1974/2/~sec_265B" bnl:deemed="/akn/in/act/2023/46/~sec_290" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">265B</ref> and <ref href="/akn/in/act/1974/2/~sec_265C" bnl:deemed="/akn/in/act/2023/46/~sec_291" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">265C</ref> of the <ref href="/akn/in/act/1974/2" bnl:deemed="/akn/in/act/2023/46" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Code of Criminal Procedure, 1973</ref> shall apply.</p>
             </content>
           </subsection>
         </section>
@@ -4448,7 +4492,7 @@
           <num>77B.</num>
           <heading>Offences with three years imprisonment to be bailable</heading>
           <content>
-            <p>Notwithstanding anything contained in the Code of Criminal Procedure, 2 of 1974. 1973, the offence punishable with imprisonment of three years and above shall be cognizable and the offence punishable with imprisonment of three years shall be bailable.</p>
+            <p>Notwithstanding anything contained in the <ref href="/akn/in/act/1974/2" bnl:deemed="/akn/in/act/2023/46" bnl:deemedFrom="2024-07-01" bnl:deemedBy="/akn/in/act/1897/10/~sec_8__subsec_1" bnl:basis="inferred">Code of Criminal Procedure, 1973</ref>, the offence punishable with imprisonment of three years and above shall be cognizable and the offence punishable with imprisonment of three years shall be bailable.</p>
           </content>
         </section>
         <section eId="sec_78" period="#tg_2">
@@ -4463,7 +4507,7 @@
       </chapter>
       <chapter eId="chp_XII">
         <num>CHAPTER XII</num>
-        <heading>İNTERMEDIARIES NOT TO BE LLABLE IN CERTAIN CASES</heading>
+        <heading>INTERMEDIARIES NOT TO BE LIABLE IN CERTAIN CASES</heading>
         <section eId="sec_79" period="#tg_1">
           <num>79.</num>
           <heading>Exemption from liability of intermediary in certain cases</heading>
@@ -4487,7 +4531,7 @@
             <clause eId="sec_79__subsec_2__cl_b">
               <num>(b)</num>
               <intro>
-                <p>the intermediary docs not—</p>
+                <p>the intermediary does not—</p>
               </intro>
               <subclause eId="sec_79__subsec_2__cl_b__subcl_i">
                 <num>(i)</num>
@@ -4601,8 +4645,7 @@
           </intro>
           <proviso eId="sec_81__proviso_1">
             <content>
-              <p>Provided that nothing contained in this Act shall restrict any person from exercising any right conferred under the CopyrightAct, 1957 or the Patents Act, 1970.”. 14 of 1957.</p>
-              <p>39 of 1970.</p>
+              <p>Provided that nothing contained in this Act shall restrict any person from exercising any right conferred under the Copyright Act, 1957 or the Patents Act, 1970.</p>
             </content>
           </proviso>
         </section>
@@ -4857,14 +4900,9 @@
             <clause eId="sec_87__subsec_2__cl_ma">
               <num>(ma)</num>
               <content>
-                <p>the form of application and fee for issue of Electronic Signature</p>
+                <p>the form of application and fee for issue of Electronic Signature Certificate under <ref href="#sec_35">section 35</ref>;</p>
               </content>
             </clause>
-            <hcontainer name="continuation" eId="sec_87__subsec_2__wrap_1">
-              <content>
-                <p>Certificate under <ref href="#sec_35">section 35</ref>;</p>
-              </content>
-            </hcontainer>
             <clause eId="sec_87__subsec_2__cl_n">
               <num>(n)</num>
               <content>
@@ -5171,13 +5209,14 @@
         </section>
         <section eId="sec_93" period="#tg_3" status="removed">
           <num>93.</num>
-          <heading>Amendment of Act 18 of 1891. Amendment of Act 2 of 1934</heading>
+          <heading>Amendment of Act 18 of 1891</heading>
           <content>
             <p />
           </content>
         </section>
         <section eId="sec_94" period="#tg_3" status="removed">
           <num>94.</num>
+          <heading>Amendment of Act 2 of 1934</heading>
           <content>
             <p />
           </content>
@@ -5208,7 +5247,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5226,7 +5265,7 @@
             <paragraph eId="sched_1__para_2">
               <num>2.</num>
               <content>
-                <p>A power-of-attorney as defined in section 1A of the Powers-of-Attorney Act, 1882 (7 of 1882) but excluding those power-of-attorney that empower an entity regulated by the Reserve Bank of India, National Housing Bank, Securities and Exchange Board of India, Insurance Regulatory and Development Authority of India and Pension Fund Regulatory and Development Authority to act for, on behalf of, and in the name of the person executing them..</p>
+                <p>A power-of-attorney as defined in section 1A of the Powers-of-Attorney Act, 1882 (7 of 1882) but excluding those power-of-attorney that empower an entity regulated by the Reserve Bank of India, National Housing Bank, Securities and Exchange Board of India, Insurance Regulatory and Development Authority of India and Pension Fund Regulatory and Development Authority to act for, on behalf of, and in the name of the person executing them.</p>
               </content>
             </paragraph>
             <paragraph eId="sched_1__para_3">
@@ -5273,7 +5312,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!schedule_2.xml" />
                 <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5449,7 +5488,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!schedule_3.xml" />
                 <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5490,7 +5529,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/2000/21/eng@2023-11-30/!schedule_4.xml" />
                 <FRBRuri value="/akn/in/act/2000/21/eng@2023-11-30.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

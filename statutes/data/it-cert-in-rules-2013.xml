@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2014/20E/eng@2014-01-16/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2014/20E/eng@2014-01-16.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -58,7 +58,7 @@
     <preface>
       <p class="docType">NOTIFICATION</p>
       <p>
-        <docDate date="2014-01-16">New Delhi, the 16h January, 2014</docDate>
+        <docDate date="2014-01-16">New Delhi, the 16th January, 2014</docDate>
       </p>
     </preface>
     <preamble>
@@ -128,14 +128,9 @@
           <clause eId="rule_2__subrule_1__cl_g">
             <num>(g)</num>
             <content>
-              <p>"Cyber incident" means any real or suspected adverse event that is likely to cause or causes an offence or contravention, harm to critical functions and services across the public and private sectors by impairing 13</p>
+              <p>"Cyber incident" means any real or suspected adverse event that is likely to cause or causes an offence or contravention, harm to critical functions and services across the public and private sectors by impairing the confidentiality, integrity, or availability of electronic information, systems, services or networks resulting in unauthorised access, denial of service or disruption, unauthorised use of a computer resource, changes to data or information without authorisation; or threatens public safety, undermines public confidence, have a negative effect on the national economy, or diminishes the security posture of the nation;</p>
             </content>
           </clause>
-          <hcontainer name="continuation" eId="rule_2__subrule_1__wrap_1">
-            <content>
-              <p>the confidentiality, integrity, or availability of electronic information, systems, services or networks resulting in unauthorised access, denial of service or disruption, unauthorised use of a computer resource, changes to data or information without authorisation; or threatens public safety, undermines public confidence, have a negative effect on the national economy, or diminishes the security posture of the nation;</p>
-            </content>
-          </hcontainer>
           <clause eId="rule_2__subrule_1__cl_h">
             <num>(h)</num>
             <content>
@@ -175,7 +170,7 @@
           <clause eId="rule_2__subrule_1__cl_n">
             <num>(n)</num>
             <content>
-              <p>“National Critical Information Infrastructure Protection Centre” means the national nodal agency for protection of Critical Information Infrastructure set up under <ref href="/akn/in/act/2000/21/~sec_70B__subsec_1">sub- section (1) of Section 70(B) of the Act</ref>;</p>
+              <p>“National Critical Information Infrastructure Protection Centre” means the national nodal agency for protection of Critical Information Infrastructure set up under <ref href="/akn/in/act/2000/21/~sec_70B__subsec_1">sub-section (1) of Section 70(B) of the Act</ref>;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_o">
@@ -209,14 +204,14 @@
         <num>4.</num>
         <heading>Authority</heading>
         <content>
-          <p>CERT-In shall be a part and under the administrative control of the Department of Electronics and Information Technology, Ministry of Communications and Information Technology»</p>
+          <p>CERT-In shall be a part and under the administrative control of the Department of Electronics and Information Technology, Ministry of Communications and Information Technology.</p>
         </content>
       </rule>
       <rule eId="rule_5" period="#tg_1">
         <num>5.</num>
         <heading>Functioning on 24-hour basis</heading>
         <content>
-          <p>CERT-In shall function on 24-hours basis on all days of the year including Government and other holidays and the contact details of CERT-In shall be published on its website www.cert-in org.in and are updated from time to time.</p>
+          <p>CERT-In shall function on 24-hours basis on all days of the year including Government and other holidays and the contact details of CERT-In shall be published on its website www.cert-in.org.in and are updated from time to time.</p>
         </content>
       </rule>
       <rule eId="rule_6" period="#tg_1">
@@ -228,7 +223,7 @@
         <subclause eId="rule_6__subcl_i">
           <num>(i)</num>
           <content>
-            <p>Secretary, Department of Electronics and Information Technology Chairman;</p>
+            <p>Secretary, Department of Electronics and Information Technology …Chairman;</p>
           </content>
         </subclause>
         <subclause eId="rule_6__subcl_ii">
@@ -240,19 +235,19 @@
         <subclause eId="rule_6__subcl_iii">
           <num>(iii)</num>
           <content>
-            <p>Representative of the Ministry of Home Affairs … Member;</p>
+            <p>Representative of the Ministry of Home Affairs …Member;</p>
           </content>
         </subclause>
         <subclause eId="rule_6__subcl_iv">
           <num>(iv)</num>
           <content>
-            <p>Representative of the Ministry of Law and justice Member;</p>
+            <p>Representative of the Ministry of Law and Justice …Member;</p>
           </content>
         </subclause>
         <subclause eId="rule_6__subcl_v">
           <num>(v)</num>
           <content>
-            <p>Representative of the Department of Telecommunications .Member;</p>
+            <p>Representative of the Department of Telecommunications …Member;</p>
           </content>
         </subclause>
         <subclause eId="rule_6__subcl_vi">
@@ -264,13 +259,13 @@
         <subclause eId="rule_6__subcl_vii">
           <num>(vii)</num>
           <content>
-            <p>Representative of National Critical Information Infrastructure Protection Centre .. Member;</p>
+            <p>Representative of National Critical Information Infrastructure Protection Centre …Member;</p>
           </content>
         </subclause>
         <subclause eId="rule_6__subcl_viii">
           <num>(viii)</num>
           <content>
-            <p>Representative of Indian Institute of Science (IISc), Bengaluru . Member;</p>
+            <p>Representative of Indian Institute of Science (IISc), Bengaluru …Member;</p>
           </content>
         </subclause>
         <subclause eId="rule_6__subcl_ix">
@@ -439,7 +434,7 @@
             <point eId="rule_11__subrule_1__cl_a__point_V">
               <num>(V)</num>
               <content>
-                <p>types of incidents other than those mentioned above will be prioritised according to their apparent severity and extent. 15</p>
+                <p>types of incidents other than those mentioned above will be prioritised according to their apparent severity and extent.</p>
               </content>
             </point>
           </clause>
@@ -498,7 +493,7 @@
           <clause eId="rule_12__subrule_1__cl_a">
             <num>(a)</num>
             <content>
-              <p>Reporting of incidents: Any individual, organisation or corporate entity affected by cyber security incidents may report the incident to CERT-In. The type of cyber security incidents as identified in Annexure shall. be mandatorily reported to CERT-In as early as possible to leave scope for action. Service providers, intermediaries, data centers and body corporate shall report the cyber security incidents to CERT-In within a reasonable time of occurrence or noticing the incident to have scope for timely action.</p>
+              <p>Reporting of incidents: Any individual, organisation or corporate entity affected by cyber security incidents may report the incident to CERT-In. The type of cyber security incidents as identified in Annexure shall be mandatorily reported to CERT-In as early as possible to leave scope for action. Service providers, intermediaries, data centers and body corporate shall report the cyber security incidents to CERT-In within a reasonable time of occurrence or noticing the incident to have scope for timely action.</p>
               <p>The details regarding methods and formats for reporting cyber security incidents, vulnerability reporting and remediation, incident response procedures and dissemination of information on cyber security shall be published on the website of CERT-In www.cert-in.org.in and will be updated from time to time.</p>
             </content>
           </clause>
@@ -570,7 +565,7 @@
         <num>15.</num>
         <heading>Directions for compliance</heading>
         <content>
-          <p>In pursuance of its mandated roles and functions as provided in sub-section(4) of <ref href="/akn/in/act/2000/21/~sec_70B">section 70(B) of the Act</ref> and with a view to enhancing cyber security of the information infrastructure in the country, Director General, CERT-In shall designate, an officer not below the rank of Director to the Government of India, to issue directions or advisory to service providers, intermediaries, data centres, body corporate and any other person. Such directions or advisory for compliance shall be issued by email signed with electronic signature, fax or registered postal mail. The service providers, intermediaries, data centres, body corporate and any other person shall comply with such directions or advisories and also report to CERT-In, within the time period and the manner as provided in the direction or advisory,</p>
+          <p>In pursuance of its mandated roles and functions as provided in sub-section(4) of <ref href="/akn/in/act/2000/21/~sec_70B">section 70(B) of the Act</ref> and with a view to enhancing cyber security of the information infrastructure in the country, Director General, CERT-In shall designate, an officer not below the rank of Director to the Government of India, to issue directions or advisory to service providers, intermediaries, data centres, body corporate and any other person. Such directions or advisory for compliance shall be issued by email signed with electronic signature, fax or registered postal mail. The service providers, intermediaries, data centres, body corporate and any other person shall comply with such directions or advisories and also report to CERT-In, within the time period and the manner as provided in the direction or advisory.</p>
         </content>
       </rule>
       <rule eId="rule_16" period="#tg_1">
@@ -629,32 +624,31 @@
           <point eId="rule_19__subrule_2__point_I">
             <num>(I)</num>
             <content>
-              <p>Secretary, Department of Electronics and Information Technology $.$ Chairman;</p>
+              <p>Secretary, Department of Electronics and Information Technology …Chairman;</p>
             </content>
           </point>
           <point eId="rule_19__subrule_2__point_II">
             <num>(II)</num>
             <content>
-              <p>Joint Secretary, Ministry of Law and Justice Member;</p>
+              <p>Joint Secretary, Ministry of Law and Justice …Member;</p>
             </content>
           </point>
           <point eId="rule_19__subrule_2__point_III">
             <num>(III)</num>
             <content>
-              <p>Joint Secretary Level Officer, Department of Telecommunications $v$ Member;</p>
+              <p>Joint Secretary Level Officer, Department of Telecommunications …Member;</p>
             </content>
           </point>
           <point eId="rule_19__subrule_2__point_IV">
             <num>(IV)</num>
             <content>
-              <p>Joint Secretary, Ministry of Home Affairs Member;</p>
+              <p>Joint Secretary, Ministry of Home Affairs …Member;</p>
             </content>
           </point>
           <point eId="rule_19__subrule_2__point_V">
             <num>(V)</num>
             <content>
-              <p>Group Coordinator (Cyber Law and e-Security), Department . Member-Convenor</p>
-              <p>of Electronics &amp; Information Technology</p>
+              <p>Group Coordinator (Cyber Law and e-Security), Department of Electronics &amp; Information Technology …Member-Convenor</p>
               <p>The Review Committee shall meet as often as necessary.</p>
             </content>
           </point>

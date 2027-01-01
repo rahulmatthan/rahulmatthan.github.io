@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -165,7 +165,7 @@
             <destination href="#sched_3__para_21" />
             <force period="#tg_10" />
             <new>
-              <h:p>21. Usage period for keys – (1) Certifying Authority and subscriber keys shall be changed periodically. (2) Key change shall be processed as per Key Generation guidelines. (3) The Certifying Authority shall provide reasonable notice to the Subscriber's relying parties 5 of any change to a new key pair used by the Certifying authority to sign Digital Signature Certificates. (4) All Certifying Autho</h:p>
+              <h:p>21. Usage period for keys – (1) Certifying Authority and subscriber keys shall be changed periodically. (2) Key change shall be processed as per Key Generation guidelines. (3) The Certifying Authority shall provide reasonable notice to the Subscriber's relying parties of any change to a new key pair used by the Certifying authority to sign Digital Signature Certificates. (4) All Certifying Authori</h:p>
             </new>
           </textualMod>
           <textualMod type="substitution" eId="mod_16" bnl:basis="stated">
@@ -213,7 +213,7 @@
             <destination href="#rule_25__subcl_ii" />
             <force period="#tg_11" />
             <new>
-              <h:p>comply with the procedure as defined in his Certification Practice Statement including verification of identification and/or employment in accordance with the Identity Verification Guidelines issued by theController</h:p>
+              <h:p>comply with the procedure as defined in his Certification Practice Statement including verification of identification and/or employment in accordance with the Identity Verification Guidelines issued by the Controller</h:p>
             </new>
           </textualMod>
           <textualMod type="insertion" eId="mod_22" bnl:basis="stated">
@@ -1338,7 +1338,7 @@
         <clause eId="rule_23__cl_ea">
           <num>(ea)</num>
           <content>
-            <p>subsequent to initial approval of Certification Practice Statement by the Controller during the application for a licence, all the changes in the subscriber identity verification method or guidelines employed for issuance of Digital Signature Certificate shall be in accordance with the Identity Verification Guidelines issued by the Controller and the changes shall be incorporated in the Certification Practice-Statement periodically and shall be approved by the Controller;</p>
+            <p>subsequent to initial approval of Certification Practice Statement by the Controller during the application for a licence, all the changes in the subscriber identity verification method or guidelines employed for issuance of Digital Signature Certificate shall be in accordance with the Identity Verification Guidelines issued by the Controller and the changes shall be incorporated in the Certification Practice Statement periodically and shall be approved by the Controller;</p>
           </content>
         </clause>
         <clause eId="rule_23__cl_f">
@@ -1430,7 +1430,7 @@
         <subclause eId="rule_25__subcl_ii">
           <num>(ii)</num>
           <content>
-            <p>comply with the procedure as defined in his Certification Practice Statement including verification of identification and/or employment in accordance with the Identity Verification Guidelines issued by theController</p>
+            <p>comply with the procedure as defined in his Certification Practice Statement including verification of identification and/or employment in accordance with the Identity Verification Guidelines issued by the Controller</p>
           </content>
         </subclause>
         <subclause eId="rule_25__subcl_iii">
@@ -1702,7 +1702,6 @@
             <num>(x)</num>
             <content>
               <p>compliance to relevant X.509 Certificate Policy for India PKI issued by the Controller;</p>
-              <p>service;</p>
             </content>
           </subclause>
           <subclause eId="rule_31__subrule_1__subcl_xi">
@@ -1826,7 +1825,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -2136,8 +2135,7 @@
                 <p>Instructions : 1. Columns marked with * are mandatory.</p>
                 <p>2. For the columns marked with #, details for at least one is mandatory.</p>
                 <p>3. Column No. 1 to 17 are to be filled up by individual applicant.</p>
-                <p>4. Column No. 18 to 27 are to be filled up if applicant is a Company/Firm/Body</p>
-                <p>of Individuals/Association of Persons/Local Authority.</p>
+                <p>4. Column No. 18 to 27 are to be filled up if applicant is a Company/Firm/Body of Individuals/Association of Persons/Local Authority.</p>
                 <p>5. Column No. 28 is to be filled up if applicant is a Government organisation.</p>
                 <p>6. Column No. 29, 30, 31 and 34 are to be filled up by all applicants.</p>
                 <p>7. @ Column No. 32 is applicable only for application for renewal of licence.</p>
@@ -2171,7 +2169,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_2.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -2184,7 +2182,6 @@
           <mainBody>
             <hcontainer name="intro" eId="sched_2__intro">
               <content>
-                <p>Page</p>
                 <p>Information Technology (IT) Security Guidelines</p>
               </content>
             </hcontainer>
@@ -2280,8 +2277,7 @@
                 <subparagraph eId="sched_2__para_4__hcontainer_1__subpara_1">
                   <num>(1)</num>
                   <content>
-                    <p>The site shall not be in locations that are prone to natural or man-made</p>
-                    <p>disasters, like flood, fire, chemical contamination and explosions.</p>
+                    <p>The site shall not be in locations that are prone to natural or man-made disasters, like flood, fire, chemical contamination and explosions.</p>
                   </content>
                 </subparagraph>
                 <subparagraph eId="sched_2__para_4__hcontainer_1__subpara_2">
@@ -3350,8 +3346,7 @@
               <subparagraph eId="sched_2__para_9__subpara_9">
                 <num>(9)</num>
                 <content>
-                  <p>Systems that are completely static may not require periodic backup, but shall</p>
-                  <p>be backed up after changes or updates in the information.</p>
+                  <p>Systems that are completely static may not require periodic backup, but shall be backed up after changes or updates in the information.</p>
                 </content>
               </subparagraph>
               <subparagraph eId="sched_2__para_9__subpara_10">
@@ -4260,7 +4255,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_3.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -4273,8 +4268,6 @@
           <mainBody>
             <hcontainer name="intro" eId="sched_3__intro">
               <content>
-                <p>Page</p>
-                <p>3. Physical controls – site location, construction and physical access 110</p>
                 <p>Security Guidelines for Certifying Authorities</p>
               </content>
             </hcontainer>
@@ -5199,7 +5192,7 @@
             <paragraph eId="sched_3__para_21">
               <num>21.</num>
               <content>
-                <p>Usage period for keys – (1) Certifying Authority and subscriber keys shall be changed periodically. (2) Key change shall be processed as per Key Generation guidelines. (3) The Certifying Authority shall provide reasonable notice to the Subscriber's relying parties 5 of any change to a new key pair used by the Certifying authority to sign Digital Signature Certificates. (4) All Certifying Authorities key pairs and associated certificates must have validity period of no more than ten years. (5) All subscriber's key pairs and associated certificates must have validity period of no more than three years." - *IF. No. 11(4)/2011-CLFEI N. RAVI SHANKER, Addl. Secy. . Note :- The principal rules were published in the Gazette of India, Extraordinary, vide notification humber G.S.R.789(E), dated the 17m October, 2000 and subsequently amended vide notification numbers :- G.S.R. 902(E), dated 21-11-2003 G.S.R. 245(E), dated 21-4-2005 G.S.R. 285(E), dated 23-4-2004 G.S.R. 32(E), dated 18-1-2006 G.S.R. 535(E), dated 20-8-2004 G.S.R. 566(E), dated 5-8-2009 Printed by the Manager, Government of India Press, Ring Road, .Mayapuri, New Delhi-110064 and Published by the Contoller of Publications, Delhi-110054.</p>
+                <p>Usage period for keys – (1) Certifying Authority and subscriber keys shall be changed periodically. (2) Key change shall be processed as per Key Generation guidelines. (3) The Certifying Authority shall provide reasonable notice to the Subscriber's relying parties of any change to a new key pair used by the Certifying authority to sign Digital Signature Certificates. (4) All Certifying Authorities key pairs and associated certificates must have validity period of no more than ten years. (5) All subscriber's key pairs and associated certificates must have validity period of no more than three years.</p>
               </content>
             </paragraph>
             <paragraph eId="sched_3__para_22">
@@ -5253,7 +5246,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_4.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5532,8 +5525,7 @@
                 <p>Instructions : 1. Columns marked with * are mandatory as applicable.</p>
                 <p>2. For the columns marked with #, details for at least one is mandatory.</p>
                 <p>3. Column No. 1 to 17 are to be filled up by individual applicants.</p>
-                <p>4. Column No. 18 to 23 are to be filled up if applicant is a Company/Firm/Body</p>
-                <p>of Individuals/Association of Persons/Local Authority.</p>
+                <p>4. Column No. 18 to 23 are to be filled up if applicant is a Company/Firm/Body of Individuals/Association of Persons/Local Authority.</p>
                 <p>5. Column No. 24 is to be filled up if applicant is a Government organization.</p>
                 <p>6. Column No. 25 &amp; 26 are to be filled up by all applicants.</p>
               </content>
@@ -5626,7 +5618,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2000/789E/eng@2019-03-05/!schedule_5.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2000/789E/eng@2019-03-05.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -5666,9 +5658,7 @@
                 <p>CERTIFICATE CHAIN</p>
                 <p>An ordered list of certificates containing an end-user subscriber certificate and Certifying Authority certificates (See VALID CERTIFICATE).</p>
                 <p>CERTIFICATE EXPIRATION</p>
-                <p>The time and date specified in the Digital Signature Certificate when the operational period ends, without regard to any earlier suspension or revocation. CERTIFICATE EXTENSION An extension field to a Digital Signature Certificate which may convey additional information about the public key being certified, the certified subscriber, the Digital Signature Certificate issuer and/or the certification process. Standard extensions are defined in Amendment<authorialNote marker="1" placement="bottom" eId="sched_4__hcontainer_3__authorialNote_1">
-                    <p>[footnote 85_1 not found]</p>
-                  </authorialNote> to ISO/IEC 9594-8:1995 (X.509). Custom extensions can also be defined by communities of interest.</p>
+                <p>The time and date specified in the Digital Signature Certificate when the operational period ends, without regard to any earlier suspension or revocation. CERTIFICATE EXTENSION An extension field to a Digital Signature Certificate which may convey additional information about the public key being certified, the certified subscriber, the Digital Signature Certificate issuer and/or the certification process. Standard extensions are defined in Amendment 1 to ISO/IEC 9594-8:1995 (X.509). Custom extensions can also be defined by communities of interest.</p>
                 <p>CERTIFICATE ISSUANCE The actions performed by a Certifying Authority in creating a Digital Signature Certificate and notifying the Digital Signature Certificate applicant (anticipated to become a subscriber) listed in the Digital Signature Certificate of its contents. CERTIFICATE MANAGEMENT [MANAGEMENT OF DIGITAL SIGNATURE CERTIFICATE] Certificate management includes, but is not limited to, storage, distribution, dissemination, accounting, publication, compromise, recovery, revocation, suspension and administration of Digital Signature Certificates. A Certifying Authority undertakes Digital Signature Certificate management functions by serving as a registration authority for subscriber Digital Signature Certificates. A Certifying Authority designates issued and accepted Digital Signature Certificates as valid by publication. CERTIFICATE POLICY</p>
                 <p>A specialized form of administrative policy tuned to electronic transactions performed during Digital Signature Certificate management. A Certificate Policy addresses all aspects associated with the generation, production, distribution, accounting, compromise recovery and administration of digital certificates. Indirectly, a certificate policy can also govern the transactions conducted using a communications system protected by a certificate-based security system. By controlling critical certificate extensions, such policies and associated enforcement technology can support provision of the security services required by particular applications.</p>
                 <p>CERTIFICATE REVOCATION (See REVOKE A CERTIFICATE)</p>
@@ -5682,9 +5672,7 @@
                 <p>CERTIFICATION/CERTIFY</p>
                 <p>The process of issuing a Digital Signature Certificate by a Certifying Authority.</p>
                 <p>CERTIFYING AUTHORITY (CA)</p>
-                <p>A person who has been granted a licence to issue a Digital Signature Certificate under section<authorialNote marker="24" placement="bottom" eId="sched_4__hcontainer_3__authorialNote_2">
-                    <p>[footnote 86_24 not found]</p>
-                  </authorialNote> of Information Technology Act, 2000. CERTIFYING AUTHORITY SOFTWARE</p>
+                <p>A person who has been granted a licence to issue a Digital Signature Certificate under <ref href="/akn/in/act/2000/21/~sec_24">section 24 of Information Technology Act, 2000</ref>. CERTIFYING AUTHORITY SOFTWARE</p>
                 <p>The cryptographic software required to manage the keys of end entities.</p>
                 <p>CERTIFYING AUTHORITY SYSTEM</p>
                 <p>All the hardware and software system (e.g. Computer, PKI servers network devices etc.) used by the Certifying Authority for generation, production, issue and management of Digital Signature Certificate.</p>
@@ -5923,9 +5911,7 @@
             </hcontainer>
             <hcontainer eId="sched_5__wrap_39" name="wrap">
               <content>
-                <p>Means authentication of any electronic record by a subscriber by means of an electronic method or procedure in accordance with the provisions of section<authorialNote marker="3" placement="bottom" eId="sched_5__wrap_39__authorialNote_3">
-                    <p>[footnote 89_3 not found]</p>
-                  </authorialNote> of the Information Technology Act, 2000.</p>
+                <p>Means authentication of any electronic record by a subscriber by means of an electronic method or procedure in accordance with the provisions of <ref href="/akn/in/act/2000/21/~sec_3">section 3 of the Information Technology Act, 2000</ref>.</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_40" name="wrap">
@@ -5935,9 +5921,7 @@
             </hcontainer>
             <hcontainer eId="sched_5__wrap_41" name="wrap">
               <content>
-                <p>Means a Digital Signature Certificate issued under sub-section (4) of section<authorialNote marker="35" placement="bottom" eId="sched_5__wrap_41__authorialNote_4">
-                    <p>[footnote 89_35 not found]</p>
-                  </authorialNote> of the Information Technology Act, 2000.</p>
+                <p>Means a Digital Signature Certificate issued under <ref href="/akn/in/act/2000/21/~sec_35__subsec_4">sub-section (4) of section 35 of the Information Technology Act, 2000</ref>.</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_42" name="wrap">
@@ -6097,9 +6081,7 @@
             </hcontainer>
             <hcontainer eId="sched_5__wrap_73" name="wrap">
               <content>
-                <p>An area to which access is controlled through an entry point and limited to authorized, appropriately screened personnel and properly escorted visitors. High-Security Zones should be accessible only from Security Zones, and are separated from Security Zones and Operations Zones by a perimeter. High-Security Zones are monitored<authorialNote marker="24" placement="bottom" eId="sched_5__wrap_73__authorialNote_5">
-                    <p>[footnote 90_24 not found]</p>
-                  </authorialNote> hours a day a week by security staff other personnel or electronic means.</p>
+                <p>An area to which access is controlled through an entry point and limited to authorized, appropriately screened personnel and properly escorted visitors. High-Security Zones should be accessible only from Security Zones, and are separated from Security Zones and Operations Zones by a perimeter. High-Security Zones are monitored 24 hours a day a week by security staff other personnel or electronic means.</p>
               </content>
             </hcontainer>
             <hcontainer eId="sched_5__wrap_74" name="wrap">
@@ -6243,13 +6225,7 @@
             <clause eId="sched_5__cl_d">
               <num>(d)</num>
               <content>
-                <p>adhere to generally accepted security procedures. SECURITY PROCEDURE Means the security procedure prescribed under section<authorialNote marker="16" placement="bottom" eId="sched_5__cl_d__authorialNote_6">
-                    <p>[footnote 96_16 not found]</p>
-                  </authorialNote> of the Information Technology Act, 2000. SECURITY The quality or state of being protected from unauthorized access or uncontrolled losses or effects. Absolute security is impossible to achieve in practice and the quality of a given security system is relative. Within a state-model security system, security is a specific "state" to be preserved under various operations. SECURITY POLICY A document which articulates requirements and good practices regarding the protections maintained by a trustworthy system. SECURITY SERVICES Services provided by a set of security frameworks and performed by means of certain security mechanisms. Such services include, but are not limited to, access control, data confidentiality, and data integrity. SECURITY ZONE An area to which access is limited to authorised personnel and to authorised and properly escorted visitors. Security Zones should preferably be accessible from an Operations Zone, and through a specific entry point. A Security Zone need not be separated from an Operations Zone by a secure perimeter. A Security Zone should be monitored<authorialNote marker="24" placement="bottom" eId="sched_5__cl_d__authorialNote_7">
-                    <p>[footnote 96_24 not found]</p>
-                  </authorialNote> hours a day and<authorialNote marker="7" placement="bottom" eId="sched_5__cl_d__authorialNote_8">
-                    <p>[footnote 96_7 not found]</p>
-                  </authorialNote> week by security staff, other personnel or electronic means. SELF-SIGNED PUBLIC KEY A data structure that is constructed the same as a Digital Signature Certificate but that is signed by its subject. Unlike a Digital Signature Certificate, a self-signed public key cannot be used in a trustworthy manner to authenticate a public key to other parties. SERIAL NUMBER (See CERTIFICATE SERIAL NUMBER) SERVER A computer system that responds to requests from client systems. SIGN To create a digital signature for a message, or to affix a signature to a document, depending upon the context. SIGNATURE (See DIGITAL SIGNATURE) SIGNER A person who creates a digital signature for a message, or a signature for a document. SMART CARD</p>
+                <p>adhere to generally accepted security procedures. SECURITY PROCEDURE Means the security procedure prescribed under <ref href="/akn/in/act/2000/21/~sec_16">section 16 of the Information Technology Act, 2000</ref>. SECURITY The quality or state of being protected from unauthorized access or uncontrolled losses or effects. Absolute security is impossible to achieve in practice and the quality of a given security system is relative. Within a state-model security system, security is a specific "state" to be preserved under various operations. SECURITY POLICY A document which articulates requirements and good practices regarding the protections maintained by a trustworthy system. SECURITY SERVICES Services provided by a set of security frameworks and performed by means of certain security mechanisms. Such services include, but are not limited to, access control, data confidentiality, and data integrity. SECURITY ZONE An area to which access is limited to authorised personnel and to authorised and properly escorted visitors. Security Zones should preferably be accessible from an Operations Zone, and through a specific entry point. A Security Zone need not be separated from an Operations Zone by a secure perimeter. A Security Zone should be monitored 24 hours a day and 7 week by security staff, other personnel or electronic means. SELF-SIGNED PUBLIC KEY A data structure that is constructed the same as a Digital Signature Certificate but that is signed by its subject. Unlike a Digital Signature Certificate, a self-signed public key cannot be used in a trustworthy manner to authenticate a public key to other parties. SERIAL NUMBER (See CERTIFICATE SERIAL NUMBER) SERVER A computer system that responds to requests from client systems. SIGN To create a digital signature for a message, or to affix a signature to a document, depending upon the context. SIGNATURE (See DIGITAL SIGNATURE) SIGNER A person who creates a digital signature for a message, or a signature for a document. SMART CARD</p>
                 <p>A hardware token that incorporates one or more Integrated Circuit (IC) chips to implement cryptographic functions and that possesses some inherent resistance to tampering. S/MIME A specification for E-mail security exploiting a cryptographic message syntax in an Internet MIME environment. SUBJECT (OF A CERTIFICATE)</p>
                 <p>The holder of a private key corresponding to a public key. The term "subject" can refer to both the equipment or device that holds a private key and to the individual person, if any, who controls that equipment or device. A subject is assigned an unambiguous name, which is bound to the public key contained in the subject's Digital Signature Certificate. SUBJECT NAME</p>
                 <p>The unambiguous value in the subject name field of a Digital Signature Certificate, which is bound to the public key.</p>

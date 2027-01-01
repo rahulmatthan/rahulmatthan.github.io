@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2015/660E/eng@2015-08-25/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2015/660E/eng@2015-08-25.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -55,20 +55,6 @@
       </references>
     </meta>
     <preface>
-      <p class="authority">(X509 Subject Name)</p>
-      <p class="authority">(X509 Certificate)</p>
-      <p class="authority">(X509 CRL)</p>
-      <p class="authority">(X509 Digest)</p>
-      <p>
-        <docDate date="2015-08-25">&lt;/x509 Data&gt;)</docDate>
-      </p>
-      <p>
-        <docDate date="2015-08-25">&lt;/Keyinfo&gt;)</docDate>
-      </p>
-      <p class="authority">(&lt;Object ID?&gt;)*</p>
-      <p>
-        <docDate date="2015-08-25">&lt;/Signature&gt;</docDate>
-      </p>
       <p class="authority">MINISTRY OF COMMUNICATIONS AND INFORMATION TECHNOLOGY</p>
       <p class="authority">(Department of Electronics and Information Technology)</p>
       <p class="docType">NOTIFICATION</p>
@@ -113,15 +99,13 @@
           <clause eId="rule_2__subrule_1__cl_b">
             <num>(b)</num>
             <content>
-              <p>“canonicalisation”, in relation to a xml digital signature, means the process of converting electronic record that has more than one possible representation into a ‘standard’, ‘normal’, or ‘canonical form’ in which the variations [PART II—SEC. 3(i)]</p>
-              <p>in representation of electronic record shall be standardised by applying consistent rules, primarily as part of the xml digital signature creation and verification processes;</p>
+              <p>“canonicalisation”, in relation to a xml digital signature, means the process of converting electronic record that has more than one possible representation into a ‘standard’, ‘normal’, or ‘canonical form’ in which the variations in representation of electronic record shall be standardised by applying consistent rules, primarily as part of the xml digital signature creation and verification processes;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_c">
             <num>(c)</num>
             <content>
-              <p>"counter signature" means a signature on a previous signature in a series of signatures, affixed after the</p>
-              <p>verification the signature on electronic record and subsequent signatures on previous signatures serially;</p>
+              <p>"counter signature" means a signature on a previous signature in a series of signatures, affixed after the verification the signature on electronic record and subsequent signatures on previous signatures serially;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_d">
@@ -133,7 +117,7 @@
           <clause eId="rule_2__subrule_1__cl_e">
             <num>(e)</num>
             <content>
-              <p>“digestmethod element", in relation to a xml digital signature, means the digest algorithm to be used for the? original data object or transformed, if any ‘xml transforms’ exists;</p>
+              <p>“digestmethod element", in relation to a xml digital signature, means the digest algorithm to be used for the original data object or transformed, if any ‘xml transforms’ exists;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_f">
@@ -151,8 +135,7 @@
           <clause eId="rule_2__subrule_1__cl_h">
             <num>(h)</num>
             <content>
-              <p>"end entity signature" means authentication of any electronic record by an end entity by means of a digital</p>
-              <p>signature, electronic method or procedure in accordance with the provisions of <ref href="/akn/in/act/2000/21/~sec_3">section 3</ref> $\alpha r 3A$of the \Lambda ct.</p>
+              <p>"end entity signature" means authentication of any electronic record by an end entity by means of a digital signature, electronic method or procedure in accordance with the provisions of sections <ref href="/akn/in/act/2000/21/~sec_3">3</ref> or <ref href="/akn/in/act/2000/21/~sec_3A">3A</ref> of the Act;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_i">
@@ -182,8 +165,7 @@
           <clause eId="rule_2__subrule_1__cl_m">
             <num>(m)</num>
             <content>
-              <p>"long term signature" means a signature element that is made verifiable for a long term by implementing</p>
-              <p>measures to enable the detection of unauthorised alterations of signature;</p>
+              <p>"long term signature" means a signature element that is made verifiable for a long term by implementing measures to enable the detection of unauthorised alterations of signature;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_n">
@@ -195,7 +177,7 @@
           <clause eId="rule_2__subrule_1__cl_o">
             <num>(o)</num>
             <content>
-              <p>"object element" means an optional element of xml digital signature, which is used for enveloping signature where the data object being signed is included in the XIII,</p>
+              <p>"object element" means an optional element of xml digital signature, which is used for enveloping signature where the data object being signed is included in the xml;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_p">
@@ -219,15 +201,13 @@
           <clause eId="rule_2__subrule_1__cl_s">
             <num>(s)</num>
             <content>
-              <p>"reference element", in relation to a xml digital signature, means an element that carries a references to data</p>
-              <p>objects, an optional list of transforms to be applied prior to digest (xml transforms), digestmethod and digestvalue value of referenced data objects;</p>
+              <p>"reference element", in relation to a xml digital signature, means an element that carries a references to data objects, an optional list of transforms to be applied prior to digest (xml transforms), digestmethod and digestvalue value of referenced data objects;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_t">
             <num>(t)</num>
             <content>
-              <p>"signedinfo", in relation to a xml digital signature, means an element that contains a set of information to be</p>
-              <p>signed for croating an xml signature, where it shall contains references to the data object that includes the’ canonicalisation and signature algorithms;</p>
+              <p>"signedinfo", in relation to a xml digital signature, means an element that contains a set of information to be signed for creating an xml signature, where it shall contains references to the data object that includes the canonicalisation and signature algorithms;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_u">
@@ -239,14 +219,13 @@
           <clause eId="rule_2__subrule_1__cl_v">
             <num>(v)</num>
             <content>
-              <p>"signaturevalue" means an element that the actual value of the digital signature,</p>
+              <p>"signaturevalue" means an element that the actual value of the digital signature;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_w">
             <num>(w)</num>
             <content>
-              <p>"signaturemethod " means an element that contains the algorithm used for signature generation and this</p>
-              <p>algorithm identifies all cryptographic functions involved in the signature generation; 13</p>
+              <p>"signaturemethod " means an element that contains the algorithm used for signature generation and this algorithm identifies all cryptographic functions involved in the signature generation;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_x">
@@ -276,7 +255,7 @@
           <clause eId="rule_2__subrule_1__cl_zb">
             <num>(zb)</num>
             <intro>
-              <p>"xml" means Extensible Markup Language that provides a standard methodology with formal syntax to identify elements of information, describe the structure of data and also to store data in an independent manner, shall D have the following properties,—</p>
+              <p>"xml" means Extensible Markup Language that provides a standard methodology with formal syntax to identify elements of information, describe the structure of data and also to store data in an independent manner, shall have the following properties,—</p>
             </intro>
             <subclause eId="rule_2__subrule_1__cl_zb__subcl_i">
               <num>(i)</num>
@@ -293,7 +272,7 @@
             <subclause eId="rule_2__subrule_1__cl_zb__subcl_iii">
               <num>(iii)</num>
               <content>
-                <p>xml schema or a document type definition are stored separately from the xml document itself and can be used to validate a given xml document for conformance,</p>
+                <p>xml schema or a document type definition are stored separately from the xml document itself and can be used to validate a given xml document for conformance;</p>
               </content>
             </subclause>
           </clause>
@@ -311,7 +290,7 @@
             <subclause eId="rule_2__subrule_1__cl_zc__subcl_ii">
               <num>(ii)</num>
               <content>
-                <p>xm! digital signature element shall have signedinfo, signaturevalue, keyinfo, object and has id attribute of type child elements in order in which they appear;</p>
+                <p>xml digital signature element shall have signedinfo, signaturevalue, keyinfo, object and has id attribute of type child elements in order in which they appear;</p>
               </content>
             </subclause>
           </clause>
@@ -348,7 +327,7 @@
           <clause eId="rule_2__subrule_1__cl_zg">
             <num>(zg)</num>
             <content>
-              <p>xml transform” means an element that specify an optional ordered list of processing steps applied to the data objects before it was digested where the transforms include canonicalization, encoding or decoding, extensible style sheet language transformations, xpath filtering, and xml schema validation;</p>
+              <p>“xml transform” means an element that specify an optional ordered list of processing steps applied to the data objects before it was digested where the transforms include canonicalization, encoding or decoding, extensible style sheet language transformations, xpath filtering, and xml schema validation;</p>
             </content>
           </clause>
           <clause eId="rule_2__subrule_1__cl_zh">
@@ -396,7 +375,7 @@
         <subrule eId="rule_4__subrule_1">
           <num>(1)</num>
           <content>
-            <p>The signatory shall, while signing an electronic record or any other item of information. first apply an hash function in the signatory'e hardware ar software 14 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II—SEC. 3(1)]</p>
+            <p>The signatory shall, while signing an electronic record or any other item of information, first apply an hash function in the signatory's hardware or software.</p>
           </content>
         </subrule>
         <subrule eId="rule_4__subrule_2">
@@ -443,7 +422,7 @@
           <clause eId="rule_4__subrule_6__cl_c">
             <num>(c)</num>
             <content>
-              <p>the self signed certificate generated by the Controller used to verify the authenticity of the public key certificate of the licensed Certifying Authorities; I</p>
+              <p>the self signed certificate generated by the Controller used to verify the authenticity of the public key certificate of the licensed Certifying Authorities;</p>
             </content>
           </clause>
           <clause eId="rule_4__subrule_6__cl_d">
@@ -455,7 +434,7 @@
           <clause eId="rule_4__subrule_6__cl_e">
             <num>(e)</num>
             <content>
-              <p>online certificate status protocol responder certificates and online certificate status protocol responses that may be used in lieu ot certificate revocation us.</p>
+              <p>online certificate status protocol responder certificates and online certificate status protocol responses that may be used in lieu of certificate revocation list.</p>
             </content>
           </clause>
         </subrule>
@@ -579,18 +558,80 @@
       <rule eId="rule_7" period="#tg_1">
         <num>7.</num>
         <heading>Digital signature standards</heading>
-        <content>
-          <p>The most important standards that shall be applicable for different activities - associated with digital signature functions are as under-Standards Products</p>
-          <p>SHA-2 as specified in FIPS 180-4 Cryptographic hash function</p>
-          <p>PKCS#1 RSA Encryption Standard ((2048, 4096 RSA Public Key Technology bit]); Version 1.5</p>
-          <p>PKCS#7, CMS</p>
-          <p>Encryption and digital signature</p>
-          <p>RFC 5280</p>
-          <p>Validation of Digital Signature Certificate</p>
-          <p>ECC curve NIST P-256, P-384, or P-521</p>
-          <p>1. CAdES RFC 5126, Long term signature formats 2. PAdES with CAdES</p>
-          <p>As specified RFC 3T61 Time stamp token</p>
-        </content>
+        <intro>
+          <p>The most important standards that shall be applicable for different activities associated with digital signature functions are as under—</p>
+        </intro>
+        <hcontainer name="table" eId="rule_7__table_1">
+          <content>
+            <table eId="rule_7__table_1__table_1">
+              <tr>
+                <th>
+                  <p>Products</p>
+                </th>
+                <th>
+                  <p>Standards</p>
+                </th>
+              </tr>
+              <tr>
+                <td>
+                  <p>Cryptographic hash function</p>
+                </td>
+                <td>
+                  <p>SHA-2 as specified in FIPS 180-4</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>RSA Public Key Technology</p>
+                </td>
+                <td>
+                  <p>PKCS#1 RSA Encryption Standard ([2048, 4096 bit]); Version 1.5</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Encryption and digital signature</p>
+                </td>
+                <td>
+                  <p>PKCS#7, CMS</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Validation of Digital Signature Certificate</p>
+                </td>
+                <td>
+                  <p>RFC 5280</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>ECC curve</p>
+                </td>
+                <td>
+                  <p>NIST P-256, P-384, or P-521</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Long term signature formats</p>
+                </td>
+                <td>
+                  <p>1. CAdES RFC 5126,</p>
+                  <p>2. PAdES with CAdES</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Time stamp token</p>
+                </td>
+                <td>
+                  <p>As specified RFC 3161</p>
+                </td>
+              </tr>
+            </table>
+          </content>
+        </hcontainer>
       </rule>
       <rule eId="rule_8" period="#tg_1">
         <num>8.</num>
@@ -635,7 +676,7 @@
         <subrule eId="rule_9__subrule_1">
           <num>(1)</num>
           <content>
-            <p>To sign an electronic record or any other item of information, the signatory shall first constructs reference elements, xml digital signature element, signedinfo, keyinfo and signaturevalue. --</p>
+            <p>To sign an electronic record or any other item of information, the signatory shall first constructs reference elements, xml digital signature element, signedinfo, keyinfo and signaturevalue.</p>
           </content>
         </subrule>
         <subrule eId="rule_9__subrule_2">
@@ -734,15 +775,13 @@
               <clause eId="rule_9__subrule_3__cl_c__subcl_iii__cl_d">
                 <num>(d)</num>
                 <content>
-                  <p>generate the signature using the signature algorithm and the hash, the signatory's private key, and</p>
-                  <p>the public key parameters (if applicable) and perform base64 encoding of the signature result and use it to form signaturevalue;</p>
+                  <p>generate the signature using the signature algorithm and the hash, the signatory's private key, and the public key parameters (if applicable) and perform base64 encoding of the signature result and use it to form signaturevalue;</p>
                 </content>
               </clause>
               <clause eId="rule_9__subrule_3__cl_c__subcl_iii__cl_e">
                 <num>(e)</num>
                 <content>
-                  <p>construct the signature element that includes signedinfo, items of information, keyinfo with ×509</p>
-                  <p>certificate element and signaturevalue and the x509 certificate element shall carry the signatory's ×509 public key certificate.</p>
+                  <p>construct the signature element that includes signedinfo, items of information, keyinfo with x509 certificate element and signaturevalue and the x509 certificate element shall carry the signatory's x509 public key certificate.</p>
                 </content>
               </clause>
             </subclause>
@@ -768,7 +807,7 @@
           <clause eId="rule_9__subrule_6__cl_a">
             <num>(a)</num>
             <content>
-              <p>the public key certificate(s) of the licensed Certifying Authorities which used to verify the authenticity of the digital signature certificate Issued to the signatory;</p>
+              <p>the public key certificate(s) of the licensed Certifying Authorities which used to verify the authenticity of the digital signature certificate issued to the signatory;</p>
             </content>
           </clause>
           <clause eId="rule_9__subrule_6__cl_b">
@@ -780,8 +819,7 @@
           <clause eId="rule_9__subrule_6__cl_c">
             <num>(c)</num>
             <content>
-              <p>the certificate revocation list(s) maintained by the licensed Certifying Authorities and controller which is</p>
-              <p>used check whether the digital signature certificate has been revoked under <ref href="/akn/in/act/2000/21/~sec_38">section 38</ref> the Act;</p>
+              <p>the certificate revocation list(s) maintained by the licensed Certifying Authorities and controller which is used check whether the digital signature certificate has been revoked under <ref href="/akn/in/act/2000/21/~sec_38">section 38</ref> the Act;</p>
             </content>
           </clause>
           <clause eId="rule_9__subrule_6__cl_d">
@@ -799,14 +837,13 @@
           <clause eId="rule_9__subrule_7__cl_a">
             <num>(a)</num>
             <content>
-              <p>a timestamp shall be applied initially to the signed document, where the Initial time stamp shall cover all the electronic record and signature(s);</p>
+              <p>a timestamp shall be applied initially to the signed document, where the initial time stamp shall cover all the electronic record and signature(s);</p>
             </content>
           </clause>
           <clause eId="rule_9__subrule_7__cl_b">
             <num>(b)</num>
             <content>
-              <p>a nested time stamp option shall be used to ensure signature validity past the time-stamping service</p>
-              <p>provider (tssp)'s key or algorithm expiry where as nesting of time stamps implies that a subsequent time stamp shall be applied to the prior time stamp;</p>
+              <p>a nested time stamp option shall be used to ensure signature validity past the time-stamping service provider (tssp)'s key or algorithm expiry where as nesting of time stamps implies that a subsequent time stamp shall be applied to the prior time stamp;</p>
             </content>
           </clause>
           <clause eId="rule_9__subrule_7__cl_c">
@@ -823,9 +860,7 @@
         <subrule eId="rule_10__subrule_1">
           <num>(1)</num>
           <content>
-            <p>The verification of the xml digital signature shall be accomplished by</p>
-            <p>signature validation, reference validation and certificate validation and an xml digital signature shall be treated valid</p>
-            <p>only if signature validation, reference validation and certificate validation as specified below are complied with.</p>
+            <p>The verification of the xml digital signature shall be accomplished by signature validation, reference validation and certificate validation and an xml digital signature shall be treated valid only if signature validation, reference validation and certificate validation as specified below are complied with.</p>
           </content>
         </subrule>
         <subrule eId="rule_10__subrule_2">
@@ -848,8 +883,7 @@
           <clause eId="rule_10__subrule_2__cl_c">
             <num>(c)</num>
             <content>
-              <p>the public key contained in the signatory's x509 certificate that is included in the xml digital signature, the</p>
-              <p>canonicalisied form of signedinfo signaturevalue, and canonicalisied form of signaturemethod shall be used to verify the signature.</p>
+              <p>the public key contained in the signatory's x509 certificate that is included in the xml digital signature, the canonicalisied form of signedinfo signaturevalue, and canonicalisied form of signaturemethod shall be used to verify the signature.</p>
             </content>
           </clause>
         </subrule>
@@ -872,8 +906,7 @@
             <subclause eId="rule_10__subrule_3__cl_b__subcl_i">
               <num>(i)</num>
               <content>
-                <p>if transformations were applied by the signatory, then the verifier software may de-reference the</p>
-                <p>uniform resource identifier (uri) and execute transforms provided by the signatory in the reference element;</p>
+                <p>if transformations were applied by the signatory, then the verifier software may de-reference the uniform resource identifier (uri) and execute transforms provided by the signatory in the reference element;</p>
               </content>
             </subclause>
             <subclause eId="rule_10__subrule_3__cl_b__subcl_ii">
@@ -918,49 +951,186 @@
       <rule eId="rule_11" period="#tg_1">
         <num>11.</num>
         <heading>The xml digital signature standards</heading>
-        <content>
-          <p>The most important standards that shall be applicable for different activities associated with xml digital signature functions are as under-The Product Standard</p>
-          <p>RFC 3275 with the following constraint</p>
-          <p>• Manifest is not permitted inside Object,</p>
-          <p>• KeyInfo containing X509Certificate element is mandatory.</p>
-          <p>o The Reference Processing shall use the Exclusive Canonicalization(without comments) in addition to other transforms,</p>
-          <p>XML Digital Signature Standard • For XML resource. XSLT shall be the last transform done to enable the rendering of the document on screen.</p>
-          <p>• For rendering of document on the screen</p>
-          <p>• Each referenced XML resource shall be implemented using XSLT.</p>
-          <p>• Each non XML resource shall be implemented using Mime Type attribute mentioned in the object.</p>
-          <p>XML Namespace RFC 3986</p>
-          <p>Signature encoding UTF-8 RFC 3629</p>
-          <p>Signature Value Encoding Base64 RFC 4648</p>
-          <p>Reference element Digest SHA256 FIPS 180-4</p>
-          <p>Signature Algorithm SHA256withRSA PKCS-1 Version 1.5</p>
-          <p>• Exclusive (without comments), XML-EXC-C14N, RFC 3741</p>
-          <p>o Canonical XML</p>
-          <p>1. Canonical XML 1.0 (omits comments) Signature block Canonicalization</p>
-          <p>http://www2.org/TR2001/REC mi olin 20010216</p>
-          <p>2. Canonical XML 1.1 (omits comments)</p>
-          <p>http://www.w3.org/2006/12/xml-c14n1 1</p>
-          <p>Exclusive (without comments), XML-EXC-C14N, RFC 3741</p>
-          <p>Canonical XML:</p>
-          <p>1. Canonical XML 1.0 (omits comments)</p>
-          <p>http://www.w3.org/TR/2001/REC-xml-c14n-20010315 Transform Algorithms 2. Canonical XML 1.1 (omits comments)</p>
-          <p>http://www.w3.org/2006/12/xml-c14n11</p>
-          <p>XSLT-XSL Transforms (XSLT) Version 1.0. W3C http://www.w3.org/TR/1999/REC-xslt-19991116</p>
-          <p>XPath – RFC 3653</p>
-          <p>Signature Type enveloped or enveloping or detached</p>
-          <p>Digital Signature Certificate (DER) X.509 V3 issued as per interoperability guidelines Public Key Algorithms RSA PKCS-1 Version 1.5 ECC curve NIST P-256, P-384, or P-521 Long Term Signature formats 1. XMLERS RFC 6283 and XAdES 2. XMLERS RFC 6283 and PAdES with XAdES Time Stamp Token As specified RFC 3161 in XML notation</p>
-        </content>
+        <intro>
+          <p>The most important standards that shall be applicable for different activities associated with xml digital signature functions are as under—</p>
+        </intro>
+        <hcontainer name="table" eId="rule_11__table_1">
+          <content>
+            <table eId="rule_11__table_1__table_1">
+              <tr>
+                <th>
+                  <p>The Product</p>
+                </th>
+                <th>
+                  <p>Standard</p>
+                </th>
+              </tr>
+              <tr>
+                <td>
+                  <p>XML Digital Signature Standard</p>
+                </td>
+                <td>
+                  <p>RFC 3275 with the following constraint</p>
+                  <p>• Manifest is not permitted inside Object,</p>
+                  <p>• KeyInfo containing X509Certificate element is mandatory.</p>
+                  <p>• The Reference Processing shall use the Exclusive Canonicalization(without comments) in addition to other transforms.</p>
+                  <p>• For XML resource. XSLT shall be the last transform done to enable the rendering of the document on screen.</p>
+                  <p>• For rendering of document on the screen</p>
+                  <p>• Each referenced XML resource shall be implemented using XSLT.</p>
+                  <p>• Each non XML resource shall be implemented using Mime Type attribute mentioned in the object.</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>XML Namespace</p>
+                </td>
+                <td>
+                  <p>RFC 3986</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Signature encoding</p>
+                </td>
+                <td>
+                  <p>UTF-8 RFC 3629</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Signature Value Encoding</p>
+                </td>
+                <td>
+                  <p>Base64 RFC 4648</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Reference element Digest</p>
+                </td>
+                <td>
+                  <p>SHA256 FIPS 180-4</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Signature Algorithm</p>
+                </td>
+                <td>
+                  <p>SHA256withRSA PKCS-1 Version 1.5</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Signature block Canonicalization</p>
+                </td>
+                <td>
+                  <p>• Exclusive (without comments), XML-EXC-C14N, RFC 3741</p>
+                  <p>• Canonical XML</p>
+                  <p>1. Canonical XML 1.0 (omits comments)</p>
+                  <p>http://www.w3.org/TR/2001/REC-xml-c14n-20010315</p>
+                  <p>2. Canonical XML 1.1 (omits comments)</p>
+                  <p>http://www.w3.org/2006/12/xml-c14n11</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Transform Algorithms</p>
+                </td>
+                <td>
+                  <p>Exclusive (without comments), XML-EXC-C14N, RFC 3741</p>
+                  <p>Canonical XML:</p>
+                  <p>1. Canonical XML 1.0 (omits comments)</p>
+                  <p>http://www.w3.org/TR/2001/REC-xml-c14n-20010315</p>
+                  <p>2. Canonical XML 1.1 (omits comments)</p>
+                  <p>http://www.w3.org/2006/12/xml-c14n11</p>
+                  <p>XSLT-XSL Transforms (XSLT) Version 1.0. W3C http://www.w3.org/TR/1999/REC-xslt-19991116</p>
+                  <p>XPath – RFC 3653</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Signature Type</p>
+                </td>
+                <td>
+                  <p>enveloped or enveloping or detached</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Digital Signature Certificate</p>
+                </td>
+                <td>
+                  <p>(DER) X.509 V3 issued as per interoperability guidelines</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Public Key Algorithms</p>
+                </td>
+                <td>
+                  <p>RSA PKCS-1 Version 1.5</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>ECC curve</p>
+                </td>
+                <td>
+                  <p>NIST P-256, P-384, or P-521</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Long Term Signature formats</p>
+                </td>
+                <td>
+                  <p>1. XMLERS RFC 6283 and XAdES</p>
+                  <p>2. XMLERS RFC 6283 and PAdES with XAdES</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <p>Time Stamp Token</p>
+                </td>
+                <td>
+                  <p>As specified RFC 3161 in XML notation</p>
+                </td>
+              </tr>
+            </table>
+          </content>
+        </hcontainer>
       </rule>
       <rule eId="rule_12" period="#tg_1">
         <num>12.</num>
         <content>
-          <p>The basic Syntax of xml digital signature and terms used in the rule shall be as follows, namely:-&lt;Signature ID?&gt; &lt;SignedInfo&gt; &lt;CanonicalizationMethod/&gt;</p>
-          <p>&lt;SignatureMethod/&gt; (&lt;Reference URI?&gt; (&lt;Transforms&gt;)? &lt;DigestMethod&gt; &lt;DigestValue&gt; &lt;/Reference&gt;+</p>
+          <p>The basic Syntax of xml digital signature and terms used in the rule shall be as follows, namely:-</p>
+          <p>&lt;Signature ID?&gt;</p>
+          <p>&lt;SignedInfo&gt;</p>
+          <p>&lt;CanonicalizationMethod/&gt;</p>
+          <p>&lt;SignatureMethod/&gt;</p>
+          <p>(&lt;Reference URI?&gt;</p>
+          <p>(&lt;Transforms&gt;)?</p>
+          <p>&lt;DigestMethod&gt;</p>
+          <p>&lt;DigestValue&gt;</p>
+          <p>&lt;/Reference&gt;+</p>
           <p>&lt;/SignedInfo&gt;</p>
-          <p>&lt;Signature Value&gt; (&lt;Keylnfo&gt; (KeyName) (KeyValue)</p>
-          <p>(RetrievalMethod) (&lt;X509Data&gt; (X509SKI) (X509SubjectName) (X509Certificate) (X509CRL)</p>
-          <p>(X509Digest) &lt;/x509Data&gt;)</p>
-          <p>&lt;/Keyinfo&gt;) (&lt;Object ID?&gt;)* &lt;/Signature&gt;</p>
-          <p>occurrences.”Where "?n denotes zero or one occurrence; "+" denotes one or more occurrences; and "*" denotes zero or more</p>
+          <p>&lt;SignatureValue&gt;</p>
+          <p>(&lt;KeyInfo&gt;</p>
+          <p>(KeyName)</p>
+          <p>(KeyValue)</p>
+          <p>(RetrievalMethod)</p>
+          <p>(&lt;X509Data&gt;</p>
+          <p>(X509SKI)</p>
+          <p>(X509SubjectName)</p>
+          <p>(X509Certificate)</p>
+          <p>(X509CRL)</p>
+          <p>(X509Digest)</p>
+          <p>&lt;/x509Data&gt;)</p>
+          <p>&lt;/Keyinfo&gt;)</p>
+          <p>(&lt;Object ID?&gt;)*</p>
+          <p>&lt;/Signature&gt;</p>
+          <p>Where "?" denotes zero or one occurrence; "+" denotes one or more occurrences; and "*" denotes zero or more occurrences.</p>
         </content>
       </rule>
       <rule eId="rule_13" period="#tg_1">

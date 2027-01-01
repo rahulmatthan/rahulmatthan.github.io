@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -314,8 +314,7 @@
         </intro>
         <proviso eId="rule_7__proviso_1">
           <content>
-            <p>Provided that the company shall continue to file the return or returns of allotment and change in directors in the</p>
-            <p>manner and within the time specified in the Act, whenever the company allots any security to any person or there is any change in the directors of the company.</p>
+            <p>Provided that the company shall continue to file the return or returns of allotment and change in directors in the manner and within the time specified in the Act, whenever the company allots any security to any person or there is any change in the directors of the company.</p>
           </content>
         </proviso>
       </rule>
@@ -329,8 +328,7 @@
           </intro>
           <proviso eId="rule_8__subrule_1__proviso_1">
             <content>
-              <p>Provided that the Registrar shall initiate the process of striking off the name of the company if the company</p>
-              <p>remains as a dormant company for a period of consecutive five years.</p>
+              <p>Provided that the Registrar shall initiate the process of striking off the name of the company if the company remains as a dormant company for a period of consecutive five years.</p>
             </content>
           </proviso>
         </subrule>
@@ -421,7 +419,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_1_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -520,8 +518,7 @@
                   <p>*Whether the objects of the company are being regulated under any special Act</p>
                   <p>O Yes O No</p>
                   <p>*(b) (i) Name of the regulatory body</p>
-                  <p>(ii) Date of obtaining the approval/NOC of regulatory body for obtaining the status of</p>
-                  <p>a dormant company</p>
+                  <p>(ii) Date of obtaining the approval/NOC of regulatory body for obtaining the status of a dormant company</p>
                   <p>(iii) Order number</p>
                 </content>
               </clause>
@@ -644,7 +641,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -894,7 +891,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_2.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -939,7 +936,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_3_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -1024,8 +1021,7 @@
               <num>8.</num>
               <content>
                 <p>Change in the management of the company</p>
-                <p>Date of change Names of the key persons Reason(s) of change</p>
-                <p>in the new Management</p>
+                <p>Date of change Names of the key persons Reason(s) of change in the new Management</p>
               </content>
             </paragraph>
             <paragraph eId="sched_3__ver_20140401__para_9">
@@ -1104,7 +1100,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_3.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -1152,10 +1148,8 @@
             <clause eId="sched_3__cl_a_dup">
               <num>(a)</num>
               <content>
-                <p>*Number of Directors and Key managerial personnel</p>
-                <p>change during the financial year</p>
-                <p>Designation at Date of appointment/ change in</p>
-                <p>the beginning / designation/ cessation Nature of change (Appointment/ Change in Name DIN/PAN during the (DD/MM/YYYY) designation/ Cessation)</p>
+                <p>*Number of Directors and Key managerial personnel change during the financial year</p>
+                <p>Designation at Date of appointment/ change in the beginning / designation/ cessation Nature of change (Appointment/ Change in Name DIN/PAN during the (DD/MM/YYYY) designation/ Cessation)</p>
                 <p>financial year</p>
               </content>
             </clause>
@@ -1543,7 +1537,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_4_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -1608,7 +1602,7 @@
               <num>6.</num>
               <content>
                 <p>*Reasons of dormant status (whether for future project or due to failure to respond to notice under <ref href="/akn/in/act/2013/18/~sec_455__subsec_4">sub-section (4) of section 455</ref> or for any other reason)</p>
-                <p>I *, do hereby apply for changing the status of the Company from Dormant to Active as per the provisions of <ref href="/akn/in/act/2013/18/~sec_455__subsec_5">sub- section (5) of section 455 of the Companies Act, 2013</ref>.</p>
+                <p>I *, do hereby apply for changing the status of the Company from Dormant to Active as per the provisions of <ref href="/akn/in/act/2013/18/~sec_455__subsec_5">sub-section (5) of section 455 of the Companies Act, 2013</ref>.</p>
                 <p>Attachments</p>
                 <p>1.*Copy of Board resolution authorizing the filing of this application; Attach 2. Optional attachment(s), if any</p>
                 <p>Attach</p>
@@ -1651,7 +1645,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_4.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -1672,7 +1666,7 @@
                 <p>3 (a) *Service Request Number (SRN) of Form No.MSC-1 filed for seeking status of dormant company (b) Service Request Number (SRN) of latest return filed in Form No. MSC-3, if any</p>
                 <p>Other Details 4 *Company remained in dormant status since (DD/MM/YYYY)</p>
                 <p>5 *Reasons of dormant status (whether for reasons stated under <ref href="/akn/in/act/2013/18/~sec_455__subsec_1">sub section (1) of section 455</ref> or on account of notice issued by ROC to declare the company as a Dormant company under <ref href="/akn/in/act/2013/18/~sec_455__subsec_4">sub-section (4) of section 455</ref>)</p>
-                <p>6 *I do hereby apply for changing the status of the Company from Dormant to Active as per the provisions of <ref href="/akn/in/act/2013/18/~sec_455__subsec_5">sub- section (5) of section 455 of the Companies Act, 2013</ref>
+                <p>6 *I do hereby apply for changing the status of the Company from Dormant to Active as per the provisions of <ref href="/akn/in/act/2013/18/~sec_455__subsec_5">sub-section (5) of section 455 of the Companies Act, 2013</ref>
                 </p>
                 <p>Attachments</p>
                 <p>Optional attachment(s), if any Max 2 MB Choose Remove Download</p>
@@ -1725,7 +1719,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/253E/eng@2023-01-23/!schedule_5.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/253E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

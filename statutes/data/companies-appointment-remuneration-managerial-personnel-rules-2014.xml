@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -175,7 +175,7 @@
             <destination href="#rule_7__subrule_2" />
             <force period="#tg_16" />
             <old href="#rule_7__subrule_2__ver_20140401">
-              <h:p>(2) The companies other than listed companies and subsidiary of a listed company may without Central Government approval pay remuneration to its managerial personnel, in the event of no profit or inadequate profit beyond ceiling specified in Section II,Part II of Schedule V,subject to complying with the following conditions namely:- (i) payment of remuneration is approved by a resolution passed by the Board and, in the case of a company covered under sub-section (1) of section 178 also by the Nomination and Remuneration Committee, if any, and while doing so record in writing the clear reason and justification for payment of remuneration beyond the said limit; (ii) the company has not made any default in repayment of any of its debts (including public deposits) or debentures or interest payable thereon preference shares and dividend on preference shares for a continuous period of thirty days in the preceding financial year before the date of payment to such managerial personnel; (iii) the approval of shareholders by way of a special resolution at a general meeting of the company for payment of remuneration for a period not exceeding three years; (iv) astatement along-with a notice calling the general meeting referred to clause (iii) of sub-rule (2) above, shall contain the information as per sub clause (iv) of second proviso to clause (B) of section II of part-II of Schedule V of the Act including reasons and justification for payment of remuneration beyond the said limit; (v) the company has filed Balance Sheet and Annual Return which are due to be filed with the Registrar of Companies.</h:p>
+              <h:p>(2) The companies other than listed companies and subsidiary of a listed company may without Central Government approval pay remuneration to its managerial personnel, in the event of no profit or inadequate profit beyond ceiling specified in Section II,Part II of Schedule V,subject to complying with the following conditions namely:- (i) payment of remuneration is approved by a resolution passed by the Board and, in the case of a company covered under sub-section (1) of section 178 also by the Nomination and Remuneration Committee, if any, and while doing so record in writing the clear reason and justification for payment of remuneration beyond the said limit; (ii) the company has not made any default in repayment of any of its debts (including public deposits) or debentures or interest payable thereon preference shares and dividend on preference shares for a continuous period of thirty days in the preceding financial year before the date of payment to such managerial personnel; (iii) the approval of shareholders by way of a special resolution at a general meeting of the company for payment of remuneration for a period not exceeding three years; (iv) a statement along-with a notice calling the general meeting referred to clause (iii) of sub-rule (2) above, shall contain the information as per sub clause (iv) of second proviso to clause (B) of section II of part-II of Schedule V of the Act including reasons and justification for payment of remuneration beyond the said limit; (v) the company has filed Balance Sheet and Annual Return which are due to be filed with the Registrar of Companies.</h:p>
             </old>
             <new href="#rule_7__subrule_2" />
           </textualMod>
@@ -414,14 +414,14 @@
         <num>3.</num>
         <heading>Filing of return of appointment</heading>
         <content>
-          <p>A company shall file a return of appointment of a Managing Director, Whole Time Director or Manager, Chief Executive Officer (CEO), Company Secretary and Chief Financial Officer (CFO) within sixty daysof the appointment, with the Registrar in Form No. MR.1 along with such fee as may be specified for this purpose.</p>
+          <p>A company shall file a return of appointment of a Managing Director, Whole Time Director or Manager, Chief Executive Officer (CEO), Company Secretary and Chief Financial Officer (CFO) within sixty days of the appointment, with the Registrar in Form No. MR.1 along with such fee as may be specified for this purpose.</p>
         </content>
       </rule>
       <rule eId="rule_3" wId="rule_3" period="#tg_2">
         <num>3.</num>
         <heading>Filing of return of appointment</heading>
         <content>
-          <p>A company shall file a return of appointment of a Managing Director, Whole Time Director or Manager, within sixty daysof the appointment, with the Registrar in Form No. MR.1 along with such fee as may be specified for this purpose.</p>
+          <p>A company shall file a return of appointment of a Managing Director, Whole Time Director or Manager, within sixty days of the appointment, with the Registrar in Form No. MR.1 along with such fee as may be specified for this purpose.</p>
         </content>
       </rule>
       <rule eId="rule_4" period="#tg_1">
@@ -681,9 +681,7 @@
           <subclause eId="rule_5__subrule_3__subcl_viii">
             <num>(viii)</num>
             <content>
-              <p>the percentage of equity shares held by the employee in the company within the meaning of</p>
-              <p>
-                <ref href="#rule_5__subrule_2__subcl_iii">clause (iii) of sub-rule (2)</ref> above; and</p>
+              <p>the percentage of equity shares held by the employee in the company within the meaning of <ref href="#rule_5__subrule_2__subcl_iii">clause (iii) of sub-rule (2)</ref> above; and</p>
             </content>
           </subclause>
           <subclause eId="rule_5__subrule_3__subcl_ix">
@@ -700,7 +698,7 @@
           </proviso>
           <proviso eId="rule_5__subrule_3__proviso_2">
             <content>
-              <p>Provided further that such particularsshall be made available to any shareholder on a specific request made by him in writing before the date of such Annual General Meeting wherein financial statements for the relevant financial year are proposed to be adopted by shareholdersand such particulars shall be made available by the company within three days from the date of receipt of such request from shareholders:</p>
+              <p>Provided further that such particulars shall be made available to any shareholder on a specific request made by him in writing before the date of such Annual General Meeting wherein financial statements for the relevant financial year are proposed to be adopted by shareholders and such particulars shall be made available by the company within three days from the date of receipt of such request from shareholders:</p>
             </content>
           </proviso>
           <proviso eId="rule_5__subrule_3__proviso_3">
@@ -819,7 +817,7 @@
           <subclause eId="rule_7__subrule_2__ver_20140401__subcl_iv">
             <num>(iv)</num>
             <content>
-              <p>astatement along-with a notice calling the general meeting referred to clause (iii) of sub-rule (2) above, shall contain the information as per <ref href="#rule_7__subrule_2__ver_20140401__subcl_iv">sub clause (iv)</ref> of second proviso to clause (B) of section II of part-II of Schedule V of the Act including reasons and justification for payment of remuneration beyond the said limit;</p>
+              <p>a statement along-with a notice calling the general meeting referred to clause (iii) of sub-rule (2) above, shall contain the information as per <ref href="#rule_7__subrule_2__ver_20140401__subcl_iv">sub clause (iv)</ref> of second proviso to clause (B) of section II of part-II of Schedule V of the Act including reasons and justification for payment of remuneration beyond the said limit;</p>
             </content>
           </subclause>
           <subclause eId="rule_7__subrule_2__ver_20140401__subcl_v">
@@ -838,7 +836,7 @@
         <subrule eId="rule_7__subrule_3">
           <num>(3)</num>
           <content>
-            <p>Every such application seekingapproval shall be made to the CentralGovernment within a period of ninety days from the date of such appointment.</p>
+            <p>Every such application seeking approval shall be made to the Central Government within a period of ninety days from the date of such appointment.</p>
           </content>
         </subrule>
       </rule>
@@ -846,7 +844,7 @@
         <num>8.</num>
         <heading>Appointment of Key Managerial Personnel</heading>
         <content>
-          <p>Every listed company and every other public company having a paid-up share capital of tencrore rupees or more shall have whole-time key managerial personnel.</p>
+          <p>Every listed company and every other public company having a paid-up share capital of ten crore rupees or more shall have whole-time key managerial personnel.</p>
         </content>
       </rule>
       <rule eId="rule_8A__ver_20140609" wId="rule_8A" period="#tg_6">
@@ -874,19 +872,19 @@
           <clause eId="rule_9__subrule_1__cl_a">
             <num>(a)</num>
             <content>
-              <p>everypublic company having a paid-up share capital offifty crore rupees or more; or</p>
+              <p>every public company having a paid-up share capital of fifty crore rupees or more; or</p>
             </content>
           </clause>
           <clause eId="rule_9__subrule_1__cl_b__ver_20140401" wId="rule_9__subrule_1__cl_b" period="#tg_11">
             <num>(b)</num>
             <content>
-              <p>every public company havinga turnover oftwo hundred fifty crore rupees or more.</p>
+              <p>every public company having a turnover of two hundred fifty crore rupees or more.</p>
             </content>
           </clause>
           <clause eId="rule_9__subrule_1__cl_b" wId="rule_9__subrule_1__cl_b" period="#tg_4">
             <num>(b)</num>
             <content>
-              <p>every public company havinga turnover oftwo hundred fifty crore rupees or more; or</p>
+              <p>every public company having a turnover of two hundred fifty crore rupees or more; or</p>
             </content>
           </clause>
           <clause eId="rule_9__subrule_1__cl_c" period="#tg_4">
@@ -936,7 +934,7 @@
         <subrule eId="rule_10__subrule_4">
           <num>(4)</num>
           <content>
-            <p>to representbefore various regulators, and other authorities under the Act in connection with discharge of various duties under the Act;</p>
+            <p>to represent before various regulators, and other authorities under the Act in connection with discharge of various duties under the Act;</p>
           </content>
         </subrule>
         <subrule eId="rule_10__subrule_5">
@@ -990,7 +988,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_1_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -1205,7 +1203,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_1_20160630.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -1503,7 +1501,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_1.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -1818,7 +1816,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_2_20140401.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -1969,8 +1967,7 @@
               <num>1.</num>
               <content>
                 <p>Details of excess remuneration paid:</p>
-                <p>Period Total Remuneration Entitlement under the Excess Remuneration to</p>
-                <p>paid provisions of Companies waived off</p>
+                <p>Period Total Remuneration Entitlement under the Excess Remuneration to paid provisions of Companies waived off</p>
                 <p>Act,2013</p>
                 <p>From To</p>
                 <p>(DD/MM/YYYY) (DD/MM/YYYY)</p>
@@ -2032,9 +2029,7 @@
             <paragraph eId="sched_2__ver_20140401__para_6">
               <num>6.</num>
               <content>
-                <p>Certificate of no-default in repayment of debts (including public deposit or</p>
-                <p>debentures or interest payable thereon) for a continuous period of thirty days</p>
-                <p>in the preceding financial year before the date on appointment of such managerial</p>
+                <p>Certificate of no-default in repayment of debts (including public deposit or debentures or interest payable thereon) for a continuous period of thirty days in the preceding financial year before the date on appointment of such managerial</p>
                 <p>Attach person, from director or company secretary of the company</p>
               </content>
             </paragraph>
@@ -2147,7 +2142,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_2_20180913.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -2448,8 +2443,7 @@
                   <p>Optional attachment, if any.</p>
                   <p>Declaration</p>
                   <p>I am authorized by the Board of Directors of the Company vide resolution no. *</p>
-                  <p>Dated * to sign this form and declare that all the requirements of Companies Act, 2013 and the rules</p>
-                  <p>made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I</p>
+                  <p>Dated * to sign this form and declare that all the requirements of Companies Act, 2013 and the rules made thereunder in respect of the subject matter of this form and matters incidental thereto have been complied with. I</p>
                   <p>further declare that:</p>
                   <p>1. Whatever is stated in this form and in the attachments thereto is true, correct and complete and no information material to the subject matter of this form has been suppressed or concealed and is as per the original records maintained by the company.</p>
                   <p>2. All the required attachments have been completely and legibly attached to this form</p>
@@ -2458,18 +2452,15 @@
                   <p>(Drop down- values: Director, Manager, Company Secretary, CEO, CFO)</p>
                   <p>*Director identification number of the director; or DIN or PAN of the manager or CEO or CFO; or Membership number of the Company secretary</p>
                   <p>Certificate by practicing professional</p>
-                  <p>It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder for the</p>
-                  <p>subject matter of this form and matters incidental thereto and I have verified the above particulars (including</p>
-                  <p>attachment(s)) from the original records maintained by the Company which is subject matter of this form and found them</p>
-                  <p>to be true, correct and complete and no information material to this form has been suppressed.</p>
+                  <p>It is hereby certified that I have gone through the provisions of the Companies Act, 2013 and Rules thereunder for the subject matter of this form and matters incidental thereto and I have verified the above particulars (including</p>
+                  <p>attachment(s)) from the original records maintained by the Company which is subject matter of this form and found them to be true, correct and complete and no information material to this form has been suppressed.</p>
                   <p>*To be digitally signed DSC box</p>
                   <p>Chartered accountant (in whole-time practice) or</p>
                   <p>Cost accountant (in whole-time practice) or</p>
                   <p>Company secretary (in whole-time practice)</p>
                   <p>*Whether associate or fellow Associate Fellow</p>
                   <p>*Membership number * Certificate of practice number</p>
-                  <p>Note: Attention is also drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> which provide for punishment for false</p>
-                  <p>statement and punishment for false evidence respectively.</p>
+                  <p>Note: Attention is also drawn to provisions of Section <ref href="/akn/in/act/2013/18/~sec_448">448</ref> and <ref href="/akn/in/act/2013/18/~sec_449">449</ref> which provide for punishment for false statement and punishment for false evidence respectively.</p>
                   <p>Modify Check form Pre Scrutiny Submit</p>
                   <p>For office use only:</p>
                   <p>E form Service request number (SRN) e Form filing date DD/MM/YYYY Digital signature of the Authorizing officer This e-Form is hereby approved</p>
@@ -2505,7 +2496,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_2.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>
@@ -2803,8 +2794,7 @@
                 <p>Certified copy of resolution passed by the Nomination and</p>
                 <p>Max 2 MB Choose Remove Download</p>
                 <p>Remuneration Committee along with its minutes. The File</p>
-                <p>composition (i.e. the name and designation of each member</p>
-                <p>including Chairman) of the Nomination and Remuneration</p>
+                <p>composition (i.e. the name and designation of each member including Chairman) of the Nomination and Remuneration</p>
                 <p>Committee (i.e. member including Chairman as an Executive</p>
                 <p>or Non-Executive Director or Independent Non-Executive</p>
                 <p>Director or Non-Independent Non-Executive Director of the</p>
@@ -2842,8 +2832,7 @@
             <clause eId="sched_2__cl_e_dup">
               <num>(e)</num>
               <content>
-                <p>Copy of the Central Government earlier approval or</p>
-                <p>rejection letter(s) etc., if any, in respect of the preceding Max 2 MB Choose Remove Download</p>
+                <p>Copy of the Central Government earlier approval or rejection letter(s) etc., if any, in respect of the preceding Max 2 MB Choose Remove Download</p>
                 <p>File</p>
                 <p>three years</p>
               </content>
@@ -2865,20 +2854,16 @@
                 <p>Max 2 MB Choose Remove Download (including e-voting) results under <ref href="/akn/in/act/2013/18/~sec_108">Section 108</ref> of the Companies</p>
                 <p>File</p>
                 <p>Act, 2013 read with Rule 20(4) of the Companies (Management</p>
-                <p>Administration) Rules, 2014 (In case, the members’ resolution</p>
-                <p>passed through electronic mode)</p>
+                <p>Administration) Rules, 2014 (In case, the members’ resolution passed through electronic mode)</p>
               </content>
             </clause>
             <clause eId="sched_2__cl_h_dup">
               <num>(h)</num>
               <content>
-                <p>*Certified copy of the consent for holding general meeting on</p>
-                <p>shorter notice under <ref href="/akn/in/act/2013/18/~sec_101">Section 101</ref> read with <ref href="/akn/in/act/2013/18/~sec_136">Section 136</ref> of the Max 2 MB Choose Remove Download</p>
+                <p>*Certified copy of the consent for holding general meeting on shorter notice under <ref href="/akn/in/act/2013/18/~sec_101">Section 101</ref> read with <ref href="/akn/in/act/2013/18/~sec_136">Section 136</ref> of the Max 2 MB Choose Remove Download</p>
                 <p>File</p>
                 <p>Companies Act, 2013 along with list of shareholders’ of the</p>
-                <p>Company (In case, the general meeting of the company was not</p>
-                <p>held within clear twenty one day’s notice either in writing or</p>
-                <p>through electronic mode in such manner as may be prescribed)</p>
+                <p>Company (In case, the general meeting of the company was not held within clear twenty one day’s notice either in writing or through electronic mode in such manner as may be prescribed)</p>
                 <p>Max 2 MB Choose Remove Download</p>
               </content>
             </clause>
@@ -2971,7 +2956,7 @@
               <FRBRManifestation>
                 <FRBRthis value="/akn/in/act/gsr/2014/249E/eng@2023-01-23/!schedule_3.xml" />
                 <FRBRuri value="/akn/in/act/gsr/2014/249E/eng@2023-01-23.akn" />
-                <FRBRdate date="2026-12-31" name="transform" />
+                <FRBRdate date="2027-01-01" name="transform" />
                 <FRBRauthor href="#lex-kernel" />
               </FRBRManifestation>
             </identification>

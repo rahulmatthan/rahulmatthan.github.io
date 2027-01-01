@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2004/582E/eng@2004-09-06/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2004/582E/eng@2004-09-06.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -57,9 +57,6 @@
       </references>
     </meta>
     <preface>
-      <p>
-        <docDate date="2004-09-06">[PART II—SEC. 3(1))</docDate>
-      </p>
       <p class="authority">MINISTRY OF COMMUNICATIONS AND INFORMATION TECHNOLOGY</p>
       <p class="authority">(Department of Information Technology)</p>
       <p class="docType">NOTIFICATION</p>
@@ -102,7 +99,7 @@
         <clause eId="rule_2__cl_b">
           <num>(b)</num>
           <content>
-            <p>“electronic record” means data, record or data generated, image or sound stored, received or sent in an electronic form or micro film or computer generated micro fiche!</p>
+            <p>“electronic record” means data, record or data generated, image or sound stored, received or sent in an electronic form or micro film or computer generated micro fiche;</p>
           </content>
         </clause>
         <clause eId="rule_2__cl_c">
@@ -163,7 +160,7 @@
         <clause eId="rule_3__cl_h">
           <num>(h)</num>
           <content>
-            <p>augmentability</p>
+            <p>augmentability.</p>
           </content>
         </clause>
       </rule>
@@ -183,16 +180,16 @@
         <hcontainer eId="rule_5__hcontainer_1" name="explanation">
           <num>Explanation.—</num>
           <content>
-            <p>For the purposes of this rule, “a cheque in the electronic form" has the meaning assigned to it in clause (a) of Explanation 1 to Section 6 of the Negotiable Instrument Act, 1881 (26 of 1881),</p>
+            <p>For the purposes of this rule, “a cheque in the electronic form" has the meaning assigned to it in clause (a) of Explanation 1 to Section 6 of the Negotiable Instrument Act, 1881 (26 of 1881).</p>
           </content>
         </hcontainer>
       </rule>
     </body>
     <conclusions>
       <p>[F. No. 9(7)/2003-EC]</p>
-      <p>S. LAKSHMINARAYANAN, AddI, Secy,</p>
+      <p>S. LAKSHMINARAYANAN, Addl. Secy.</p>
       <p>Printed by the Manager, Govt. of India Press, Ring Road, Mayapuri, New Delhi-110064</p>
-      <p>and Published by the+Controller of Publications, Delhi-110054</p>
+      <p>and Published by the Controller of Publications, Delhi-110054.</p>
     </conclusions>
   </act>
 </akomaNtoso>

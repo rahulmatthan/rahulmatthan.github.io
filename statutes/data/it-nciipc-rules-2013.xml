@@ -23,7 +23,7 @@
         <FRBRManifestation>
           <FRBRthis value="/akn/in/act/gsr/2014/19E/eng@2014-01-16/!main.xml" />
           <FRBRuri value="/akn/in/act/gsr/2014/19E/eng@2014-01-16.akn" />
-          <FRBRdate date="2026-12-31" name="transform" />
+          <FRBRdate date="2027-01-01" name="transform" />
           <FRBRauthor href="#lex-kernel" />
         </FRBRManifestation>
       </identification>
@@ -277,7 +277,7 @@
           <clause eId="rule_5__subrule_1__cl_b">
             <num>(b)</num>
             <intro>
-              <p>Prioritisation of actions against threats or vulnerabilities shall generally be based on the type, severity. affected entity and availability of resources and the methodology for prioritization in descending order shall be as follows, namely:-</p>
+              <p>Prioritisation of actions against threats or vulnerabilities shall generally be based on the type, severity, affected entity and availability of resources and the methodology for prioritization in descending order shall be as follows, namely:-</p>
             </intro>
             <subclause eId="rule_5__subrule_1__cl_b__subcl_i">
               <num>(i)</num>
@@ -331,9 +331,33 @@
         </subrule>
         <subrule eId="rule_5__subrule_3">
           <num>(3)</num>
-          <content>
-            <p>National Critical Information Infrastructure Protection Centre – Operations and Response (a) National Critical Information Infrastructure Protection Centre shall, in conjunction with the respective nodal officers and other agencies like Indian Computer Emergency Response Team working in the field, issue advisories or alerts and provide guidance and expertise-sharing in addressing the threats/vulnerabilities for protection of Critical Information Infrastructure. (b) It shall, in the event of a likely/actual national-level threat, play a pivotal role and coordinate the response of the various stake-holders in the area of critical information infrastructure in close cooperation with Indian Computer Emergency Response Team. (c) For protection of critical information infrastructure, the National Critical Information Infrastructure Protection Centre may take recourse for monitoring and collection of traffic data in accordance with the provisions of <ref href="/akn/in/act/2000/21/~sec_69B">section 69B of the Act</ref> and the rules notified thereunder specific to critical information infrastructure and relevant to their cyber protection needs only. (d) The powers to the National Critical Information Infrastructure Protection Centre for interception/monitoring/decryption and blocking of cyber information for the purpose of protection of critical information infrastructure shall be in accordance with the law and as per the Standard Operating Procedures/modalities to be jointly developed by Ministry of Home Affairs and NTRO.</p>
-          </content>
+          <intro>
+            <p>National Critical Information Infrastructure Protection Centre – Operations and Response</p>
+          </intro>
+          <clause eId="rule_5__subrule_3__cl_a">
+            <num>(a)</num>
+            <content>
+              <p>National Critical Information Infrastructure Protection Centre shall, in conjunction with the respective nodal officers and other agencies like Indian Computer Emergency Response Team working in the field, issue advisories or alerts and provide guidance and expertise-sharing in addressing the threats/vulnerabilities for protection of Critical Information Infrastructure.</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_3__cl_b">
+            <num>(b)</num>
+            <content>
+              <p>It shall, in the event of a likely/actual national-level threat, play a pivotal role and coordinate the response of the various stake-holders in the area of critical information infrastructure in close cooperation with Indian Computer Emergency Response Team.</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_3__cl_c">
+            <num>(c)</num>
+            <content>
+              <p>For protection of critical information infrastructure, the National Critical Information Infrastructure Protection Centre may take recourse for monitoring and collection of traffic data in accordance with the provisions of <ref href="/akn/in/act/2000/21/~sec_69B">section 69B of the Act</ref> and the rules notified thereunder specific to critical information infrastructure and relevant to their cyber protection needs only.</p>
+            </content>
+          </clause>
+          <clause eId="rule_5__subrule_3__cl_d">
+            <num>(d)</num>
+            <content>
+              <p>The powers to the National Critical Information Infrastructure Protection Centre for interception/monitoring/decryption and blocking of cyber information for the purpose of protection of critical information infrastructure shall be in accordance with the law and as per the Standard Operating Procedures/modalities to be jointly developed by Ministry of Home Affairs and NTRO.</p>
+            </content>
+          </clause>
         </subrule>
       </rule>
       <rule eId="rule_6" period="#tg_1">
