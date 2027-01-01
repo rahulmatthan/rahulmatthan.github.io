@@ -9,6 +9,8 @@ const low=t=>{t=t.trim();if(t!==t.toUpperCase())t=t.toLowerCase()===t?t:t.replac
 const relow=h=>{const o=h.textContent,l=low(o),lead=o.length-o.trimStart().length;if(!h.children.length||l.length!==o.trim().length){h.textContent=l;return}const f=" ".repeat(lead)+l+" ".repeat(o.length-lead-l.length),w=document.createTreeWalker(h,4);let i=0,n;while(n=w.nextNode()){const k=n.data.length;n.data=f.slice(i,i+k);i+=k}};
 $$(".chap",text).forEach(h=>{const n=$(".num",h),t=$(".h",h);if(n)n.textContent=n.textContent.trim().replace(/^(CHAPTER|PART)/i,m=>low(m));if(t)relow(t)});
 // An order or a notification has paragraphs where an Act has sections.
+const headH=()=>{const m=$("#marks");return($(".top")?.offsetHeight||0)+(m&&!m.hidden?m.offsetHeight:0)};
+const setHead=()=>document.documentElement.style.setProperty("--head",headH()+"px");new ResizeObserver(setHead).observe($("#marks"));
 const KIND=$(".el.section,.el.rule",text)?".section,.rule,.schedule":".paragraph,.schedule";
 const isUnit=e=>e.matches(KIND)&&!e.parentElement.closest(KIND);
 const units=els.filter(isUnit),unitOf=e=>{let u=null;for(;e;e=e.parentElement?.closest(".el"))if(isUnit(e))u=e;return u};
@@ -55,7 +57,7 @@ function pinned(){if(!pin)return;const{e,i,cmp}=pin,v=vers(e),x=v[i],now=v[v.len
   const b=(k,t)=>`<button data-cmp="${k}" class="${cmp===k?"on":""}">${t}</button>`,ch=[];if(v[i+1])ch.push(b("next",`What changed on ${fmt(x.to)}`));if(i<v.length-2&&!now.to)ch.push(b("now","Compare with today"));
   const n=`<div class="wasnote">${to?`From the wording of ${span(x)} to ${to===now&&!to.to?"today’s":"the one that followed"}. <del>Struck out</del> words went; <ins>underlined</ins> words came in.`:`As it stood from ${span(x)}.`}<div class="wasdo">${cmp?b("","Its words then"):""}${ch.filter(c=>!c.includes('class="on"')).join("")}<button data-unpin>${now.to?"Close":"Back to today’s text"}</button></div></div>`;
   e.classList.remove("hide","gonebit");$$(":scope>.gonetext",e).forEach(g=>g.remove());draw(e,to||x,to?x:null,n)}
-function setPin(p){const e=p?.e||pin?.e,was=pin?.e;pin=p;if(p&&S.one&&S.one!==e){S.one=e;single()}if(was&&was!==e){show()}else if(!p)show();else pinned();if(p){const y=e.getBoundingClientRect().top;if(y<90||y>innerHeight*.6)e.scrollIntoView({block:"start"})}}
+function setPin(p){const e=p?.e||pin?.e,was=pin?.e;pin=p;if(p&&S.one&&S.one!==e){S.one=e;single()}if(was&&was!==e){show()}else if(!p)show();else pinned();if(p){const y=e.getBoundingClientRect().top;if(y<headH()||y>innerHeight*.6)e.scrollIntoView({block:"start"})}}
 
 /* ---- the law on a date: hide what was not there, and speak only where the words would mislead ---- */
 function sig(e,html){const h=$(":scope>.prov-head",e);if(h)h.insertAdjacentHTML("beforeend",html);else{const p=$(":scope>.content>p,:scope>.intro>p",e);p?p.insertAdjacentHTML("afterend",`<p class="sigline">${html}</p>`):e.insertAdjacentHTML("afterbegin",`<p class="sigline">${html}</p>`)}}
@@ -173,7 +175,7 @@ function index(){const on=S.cmp?new Set(changedOn(S.d)):null;heads.forEach(x=>x.
 function find(){const q=$("#q").value.trim().toLowerCase();if(!q)return index();const num=q.match(/^(?:s\.?|section|rule|r\.?)?\s*(\d+[a-z]*)$/);let out="",n=0;
   for(const x of vis){let snip="";if(num){if(x.n.toLowerCase().replace(".","")!==num[1])continue}else if(!name(x).toLowerCase().includes(q)){const t=$$(x.u.matches(".past")?":scope>.was p":"p",x.u).filter(p=>!p.closest(".dossier,.hide,.gonebit,.marks")).map(p=>p.textContent).join(" "),i=t.toLowerCase().indexOf(q);if(i<0)continue;snip=`<span class="q">${i>30?"…":""}${esc(t.slice(Math.max(0,i-30),i))}<b>${esc(t.slice(i,i+q.length))}</b>${esc(t.slice(i+q.length,i+45))}…</span>`}n++;out+=line(x,snip)}
   $("#ch").hidden=false;$("#ch").textContent=n?`Found in ${n} ${n>1?"places":"place"}`:"Nothing found";$("#toc2").innerHTML=`<ul>${out}</ul>`;cur=null}
-function track(){if(!vis.length)return;let a=0,b=vis.length-1;while(a<b){const m=(a+b+1)>>1;vis[m].u.getBoundingClientRect().top<=140?a=m:b=m-1}const x=S.one&&heads.find(h=>h.u===S.one)||vis[a];if(x===cur)return;cur=x;const nav=$("#index");$$(".cur",nav).forEach(e=>{e.classList.remove("cur");e.removeAttribute("aria-current")});
+function track(){if(!vis.length)return;let a=0,b=vis.length-1;while(a<b){const m=(a+b+1)>>1;vis[m].u.getBoundingClientRect().top<=headH()+42?a=m:b=m-1}const x=S.one&&heads.find(h=>h.u===S.one)||vis[a];if(x===cur)return;cur=x;const nav=$("#index");$$(".cur",nav).forEach(e=>{e.classList.remove("cur");e.removeAttribute("aria-current")});
   if(!all&&!S.cmp&&!$("#q").value)$$("details",nav).forEach(d=>{d.open=groups[d.dataset.g]===x.g});const e=$(`[data-go="${CSS.escape(x.u.id)}"]`,nav);if(e){e.classList.add("cur");e.setAttribute("aria-current","true");const r=e.getBoundingClientRect(),n=nav.getBoundingClientRect();if(r.top<n.top+90||r.bottom>n.bottom-40)nav.scrollTop+=r.top-n.top-n.height/3}}
 let tk;addEventListener("scroll",()=>{tk=tk||requestAnimationFrame(()=>{tk=0;track()})},{passive:true});
 wide.addEventListener("change",close);
@@ -190,10 +192,13 @@ const V={
 // A link may point at an old version, or a part since omitted: go to what stands in its place.
 const standing=id=>{const seen=e=>e&&e.getClientRects().length>0||e&&S.one&&!e.closest(".hide");let e=document.getElementById(id)||document.getElementById(id.replace(/__ver_\d+/g,""));for(let i=id;!e&&i.includes("__");)e=document.getElementById(i=i.slice(0,i.lastIndexOf("__")));if(!e||seen(e))return e;for(let b=document.getElementById(id.replace(/__ver_\d+/g,""))||e;b;b=b.parentElement.closest(".el"))if(seen(b))return b;const u=unitOf(e),n=u&&$(".pnum",u)?.textContent;return units.find(x=>seen(x)&&$(".pnum",x)?.textContent===n)||e};
 addEventListener("hashchange",()=>go(decodeURIComponent(location.hash.slice(1))));
-function go(id){const e=standing(id);if(!e)return;if(!wide.matches&&document.body.classList.contains("open"))close();document.body.classList.remove("toc");if(S.one){S.one=unitOf(e)||units.find(u=>e.contains(u))||S.one;single()}S.one===e?scrollTo(0,0):e.scrollIntoView({block:"start"});track();$$(".here").forEach(x=>x.classList.remove("here"));const n=$(".pnum",e);if(n){n.classList.add("here");setTimeout(()=>n.classList.remove("here"),2500)}const u=new URL(location);u.hash=id;history.replaceState(null,"",u)}
+function go(id){const e=standing(id);if(!e)return;setHead();if(!wide.matches&&document.body.classList.contains("open"))close();document.body.classList.remove("toc");if(S.one){S.one=unitOf(e)||units.find(u=>e.contains(u))||S.one;single()}S.one===e?scrollTo(0,0):e.scrollIntoView({block:"start"});track();$$(".here").forEach(x=>x.classList.remove("here"));const n=$(".pnum",e);if(n){n.classList.add("here");setTimeout(()=>n.classList.remove("here"),2500)}const u=new URL(location);u.hash=id;history.replaceState(null,"",u)}
 // A link to a whole instrument opens it; a link to a provision shows it in the panel.
 function follow(key,a){const[slug,id]=key.split(":");if(id)return open(refer(key));if(P.built.includes(slug)){location.href=slug+".html";return}open(noteOn(a.textContent,"This instrument is not on this site yet."))}
-const size=()=>document.body.style.setProperty("--z",{s:.9,l:1.15,xl:1.3}[store("bnl-size")]||1);
+const size=()=>{document.body.style.setProperty("--z",{s:.9,l:1.15,xl:1.3}[store("bnl-size")]||1);prefs()};
+// The bar's two buttons say what they will do or what is set, as on the other pages.
+const isDark=()=>getComputedStyle(document.documentElement).colorScheme==="dark";
+function prefs(){const t=$("[data-bar=theme]"),z=$("#size-label");if(t)t.textContent=isDark()?"Light":"Dark";if(z)z.textContent=(store("bnl-size")||"m").toUpperCase()}
 async function copy(b){const e=sb._e,k=b.dataset.copy,w=[e,...$$(".el",e)].some(x=>x.classList.contains("dim"))?`not wholly in force on ${fmt(S.d)}`:(pin&&pin.e.contains(e)?`as it stood from ${span(vers(pin.e)[pin.i])}`:`as in force on ${fmt(S.d)}`),c=`${cite(e)}, ${P.title} (${w})${S.st?`, as amended in ${stName(S.st)}`:""}`;
   const cl=(e.matches(".past")?$(":scope>.was",e):e.closest(".past")?$(":scope>.was",e.closest(".past")):e).cloneNode(true);$$(".wasnote",cl).forEach(x=>x.remove());$$(".dossier,.marks,.side,.fn,.sig,.sigline,.hide,.icb,.icx,.rulelinks,.omitnote,del,.gonebit>:not(.gonetext)",cl).forEach(x=>x.remove());const t={cite:c,text:`${[...$$(".prov-head,p",cl)].map(x=>x.textContent.replace(/\s+/g," ").trim()).filter(Boolean).join("\n")}\n\n${c}`,link:(()=>{const u=new URL(location);u.hash=e.id;return u.href})()}[k],o=b.textContent;
   try{await navigator.clipboard.writeText(t);b.textContent="Copied"}catch{const a=document.createElement("textarea");a.value=t;document.body.append(a);a.select();b.textContent=document.execCommand("copy")?"Copied":"Could not copy";a.remove()}setTimeout(()=>b.textContent=o,1300)}
@@ -208,7 +213,8 @@ document.addEventListener("click",ev=>{const t=ev.target,q=s=>t.closest(s);let b
   if(b=q("[data-one]")){const u=S.one||cur?.u||units[0];S.one=b.dataset.one?u:null;single();cur=null;S.one?scrollTo(0,0):u.scrollIntoView({block:"start"});track();return open(V.view,false)}
   if(b=q("[data-size]")){store("bnl-size",b.dataset.size);size();return open(V.view,false)}
   if(q("[data-xml]"))return open(xml(sb._e));
-  if(q("#theme")){const r=document.documentElement,dk=getComputedStyle(r).colorScheme==="dark";r.dataset.theme=dk?"light":"dark";store("bnl-theme",r.dataset.theme);return}
+  if(q("#theme,[data-bar=theme]")){const r=document.documentElement;r.dataset.theme=isDark()?"light":"dark";store("bnl-theme",r.dataset.theme);return prefs()}
+  if(q("[data-bar=size]")){const o=["s","m","l","xl"];store("bnl-size",o[(o.indexOf(store("bnl-size")||"m")+1)%4]);size();if($(".sizes",sb))open(V.view,false);return}
   if(q("#sheet")){if(b=q("[data-ver]")){const u=sb._u,i=+b.dataset.ver,v=vers(u)[i];if(S.d!==today){S.d=today;S.cmp=false}const f=v.to?{e:u,i,cmp:""}:null;pin=null;show();setPin(f);if(!wide.matches){close();u.scrollIntoView({block:"start"})}else open(stack[stack.length-1].render,false);return}
     if(b=q("[data-v]"))return open(V[b.dataset.v]);if(b=q("[data-key]"))return open(refer(b.dataset.key));if(b=q("[data-go]"))return go(b.dataset.go);if(b=q("[data-copy]"))return copy(b);
     if((b=q("[data-d]"))&&b.matches(".row")){S.d=b.dataset.d;S.cmp=false;pin=null;show();if(wide.matches)return open(V.date,false);return close()}if((b=q("[data-st]"))&&b.matches(".row")){S.st=b.dataset.st;show();return close()}
